@@ -60,3 +60,15 @@ condition used with 6.1.78. See the [Kāśikā and related explanations for
 The scope graph records selected dependencies only. It does not infer the
 complete adhikāra range or all inherited terms. The internal-boundary
 restriction on the implemented 6.1.78 path is a prototype restriction.
+
+## Bounded Tripādī visibility
+
+8.2.1 (pūrvatra asiddham) motivates the rule-relative view of
+Tripādī substitutions. See the [sūtra](https://ashtadhyayi.github.io/suutra/8.2/8.2.1/)
+and the [8.2.66 explanation with 8.3.15 examples](https://sanskritvidya.com/panini/8/2/66).
+The implemented pause path assumes a caller-established pada-final s.
+The ru marker and its deletion are recorded in the derivation trace;
+the visibility history stores the normalized r substitution.
+The model uses fixed-width slots and strictly earlier rule numbers.
+It does not implement all asiddha exceptions, length-changing operations,
+or a general interpretation of 8.2.1.

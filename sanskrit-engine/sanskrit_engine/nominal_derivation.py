@@ -2,6 +2,7 @@
 from .phonology import render, parse
 from .affixes import markers, strip_markers
 from .trace import Event
+from .tripadi import pause_final_s
 
 SUP = {
     "nominative": ("su","au","jas"),
@@ -121,11 +122,10 @@ def derive(stem: tuple[str, ...], case: str, number: str) -> tuple[str, tuple[Ev
           surface,surface)
     if surface.endswith("s"):
         ru = surface[:-1] + "ru"
-        r = surface[:-1] + "r"
+        r, final = pause_final_s(surface)
         event("8.2.66","Replace pada-final s with ru",surface,ru)
         event("1.3.2","Designate the nasalized u of ru as it",ru,ru)
         event("1.3.9","Delete the it vowel",ru,r)
-        final = r[:-1] + "ḥ"
         event("8.3.15","At pause, replace final r with visarga",r,final)
         surface = final
     return surface,tuple(trace)

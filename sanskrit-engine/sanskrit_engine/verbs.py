@@ -4,6 +4,7 @@ from .phonology import parse, render
 from .nominals import NUMBERS
 from .affixes import markers, strip_markers
 from .trace import Event
+from .tripadi import pause_final_s
 
 ROOTS = frozenset(("paṭh","likh","vad","cal"))
 # The nine parasmaipada substitutes in 3.4.78, ordered by number.
@@ -69,13 +70,12 @@ def conjugate(root: str, person: str, number: str, *,
         theme = "ā"
     surface = stem + theme + ending
     if surface.endswith("s"):
-        rform = surface[:-1] + "r"
+        rform, final = pause_final_s(surface)
         event("8.2.66","Replace pada-final s with ru",surface,
               surface[:-1] + "ru")
         event("1.3.2","Designate the nasalized u of ru as it",
               surface[:-1] + "ru",surface[:-1] + "ru")
         event("1.3.9","Delete the it vowel of ru",surface[:-1] + "ru",rform)
-        final = rform[:-1] + "ḥ"
         event("8.3.15","At pause, replace final r with visarga",rform,final)
         surface = final
     return VerbResult(root,person,number,render(parse(surface),script),tuple(trace))
