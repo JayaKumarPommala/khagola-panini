@@ -1,7 +1,7 @@
 import argparse
 import json
 from . import join, RULES, inflect, conjugate
-from .nominals import ENDINGS, NUMBERS
+from .nominals import CASES, NUMBERS
 from .verbs import AFFIX_ENDINGS as VERB_ENDINGS
 
 def main():
@@ -16,7 +16,7 @@ def main():
     sub.add_parser("rules")
     n = sub.add_parser("inflect", help="regular masculine a-stem surface forms")
     n.add_argument("stem")
-    n.add_argument("case", choices=tuple(ENDINGS))
+    n.add_argument("case", choices=CASES)
     n.add_argument("number", choices=NUMBERS)
     n.add_argument("--script", choices=("iast","devanagari"), default="iast")
     v = sub.add_parser("conjugate", help="regular class-1 present active surface forms")

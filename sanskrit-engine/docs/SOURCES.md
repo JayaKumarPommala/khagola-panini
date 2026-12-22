@@ -38,3 +38,15 @@ The jh of jhi is retained for substitution under 7.1.3.
 See [Kāśikā and discussion of 7.1.3](https://sanskritvidya.com/panini/7/1/3)
 and [the 7.3.101 derivation](https://ashtadhyayi.com/sutraani/1.4/13).
 The displayed traces use a simplified sequence for the supported domain.
+
+## Nominal derivation
+
+The bounded suP path uses 4.1.2, 1.3.2–4, 1.3.7–9, 2.3.47/49,
+1.4.14, 6.1.69/78/87/88/101/102/103/107, 6.4.3, 7.1.9/12/13/54,
+7.3.102/103/104, 8.2.66, 8.3.15/59.
+Affix substitutions retain technical identity until their conditions are
+resolved. Final visarga assumes pause. See the
+[Siddhāntakaumudī discussion](https://sa.wikisource.org/wiki/सिद्धान्तकौमुदी/प्रकरण‌०१-१०)
+and [a traditional paradigm](https://arshavidyacenter.org/new/sanskrit/shabdamanjari.pdf).
+The traces are simplified for the supported regular class and require
+further independent textual audit.

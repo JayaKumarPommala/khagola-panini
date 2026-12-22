@@ -7,6 +7,7 @@ class Affix:
     name: str
     kind: str
     preserve_initial: bool = False
+    nasalized: tuple[int, ...] = ()
 
 @dataclass(frozen=True)
 class Marker:
@@ -20,6 +21,9 @@ AFFIXES = {
     "śap": Affix("śap","vikaraṇa"),
     **{x: Affix(x,"tiṅ") for x in ("tip","tas","sip","thas","tha","mip","vas","mas")},
     "jhi": Affix("jhi","tiṅ",preserve_initial=True),
+    "su": Affix("su","suP",nasalized=(1,)),
+    **{x: Affix(x,"suP") for x in ("au","jas","am","auṭ","śas","bhyām","bhyas","os","ām","ṅi","sup")},
+    "nuṭ": Affix("nuṭ","augment",nasalized=(1,)),
 }
 PALATAL_RETROFLEX = frozenset(("c","ch","j","jh","ñ","ṭ","ṭh","ḍ","ḍh","ṇ"))
 LA_SHA_KU = frozenset(("l","ś","k","kh","g","gh","ṅ"))
@@ -31,7 +35,7 @@ def markers(name: str) -> tuple[Marker, ...]:
         raise ValueError("unknown instructed affix")
     affix = AFFIXES[name]
     sounds = parse(name)
-    found = []
+    found = [Marker(i,sounds[i],"1.3.2") for i in affix.nasalized]
     first = sounds[0]
     if not affix.preserve_initial:
         if first == "ṣ":
@@ -41,7 +45,7 @@ def markers(name: str) -> tuple[Marker, ...]:
         elif first in LA_SHA_KU:
             found.append(Marker(0,first,"1.3.8"))
     last = sounds[-1]
-    if last in CONSONANTS and not (affix.kind == "tiṅ" and last in TUSMA):
+    if last in CONSONANTS and not (affix.kind in ("tiṅ","suP") and last in TUSMA):
         found.append(Marker(len(sounds)-1,last,"1.3.3"))
     return tuple(found)
 

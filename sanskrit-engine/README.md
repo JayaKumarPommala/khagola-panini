@@ -17,7 +17,7 @@ python3 -m sanskrit_engine rules
 python3 -m unittest discover -s tests -v
 ```
 
-The conjugation command returns an IAST derivation trace even when the
+The inflection and conjugation commands return IAST derivation traces even when the
 requested output is Devanāgarī.
 
 Optional installation with `python3 -m pip install .` provides the
@@ -29,7 +29,7 @@ Optional installation with `python3 -m pip install .` provides the
 |---|---|
 | Phonology | Word-local IAST and Devanāgarī conversion for the listed sounds |
 | Vowel sandhi | 6.1.77, 6.1.87, 6.1.88, 6.1.101 at one supplied boundary; 6.1.78 at explicitly internal boundaries |
-| Nominals | Nominative, accusative and vocative for caller-declared regular masculine a-stems; all eight cases for six listed stems |
+| Nominals | Traced suP derivations for six listed masculine a-stems; nominative, accusative and vocative also accept caller-declared regular a-stems |
 | Verbs | Traced present active derivations for paṭh, likh, vad, cal |
 | Māheśvara lists | Fourteen rows, explicit marker occurrences, payload expansion |
 | Designation | Limited guṇa/vṛddhi classification and externally licensed grades |
@@ -41,7 +41,8 @@ determined to be protected. Unsupported junctions return an explicit status
 and no proposed output. The CLI exits with status 1 for unsupported or
 blocked junctions and 2 for invalid arguments.
 
-The nominal module uses compiled surface paradigms. The verb module
+The nominal module traces suP selection, marker handling, substitutions,
+augments and selected sound changes in the supported domain. The verb module
 executes a bounded sequence of tiṅ selection, śap insertion, it marking
 and deletion, selected substitutions, vowel operations and pause visarga.
 It covers only the listed roots and present active forms. Extended nominal

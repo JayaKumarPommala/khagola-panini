@@ -3,6 +3,7 @@ from dataclasses import dataclass, asdict
 from .phonology import parse, render
 from .nominals import NUMBERS
 from .affixes import markers, strip_markers
+from .trace import Event
 
 ROOTS = frozenset(("paṭh","likh","vad","cal"))
 # The nine parasmaipada substitutes in 3.4.78, ordered by number.
@@ -11,13 +12,6 @@ AFFIX_ENDINGS = {
     "madhyama": ("sip","thas","tha"),
     "uttama": ("mip","vas","mas"),
 }
-
-@dataclass(frozen=True)
-class Event:
-    rule: str
-    operation: str
-    before: str
-    after: str
 
 @dataclass(frozen=True)
 class VerbResult:

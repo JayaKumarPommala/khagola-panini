@@ -6,12 +6,12 @@ The engine is a bounded prototype. It does not execute every sūtra.
 |---|---|
 | Vowel junctions | Partial, five cited rules with explicit boundaries |
 | Sound-list notation | Payload expansion, no automatic savarṇa extension |
-| Nominal morphology | Compiled surface paradigms, restricted stems |
+| Nominal morphology | Traced suP derivations, six extended stems; first two cases and address on caller-declared regular a-stems |
 | Verbal morphology | Four roots, present active affix derivations with traced operations |
 | Conflict handling | Generic explicit partial-order policy, local sandhi override |
 | Anuvṛtti and scope | Not implemented |
 | Rule-relative asiddha | Callback interface only, Sanskrit policy not implemented |
-| General derivation of inflection | Not implemented |
+| General derivation of inflection | Partial suP and tiṅ paths only |
 | Vedic accent, semantic conditions | Not implemented |
 
 Tests cover 121 vowel pairs in the original 11-vowel test grid, additional
@@ -37,3 +37,10 @@ It traces 3.4.78, 3.1.68, it designation and 1.3.9, with selected
 The jh of jhi is retained for 7.1.3 in this domain. The model assumes
 a completed pada at pause for final visarga. General exceptions,
 ātmanepada, other lakāras and other verb classes remain unimplemented.
+
+## Nominal derivation limits
+
+All cases and address forms are traced for deva, gaja, loka, bāla, aśva
+and megha. Other caller-declared regular masculine a-stems are supported
+for nominative, accusative and address. The whitelist avoids unimplemented
+stem-conditioned retroflexion. The engine does not infer gender or class.
