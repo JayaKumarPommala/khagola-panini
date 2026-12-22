@@ -1,0 +1,54 @@
+# Pāṇini engine status ledger
+
+## Current checkpoint — 2026-12-22
+
+Engine version 0.5.0. Branch `feature/sanskrit-engine`.
+Status describes executable code and local tests. Textual authentication
+remains a separate requirement.
+
+| Component | Status | Evidence and limits |
+|---|---|---|
+| Māheśvara / pratyāhāra | Partial | Payload expansion with explicit marker occurrences; separate index supports optional vowel savarṇa expansion. General savarṇa designation remains open. |
+| Saṃjñā | Partial | Limited vowel guṇa/vṛddhi designation and affix it handling. General contextual designation remains open. |
+| Vowel sandhi | Partial | 6.1.77, 6.1.78, 6.1.87, 6.1.88, 6.1.101 at a supplied boundary. Internal ec handling requires explicit context. |
+| SuP nominal derivation | Partial | All cases and address for deva, gaja, loka, bāla, aśva, megha. Other caller-declared regular masculine a-stems cover nominative, accusative and address. |
+| TiṄ verbal derivation | Partial | Class-1 parasmaipada laṭ for paṭh, likh, vad, cal. |
+| Prakriyā | Partial | Supported nominal, verbal and sandhi operations have traces. General derivation scheduling remains open. |
+| Rule conflict resolution | Partial | Explicit override policy and cycle checks; local sandhi precedence. General paribhāṣā remains open. |
+| Anuvṛtti / scope | Pending | No general inherited-context implementation. |
+| Asiddha / Tripādī | Pending | Visibility callback exists. Sanskrit rule-relative visibility policy remains open. |
+| Vedic accent and semantic conditions | Pending | Outside the current executable scope. |
+| Source input | Supporting | Lossless SQLite source index and bounded Devanāgarī / ITRANS adapter. |
+
+### Verification
+
+- Command: `python3 -m unittest discover -s tests -v` from `sanskrit-engine/`.
+- Result: 35 tests passed on this checkpoint.
+- Tests verify supported fixtures and software behavior. They do not establish
+  complete textual authentication or general Aṣṭādhyāyī correctness.
+- See [coverage](COVERAGE.md), [source notes](SOURCES.md) and
+  [input indexing](TEXT_INDEX.md).
+
+### Next milestones
+
+| Order | Work | Acceptance evidence | Status |
+|---|---|---|---|
+| 1 | Anuvṛtti and rule scope | Source-located inherited terms with positive and negative scope tests | Pending |
+| 2 | Rule-relative asiddha and Tripādī | Source-located visibility cases with traces showing visible and hidden changes | Pending |
+| 3 | Paribhāṣā and conflict handling | Explicitly justified precedence cases and unresolved-conflict tests | Pending |
+| 4 | Extend prakriyā | Additional derivations with intermediate states and independently checked examples | Pending |
+| 5 | Classical validation | Witness and commentary locators, reviewed fixtures, and recorded discrepancies | Pending |
+
+### Update protocol
+
+After each engine change, record the version or commit, actual test command
+and result, newly supported rules and remaining limits. Keep implementation,
+textual authentication and test status distinct. Mark a milestone complete
+only when its acceptance evidence is recorded.
+
+## History
+
+| Checkpoint | Change |
+|---|---|
+| 0.4.0 | Expanded traced masculine a-stem suP derivations. |
+| 0.5.0 | Added source indexing and explicit-token input to bounded sandhi; 35 tests passed. |

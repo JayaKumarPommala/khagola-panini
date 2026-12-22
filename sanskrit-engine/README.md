@@ -83,3 +83,7 @@ savarṇa extension. Vowel junctions involving ḷ are excluded. External ec
 junctions are excluded. The caller must establish exceptions and context.
 
 See [source notes](docs/SOURCES.md) and [coverage](docs/COVERAGE.md).
+
+## Status ledger
+
+Track implementation, verification and next milestones in [ENGINE_LEDGER.md](docs/ENGINE_LEDGER.md).
