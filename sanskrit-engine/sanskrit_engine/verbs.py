@@ -6,8 +6,9 @@ from .affixes import markers, strip_markers
 from .trace import Event
 from .tripadi import pause_final_s
 from .sandhi import join
+from .designations import grade
 
-ROOTS = frozenset(("paṭh","likh","vad","cal","bhū"))
+ROOTS = frozenset(("paṭh","likh","vad","cal","bhū","nī"))
 # The nine parasmaipada substitutes in 3.4.78, ordered by number.
 AFFIX_ENDINGS = {
     "prathama": ("tip","tas","jhi"),
@@ -58,18 +59,22 @@ def conjugate(root: str, person: str, number: str, *,
             event("1.3.9","Delete designated it sounds",name,plain)
     theme = render(strip_markers(theme))
     ending = render(strip_markers(ending_name))
-    if stem == "bhū":
+    # Only these two roots are licensed for this bounded guṇa path.
+    if stem in ("bhū", "nī"):
         event("3.4.113","Designate śap as sārvadhātuka",
               form(theme,ending),form(theme,ending))
-        event("7.3.84","Substitute guṇa o for root-final ū before śap",
-              form(theme,ending)," + ".join(("bho",theme,ending)))
-        stem = "bho"
+        original = stem
+        graded = sounds[:-1] + grade(sounds[-1], "guna", licensed=True)
+        stem = render(graded)
+        event("7.3.84","Substitute guṇa for the root-final ik vowel before śap",
+              " + ".join((original,theme,ending)),form(theme,ending))
+        graded_stem = stem
         junction = join(stem, theme, boundary="internal")
         if junction.status != "applied" or junction.steps[0].rule != "6.1.78":
             raise RuntimeError("expected internal ec substitution")
         stem = junction.output[:-len(theme)]
-        event("6.1.78","Substitute av for o before thematic a",
-              " + ".join(("bho",theme,ending)),form(theme,ending))
+        event("6.1.78","Substitute ay or av before thematic a",
+              " + ".join((graded_stem,theme,ending)),form(theme,ending))
     if ending_name == "jhi":
         event("7.1.3","Replace affixal jh with ant",form(theme,ending),
               form(theme,"anti"))

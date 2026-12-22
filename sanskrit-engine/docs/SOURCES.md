@@ -120,3 +120,15 @@ The scanner requires an explicit same-pada assertion and tagged num
 positions. It does not infer morphological augments or cover other
 ṇatva rules and exceptions. The 8.4.37 explanation contrasts final
 rāmān with medial ṇatva. Tests include synthetic blocker cases.
+
+## Nī present-active derivation
+
+The [Kāśikā on 7.3.84](https://sanskritvidya.com/panini/7/3/84)
+includes nī's nayati among its examples. The published
+[prakriyā](https://www.learnsanskrit.org/vyakarana/tinanta/prakriya/)
+shows nī → ne → nay before the thematic vowel, including the
+singular, dual, plural and first-person steps. The
+[Sanskrit teaching text](https://sanskrit.nic.in/msp/upload/digitized_slm_pdf/Prak_Shastri/1st_year/PS_I_01_P2_Path_1_6.pdf#page=40)
+lists the first three forms. Remaining paradigm cells are generated
+expectations, pending independent textual collation. The caller selects
+parasmaipada; the engine does not determine pada eligibility.
