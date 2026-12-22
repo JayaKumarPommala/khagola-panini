@@ -9,7 +9,7 @@ The engine is a bounded prototype. It does not execute every sūtra.
 | Nominal morphology | Traced suP derivations, six extended stems; first two cases and address on caller-declared regular a-stems |
 | Verbal morphology | Four roots, present active affix derivations with traced operations |
 | Conflict handling | Generic explicit partial-order policy, local sandhi override |
-| Anuvṛtti and scope | Not implemented |
+| Anuvṛtti and scope | Partial explicit inheritance for 6.1.72/77/78; general scope inference pending |
 | Rule-relative asiddha | Callback interface only, Sanskrit policy not implemented |
 | General derivation of inflection | Partial suP and tiṅ paths only |
 | Vedic accent, semantic conditions | Not implemented |

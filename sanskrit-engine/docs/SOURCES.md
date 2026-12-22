@@ -50,3 +50,13 @@ resolved. Final visarga assumes pause. See the
 and [a traditional paradigm](https://arshavidyacenter.org/new/sanskrit/shabdamanjari.pdf).
 The traces are simplified for the supported regular class and require
 further independent textual audit.
+
+## Bounded scope inheritance
+
+6.1.72 supplies saṃhitā context and 6.1.77 supplies the following-vowel
+condition used with 6.1.78. See the [Kāśikā and related explanations for
+6.1.78](https://www.ashtadhyayi.com/sutraani/6.1.78) and the
+[6.1.72 text](https://sanskritdictionary.com/panini/6-1-72).
+The scope graph records selected dependencies only. It does not infer the
+complete adhikāra range or all inherited terms. The internal-boundary
+restriction on the implemented 6.1.78 path is a prototype restriction.

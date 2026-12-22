@@ -2,7 +2,7 @@
 
 ## Current checkpoint — 2026-12-22
 
-Engine version 0.5.0. Branch `feature/sanskrit-engine`.
+Engine version 0.6.0. Branch `feature/sanskrit-engine`.
 Status describes executable code and local tests. Textual authentication
 remains a separate requirement.
 
@@ -15,7 +15,7 @@ remains a separate requirement.
 | TiṄ verbal derivation | Partial | Class-1 parasmaipada laṭ for paṭh, likh, vad, cal. |
 | Prakriyā | Partial | Supported nominal, verbal and sandhi operations have traces. General derivation scheduling remains open. |
 | Rule conflict resolution | Partial | Explicit override policy and cycle checks; local sandhi precedence. General paribhāṣā remains open. |
-| Anuvṛtti / scope | Pending | No general inherited-context implementation. |
+| Anuvṛtti / scope | Partial | Explicit scope graph with provenance, overrides, omissions and cycle checks; 6.1.72/77/78 bounded context. General inheritance remains open. |
 | Asiddha / Tripādī | Pending | Visibility callback exists. Sanskrit rule-relative visibility policy remains open. |
 | Vedic accent and semantic conditions | Pending | Outside the current executable scope. |
 | Source input | Supporting | Lossless SQLite source index and bounded Devanāgarī / ITRANS adapter. |
@@ -23,7 +23,7 @@ remains a separate requirement.
 ### Verification
 
 - Command: `python3 -m unittest discover -s tests -v` from `sanskrit-engine/`.
-- Result: 35 tests passed on this checkpoint.
+- Result: 39 tests passed on this checkpoint.
 - Tests verify supported fixtures and software behavior. They do not establish
   complete textual authentication or general Aṣṭādhyāyī correctness.
 - See [coverage](COVERAGE.md), [source notes](SOURCES.md) and
@@ -33,7 +33,7 @@ remains a separate requirement.
 
 | Order | Work | Acceptance evidence | Status |
 |---|---|---|---|
-| 1 | Anuvṛtti and rule scope | Source-located inherited terms with positive and negative scope tests | Pending |
+| 1 | Anuvṛtti and rule scope | Source-located inherited terms with positive and negative scope tests | Partial; bounded 6.1.72/77/78 context |
 | 2 | Rule-relative asiddha and Tripādī | Source-located visibility cases with traces showing visible and hidden changes | Pending |
 | 3 | Paribhāṣā and conflict handling | Explicitly justified precedence cases and unresolved-conflict tests | Pending |
 | 4 | Extend prakriyā | Additional derivations with intermediate states and independently checked examples | Pending |
@@ -52,3 +52,4 @@ only when its acceptance evidence is recorded.
 |---|---|
 | 0.4.0 | Expanded traced masculine a-stem suP derivations. |
 | 0.5.0 | Added source indexing and explicit-token input to bounded sandhi; 35 tests passed. |
+| 0.6.0 | Added explicit scope inheritance and saṃhitā gating for bounded vowel rules; 39 tests passed. |

@@ -2,6 +2,7 @@
 from dataclasses import dataclass, asdict
 from .phonology import parse, render, VOWELS, ALL
 from .engine import Policy, Proposal
+from .rule_scope import VOWEL_SCOPE
 
 FAMILIES = (("a","ā"), ("i","ī"), ("u","ū"), ("ṛ","ṝ"))
 LONG = {"a":"ā","ā":"ā","i":"ī","ī":"ī","u":"ū","ū":"ū","ṛ":"ṝ","ṝ":"ṝ"}
@@ -37,18 +38,19 @@ class Result:
         return asdict(self)
 
 def join(left: str, right: str, *, script: str = "iast",
-         protected: bool = False, boundary: str = "unspecified") -> Result:
+         protected: bool = False, boundary: str = "unspecified",
+         samhita: bool = True) -> Result:
     """Join an explicitly supplied vowel boundary.
 
     protected=True marks a caller-established exclusion (e.g. pragṛhya).
     The caller supplies phonological context; this function does not infer it.
     """
     return join_tokens(parse(left, script), parse(right, script), left=left,
-                       right=right, script=script, protected=protected, boundary=boundary)
+                       right=right, script=script, protected=protected, boundary=boundary, samhita=samhita)
 
 
 def join_tokens(a, b, *, left=None, right=None, script="iast",
-                protected=False, boundary="unspecified") -> Result:
+                protected=False, boundary="unspecified", samhita=True) -> Result:
     """Join explicit phoneme sequences without re-tokenizing their spelling."""
     a, b = tuple(a), tuple(b)
     if not a or not b or any(t not in ALL for t in a + b):
@@ -59,6 +61,10 @@ def join_tokens(a, b, *, left=None, right=None, script="iast",
         right = render(b, script)
     if boundary not in ("unspecified", "internal", "external"):
         raise ValueError("boundary must be unspecified, internal or external")
+    if not isinstance(samhita, bool):
+        raise ValueError("samhita must be a boolean")
+    if not samhita:
+        return Result("blocked", left, right, None, (), "Outside the supported saṃhitā context.")
     if protected:
         return Result("blocked", left, right, None, (), "Caller marked boundary protected.")
     x, y = a[-1], b[0]
@@ -78,9 +84,11 @@ def join_tokens(a, b, *, left=None, right=None, script="iast",
         propose("6.1.87", GUNA[y])
     if x in ("a","ā") and y in VRDDHI:
         propose("6.1.88", (VRDDHI[y],))
-    if x in IK_YAN:
+    context = {"context": "samhita", "following": "ac"}
+    if x in IK_YAN and VOWEL_SCOPE.matches("6.1.77", context):
         propose("6.1.77", (IK_YAN[x], y))
-    if boundary == "internal" and x in ("e","o","ai","au"):
+    if (boundary == "internal" and x in ("e","o","ai","au")
+            and VOWEL_SCOPE.matches("6.1.78", context)):
         glide = {"e":("a","y"),"o":("a","v"),
                  "ai":("ā","y"),"au":("ā","v")}[x]
         propose("6.1.78", glide + (y,))
