@@ -2,7 +2,7 @@
 
 ## Current checkpoint — 2026-12-22
 
-Engine version 0.13.0. Branch `feature/sanskrit-engine`.
+Engine version 0.13.1. Branch `feature/sanskrit-engine`.
 Status describes executable code and local tests. Textual authentication
 remains a separate requirement.
 
@@ -23,11 +23,11 @@ remains a separate requirement.
 ### Verification
 
 - Command: `python3 -m unittest discover -s tests -v` from `sanskrit-engine/`.
-- Result: 62 tests passed on this checkpoint.
+- Result: 64 tests passed on this checkpoint.
 - Tests verify supported fixtures and software behavior. They do not establish
   complete textual authentication or general Aṣṭādhyāyī correctness.
 - See [coverage](COVERAGE.md), [source notes](SOURCES.md) and
-  [input indexing](TEXT_INDEX.md).
+  [input indexing](TEXT_INDEX.md) and [NSU PDF audit](NSU_PDF_AUDIT.md).
 
 ### Next milestones
 
@@ -37,7 +37,7 @@ remains a separate requirement.
 | 2 | Rule-relative asiddha and Tripādī | Source-located visibility cases with traces showing visible and hidden changes | Partial; fixed-width history and 8.2.66/8.3.15 pause path |
 | 3 | Paribhāṣā and conflict handling | Explicitly justified precedence cases and unresolved-conflict tests | Partial; bounded vowel exception and declared equal-strength fixture |
 | 4 | Extend prakriyā | Additional derivations with intermediate states and independently checked examples | Partial; bhū, nī and ji laṭ, rāma suP traces |
-| 5 | Classical validation | Witness and commentary locators, reviewed fixtures, and recorded discrepancies | Partial; bhū, nī, ji and rāma checked against published examples and paradigms; manuscript collation pending |
+| 5 | Classical validation | Witness and commentary locators, reviewed fixtures, and recorded discrepancies | Partial; NSU PDF: six verb paradigms and rāma table compared; manuscript collation pending |
 
 ### Update protocol
 
@@ -60,3 +60,4 @@ only when its acceptance evidence is recorded.
 | 0.11.0 | Added guarded 8.4.1–2 scanning, explicit num positions and 8.4.37 blocking to nominal traces; 57 tests passed. |
 | 0.12.0 | Added nī laṭ derivations with guṇa and ay substitution; 60 tests passed. |
 | 0.13.0 | Added ji laṭ derivations and nine-form Sanskrit University comparison; 62 tests passed. |
+| 0.13.1 | Audited the 191-page NSU PDF for engine scope; added 78 form comparisons and recorded one citation-spelling difference; 64 tests passed. |
