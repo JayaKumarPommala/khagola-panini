@@ -109,3 +109,14 @@ The 24-form test includes regular forms reconstructed from the paradigm;
 it does not claim every cell is independently quoted from these pages.
 The ṇatva implementation is restricted to rāma instrumental singular and
 genitive plural. Other environments and manuscript variants await review.
+
+## Same-pada ṇatva
+
+The [8.4.1](https://sanskritvidya.com/panini/8/4/1),
+[8.4.2](https://sanskritvidya.com/panini/8/4/2) and
+[8.4.37](https://sanskritvidya.com/panini/8/4/37) explanations
+supply the r/ṣ trigger, permitted interveners and pada-final restriction.
+The scanner requires an explicit same-pada assertion and tagged num
+positions. It does not infer morphological augments or cover other
+ṇatva rules and exceptions. The 8.4.37 explanation contrasts final
+rāmān with medial ṇatva. Tests include synthetic blocker cases.

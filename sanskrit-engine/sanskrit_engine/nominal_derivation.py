@@ -3,6 +3,7 @@ from .phonology import render, parse
 from .affixes import markers, strip_markers
 from .trace import Event
 from .tripadi import pause_final_s
+from .natva import apply_natva
 
 SUP = {
     "nominative": ("su","au","jas"),
@@ -118,16 +119,13 @@ def derive(stem: tuple[str, ...], case: str, number: str) -> tuple[str, tuple[Ev
             surface = new
     else:
         surface = base + ending
-    # The bounded rāma path needs ṇatva in these two endings. Other
-    # stem-conditioned retroflexion is outside the supported domain.
-    if base == "rāma" and ((case == "instrumental" and number == "singular")
-                           or (case == "genitive" and number == "plural")):
-        changed = surface.replace("n", "ṇ", 1)
-        if changed == surface:
-            raise RuntimeError("expected ending n for rāma ṇatva")
-        event("8.4.2","Apply ṇatva across permitted intervening sounds after r",
-              surface,changed)
-        surface = changed
+    # Supported stems are explicitly licensed by the public nominal API.
+    sounds, natva_steps = apply_natva(parse(surface), same_pada=True)
+    for step in natva_steps:
+        event(step.rule, "Block pada-final ṇatva" if step.blocked else
+              "Apply same-pada ṇatva across permitted sounds",
+              render(step.before), render(step.after))
+    surface = render(sounds)
     event("1.4.14","Assign pada status to the suP-ending expression",
           surface,surface)
     if surface.endswith("s"):

@@ -43,4 +43,4 @@ a completed pada at pause for final visarga. General exceptions,
 All cases and address forms are traced for deva, gaja, loka, bāla, aśva,
 megha and rāma. Other caller-declared regular masculine a-stems are supported
 for nominative, accusative and address. The whitelist avoids unimplemented
-general stem-conditioned retroflexion. Rāma has a bounded ṇatva path. The engine does not infer gender or class.
+general stem-conditioned retroflexion. The bounded same-pada scanner handles 8.4.1–2 and 8.4.37. The engine does not infer gender or class.
