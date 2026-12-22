@@ -7,7 +7,7 @@ The engine is a bounded prototype. It does not execute every sūtra.
 | Vowel junctions | Partial, five cited rules with explicit boundaries |
 | Sound-list notation | Payload expansion, no automatic savarṇa extension |
 | Nominal morphology | Compiled surface paradigms, restricted stems |
-| Verbal morphology | Four roots, present active surface forms |
+| Verbal morphology | Four roots, present active affix derivations with traced operations |
 | Conflict handling | Generic explicit partial-order policy, local sandhi override |
 | Anuvṛtti and scope | Not implemented |
 | Rule-relative asiddha | Callback interface only, Sanskrit policy not implemented |
@@ -28,3 +28,12 @@ are not engine coverage numbers.
 To expand coverage, authenticate each rule's scope and inherited terms,
 construct positive and negative derivations with source locators, validate
 conflicts against commentary and add regression tests before enabling it.
+
+## Affix derivation limits
+
+The verb path is restricted to class-1 parasmaipada laṭ for four roots.
+It traces 3.4.78, 3.1.68, it designation and 1.3.9, with selected
+7.1.3, 6.1.97, 7.3.101, 8.2.66 and 8.3.15 operations.
+The jh of jhi is retained for 7.1.3 in this domain. The model assumes
+a completed pada at pause for final visarga. General exceptions,
+ātmanepada, other lakāras and other verb classes remain unimplemented.

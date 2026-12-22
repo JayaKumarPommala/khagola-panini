@@ -17,6 +17,9 @@ python3 -m sanskrit_engine rules
 python3 -m unittest discover -s tests -v
 ```
 
+The conjugation command returns an IAST derivation trace even when the
+requested output is Devanāgarī.
+
 Optional installation with `python3 -m pip install .` provides the
 `sanskrit-engine` command.
 
@@ -27,7 +30,7 @@ Optional installation with `python3 -m pip install .` provides the
 | Phonology | Word-local IAST and Devanāgarī conversion for the listed sounds |
 | Vowel sandhi | 6.1.77, 6.1.87, 6.1.88, 6.1.101 at one supplied boundary; 6.1.78 at explicitly internal boundaries |
 | Nominals | Nominative, accusative and vocative for caller-declared regular masculine a-stems; all eight cases for six listed stems |
-| Verbs | Present active surface paradigms for paṭh, likh, vad, cal |
+| Verbs | Traced present active derivations for paṭh, likh, vad, cal |
 | Māheśvara lists | Fourteen rows, explicit marker occurrences, payload expansion |
 | Designation | Limited guṇa/vṛddhi classification and externally licensed grades |
 | Rule execution | Guarded proposals, explicit override policies, visibility and option callbacks, trace, cycle and step limits |
@@ -38,8 +41,10 @@ determined to be protected. Unsupported junctions return an explicit status
 and no proposed output. The CLI exits with status 1 for unsupported or
 blocked junctions and 2 for invalid arguments.
 
-The nominal and verb modules use compiled surface paradigms. They do not
-execute the complete underlying suP or tiṄ derivations. Extended nominal
+The nominal module uses compiled surface paradigms. The verb module
+executes a bounded sequence of tiṅ selection, śap insertion, it marking
+and deletion, selected substitutions, vowel operations and pause visarga.
+It covers only the listed roots and present active forms. Extended nominal
 stems are deva, gaja, loka, bāla, aśva, megha. The caller must establish
 class and gender. A stem-shape check alone cannot establish eligibility.
 

@@ -2,7 +2,7 @@ import argparse
 import json
 from . import join, RULES, inflect, conjugate
 from .nominals import ENDINGS, NUMBERS
-from .verbs import ENDINGS as VERB_ENDINGS
+from .verbs import AFFIX_ENDINGS as VERB_ENDINGS
 
 def main():
     parser = argparse.ArgumentParser(description="Bounded Pāṇinian vowel sandhi")

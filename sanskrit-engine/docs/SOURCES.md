@@ -28,3 +28,13 @@ before claiming general grammatical correctness.
 - The E3-3847 research checkpoint remains preliminary, with complete audits
   outstanding. The generic conflict policy makes no claim to implement
   1.4.2 or 8.2.1 universally.
+
+## Present-active derivation
+
+The closed affix inventory uses 3.4.78 and 3.1.68. Markers are
+identified and removed in separate steps under 1.3.3, 1.3.8 and
+1.3.9. Final dental/s/m of vibhakti is retained under 1.3.4.
+The jh of jhi is retained for substitution under 7.1.3.
+See [Kāśikā and discussion of 7.1.3](https://sanskritvidya.com/panini/7/1/3)
+and [the 7.3.101 derivation](https://ashtadhyayi.com/sutraani/1.4/13).
+The displayed traces use a simplified sequence for the supported domain.
