@@ -66,6 +66,13 @@ assert conjugate("paṭh", "prathama", "plural").output == "paṭhanti"
 assert expand("i", "K").sounds == ("i", "u", "ṛ", "ḷ")
 ```
 
+## Source indexing
+
+The SQLite source index preserves UTF-8 witnesses and exposes phoneme
+class queries. The input adapter connects bounded ITRANS and Devanāgarī
+segments to the vowel-junction engine. See [source indexing](docs/TEXT_INDEX.md)
+for commands and limitations.
+
 ## Limits
 
 The complete Aṣṭādhyāyī is not executable. Vedic accents, consonant and

@@ -4,3 +4,6 @@ from .nominals import inflect, NominalResult
 from .pratyahara import expand
 from .verbs import conjugate, VerbResult
 __all__ = ["join", "Result", "Step", "RULES", "parse", "render", "inflect", "NominalResult", "expand", "conjugate", "VerbResult"]
+from .sandhi import join_tokens
+from .input_adapter import tokens_from_text, join_text
+__all__ += ["join_tokens", "tokens_from_text", "join_text"]

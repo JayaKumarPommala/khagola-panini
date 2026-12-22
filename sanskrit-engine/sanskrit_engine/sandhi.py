@@ -1,6 +1,6 @@
 """Bounded classical vowel-junction derivation. Each call handles one boundary."""
 from dataclasses import dataclass, asdict
-from .phonology import parse, render, VOWELS
+from .phonology import parse, render, VOWELS, ALL
 from .engine import Policy, Proposal
 
 FAMILIES = (("a","ā"), ("i","ī"), ("u","ū"), ("ṛ","ṝ"))
@@ -43,9 +43,22 @@ def join(left: str, right: str, *, script: str = "iast",
     protected=True marks a caller-established exclusion (e.g. pragṛhya).
     The caller supplies phonological context; this function does not infer it.
     """
+    return join_tokens(parse(left, script), parse(right, script), left=left,
+                       right=right, script=script, protected=protected, boundary=boundary)
+
+
+def join_tokens(a, b, *, left=None, right=None, script="iast",
+                protected=False, boundary="unspecified") -> Result:
+    """Join explicit phoneme sequences without re-tokenizing their spelling."""
+    a, b = tuple(a), tuple(b)
+    if not a or not b or any(t not in ALL for t in a + b):
+        raise ValueError("nonempty sequences of supported phonemes required")
+    if left is None:
+        left = render(a, script)
+    if right is None:
+        right = render(b, script)
     if boundary not in ("unspecified", "internal", "external"):
         raise ValueError("boundary must be unspecified, internal or external")
-    a, b = parse(left, script), parse(right, script)
     if protected:
         return Result("blocked", left, right, None, (), "Caller marked boundary protected.")
     x, y = a[-1], b[0]
