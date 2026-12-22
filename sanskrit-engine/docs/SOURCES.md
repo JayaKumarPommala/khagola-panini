@@ -83,3 +83,17 @@ The [6.1.77 explanation](https://sanskritvidya.com/panini/6/1/77)
 identifies 6.1.101 as blocking yaṇ in the homogeneous-vowel domain.
 The equal-strength test is synthetic and does not establish a classical
 conflict. General identification of equal strength remains unimplemented.
+
+## Bhū present-active validation
+
+The [Siddhāntakaumudī, tiṅantabhvādiprakaraṇam](https://www.premabase.com/siddhanta-kaumudi/p44/textbook/index.html)
+learner edition presents SK 2166–2169, the guṇa and ec substitutions,
+and the complete bhū laṭ parasmaipada paradigm following the discussion
+of thematic lengthening. The Sanskrit rule text and English explanations
+were consulted in that edition. The nine forms are recorded in
+`tests/test_bhu_classical.py`. This is a comparison against a published
+presentation, with manuscript and commentary collation still outstanding.
+
+For bhū, 3.4.113 establishes sārvadhātuka status, 7.3.84 gives o
+as guṇa of ū, and 6.1.78 replaces o with av before the thematic a.
+The current path is specific to bhū and does not infer guṇa for all roots.

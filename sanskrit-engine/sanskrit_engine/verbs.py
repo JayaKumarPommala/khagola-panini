@@ -5,8 +5,9 @@ from .nominals import NUMBERS
 from .affixes import markers, strip_markers
 from .trace import Event
 from .tripadi import pause_final_s
+from .sandhi import join
 
-ROOTS = frozenset(("paṭh","likh","vad","cal"))
+ROOTS = frozenset(("paṭh","likh","vad","cal","bhū"))
 # The nine parasmaipada substitutes in 3.4.78, ordered by number.
 AFFIX_ENDINGS = {
     "prathama": ("tip","tas","jhi"),
@@ -57,6 +58,18 @@ def conjugate(root: str, person: str, number: str, *,
             event("1.3.9","Delete designated it sounds",name,plain)
     theme = render(strip_markers(theme))
     ending = render(strip_markers(ending_name))
+    if stem == "bhū":
+        event("3.4.113","Designate śap as sārvadhātuka",
+              form(theme,ending),form(theme,ending))
+        event("7.3.84","Substitute guṇa o for root-final ū before śap",
+              form(theme,ending)," + ".join(("bho",theme,ending)))
+        stem = "bho"
+        junction = join(stem, theme, boundary="internal")
+        if junction.status != "applied" or junction.steps[0].rule != "6.1.78":
+            raise RuntimeError("expected internal ec substitution")
+        stem = junction.output[:-len(theme)]
+        event("6.1.78","Substitute av for o before thematic a",
+              " + ".join(("bho",theme,ending)),form(theme,ending))
     if ending_name == "jhi":
         event("7.1.3","Replace affixal jh with ant",form(theme,ending),
               form(theme,"anti"))

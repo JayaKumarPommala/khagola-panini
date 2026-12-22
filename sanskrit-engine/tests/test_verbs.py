@@ -14,4 +14,4 @@ class VerbTests(unittest.TestCase):
         self.assertEqual(conjugate("लिख्","prathama","plural",script="devanagari").output,"लिखन्ति")
 
     def test_unlisted(self):
-        with self.assertRaises(ValueError): conjugate("bhū","prathama","singular")
+        with self.assertRaises(ValueError): conjugate("kṛ","prathama","singular")

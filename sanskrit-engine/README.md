@@ -30,7 +30,7 @@ Optional installation with `python3 -m pip install .` provides the
 | Phonology | Word-local IAST and Devanāgarī conversion for the listed sounds |
 | Vowel sandhi | 6.1.77, 6.1.87, 6.1.88, 6.1.101 at one supplied boundary; 6.1.78 at explicitly internal boundaries |
 | Nominals | Traced suP derivations for six listed masculine a-stems; nominative, accusative and vocative also accept caller-declared regular a-stems |
-| Verbs | Traced present active derivations for paṭh, likh, vad, cal |
+| Verbs | Traced present active derivations for paṭh, likh, vad, cal, bhū |
 | Māheśvara lists | Fourteen rows, explicit marker occurrences, payload expansion |
 | Designation | Limited guṇa/vṛddhi classification and externally licensed grades |
 | Rule execution | Guarded proposals, explicit override policies, visibility and option callbacks, trace, cycle and step limits |

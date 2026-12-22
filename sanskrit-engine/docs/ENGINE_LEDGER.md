@@ -2,7 +2,7 @@
 
 ## Current checkpoint — 2026-12-22
 
-Engine version 0.8.0. Branch `feature/sanskrit-engine`.
+Engine version 0.9.0. Branch `feature/sanskrit-engine`.
 Status describes executable code and local tests. Textual authentication
 remains a separate requirement.
 
@@ -12,7 +12,7 @@ remains a separate requirement.
 | Saṃjñā | Partial | Limited vowel guṇa/vṛddhi designation and affix it handling. General contextual designation remains open. |
 | Vowel sandhi | Partial | 6.1.77, 6.1.78, 6.1.87, 6.1.88, 6.1.101 at a supplied boundary. Internal ec handling requires explicit context. |
 | SuP nominal derivation | Partial | All cases and address for deva, gaja, loka, bāla, aśva, megha. Other caller-declared regular masculine a-stems cover nominative, accusative and address. |
-| TiṄ verbal derivation | Partial | Class-1 parasmaipada laṭ for paṭh, likh, vad, cal. |
+| TiṄ verbal derivation | Partial | Class-1 parasmaipada laṭ for paṭh, likh, vad, cal, bhū. The bhū path traces guṇa and ec substitution. |
 | Prakriyā | Partial | Supported nominal, verbal and sandhi operations have traces. General derivation scheduling remains open. |
 | Rule conflict resolution | Partial | Evidence-bearing scoped precedence, exception trace and explicitly declared equal-strength pairs under 1.4.2. General paribhāṣā remains open. |
 | Anuvṛtti / scope | Partial | Explicit scope graph with provenance, overrides, omissions and cycle checks; 6.1.72/77/78 bounded context. General inheritance remains open. |
@@ -23,7 +23,7 @@ remains a separate requirement.
 ### Verification
 
 - Command: `python3 -m unittest discover -s tests -v` from `sanskrit-engine/`.
-- Result: 48 tests passed on this checkpoint.
+- Result: 51 tests passed on this checkpoint.
 - Tests verify supported fixtures and software behavior. They do not establish
   complete textual authentication or general Aṣṭādhyāyī correctness.
 - See [coverage](COVERAGE.md), [source notes](SOURCES.md) and
@@ -36,8 +36,8 @@ remains a separate requirement.
 | 1 | Anuvṛtti and rule scope | Source-located inherited terms with positive and negative scope tests | Partial; bounded 6.1.72/77/78 context |
 | 2 | Rule-relative asiddha and Tripādī | Source-located visibility cases with traces showing visible and hidden changes | Partial; fixed-width history and 8.2.66/8.3.15 pause path |
 | 3 | Paribhāṣā and conflict handling | Explicitly justified precedence cases and unresolved-conflict tests | Partial; bounded vowel exception and declared equal-strength fixture |
-| 4 | Extend prakriyā | Additional derivations with intermediate states and independently checked examples | Pending |
-| 5 | Classical validation | Witness and commentary locators, reviewed fixtures, and recorded discrepancies | Pending |
+| 4 | Extend prakriyā | Additional derivations with intermediate states and independently checked examples | Partial; bhū laṭ paradigm and guṇa/ec trace |
+| 5 | Classical validation | Witness and commentary locators, reviewed fixtures, and recorded discrepancies | Partial; bhū paradigm compared with Siddhāntakaumudī learner edition; manuscript collation pending |
 
 ### Update protocol
 
@@ -55,3 +55,4 @@ only when its acceptance evidence is recorded.
 | 0.6.0 | Added explicit scope inheritance and saṃhitā gating for bounded vowel rules; 39 tests passed. |
 | 0.7.0 | Added fixed-width Tripādī visibility and connected final-s pause derivations; 43 tests passed. |
 | 0.8.0 | Added scoped precedence evidence and conflict traces; 48 tests passed. |
+| 0.9.0 | Added bhū present-active derivations and source-located paradigm checks; 51 tests passed. |
