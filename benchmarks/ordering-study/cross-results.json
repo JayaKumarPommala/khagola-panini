@@ -1,0 +1,8 @@
+{
+  "requests": 10000,
+  "statuses": {
+    "0": 9900,
+    "1": 100
+  },
+  "comparison": "C11 vs Wasm; all 128 output words on success"
+}

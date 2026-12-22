@@ -1,0 +1,9 @@
+{
+  "checks": 3468,
+  "both_checks": 262144,
+  "wasm_bytes": 4459,
+  "direct_ns": 1.307274,
+  "table_ns": 1.5003518,
+  "checksum": 4711920,
+  "node": "v24.24.0"
+}

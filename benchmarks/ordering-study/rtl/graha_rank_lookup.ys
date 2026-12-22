@@ -1,0 +1,3 @@
+read_verilog graha_rank_lookup.v
+synth -top graha_rank_lookup -lut 6
+tee -o graha_rank_lookup.json stat -json

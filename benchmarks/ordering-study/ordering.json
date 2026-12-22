@@ -1,0 +1,605 @@
+{
+  "graha": {
+    "N": 9,
+    "order_position_to_canonical_id": [
+      4,
+      5,
+      3,
+      8,
+      7,
+      6,
+      2,
+      0,
+      1
+    ],
+    "canonical_runs": 18,
+    "optimal_runs": 12,
+    "C1P": false,
+    "C1P_lower_bound": 11,
+    "classes": [
+      {
+        "mask": 48,
+        "name": "positive_base",
+        "aliases": [],
+        "source": "kalachakra:421",
+        "weight": 1,
+        "canonical_runs": 1,
+        "optimized_runs": 1,
+        "optimized_mask": 3
+      },
+      {
+        "mask": 453,
+        "name": "negative_base",
+        "aliases": [],
+        "source": "kalachakra:421",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 248
+      },
+      {
+        "mask": 2,
+        "name": "moon",
+        "aliases": [],
+        "source": "kalachakra:423",
+        "weight": 1,
+        "canonical_runs": 1,
+        "optimized_runs": 1,
+        "optimized_mask": 256
+      },
+      {
+        "mask": 8,
+        "name": "mercury",
+        "aliases": [],
+        "source": "kalachakra:432",
+        "weight": 1,
+        "canonical_runs": 1,
+        "optimized_runs": 1,
+        "optimized_mask": 4
+      },
+      {
+        "mask": 511,
+        "name": "all",
+        "aliases": [],
+        "source": "kalachakra:439",
+        "weight": 1,
+        "canonical_runs": 1,
+        "optimized_runs": 1,
+        "optimized_mask": 511
+      },
+      {
+        "mask": 197,
+        "name": "anchor_filter",
+        "aliases": [],
+        "source": "kalachakra:500",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 240
+      },
+      {
+        "mask": 56,
+        "name": "anchor_subset",
+        "aliases": [],
+        "source": "08_rules:26",
+        "weight": 1,
+        "canonical_runs": 1,
+        "optimized_runs": 1,
+        "optimized_mask": 7
+      },
+      {
+        "mask": 461,
+        "name": "tag_filter",
+        "aliases": [],
+        "source": "08_rules:48",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 252
+      },
+      {
+        "mask": 495,
+        "name": "contact_filter",
+        "aliases": [],
+        "source": "07_yogas:64",
+        "weight": 1,
+        "canonical_runs": 2,
+        "optimized_runs": 1,
+        "optimized_mask": 510
+      },
+      {
+        "mask": 384,
+        "name": "node_mask",
+        "aliases": [],
+        "source": "08_rules:275",
+        "weight": 1,
+        "canonical_runs": 1,
+        "optimized_runs": 1,
+        "optimized_mask": 24
+      },
+      {
+        "mask": 127,
+        "name": "classical",
+        "aliases": [],
+        "source": "kalachakra:515",
+        "weight": 1,
+        "canonical_runs": 1,
+        "optimized_runs": 2,
+        "optimized_mask": 487
+      }
+    ]
+  },
+  "house": {
+    "N": 12,
+    "order_position_to_canonical_id": [
+      8,
+      4,
+      0,
+      9,
+      6,
+      3,
+      7,
+      11,
+      5,
+      10,
+      2,
+      1
+    ],
+    "canonical_runs": 26,
+    "optimal_runs": 9,
+    "C1P": true,
+    "C1P_lower_bound": 9,
+    "classes": [
+      {
+        "mask": 585,
+        "name": "kendra",
+        "aliases": [],
+        "source": "09_vectors:127",
+        "weight": 1,
+        "canonical_runs": 4,
+        "optimized_runs": 1,
+        "optimized_mask": 60
+      },
+      {
+        "mask": 273,
+        "name": "trikona",
+        "aliases": [],
+        "source": "09_vectors:127",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 7
+      },
+      {
+        "mask": 1060,
+        "name": "growth_challenge",
+        "aliases": [],
+        "source": "09_vectors:128",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 1792
+      },
+      {
+        "mask": 2208,
+        "name": "dusthana",
+        "aliases": [],
+        "source": "09_vectors:128",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 448
+      },
+      {
+        "mask": 857,
+        "name": "union",
+        "aliases": [],
+        "source": "09_vectors:130",
+        "weight": 1,
+        "canonical_runs": 4,
+        "optimized_runs": 1,
+        "optimized_mask": 63
+      },
+      {
+        "mask": 584,
+        "name": "non_lagna_kendra",
+        "aliases": [],
+        "source": "09_vectors:132",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 56
+      },
+      {
+        "mask": 272,
+        "name": "non_lagna_trikona",
+        "aliases": [],
+        "source": "09_vectors:132",
+        "weight": 1,
+        "canonical_runs": 2,
+        "optimized_runs": 1,
+        "optimized_mask": 3
+      },
+      {
+        "mask": 985,
+        "name": "annual_support",
+        "aliases": [],
+        "source": "09_rings:76",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 127
+      },
+      {
+        "mask": 128,
+        "name": "eighth",
+        "aliases": [],
+        "source": "09_vectors:129",
+        "weight": 1,
+        "canonical_runs": 1,
+        "optimized_runs": 1,
+        "optimized_mask": 64
+      }
+    ]
+  },
+  "sign": {
+    "N": 12,
+    "order_position_to_canonical_id": [
+      11,
+      7,
+      3,
+      9,
+      5,
+      1,
+      10,
+      6,
+      2,
+      8,
+      4,
+      0
+    ],
+    "canonical_runs": 96,
+    "optimal_runs": 64,
+    "C1P": false,
+    "C1P_lower_bound": 31,
+    "classes": [
+      {
+        "mask": 585,
+        "name": "modality_0",
+        "aliases": [
+          "kendra_anchor_0",
+          "kendra_anchor_3",
+          "kendra_anchor_6",
+          "kendra_anchor_9"
+        ],
+        "source": "09_static:119-120",
+        "weight": 1,
+        "canonical_runs": 4,
+        "optimized_runs": 3,
+        "optimized_mask": 2188
+      },
+      {
+        "mask": 1170,
+        "name": "modality_1",
+        "aliases": [
+          "kendra_anchor_1",
+          "kendra_anchor_4",
+          "kendra_anchor_7",
+          "kendra_anchor_10"
+        ],
+        "source": "09_static:119-120",
+        "weight": 1,
+        "canonical_runs": 4,
+        "optimized_runs": 3,
+        "optimized_mask": 1122
+      },
+      {
+        "mask": 2340,
+        "name": "modality_2",
+        "aliases": [
+          "kendra_anchor_2",
+          "kendra_anchor_5",
+          "kendra_anchor_8",
+          "kendra_anchor_11"
+        ],
+        "source": "09_static:119-120",
+        "weight": 1,
+        "canonical_runs": 4,
+        "optimized_runs": 3,
+        "optimized_mask": 785
+      },
+      {
+        "mask": 273,
+        "name": "trikona_anchor_0",
+        "aliases": [
+          "trikona_anchor_4",
+          "trikona_anchor_8"
+        ],
+        "source": "09_vectors:127 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 3584
+      },
+      {
+        "mask": 546,
+        "name": "trikona_anchor_1",
+        "aliases": [
+          "trikona_anchor_5",
+          "trikona_anchor_9"
+        ],
+        "source": "09_vectors:127 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 56
+      },
+      {
+        "mask": 1092,
+        "name": "trikona_anchor_2",
+        "aliases": [
+          "trikona_anchor_6",
+          "trikona_anchor_10"
+        ],
+        "source": "09_vectors:127 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 448
+      },
+      {
+        "mask": 2184,
+        "name": "trikona_anchor_3",
+        "aliases": [
+          "trikona_anchor_7",
+          "trikona_anchor_11"
+        ],
+        "source": "09_vectors:127 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 7
+      },
+      {
+        "mask": 1060,
+        "name": "growth_challenge_anchor_0",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 3,
+        "optimized_mask": 336
+      },
+      {
+        "mask": 2120,
+        "name": "growth_challenge_anchor_1",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 3,
+        "optimized_mask": 133
+      },
+      {
+        "mask": 145,
+        "name": "growth_challenge_anchor_2",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 3074
+      },
+      {
+        "mask": 290,
+        "name": "growth_challenge_anchor_3",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 560
+      },
+      {
+        "mask": 580,
+        "name": "growth_challenge_anchor_4",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 392
+      },
+      {
+        "mask": 1160,
+        "name": "growth_challenge_anchor_5",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 70
+      },
+      {
+        "mask": 2320,
+        "name": "growth_challenge_anchor_6",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 1537
+      },
+      {
+        "mask": 545,
+        "name": "growth_challenge_anchor_7",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 2072
+      },
+      {
+        "mask": 1090,
+        "name": "growth_challenge_anchor_8",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 224
+      },
+      {
+        "mask": 2180,
+        "name": "growth_challenge_anchor_9",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 259
+      },
+      {
+        "mask": 265,
+        "name": "growth_challenge_anchor_10",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 3,
+        "optimized_mask": 2564
+      },
+      {
+        "mask": 530,
+        "name": "growth_challenge_anchor_11",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 3,
+        "optimized_mask": 1064
+      },
+      {
+        "mask": 2208,
+        "name": "dusthana_anchor_0",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 19
+      },
+      {
+        "mask": 321,
+        "name": "dusthana_anchor_1",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 3,
+        "optimized_mask": 2688
+      },
+      {
+        "mask": 642,
+        "name": "dusthana_anchor_2",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 3,
+        "optimized_mask": 42
+      },
+      {
+        "mask": 1284,
+        "name": "dusthana_anchor_3",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 832
+      },
+      {
+        "mask": 2568,
+        "name": "dusthana_anchor_4",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 13
+      },
+      {
+        "mask": 1041,
+        "name": "dusthana_anchor_5",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 3136
+      },
+      {
+        "mask": 2082,
+        "name": "dusthana_anchor_6",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 49
+      },
+      {
+        "mask": 69,
+        "name": "dusthana_anchor_7",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 2432
+      },
+      {
+        "mask": 138,
+        "name": "dusthana_anchor_8",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 38
+      },
+      {
+        "mask": 276,
+        "name": "dusthana_anchor_9",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 1792
+      },
+      {
+        "mask": 552,
+        "name": "dusthana_anchor_10",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 1,
+        "optimized_mask": 28
+      },
+      {
+        "mask": 1104,
+        "name": "dusthana_anchor_11",
+        "aliases": [],
+        "source": "09_vectors:128 rotated by anchor",
+        "weight": 1,
+        "canonical_runs": 3,
+        "optimized_runs": 2,
+        "optimized_mask": 1216
+      }
+    ]
+  }
+}

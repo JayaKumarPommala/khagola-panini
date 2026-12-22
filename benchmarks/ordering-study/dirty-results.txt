@@ -1,0 +1,3 @@
+single_field checks=4096 nodes_touched=7487/20480 full_ns=13.21 dirty_precomputed_ns=6.00 dirty_including_diff_ns=8.77
+two_fields checks=4096 nodes_touched=9542/20480 full_ns=5.29 dirty_precomputed_ns=5.95 dirty_including_diff_ns=8.43
+all_fields checks=4096 nodes_touched=17250/20480 full_ns=6.96 dirty_precomputed_ns=7.91 dirty_including_diff_ns=12.55

@@ -1,0 +1,3 @@
+read_verilog house_canonical.v
+synth -top house_canonical -lut 6
+tee -o house_canonical.json stat -json

@@ -1,0 +1,3 @@
+read_verilog house_rank_lookup.v
+synth -top house_rank_lookup -lut 6
+tee -o house_rank_lookup.json stat -json

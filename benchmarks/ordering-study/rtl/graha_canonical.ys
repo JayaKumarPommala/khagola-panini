@@ -1,0 +1,3 @@
+read_verilog graha_canonical.v
+synth -top graha_canonical -lut 6
+tee -o graha_canonical.json stat -json

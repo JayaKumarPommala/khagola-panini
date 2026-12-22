@@ -1,0 +1,6 @@
+**/build/
+**/__pycache__/
+*.pyc
+*.so
+*.wasm
+**/rtl/*.log

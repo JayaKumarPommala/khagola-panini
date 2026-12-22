@@ -1,0 +1,3 @@
+read_verilog sign_canonical.v
+synth -top sign_canonical -lut 6
+tee -o sign_canonical.json stat -json

@@ -1,0 +1,3 @@
+repeat original_ns 832.68 cached_ns 884.16 original_range 760.63-882.17 cached_range 751.13-1276.69
+adjacent original_ns 942.80 cached_ns 1030.63 original_range 870.24-1131.96 cached_range 953.40-1073.38
+random original_ns 1196.24 cached_ns 1427.03 original_range 1108.99-1486.31 cached_range 1147.24-1730.65

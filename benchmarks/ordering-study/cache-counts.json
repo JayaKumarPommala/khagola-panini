@@ -1,0 +1,92 @@
+{
+  "repeat": {
+    "frog": {
+      "hits": 3000,
+      "misses": 3000
+    },
+    "lion": {
+      "hits": 3000,
+      "misses": 3000
+    },
+    "monkey": {
+      "hits": 3000,
+      "misses": 3000
+    },
+    "contains": {
+      "hits": 0,
+      "misses": 9000
+    },
+    "both_affected": {
+      "hits": 999,
+      "misses": 1
+    },
+    "reconciles": {
+      "hits": 999,
+      "misses": 1
+    },
+    "opposes": {
+      "hits": 999,
+      "misses": 1
+    }
+  },
+  "adjacent_29_90_to_30_10": {
+    "frog": {
+      "hits": 6300,
+      "misses": 6300
+    },
+    "lion": {
+      "hits": 6300,
+      "misses": 6300
+    },
+    "monkey": {
+      "hits": 6300,
+      "misses": 6300
+    },
+    "contains": {
+      "hits": 0,
+      "misses": 47700
+    },
+    "both_affected": {
+      "hits": 2100,
+      "misses": 0
+    },
+    "reconciles": {
+      "hits": 1700,
+      "misses": 400
+    },
+    "opposes": {
+      "hits": 1700,
+      "misses": 400
+    }
+  },
+  "random": {
+    "frog": {
+      "hits": 13831,
+      "misses": 16169
+    },
+    "lion": {
+      "hits": 13831,
+      "misses": 16169
+    },
+    "monkey": {
+      "hits": 13187,
+      "misses": 16813
+    },
+    "contains": {
+      "hits": 0,
+      "misses": 121658
+    },
+    "both_affected": {
+      "hits": 894,
+      "misses": 4106
+    },
+    "reconciles": {
+      "hits": 678,
+      "misses": 4322
+    },
+    "opposes": {
+      "hits": 678,
+      "misses": 4322
+    }
+  }
+}
