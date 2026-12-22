@@ -1,6 +1,7 @@
 """Bounded classical vowel-junction derivation. Each call handles one boundary."""
 from dataclasses import dataclass, asdict
 from .phonology import parse, render, VOWELS
+from .engine import Policy, Proposal
 
 FAMILIES = (("a","ā"), ("i","ī"), ("u","ū"), ("ṛ","ṝ"))
 LONG = {"a":"ā","ā":"ā","i":"ī","ī":"ī","u":"ū","ū":"ū","ṛ":"ṝ","ṝ":"ṝ"}
@@ -11,6 +12,7 @@ RULES = {
     "6.1.101": ("अकः सवर्णे दीर्घः", "Homogeneous vowels coalesce into a long vowel."),
     "6.1.87": ("आद्गुणः", "a/ā followed by supported ik vowels takes guṇa."),
     "6.1.88": ("वृद्धिरेचि", "a/ā followed by ec takes vṛddhi."),
+    "6.1.78": ("एचोऽयवायावः", "ec vowels become ay/av/āy/āv at an internal junction."),
     "6.1.77": ("इको यणचि", "An ik vowel before a different vowel becomes a semivowel."),
 }
 
@@ -35,12 +37,14 @@ class Result:
         return asdict(self)
 
 def join(left: str, right: str, *, script: str = "iast",
-         protected: bool = False) -> Result:
+         protected: bool = False, boundary: str = "unspecified") -> Result:
     """Join an explicitly supplied vowel boundary.
 
     protected=True marks a caller-established exclusion (e.g. pragṛhya).
     The caller supplies phonological context; this function does not infer it.
     """
+    if boundary not in ("unspecified", "internal", "external"):
+        raise ValueError("boundary must be unspecified, internal or external")
     a, b = parse(left, script), parse(right, script)
     if protected:
         return Result("blocked", left, right, None, (), "Caller marked boundary protected.")
@@ -49,26 +53,30 @@ def join(left: str, right: str, *, script: str = "iast",
         return Result("unsupported", left, right, None, (), "Only vowel boundaries are supported.")
     if x == "ḷ" or y == "ḷ":
         return Result("unsupported", left, right, None, (), "ḷ junctions require additional rules and are outside scope.")
-    rule = None
-    replacement = ()
-    support = ()
-    # The savarṇa case takes precedence over the general ik and a/ā cases.
+    # In this bounded junction domain, homogeneous coalescence overrides
+    # the broader ik-to-yaṇ proposal. Other conflicts remain unresolved.
+    proposals = []
+    pos = len(a) - 1
+    def propose(rule, replacement):
+        proposals.append(Proposal(rule, pos, pos + 2, replacement))
     if x in LONG and y in LONG and LONG[x] == LONG[y]:
-        rule, replacement = "6.1.101", (LONG[x],)
-    elif x in ("a","ā") and y in GUNA:
-        rule, replacement = "6.1.87", GUNA[y]
-        if y in ("ṛ","ṝ"):
-            support = ("1.1.51",)
-    elif x in ("a","ā") and y in VRDDHI:
-        rule, replacement = "6.1.88", (VRDDHI[y],)
-    elif x in IK_YAN:
-        rule, replacement = "6.1.77", (IK_YAN[x], y)
-        # ḷ + ḷ has unmodeled homogeneous-vowel behavior.
-        if x == y:
-            return Result("unsupported", left, right, None, (), "Homogeneous ḷ is outside scope.")
-    if rule is None:
+        propose("6.1.101", (LONG[x],))
+    if x in ("a","ā") and y in GUNA:
+        propose("6.1.87", GUNA[y])
+    if x in ("a","ā") and y in VRDDHI:
+        propose("6.1.88", (VRDDHI[y],))
+    if x in IK_YAN:
+        propose("6.1.77", (IK_YAN[x], y))
+    if boundary == "internal" and x in ("e","o","ai","au"):
+        glide = {"e":("a","y"),"o":("a","v"),
+                 "ai":("ā","y"),"au":("ā","v")}[x]
+        propose("6.1.78", glide + (y,))
+    winner = Policy((("6.1.101", "6.1.77"),)).resolve(proposals, len(a)+len(b))
+    if winner is None:
         return Result("unsupported", left, right, None, (),
                       "This vowel junction is outside the implemented rule subset.")
+    rule, replacement = winner.rule, winner.replacement
+    support = ("1.1.51",) if rule == "6.1.87" and y in ("ṛ","ṝ") else ()
     output = render(a[:-1] + replacement + b[1:], script)
     step = Step(rule, RULES[rule][0], (x,y), replacement, support)
     return Result("applied", left, right, output, (step,), RULES[rule][1])

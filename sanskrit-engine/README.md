@@ -1,7 +1,7 @@
 # Sanskrit engine
 
-A small, executable Sanskrit processing engine inspired by Pāṇini's
-Aṣṭādhyāyī. Python 3.10+ and the standard library suffice for running it.
+An executable, bounded Sanskrit grammar prototype based on Pāṇini's
+Aṣṭādhyāyī. Python 3.10+ and the standard library suffice.
 
 ## Run
 
@@ -10,60 +10,63 @@ From this directory
 ```sh
 python3 -m sanskrit_engine join deva indra
 python3 -m sanskrit_engine join देव इन्द्र --script devanagari
-python3 -m sanskrit_engine inflect राम nominative plural --script devanagari
+python3 -m sanskrit_engine join ने अन --script devanagari --boundary internal
+python3 -m sanskrit_engine inflect देव locative plural --script devanagari
+python3 -m sanskrit_engine conjugate पठ् prathama plural --script devanagari
 python3 -m sanskrit_engine rules
 python3 -m unittest discover -s tests -v
 ```
 
-The first two commands produce devendra and देवेन्द्र respectively, with a
-rule trace. The inflection example produces रामाः. Optional installation
-with `python3 -m pip install .` provides the `sanskrit-engine` command.
+Optional installation with `python3 -m pip install .` provides the
+`sanskrit-engine` command.
 
 ## Implemented scope
 
 | Operation | Coverage |
 |---|---|
-| Phonology | Strict word-local IAST and Devanagari conversion for the listed Sanskrit sounds |
-| Vowel sandhi | 6.1.77, 6.1.87, 6.1.88, 6.1.101 at one explicitly supplied boundary |
-| Nominals | Surface nominative, accusative and vocative, each in singular, dual and plural, for caller-declared regular masculine a-stems |
-| Trace | Sandhi rule ID, input sounds, replacement and supporting 1.1.51 where relevant |
+| Phonology | Word-local IAST and Devanāgarī conversion for the listed sounds |
+| Vowel sandhi | 6.1.77, 6.1.87, 6.1.88, 6.1.101 at one supplied boundary; 6.1.78 at explicitly internal boundaries |
+| Nominals | Nominative, accusative and vocative for caller-declared regular masculine a-stems; all eight cases for six listed stems |
+| Verbs | Present active surface paradigms for paṭh, likh, vad, cal |
+| Māheśvara lists | Fourteen rows, explicit marker occurrences, payload expansion |
+| Designation | Limited guṇa/vṛddhi classification and externally licensed grades |
+| Rule execution | Guarded proposals, explicit override policies, visibility and option callbacks, trace, cycle and step limits |
 
-The caller supplies segmentation and the grammatical context. Sandhi does not
-infer whether two words are in saṃhitā. Use `--protected` when the boundary
-has already been determined to be protected. Unsupported junctions return an
-explicit status and no proposed output. The CLI exits with status 1 for those
-junctions and 2 for invalid arguments.
+The caller supplies segmentation and grammatical context. Sandhi does not
+infer saṃhitā or lexical eligibility. Use `--protected` for a boundary already
+determined to be protected. Unsupported junctions return an explicit status
+and no proposed output. The CLI exits with status 1 for unsupported or
+blocked junctions and 2 for invalid arguments.
 
-Nominal forms use a compiled surface paradigm. They do not execute the
-complete suP derivation. A stem ending in a consonant plus a is a necessary
-shape check, not proof of masculine regular-class membership. The caller
-must establish that membership.
+The nominal and verb modules use compiled surface paradigms. They do not
+execute the complete underlying suP or tiṄ derivations. Extended nominal
+stems are deva, gaja, loka, bāla, aśva, megha. The caller must establish
+class and gender. A stem-shape check alone cannot establish eligibility.
+
+## Execution model
+
+`engine.py` accepts explicitly supplied proposals and a scoped override
+policy. It rejects unresolved overlaps and cyclic precedence. Optional rules
+require an explicit choice. A visibility predicate can suppress proposals.
+The sandhi module uses this infrastructure for its local conflict between
+6.1.101 and 6.1.77. General Sanskrit visibility, inheritance and precedence
+have yet to be encoded and authenticated.
+
+```python
+from sanskrit_engine import join, inflect, conjugate, expand
+assert join("deva", "indra").output == "devendra"
+assert inflect("deva", "locative", "plural").output == "deveṣu"
+assert conjugate("paṭh", "prathama", "plural").output == "paṭhanti"
+assert expand("i", "K").sounds == ("i", "u", "ṛ", "ḷ")
+```
 
 ## Limits
 
-No complete Aṣṭādhyāyī interpreter, automatic rule-conflict resolver, Vedic
-accent processing, consonant or visarga sandhi, general morphology, parsing,
-or semantic analysis is implemented. Vowel junctions involving ḷ and junctions
-starting with e, ai, o or au are outside this subset. The engine does not
-automatically infer exceptions, lexical restrictions, pluta or pragṛhya
-status. The caller must establish eligible contexts before applying rules.
+The complete Aṣṭādhyāyī is not executable. Vedic accents, consonant and
+visarga sandhi, general morphology, syntactic and semantic conditions,
+anuvṛtti, rule-relative asiddha visibility and general conflict resolution
+remain open. Māheśvara expansion returns list payload without automatic
+savarṇa extension. Vowel junctions involving ḷ are excluded. External ec
+junctions are excluded. The caller must establish exceptions and context.
 
-The research registry marks textual audits as incomplete. This independent
-prototype does not promote the registry's proposed formalizations to
-verified general rules.
-
-## Layout
-
-- `sanskrit_engine/phonology.py` handles sound tokens and scripts.
-- `sanskrit_engine/sandhi.py` handles bounded junctions and traces.
-- `sanskrit_engine/nominals.py` holds the surface paradigm.
-- `tests/` contains example, vowel-pair, guard, script and CLI tests.
-- `docs/SOURCES.md` records textual sources and scope.
-
-## Python API
-
-```python
-from sanskrit_engine import join, inflect
-assert join("deva", "indra").output == "devendra"
-assert inflect("rāma", "accusative", "plural").output == "rāmān"
-```
+See [source notes](docs/SOURCES.md) and [coverage](docs/COVERAGE.md).
