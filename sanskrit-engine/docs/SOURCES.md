@@ -72,3 +72,14 @@ the visibility history stores the normalized r substitution.
 The model uses fixed-width slots and strictly earlier rule numbers.
 It does not implement all asiddha exceptions, length-changing operations,
 or a general interpretation of 8.2.1.
+
+## Scoped precedence
+
+1.4.2 (vipratiṣedhe paraṃ kāryam) is applied only after an equal-strength
+conflict has been explicitly established. The
+[Kāśikā discussion](https://sanskritdocuments.org/~sanskrit/learning_tools/ashtadhyayi/vyakhya/1/1.4.2.htm)
+distinguishes such conflicts from general/exception relations.
+The [6.1.77 explanation](https://sanskritvidya.com/panini/6/1/77)
+identifies 6.1.101 as blocking yaṇ in the homogeneous-vowel domain.
+The equal-strength test is synthetic and does not establish a classical
+conflict. General identification of equal strength remains unimplemented.

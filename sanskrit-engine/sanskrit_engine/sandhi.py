@@ -1,8 +1,9 @@
 """Bounded classical vowel-junction derivation. Each call handles one boundary."""
 from dataclasses import dataclass, asdict
 from .phonology import parse, render, VOWELS, ALL
-from .engine import Policy, Proposal
+from .engine import Proposal
 from .rule_scope import VOWEL_SCOPE
+from .paribhasha import Decision, VOWEL_PRECEDENCE
 
 FAMILIES = (("a","ā"), ("i","ī"), ("u","ū"), ("ṛ","ṝ"))
 LONG = {"a":"ā","ā":"ā","i":"ī","ī":"ī","u":"ū","ū":"ū","ṛ":"ṝ","ṝ":"ṝ"}
@@ -24,6 +25,7 @@ class Step:
     input: tuple[str, str]
     output: tuple[str, ...]
     supporting_rules: tuple[str, ...] = ()
+    precedence: tuple[Decision, ...] = ()
 
 @dataclass(frozen=True)
 class Result:
@@ -92,12 +94,12 @@ def join_tokens(a, b, *, left=None, right=None, script="iast",
         glide = {"e":("a","y"),"o":("a","v"),
                  "ai":("ā","y"),"au":("ā","v")}[x]
         propose("6.1.78", glide + (y,))
-    winner = Policy((("6.1.101", "6.1.77"),)).resolve(proposals, len(a)+len(b))
+    winner, decisions = VOWEL_PRECEDENCE.resolve(proposals, len(a)+len(b))
     if winner is None:
         return Result("unsupported", left, right, None, (),
                       "This vowel junction is outside the implemented rule subset.")
     rule, replacement = winner.rule, winner.replacement
     support = ("1.1.51",) if rule == "6.1.87" and y in ("ṛ","ṝ") else ()
     output = render(a[:-1] + replacement + b[1:], script)
-    step = Step(rule, RULES[rule][0], (x,y), replacement, support)
+    step = Step(rule, RULES[rule][0], (x,y), replacement, support, decisions)
     return Result("applied", left, right, output, (step,), RULES[rule][1])

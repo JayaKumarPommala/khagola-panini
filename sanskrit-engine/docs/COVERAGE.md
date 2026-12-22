@@ -8,7 +8,7 @@ The engine is a bounded prototype. It does not execute every sūtra.
 | Sound-list notation | Payload expansion, no automatic savarṇa extension |
 | Nominal morphology | Traced suP derivations, six extended stems; first two cases and address on caller-declared regular a-stems |
 | Verbal morphology | Four roots, present active affix derivations with traced operations |
-| Conflict handling | Generic explicit partial-order policy, local sandhi override |
+| Conflict handling | Scoped evidence-bearing precedence, local sandhi exception and explicitly declared equal-strength pairs; general interpretation pending |
 | Anuvṛtti and scope | Partial explicit inheritance for 6.1.72/77/78; general scope inference pending |
 | Rule-relative asiddha | Partial fixed-width Tripādī history; general policy and exceptions pending |
 | General derivation of inflection | Partial suP and tiṅ paths only |
