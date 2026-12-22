@@ -16,7 +16,7 @@ class NominalTests(unittest.TestCase):
 
     def test_invalid(self):
         for stem,case,num in [("guru","nominative","singular"),
-                              ("rāma","instrumental","singular"),
+                              ("nara","instrumental","singular"),
                               ("rāmā","nominative","dual")]:
             with self.assertRaises(ValueError):
                 inflect(stem,case,num)

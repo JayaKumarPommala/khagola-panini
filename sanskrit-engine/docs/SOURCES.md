@@ -97,3 +97,15 @@ presentation, with manuscript and commentary collation still outstanding.
 For bhū, 3.4.113 establishes sārvadhātuka status, 7.3.84 gives o
 as guṇa of ū, and 6.1.78 replaces o with av before the thematic a.
 The current path is specific to bhū and does not infer guṇa for all roots.
+
+## Rāma nominal validation
+
+The Sanskrit [Laghusiddhāntakaumudī, ajantapuṃliṅgaprakaraṇam](https://sa.wikisource.org/wiki/अजन्तपुंलिङ्गप्रकरणम्)
+lists rāmān under 8.4.37, rāmeṇa under 7.1.12, rāmāṇām
+under 6.4.3 and rāmeṣu under 8.3.59. The
+[Siddhāntakaumudī section](https://sa.wikisource.org/wiki/सिद्धान्तकौमुदी/प्रकरण‌०१-१०)
+also gives examples including rāmābhyām, rāmebhyaḥ and rāmayoḥ.
+The 24-form test includes regular forms reconstructed from the paradigm;
+it does not claim every cell is independently quoted from these pages.
+The ṇatva implementation is restricted to rāma instrumental singular and
+genitive plural. Other environments and manuscript variants await review.

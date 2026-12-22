@@ -6,7 +6,7 @@ The engine is a bounded prototype. It does not execute every sūtra.
 |---|---|
 | Vowel junctions | Partial, five cited rules with explicit boundaries |
 | Sound-list notation | Payload expansion, no automatic savarṇa extension |
-| Nominal morphology | Traced suP derivations, six extended stems; first two cases and address on caller-declared regular a-stems |
+| Nominal morphology | Traced suP derivations, seven extended stems; first two cases and address on caller-declared regular a-stems |
 | Verbal morphology | Five roots, present active affix derivations with traced operations, including bhū guṇa and ec substitution |
 | Conflict handling | Scoped evidence-bearing precedence, local sandhi exception and explicitly declared equal-strength pairs; general interpretation pending |
 | Anuvṛtti and scope | Partial explicit inheritance for 6.1.72/77/78; general scope inference pending |
@@ -40,7 +40,7 @@ a completed pada at pause for final visarga. General exceptions,
 
 ## Nominal derivation limits
 
-All cases and address forms are traced for deva, gaja, loka, bāla, aśva
-and megha. Other caller-declared regular masculine a-stems are supported
+All cases and address forms are traced for deva, gaja, loka, bāla, aśva,
+megha and rāma. Other caller-declared regular masculine a-stems are supported
 for nominative, accusative and address. The whitelist avoids unimplemented
-stem-conditioned retroflexion. The engine does not infer gender or class.
+general stem-conditioned retroflexion. Rāma has a bounded ṇatva path. The engine does not infer gender or class.

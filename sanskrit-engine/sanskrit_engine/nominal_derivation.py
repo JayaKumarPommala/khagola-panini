@@ -118,6 +118,16 @@ def derive(stem: tuple[str, ...], case: str, number: str) -> tuple[str, tuple[Ev
             surface = new
     else:
         surface = base + ending
+    # The bounded rāma path needs ṇatva in these two endings. Other
+    # stem-conditioned retroflexion is outside the supported domain.
+    if base == "rāma" and ((case == "instrumental" and number == "singular")
+                           or (case == "genitive" and number == "plural")):
+        changed = surface.replace("n", "ṇ", 1)
+        if changed == surface:
+            raise RuntimeError("expected ending n for rāma ṇatva")
+        event("8.4.2","Apply ṇatva across permitted intervening sounds after r",
+              surface,changed)
+        surface = changed
     event("1.4.14","Assign pada status to the suP-ending expression",
           surface,surface)
     if surface.endswith("s"):

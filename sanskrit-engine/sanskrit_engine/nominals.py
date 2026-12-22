@@ -7,7 +7,7 @@ from .nominal_derivation import derive, SUP
 CASES = tuple(SUP)
 # Other cases can require stem-conditioned operations such as ṇatva.
 # Restrict the compiled paradigm to explicitly listed regular examples.
-EXTENDED_STEMS = frozenset(("deva", "gaja", "loka", "bāla", "aśva", "megha"))
+EXTENDED_STEMS = frozenset(("deva", "gaja", "loka", "bāla", "aśva", "megha", "rāma"))
 BASIC_CASES = frozenset(("nominative", "accusative", "vocative"))
 NUMBERS = ("singular", "dual", "plural")
 

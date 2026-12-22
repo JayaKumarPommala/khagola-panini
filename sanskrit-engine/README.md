@@ -29,7 +29,7 @@ Optional installation with `python3 -m pip install .` provides the
 |---|---|
 | Phonology | Word-local IAST and Devanāgarī conversion for the listed sounds |
 | Vowel sandhi | 6.1.77, 6.1.87, 6.1.88, 6.1.101 at one supplied boundary; 6.1.78 at explicitly internal boundaries |
-| Nominals | Traced suP derivations for six listed masculine a-stems; nominative, accusative and vocative also accept caller-declared regular a-stems |
+| Nominals | Traced suP derivations for seven listed masculine a-stems; nominative, accusative and vocative also accept caller-declared regular a-stems |
 | Verbs | Traced present active derivations for paṭh, likh, vad, cal, bhū |
 | Māheśvara lists | Fourteen rows, explicit marker occurrences, payload expansion |
 | Designation | Limited guṇa/vṛddhi classification and externally licensed grades |
@@ -46,7 +46,7 @@ augments and selected sound changes in the supported domain. The verb module
 executes a bounded sequence of tiṅ selection, śap insertion, it marking
 and deletion, selected substitutions, vowel operations and pause visarga.
 It covers only the listed roots and present active forms. Extended nominal
-stems are deva, gaja, loka, bāla, aśva, megha. The caller must establish
+stems are deva, gaja, loka, bāla, aśva, megha, rāma. The caller must establish
 class and gender. A stem-shape check alone cannot establish eligibility.
 
 ## Execution model
