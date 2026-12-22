@@ -132,3 +132,13 @@ singular, dual, plural and first-person steps. The
 lists the first three forms. Remaining paradigm cells are generated
 expectations, pending independent textual collation. The caller selects
 parasmaipada; the engine does not determine pada eligibility.
+
+## Ji present-active validation
+
+National Sanskrit University, Tirupati, Śabdadhāturūpāṇi,
+[ji section](https://nsktu.ac.in/storage/2022/11/CDOE-Study-PRAK-Sastri-Paper.3-Tarkasangraha-Shabdarupam-Dhaturupam.pdf#page=153)
+classifies ji as bhvādi parasmaipada and gives all nine laṭ forms.
+The test compares each form in Devanāgarī. The derivation licenses
+7.3.84 (i → e) and 6.1.78 (e → ay) for this root.
+The published table checks surface forms, with independent review of
+every intermediate step and manuscript variants still pending.

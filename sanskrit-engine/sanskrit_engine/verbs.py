@@ -8,7 +8,7 @@ from .tripadi import pause_final_s
 from .sandhi import join
 from .designations import grade
 
-ROOTS = frozenset(("paṭh","likh","vad","cal","bhū","nī"))
+ROOTS = frozenset(("paṭh","likh","vad","cal","bhū","nī","ji"))
 # The nine parasmaipada substitutes in 3.4.78, ordered by number.
 AFFIX_ENDINGS = {
     "prathama": ("tip","tas","jhi"),
@@ -59,8 +59,8 @@ def conjugate(root: str, person: str, number: str, *,
             event("1.3.9","Delete designated it sounds",name,plain)
     theme = render(strip_markers(theme))
     ending = render(strip_markers(ending_name))
-    # Only these two roots are licensed for this bounded guṇa path.
-    if stem in ("bhū", "nī"):
+    # Only these roots are licensed for this bounded guṇa path.
+    if stem in ("bhū", "nī", "ji"):
         event("3.4.113","Designate śap as sārvadhātuka",
               form(theme,ending),form(theme,ending))
         original = stem
