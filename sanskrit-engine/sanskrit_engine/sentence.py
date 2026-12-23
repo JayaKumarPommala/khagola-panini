@@ -64,3 +64,9 @@ def agree(a: FeatureBundle, b: FeatureBundle, axes=("case","number","gender")):
     if any(x is not None and y is not None and x != y for x,y in pairs):
         return False
     return None if any(x is None or y is None for x,y in pairs) else True
+
+def role_from_case(name, decision, *, required=True):
+    """Build a sentence role from explicitly licensed case alternatives."""
+    if decision.status != "assigned" or decision.role != name:
+        raise ValueError("an assigned decision for the same role is required")
+    return Role(name,tuple(dict.fromkeys(o.case for o in decision.options)),required)

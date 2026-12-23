@@ -1,6 +1,6 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-23, version 0.16.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-23, version 0.17.0. Branch `feature/sanskrit-engine`.
 
 ## Coverage
 
@@ -23,7 +23,9 @@ fully authenticated rules.
 | Morphology | Partial | Masculine and neuter a-stems, feminine āp-stems, class-1 parasmaipada laṭ for listed roots. Other stems, voices, tenses and derivations remain open. |
 | Lexical analysis | Partial | Inverts supplied supported paradigms and retains ambiguity. Unknown lexemes are not inferred. |
 | Segmentation | Partial | Bounded search over supplied lexicon and supported external junctions. |
-| Syntax | Partial | Caller-supplied role frames and agreement. General kāraka and semantic inference remain open. |
+| Kāraka and case | Partial | `karaka.py` maps explicit semantic judgments to roles, handles selected exceptions and causatives, selects ordinary and selected special cases, and realizes inflections. Semantic judgments and exception licensing remain caller-supplied. |
+| Technical designations | Partial | `samjna.py` handles bounded laghu/guru, number, pada, aṅga and prātipadika designations. Other contexts remain open. |
+| Syntax | Partial | Caller-supplied role frames and agreement, with case decisions connected to sentence roles. General semantic inference remains open. |
 | Vedic grammar | Partial | Source-labelled accent annotation only. Vedic rule execution remains open. |
 | Corpus | Partial | Versioned rules and traces, frozen used versions, SQLite FTS5. External v3.1 compatibility remains unverified. |
 | Textual validation | Partial | Digital transcription pinned. Independent manuscript and commentary review remains open. |
@@ -40,7 +42,7 @@ python3 -m sanskrit_engine.catalogue get 1.1.1
 python3 -m sanskrit_engine.catalogue install /tmp/panini.sqlite
 ```
 
-98 tests passed. The declarative vowel scheduler is compared against the
+111 tests passed. The declarative vowel scheduler is compared against the
 existing implementation for 432 context/vowel combinations. Feminine
 paradigm fixtures cover 24 case/number cells. These are software checks,
 including internal consistency checks, and do not authenticate every rule.
@@ -81,3 +83,32 @@ exceptions and precedence, positive and negative fixtures, and independent
 textual review. The catalogue alone supplies none of these. Record each
 new handler and its evidence in the per-sūtra map. Full grammatical
 coverage cannot be claimed until these gates are met.
+
+
+## Kāraka example
+
+```python
+from sanskrit_engine.karaka import Fact, designate, select_case, realize
+from sanskrit_engine.lexicon import Lexeme
+role = designate([Fact("independent_doer","explicit agent in passive")])[0]
+case = select_case(role.role, expressed=False, construction="ordinary",
+                   evidence="passive agent")
+forms = realize(Lexeme("rāma","masculine-a","caller lexicon"),case,"singular")
+assert forms[0][2].output == "rāmeṇa"
+```
+
+`bridge.save_role_analysis` persists a selected designation, case decision
+and inflection trace. The source judgments remain explicit inputs.
+
+## References for this checkpoint
+
+- [Kāśikāvṛtti and other commentaries, 2.3](https://www.ashtadhyayi.com/kashika/8)
+- [S. C. Vasu, 1.4](https://ashtadhyayi.com/vasu_english/5)
+- [1.4.52](https://ashtadhyayi.com/sutraani/1/4/52) and
+  [1.4.55](https://ashtadhyayi.com/sutraani/1/4/55)
+- [2.3.12](https://ashtadhyayi.com/sutraani/2/3/12) and
+  [2.3.23](https://ashtadhyayi.com/sutraani/2/3/23)
+- [1.4.11](https://ashtadhyayi.com/sutraani/1/4/11)
+
+These references support the bounded interpretations. Independent review of
+all examples and exceptions remains open.

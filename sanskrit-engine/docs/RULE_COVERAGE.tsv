@@ -118,8 +118,8 @@ rule_id	status	handler
 1.2.42	unmapped	
 1.2.43	unmapped	
 1.2.44	unmapped	
-1.2.45	unmapped	
-1.2.46	unmapped	
+1.2.45	bounded	samjna.pratipadika: meaningful non-root non-affix
+1.2.46	bounded	samjna.pratipadika: kṛt, taddhita and compounds
 1.2.47	unmapped	
 1.2.48	unmapped	
 1.2.49	unmapped	
@@ -249,52 +249,52 @@ rule_id	status	handler
 1.4.7	unmapped	
 1.4.8	unmapped	
 1.4.9	unmapped	
-1.4.10	unmapped	
-1.4.11	unmapped	
-1.4.12	unmapped	
-1.4.13	unmapped	
-1.4.14	unmapped	
+1.4.10	bounded	samjna.weight: short vowel without cluster
+1.4.11	bounded	samjna.weight: vowel before cluster
+1.4.12	bounded	samjna.weight: long vowel
+1.4.13	bounded	samjna.anga: prescribed suffix base
+1.4.14	bounded	samjna.pada: final suP or tiṄ
 1.4.15	unmapped	
 1.4.16	unmapped	
 1.4.17	unmapped	
 1.4.18	unmapped	
 1.4.19	unmapped	
 1.4.20	unmapped	
-1.4.21	unmapped	
-1.4.22	unmapped	
+1.4.21	bounded	samjna.number_tag: literal plural
+1.4.22	bounded	samjna.number_tag: literal dual or singular
 1.4.23	unmapped	
-1.4.24	unmapped	
-1.4.25	unmapped	
+1.4.24	bounded	karaka.designate: stable reference at separation
+1.4.25	bounded	karaka.designate: cause of fear
 1.4.26	unmapped	
 1.4.27	unmapped	
 1.4.28	unmapped	
 1.4.29	unmapped	
 1.4.30	unmapped	
 1.4.31	unmapped	
-1.4.32	unmapped	
-1.4.33	unmapped	
+1.4.32	bounded	karaka.designate: intended recipient
+1.4.33	bounded	karaka.designate: pleased experiencer
 1.4.34	unmapped	
-1.4.35	unmapped	
-1.4.36	unmapped	
-1.4.37	unmapped	
-1.4.38	unmapped	
+1.4.35	bounded	karaka.designate: creditor in dhṛ construction
+1.4.36	bounded	karaka.designate: desired with spṛh
+1.4.37	bounded	karaka.designate: target of anger and related predicates
+1.4.38	bounded	karaka.designate: prefixed krudh and druh
 1.4.39	unmapped	
 1.4.40	unmapped	
 1.4.41	unmapped	
-1.4.42	unmapped	
+1.4.42	bounded	karaka.designate: most effective means
 1.4.43	unmapped	
 1.4.44	unmapped	
-1.4.45	unmapped	
+1.4.45	bounded	karaka.designate: locus of action
 1.4.46	unmapped	
 1.4.47	unmapped	
 1.4.48	unmapped	
-1.4.49	unmapped	
-1.4.50	unmapped	
+1.4.49	bounded	karaka.designate: most desired object
+1.4.50	bounded	karaka.designate: unwanted equally connected object
 1.4.51	unmapped	
-1.4.52	unmapped	
+1.4.52	bounded	karaka.causative_roles: causee in specified root classes
 1.4.53	unmapped	
-1.4.54	unmapped	
-1.4.55	unmapped	
+1.4.54	bounded	karaka.designate: independent doer
+1.4.55	bounded	karaka.causative_roles: instigator
 1.4.56	unmapped	
 1.4.57	unmapped	
 1.4.58	unmapped	
@@ -461,33 +461,33 @@ rule_id	status	handler
 2.2.37	unmapped	
 2.2.38	unmapped	
 2.3.1	unmapped	
-2.3.2	unmapped	
+2.3.2	bounded	karaka.select_case: unexpressed object
 2.3.3	unmapped	
 2.3.4	unmapped	
-2.3.5	unmapped	
-2.3.6	unmapped	
+2.3.5	bounded	karaka.special_case: continuous extent
+2.3.6	bounded	karaka.special_case: completed result and extent
 2.3.7	unmapped	
 2.3.8	unmapped	
 2.3.9	unmapped	
 2.3.10	unmapped	
 2.3.11	unmapped	
-2.3.12	unmapped	
-2.3.13	unmapped	
+2.3.12	bounded	karaka.select_case: motion destination alternatives
+2.3.13	bounded	karaka.select_case: recipient
 2.3.14	unmapped	
 2.3.15	unmapped	
-2.3.16	unmapped	
+2.3.16	bounded	karaka.governed_case: licensed governors
 2.3.17	unmapped	
-2.3.18	unmapped	
-2.3.19	unmapped	
+2.3.18	bounded	karaka.select_case: agent and instrument
+2.3.19	bounded	karaka.special_case: subordinate accompaniment
 2.3.20	unmapped	
-2.3.21	unmapped	
+2.3.21	bounded	karaka.special_case: characteristic of a state
 2.3.22	unmapped	
-2.3.23	unmapped	
+2.3.23	bounded	karaka.cause_case: ordinary cause
 2.3.24	unmapped	
 2.3.25	unmapped	
-2.3.26	unmapped	
-2.3.27	unmapped	
-2.3.28	unmapped	
+2.3.26	bounded	karaka.cause_case: explicit hetu
+2.3.27	bounded	karaka.cause_case: pronoun alternative
+2.3.28	bounded	karaka.select_case: source
 2.3.29	unmapped	
 2.3.30	unmapped	
 2.3.31	unmapped	
@@ -495,7 +495,7 @@ rule_id	status	handler
 2.3.33	unmapped	
 2.3.34	unmapped	
 2.3.35	unmapped	
-2.3.36	unmapped	
+2.3.36	bounded	karaka.select_case: locus
 2.3.37	unmapped	
 2.3.38	unmapped	
 2.3.39	unmapped	
@@ -505,11 +505,11 @@ rule_id	status	handler
 2.3.43	unmapped	
 2.3.44	unmapped	
 2.3.45	unmapped	
-2.3.46	unmapped	
-2.3.47	unmapped	
+2.3.46	bounded	karaka.select_case: licensed stem-only nominative
+2.3.47	bounded	karaka.special_case: address
 2.3.48	unmapped	
 2.3.49	unmapped	
-2.3.50	unmapped	
+2.3.50	bounded	karaka.special_case: residual relation
 2.3.51	unmapped	
 2.3.52	unmapped	
 2.3.53	unmapped	

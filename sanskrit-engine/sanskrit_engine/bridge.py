@@ -46,3 +46,22 @@ def save_analysis(db, analysis):
     corpus.add_word(db,run,0,analysis.surface,analysis.lexeme.lemma,analysis.features)
     corpus.save_trace(db,run,0,analysis.trace)
     return run
+
+def save_role_analysis(db, designation, decision, option, lexeme, number):
+    """Persist one explicitly selected kāraka/case hypothesis and its evidence."""
+    from .karaka import realize
+    from .lexicon import Analysis
+    from .registry import FeatureBundle
+    if (decision.status != "assigned" or option not in decision.options
+            or decision.role != designation.role):
+        raise ValueError("select a licensed case option")
+    outputs = realize(lexeme,decision,number)
+    features,_,result = next(x for x in outputs if x[1] == option)
+    gender = {"masculine-a":"masculine","neuter-a":"neuter",
+              "feminine-ap":"feminine"}[lexeme.paradigm]
+    features = FeatureBundle(case=features.case,number=number,gender=gender)
+    events = (Event(designation.rule,"Kāraka designation: "+designation.role+
+                    "; evidence: "+designation.evidence,lexeme.lemma,designation.role),)
+    events += tuple(Event(rule,"Case selection: "+decision.evidence,
+                          designation.role,option.case) for rule in option.rules)
+    return save_analysis(db,Analysis(lexeme,result.output,features,events+result.trace))

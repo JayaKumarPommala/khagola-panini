@@ -121,3 +121,10 @@ See [implementation ledger](docs/IMPLEMENTATION_LEDGER.md) and
 python3 -m sanskrit_engine.catalogue get 1.1.1
 python3 -m sanskrit_engine.catalogue coverage
 ```
+
+## Version 0.17.0
+
+Bounded kāraka designation, case selection and technical designations are
+available in `karaka.py` and `samjna.py`. Semantic facts and construction
+licensing must be supplied explicitly. See the [implementation ledger](docs/IMPLEMENTATION_LEDGER.md)
+and [per-sūtra ledger](docs/RULE_COVERAGE.tsv).
