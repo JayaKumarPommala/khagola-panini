@@ -87,3 +87,10 @@ See [source notes](docs/SOURCES.md) and [coverage](docs/COVERAGE.md).
 ## Status ledger
 
 Track implementation, verification and next milestones in [ENGINE_LEDGER.md](docs/ENGINE_LEDGER.md).
+
+## Version 0.14.0
+
+See the [implementation ledger](docs/IMPLEMENTATION_LEDGER.md) for the new
+corpus store, scheduling, variable-width visibility, bounded sentence analysis,
+neuter inflection, accent annotations and FTS5 search. The complete grammar
+and independent textual validation remain open.

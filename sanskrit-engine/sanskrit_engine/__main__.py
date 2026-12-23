@@ -19,6 +19,11 @@ def main():
     n.add_argument("case", choices=CASES)
     n.add_argument("number", choices=NUMBERS)
     n.add_argument("--script", choices=("iast","devanagari"), default="iast")
+    z = sub.add_parser("inflect-neuter", help="regular neuter a-stem forms")
+    z.add_argument("stem")
+    z.add_argument("case", choices=CASES)
+    z.add_argument("number", choices=NUMBERS)
+    z.add_argument("--script", choices=("iast","devanagari"), default="iast")
     v = sub.add_parser("conjugate", help="regular class-1 present active surface forms")
     v.add_argument("root")
     v.add_argument("person", choices=tuple(VERB_ENDINGS))
@@ -34,6 +39,14 @@ def main():
         except ValueError as e:
             parser.error(str(e))
         print(json.dumps(result.as_dict(), ensure_ascii=False, indent=2))
+        return 0
+    if args.command == "inflect-neuter":
+        from .neuter import inflect_neuter
+        try:
+            result = inflect_neuter(args.stem,args.case,args.number,script=args.script)
+        except ValueError as e:
+            parser.error(str(e))
+        print(json.dumps(result.as_dict(),ensure_ascii=False,indent=2))
         return 0
     if args.command == "inflect":
         try:

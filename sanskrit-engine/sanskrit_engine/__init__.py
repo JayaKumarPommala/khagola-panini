@@ -7,3 +7,6 @@ __all__ = ["join", "Result", "Step", "RULES", "parse", "render", "inflect", "Nom
 from .sandhi import join_tokens
 from .input_adapter import tokens_from_text, join_text
 __all__ += ["join_tokens", "tokens_from_text", "join_text"]
+
+from .neuter import inflect_neuter
+__all__ += ["inflect_neuter"]

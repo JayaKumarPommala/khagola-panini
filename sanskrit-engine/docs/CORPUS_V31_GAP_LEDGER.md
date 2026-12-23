@@ -1,5 +1,12 @@
 # Pāṇini engine and corpus architecture v3.1 — assessment
 
+## Update — 0.14.0
+
+Local persistence and bounded execution infrastructure are now implemented.
+See [implementation ledger](IMPLEMENTATION_LEDGER.md) for current evidence.
+The external v3.1 schema remains unverified. The assessment below records
+the earlier 0.13.1 checkpoint.
+
 ## Scope and evidence
 
 Checkpoint 2026-12-22, engine 0.13.1. This is an assessment of the
