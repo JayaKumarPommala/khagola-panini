@@ -13,3 +13,5 @@ __all__ += ["inflect_neuter"]
 
 from .stop_sandhi import join_stops
 __all__ += ["join_stops"]
+from .feminine import inflect_ap
+__all__ += ["inflect_ap"]

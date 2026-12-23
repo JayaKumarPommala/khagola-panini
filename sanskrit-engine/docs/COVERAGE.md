@@ -1,5 +1,7 @@
 # Coverage and validation
 
+Historical bounded-engine snapshot. For current coverage see [implementation ledger](IMPLEMENTATION_LEDGER.md) and [per-sūtra ledger](RULE_COVERAGE.tsv).
+
 The engine is a bounded prototype. It does not execute every sūtra.
 
 | Area | Status |

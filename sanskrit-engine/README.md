@@ -107,3 +107,17 @@ assert join_stops("tat", "ca", pada_boundary=True, samhita=True).output == "tacc
 
 See the [implementation ledger](docs/IMPLEMENTATION_LEDGER.md) for
 scope, evidence and remaining limitations.
+
+## Version 0.16.0
+
+The engine includes a pinned 3,983-entry sūtra catalogue, a per-rule
+coverage ledger, feminine āp-stem inflection, lexical analysis and bounded
+segmentation. The complete grammar remains unimplemented.
+
+See [implementation ledger](docs/IMPLEMENTATION_LEDGER.md) and
+[per-sūtra coverage](docs/RULE_COVERAGE.tsv).
+
+```sh
+python3 -m sanskrit_engine.catalogue get 1.1.1
+python3 -m sanskrit_engine.catalogue coverage
+```

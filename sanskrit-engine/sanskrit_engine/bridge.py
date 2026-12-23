@@ -33,3 +33,16 @@ def save_stops(db, left, right, *, pada_boundary=False, samhita=False, script="i
     corpus.add_word(db,run,0,result.output,left+" + "+right,FeatureBundle())
     corpus.save_trace(db,run,0,result.trace)
     return run
+
+def save_analysis(db, analysis):
+    """Persist one lexicon hypothesis with the exact catalogue rule references."""
+    from . import catalogue
+    known = {s.id for s in catalogue.load()}
+    missing = {e.rule for e in analysis.trace} - known
+    if missing:
+        raise ValueError("uncatalogued rules: " + repr(sorted(missing)))
+    catalogue.install(db)
+    run = corpus.create_run(db,catalogue.VERSION,analysis.lexeme.source)
+    corpus.add_word(db,run,0,analysis.surface,analysis.lexeme.lemma,analysis.features)
+    corpus.save_trace(db,run,0,analysis.trace)
+    return run
