@@ -31,11 +31,14 @@ class CorpusTests(unittest.TestCase):
     def test_versions_and_scope(self):
         with self.assertRaises(ValueError):
             corpus.register_rule(self.db,Rule("edition-1","6.1.77","changed","test","loc"))
-        corpus.add_scope(self.db,"edition-1","6.1.78","6.1.77")
+        corpus.register_version(self.db,"edition-2","Unpublished policy")
+        for rid in ("6.1.77","6.1.78"):
+            corpus.register_rule(self.db,Rule("edition-2",rid,"fixture","test","test:"+rid))
+        corpus.add_scope(self.db,"edition-2","6.1.78","6.1.77")
         with self.assertRaises(ValueError):
-            corpus.add_scope(self.db,"edition-1","6.1.77","6.1.78")
+            corpus.add_scope(self.db,"edition-2","6.1.77","6.1.78")
         with self.assertRaises(sqlite3.IntegrityError):
-            corpus.add_scope(self.db,"edition-1","6.1.78","8.4.1")
+            corpus.add_scope(self.db,"edition-2","6.1.78","8.4.1")
     def test_mask_and_edges(self):
         self.assertEqual(self.db.execute("SELECT phoneme_mask_u64_hex FROM word_analysis WHERE token=0").fetchone()[0],"8000000000000001")
         with self.assertRaises(ValueError):

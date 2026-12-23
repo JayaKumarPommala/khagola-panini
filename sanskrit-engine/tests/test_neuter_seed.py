@@ -23,6 +23,6 @@ class NeuterTests(unittest.TestCase):
         try:
             seed.install(db)
             seed.install(db)
-            self.assertEqual(db.execute("SELECT count(*) FROM panini_rules").fetchone()[0],11)
+            self.assertEqual(db.execute("SELECT count(*) FROM panini_rules").fetchone()[0],14)
         finally:
             db.close()

@@ -94,3 +94,16 @@ See the [implementation ledger](docs/IMPLEMENTATION_LEDGER.md) for the new
 corpus store, scheduling, variable-width visibility, bounded sentence analysis,
 neuter inflection, accent annotations and FTS5 search. The complete grammar
 and independent textual validation remain open.
+
+## Version 0.15.0
+
+External stop junctions and rule alternatives are available through the
+Python API.
+
+```python
+from sanskrit_engine import join_stops
+assert join_stops("tat", "ca", pada_boundary=True, samhita=True).output == "tacca"
+```
+
+See the [implementation ledger](docs/IMPLEMENTATION_LEDGER.md) for
+scope, evidence and remaining limitations.

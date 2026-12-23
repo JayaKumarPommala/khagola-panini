@@ -4,7 +4,7 @@
 applicability must be established by the caller before registering such a pair.
 """
 from dataclasses import dataclass
-from .engine import Policy, Proposal
+from .engine import Policy, Proposal, valid_span, overlaps
 from .tripadi import rule_key
 
 
@@ -55,7 +55,7 @@ class ScopedPrecedence:
     def resolve(self, proposals, size: int, **context):
         proposals = tuple(proposals)
         visible = context.pop("visible", None)
-        if any(not (0 <= p.start < p.stop <= size) for p in proposals):
+        if any(not valid_span(p, size) for p in proposals):
             raise ValueError("invalid proposal span")
         if visible is not None:
             proposals = tuple(p for p in proposals if visible(p))
@@ -64,7 +64,7 @@ class ScopedPrecedence:
             return None, ()
         options = context.get("options") or {}
         rivals = dict.fromkeys(p for p in proposals if p != winner
-            and p.start < winner.stop and winner.start < p.stop
+            and overlaps(p, winner)
             and (not p.optional or bool(options.get(p.rule))))
         decisions = tuple(Decision(winner.rule, p.rule, self._path(winner.rule, p.rule))
                           for p in rivals)

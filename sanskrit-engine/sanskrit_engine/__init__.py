@@ -10,3 +10,6 @@ __all__ += ["join_tokens", "tokens_from_text", "join_text"]
 
 from .neuter import inflect_neuter
 __all__ += ["inflect_neuter"]
+
+from .stop_sandhi import join_stops
+__all__ += ["join_stops"]

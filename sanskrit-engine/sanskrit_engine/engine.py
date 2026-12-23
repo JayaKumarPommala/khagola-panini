@@ -10,9 +10,26 @@ from typing import Callable, Iterable, Mapping
 class Proposal:
     rule: str
     start: int
-    stop: int  # exclusive
+    stop: int  # exclusive; start == stop denotes insertion
     replacement: tuple[str, ...]
     optional: bool = False
+
+def overlaps(a: Proposal, b: Proposal) -> bool:
+    """Insertion conflicts at either edge of a replaced span.
+
+    This conservative convention requires an explicit ordering whenever an
+    insertion could be attached to either neighboring rewrite.
+    """
+    if a.start == a.stop:
+        return b.start <= a.start <= b.stop
+    if b.start == b.stop:
+        return a.start <= b.start <= a.stop
+    return a.start < b.stop and b.start < a.stop
+
+
+def valid_span(p: Proposal, size: int) -> bool:
+    return 0 <= p.start <= p.stop <= size and (p.start != p.stop or bool(p.replacement))
+
 
 class RuleConflict(ValueError):
     pass
@@ -41,7 +58,7 @@ class Policy:
         options = {} if options is None else options
         candidates = []
         for p in proposals:
-            if not (0 <= p.start < p.stop <= size):
+            if not valid_span(p, size):
                 raise ValueError("invalid proposal span")
             if visible is not None and not visible(p):
                 continue
@@ -60,7 +77,7 @@ class Policy:
         winners = []
         for p in at_left:
             rivals = [q for q in candidates if q != p and
-                      p.start < q.stop and q.start < p.stop]
+                      overlaps(p, q)]
             if all((p.rule, q.rule) in self.overrides for q in rivals):
                 winners.append(p)
         if len(winners) != 1:
@@ -76,7 +93,7 @@ class Applied:
     after: tuple[str, ...]
 
 def apply(tokens: tuple[str, ...], p: Proposal) -> Applied:
-    if not (0 <= p.start < p.stop <= len(tokens)):
+    if not valid_span(p, len(tokens)):
         raise ValueError("invalid proposal span")
     after = tokens[:p.start] + p.replacement + tokens[p.stop:]
     if after == tokens:
@@ -106,3 +123,36 @@ def derive(tokens: tuple[str, ...],
         trace.append(event)
         tokens = event.after
         seen.add(tokens)
+
+@dataclass(frozen=True)
+class Alternative:
+    output: tuple[str, ...]
+    trace: tuple[Applied, ...]
+    choices: tuple[tuple[str, bool], ...]
+
+def alternatives(tokens, propose, policy, *, options=None, max_branches=64,
+                 max_steps=100, visible=None):
+    """Enumerate unresolved optional rules without discarding distinct paths.
+
+    An option is selected once per rule for the whole derivation. For
+    occurrence-specific choices, callers must assign distinct rule keys.
+    Non-optional conflicts and rewrite limits remain explicit errors.
+    """
+    if max_branches < 1:
+        raise ValueError("positive branch limit required")
+    tokens = tuple(tokens)
+    pending = [dict(options or {})]
+    results = []
+    while pending:
+        choices = pending.pop()
+        try:
+            out, trace = derive(tuple(tokens), propose, policy, max_steps=max_steps,
+                                options=choices, visible=visible)
+        except UnresolvedOption as exc:
+            key = exc.args[0]
+            if len(results) + len(pending) + 2 > max_branches:
+                raise RewriteLimit("alternative branch limit reached") from exc
+            pending.extend((dict(choices, **{key:False}),dict(choices, **{key:True})))
+            continue
+        results.append(Alternative(out,trace,tuple(sorted(choices.items()))))
+    return tuple(results)
