@@ -39,7 +39,12 @@ remains a separate requirement.
 | 4 | Extend prakriyā | Additional derivations with intermediate states and independently checked examples | Partial; bhū, nī and ji laṭ, rāma suP traces |
 | 5 | Classical validation | Witness and commentary locators, reviewed fixtures, and recorded discrepancies | Partial; NSU PDF: six verb paradigms and rāma table compared; manuscript collation pending |
 
-### Update protocol
+### Corpus integration assessment
+
+See [v3.1 gap ledger](CORPUS_V31_GAP_LEDGER.md). Engine evidence is
+verified locally; the standalone corpus schema remains unlocated.
+
+## Update protocol
 
 After each engine change, record the version or commit, actual test command
 and result, newly supported rules and remaining limits. Keep implementation,
