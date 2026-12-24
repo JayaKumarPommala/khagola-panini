@@ -51,4 +51,10 @@ def markers(name: str) -> tuple[Marker, ...]:
 
 def strip_markers(name: str) -> tuple[str, ...]:
     indices = {m.index for m in markers(name)}
-    return tuple(s for i,s in enumerate(parse(name)) if i not in indices)
+    # Preserve the distinction between an instructed it marker and an
+    # identical unmarked surface sound until the 1.3.9 deletion pass.
+    from .grammar_vm import core_grammar
+    tokens = tuple("it:" + s if i in indices else s
+                   for i, s in enumerate(parse(name)))
+    output, _ = core_grammar().run(tokens, context={"domain": "affix"})
+    return output

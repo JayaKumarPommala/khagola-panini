@@ -5,11 +5,12 @@ def designation(sound: str) -> tuple[str, ...]:
     """Classify an unaccented, non-pluta vowel in the implemented inventory."""
     if sound not in VOWELS:
         raise ValueError("expected one supported vowel")
-    if sound in ("ā","ai","au"):
-        return ("vṛddhi",)
-    if sound in ("a","e","o"):
-        return ("guṇa",)
-    return ()
+    from .grammar_vm import core_grammar
+    output, _ = core_grammar().run((sound,), context={"domain": "designation"})
+    if output == (sound,):
+        return ()
+    return (output[0].removeprefix("designation:"),)
+
 
 def grade(sound: str, operation: str, *, licensed: bool = False) -> tuple[str, ...]:
     """Apply a caller-licensed guṇa/vṛddhi operation to an ik vowel.

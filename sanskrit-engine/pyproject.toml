@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "khagola-sanskrit-engine"
-version = "0.17.0"
+version = "0.18.0"
 description = "Bounded Pāṇinian Sanskrit sandhi and surface inflection engine"
 requires-python = ">=3.10"
 
@@ -15,4 +15,4 @@ sanskrit-engine = "sanskrit_engine.__main__:main"
 include = ["sanskrit_engine*"]
 
 [tool.setuptools.package-data]
-sanskrit_engine = ["data/*.tsv"]
+sanskrit_engine = ["data/*.tsv", "data/*.json"]

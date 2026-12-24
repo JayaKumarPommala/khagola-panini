@@ -1,0 +1,322 @@
+{
+  "classes": {
+    "ac": [
+      "a",
+      "ā",
+      "i",
+      "ī",
+      "u",
+      "ū",
+      "ṛ",
+      "ṝ",
+      "e",
+      "o",
+      "ai",
+      "au"
+    ],
+    "ak": [
+      "a",
+      "ā",
+      "i",
+      "ī",
+      "u",
+      "ū",
+      "ṛ",
+      "ṝ"
+    ],
+    "ik": [
+      "i",
+      "ī",
+      "u",
+      "ū",
+      "ṛ",
+      "ṝ"
+    ],
+    "a": [
+      "a",
+      "ā"
+    ],
+    "ec": [
+      "e",
+      "o",
+      "ai",
+      "au"
+    ],
+    "it_marked": [
+      "it:g",
+      "it:ḍh",
+      "it:l",
+      "it:ś",
+      "it:u",
+      "it:kh",
+      "it:ṣ",
+      "it:a",
+      "it:b",
+      "it:d",
+      "it:ph",
+      "it:j",
+      "it:s",
+      "it:ū",
+      "it:ḥ",
+      "it:au",
+      "it:dh",
+      "it:ṝ",
+      "it:n",
+      "it:r",
+      "it:v",
+      "it:o",
+      "it:ṇ",
+      "it:m",
+      "it:e",
+      "it:y",
+      "it:c",
+      "it:bh",
+      "it:ṭ",
+      "it:gh",
+      "it:ā",
+      "it:ṃ",
+      "it:ṅ",
+      "it:th",
+      "it:ch",
+      "it:p",
+      "it:ai",
+      "it:ḍ",
+      "it:jh",
+      "it:k",
+      "it:h",
+      "it:i",
+      "it:ḷ",
+      "it:ṭh",
+      "it:ñ",
+      "it:t",
+      "it:ṛ",
+      "it:ī"
+    ],
+    "vrddhi_sounds": [
+      "ā",
+      "ai",
+      "au"
+    ],
+    "guna_sounds": [
+      "a",
+      "e",
+      "o"
+    ]
+  },
+  "transforms": {
+    "family": {
+      "a": "ā",
+      "ā": "ā",
+      "i": "ī",
+      "ī": "ī",
+      "u": "ū",
+      "ū": "ū",
+      "ṛ": "ṝ",
+      "ṝ": "ṝ"
+    },
+    "long": {
+      "a": "ā",
+      "ā": "ā",
+      "i": "ī",
+      "ī": "ī",
+      "u": "ū",
+      "ū": "ū",
+      "ṛ": "ṝ",
+      "ṝ": "ṝ"
+    },
+    "yan": {
+      "i": "y",
+      "ī": "y",
+      "u": "v",
+      "ū": "v",
+      "ṛ": "r",
+      "ṝ": "r"
+    },
+    "guna": {
+      "i": [
+        "e"
+      ],
+      "ī": [
+        "e"
+      ],
+      "u": [
+        "o"
+      ],
+      "ū": [
+        "o"
+      ],
+      "ṛ": [
+        "a",
+        "r"
+      ],
+      "ṝ": [
+        "a",
+        "r"
+      ]
+    },
+    "vrddhi": {
+      "e": "ai",
+      "ai": "ai",
+      "o": "au",
+      "au": "au"
+    },
+    "glide": {
+      "e": [
+        "a",
+        "y"
+      ],
+      "o": [
+        "a",
+        "v"
+      ],
+      "ai": [
+        "ā",
+        "y"
+      ],
+      "au": [
+        "ā",
+        "v"
+      ]
+    }
+  },
+  "rules": [
+    {
+      "id": "6.1.101",
+      "pattern": [
+        "@ak",
+        "#",
+        "@ak"
+      ],
+      "relations": [
+        {
+          "kind": "same_class",
+          "class": "family",
+          "left": 0,
+          "right": 2
+        }
+      ],
+      "emit": [
+        {
+          "ref": 0,
+          "transform": "long"
+        }
+      ],
+      "scope": "6.1.72",
+      "when": {
+        "context": "samhita"
+      }
+    },
+    {
+      "id": "6.1.77",
+      "pattern": [
+        "@ik",
+        "#",
+        "@ac"
+      ],
+      "emit": [
+        {
+          "ref": 0,
+          "transform": "yan"
+        },
+        {
+          "ref": 2
+        }
+      ],
+      "scope": "6.1.77"
+    },
+    {
+      "id": "6.1.87",
+      "pattern": [
+        "@a",
+        "#",
+        "@ik"
+      ],
+      "emit": [
+        {
+          "ref": 2,
+          "transform": "guna"
+        }
+      ],
+      "scope": "6.1.72"
+    },
+    {
+      "id": "6.1.88",
+      "pattern": [
+        "@a",
+        "#",
+        "@ec"
+      ],
+      "emit": [
+        {
+          "ref": 2,
+          "transform": "vrddhi"
+        }
+      ],
+      "scope": "6.1.72"
+    },
+    {
+      "id": "6.1.78",
+      "pattern": [
+        "@ec",
+        "#",
+        "@ac"
+      ],
+      "emit": [
+        {
+          "ref": 0,
+          "transform": "glide"
+        },
+        {
+          "ref": 2
+        }
+      ],
+      "scope": "6.1.78",
+      "when": {
+        "boundary": "internal"
+      }
+    },
+    {
+      "id": "1.3.9",
+      "pattern": [
+        "@it_marked"
+      ],
+      "emit": [],
+      "when": {
+        "domain": "affix"
+      }
+    },
+    {
+      "id": "1.1.1",
+      "pattern": [
+        "@vrddhi_sounds"
+      ],
+      "emit": [
+        "designation:vṛddhi"
+      ],
+      "when": {
+        "domain": "designation"
+      }
+    },
+    {
+      "id": "1.1.2",
+      "pattern": [
+        "@guna_sounds"
+      ],
+      "emit": [
+        "designation:guṇa"
+      ],
+      "when": {
+        "domain": "designation"
+      }
+    }
+  ],
+  "grounds": [
+    {
+      "winner": "6.1.101",
+      "loser": "6.1.77",
+      "basis": "exception",
+      "source": "6.1.101",
+      "explanation": "Supported homogeneous vowels take the long substitute instead of yaṇ."
+    }
+  ]
+}

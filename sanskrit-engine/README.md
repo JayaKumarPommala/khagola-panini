@@ -66,6 +66,8 @@ assert conjugate("paṭh", "prathama", "plural").output == "paṭhanti"
 assert expand("i", "K").sounds == ("i", "u", "ṛ", "ḷ")
 ```
 
+The [declarative compiler](docs/DECLARATIVE_GRAMMAR.md) loads bounded rule definitions from JSON. Validate them with `python3 -m sanskrit_engine.grammar_vm`.
+
 ## Source indexing
 
 The SQLite source index preserves UTF-8 witnesses and exposes phoneme
