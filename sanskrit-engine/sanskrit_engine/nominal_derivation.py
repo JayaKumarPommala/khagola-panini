@@ -2,6 +2,7 @@
 from .phonology import render, parse
 from .affixes import markers, strip_markers, instruction
 from .it_rules import identify
+from .augments import attach
 from .trace import Event
 from .tripadi import pause_final_s
 from .natva import apply_natva
@@ -68,7 +69,10 @@ def derive(stem: tuple[str, ...], case: str, number: str) -> tuple[str, tuple[Ev
             event(m.rule,f"Designate {m.sound} of nuṭ as it","nuṭ","nuṭ")
         augment = render(strip_markers("nuṭ"))
         event("1.3.9","Delete markers of nuṭ","nuṭ",augment)
-        ending = augment + ending
+        placement = attach(parse(ending), instruction("nuṭ"), license_rule="7.1.54")
+        ending = render(placement.output)
+        event(placement.placement_rule,"Place ṭit nuṭ before the ending",
+              augment + " + " + render(parse(ending)[len(placement.payload):]), ending)
         surface = render(stem[:-1] + ("ā",) + parse(ending))
         event("6.4.3","Lengthen the aṅga vowel before nām",
               pair(base,ending),surface)

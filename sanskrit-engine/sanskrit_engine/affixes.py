@@ -21,6 +21,7 @@ AFFIXES = {
     "su": Affix("su","suP",nasalized=(1,)),
     **{x: Affix(x,"suP") for x in ("au","jas","am","auṭ","śas","ṭā","bhyām","bhis","ṅe","bhyas","ṅasi","ṅas","os","ām","ṅi","sup")},
     "nuṭ": Affix("nuṭ","augment",nasalized=(1,)),
+    "num": Affix("num","augment",nasalized=(1,)),
 }
 def instruction(name: str) -> Upadesa:
     if name not in AFFIXES:

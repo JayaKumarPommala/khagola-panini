@@ -9,6 +9,8 @@ from .nominal_derivation import derive
 from .phonology import parse, render, CONSONANTS
 from .trace import Event
 from .natva import apply_natva
+from .affixes import instruction
+from .augments import attach
 
 def inflect_neuter(stem, case, number, *, script="iast"):
     sounds = parse(stem,script)
@@ -33,10 +35,16 @@ def inflect_neuter(stem, case, number, *, script="iast"):
             trace.append(Event("7.1.19","Substitute śī for dual ending",base+" + au",base+" + ī"))
             trace.append(Event("6.1.87","Coalesce a and ī",base+" + ī",out))
         else:
-            out = render(sounds[:-1]+parse("āni"))
             trace.append(Event("7.1.20","Substitute śi for plural ending",base+" + jas",base+" + i"))
-            trace.append(Event("7.1.72","Add num to the neuter stem",base+" + i",base+"n + i"))
-            trace.append(Event("6.4.8","Lengthen vowel before n in strong form",base+"n + i",out))
+            placement = attach(sounds, instruction("num"), license_rule="7.1.72")
+            augmented = render(placement.output)
+            vowel = placement.position - 1
+            out = render(placement.output[:vowel] + ("ā",) +
+                         placement.output[vowel+1:] + ("i",))
+            trace.append(Event("7.1.72","Add num to the neuter stem",base+" + i",base+" + num + i"))
+            trace.append(Event(placement.placement_rule,"Place mit num after the final vowel",
+                               base+" + num",augmented))
+            trace.append(Event("6.4.8","Lengthen vowel before n in strong form",augmented+" + i",out))
         adjusted, steps = apply_natva(parse(out),same_pada=True)
         for s in steps:
             trace.append(Event(s.rule,"Block ṇatva" if s.blocked else "Apply ṇatva",

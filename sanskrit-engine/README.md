@@ -145,3 +145,8 @@ and interpretations.
     assert identify(suffix).markers[0].sound == "k"
     decision = grade_before("ī", "guna", suffix, license_rule="7.3.84")
     assert decision.status == "blocked" and decision.rule == "1.1.5"
+
+## Augments and positions
+
+[Augment placement](docs/AUGMENTS.md) describes the supported ṭit, kit and
+mit placements, along with the ṭi and upadhā selectors.

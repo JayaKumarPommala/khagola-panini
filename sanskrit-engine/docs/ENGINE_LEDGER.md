@@ -2,7 +2,7 @@
 
 ## Current checkpoint — 2026-12-23
 
-Engine version 0.20.0. Branch `feature/sanskrit-engine`.
+Engine version 0.21.0. Branch `feature/sanskrit-engine`.
 Status describes executable code and local tests. Textual authentication
 remains a separate requirement.
 
@@ -53,3 +53,4 @@ only when its acceptance evidence is recorded.
 | 0.18.0 | Added a shared declarative compiler for eight bounded rules and 117 passing tests. Full grammar execution remains incomplete. |
 | 0.19.0 | Routed bounded stop rules 8.2.39, 8.4.40 and 8.4.55 through explicitly ordered compiler stages. 119 tests passed. |
 | 0.20.0 | Added typed it identification, grade blocking, full suP and tiṅ instruction inventories and marker traces. 129 tests passed. |
+| 0.21.0 | Added positional designations and augment placement in nominal derivations. 133 tests passed. Restored the complete repository tree after identifying missing files in earlier branch commits. |

@@ -44,8 +44,8 @@ rule_id	status	handler
 1.1.43	unmapped	
 1.1.44	unmapped	
 1.1.45	unmapped	
-1.1.46	unmapped	
-1.1.47	unmapped	
+1.1.46	bounded	augments.attach: place ṭit and kit augments
+1.1.47	bounded	augments.attach: place mit augment after final vowel
 1.1.48	unmapped	
 1.1.49	unmapped	
 1.1.50	unmapped	
@@ -62,8 +62,8 @@ rule_id	status	handler
 1.1.61	unmapped	
 1.1.62	unmapped	
 1.1.63	unmapped	
-1.1.64	unmapped	
-1.1.65	unmapped	
+1.1.64	bounded	positions.ti: final vowel and following phonemes
+1.1.65	bounded	positions.upadha: penultimate phoneme
 1.1.66	unmapped	
 1.1.67	unmapped	
 1.1.68	unmapped	
