@@ -1,0 +1,115 @@
+"""Pinned classical sūtra catalogue. Presence does not imply executability."""
+import argparse
+import csv
+import hashlib
+import json
+from importlib.resources import files
+from dataclasses import dataclass
+from .tripadi import rule_key
+
+REVISION = "5c9491ee9f30ebc263ef405e30194688aa532085"
+SOURCE = "https://github.com/sanskrit/ashtadhyayi/blob/" + REVISION + "/data/sutrANi.tsv"
+SHA256 = "4e1cbc419a7e83278bcf8ecc5babbb0a85e6ed842ace09920b8cda4f0c8cc74e"
+VERSION = "ashtadhyayi-sanskrit-tsv-" + REVISION[:12]
+COUNT = 3983
+
+@dataclass(frozen=True)
+class Sutra:
+    id: str
+    text: str
+
+def load():
+    raw = files("sanskrit_engine").joinpath("data/sutranI.tsv").read_bytes()
+    if hashlib.sha256(raw).hexdigest() != SHA256:
+        raise ValueError("catalogue checksum mismatch")
+    rows = csv.DictReader(raw.decode("utf-8").splitlines(),delimiter="\t")
+    result, seen = [], set()
+    for row in rows:
+        rid, text = row["index"],row["sutra"]
+        rule_key(rid)
+        if rid in seen or not text.strip():
+            raise ValueError("duplicate or empty sūtra")
+        seen.add(rid)
+        result.append(Sutra(rid,text))
+    if len(result) != COUNT:
+        raise ValueError("catalogue count mismatch")
+    return tuple(result)
+
+def lookup(rule_id):
+    rule_key(rule_id)
+    for sutra in load():
+        if sutra.id == rule_id:
+            return sutra
+    raise KeyError(rule_id)
+
+def install(db):
+    """Import atomically into a separate, immutable source version."""
+    from .corpus import _frozen
+    entries = load()
+    description = "Digital transcription: " + SOURCE + " sha256=" + SHA256
+    values = [(VERSION,s.id,s.text,"sanskrit/ashtadhyayi sutrANi.tsv",
+               SOURCE + "#L" + str(i+2),"","unreviewed")
+              for i,s in enumerate(entries)]
+    with db:
+        existing = db.execute("SELECT description FROM grammar_version WHERE version=?",(VERSION,)).fetchone()
+        if existing and existing[0] != description:
+            raise ValueError("catalogue version metadata mismatch")
+        current = db.execute("SELECT * FROM panini_rules WHERE version=?",(VERSION,)).fetchall()
+        if current:
+            if set(current) != set(values):
+                raise ValueError("catalogue version content mismatch")
+            return len(current)
+        if _frozen(db,VERSION):
+            raise ValueError("used catalogue version is frozen")
+        db.execute("INSERT OR IGNORE INTO grammar_version VALUES(?,?)",(VERSION,description))
+        db.executemany("INSERT INTO panini_rules VALUES(?,?,?,?,?,?,?)",values)
+    return len(values)
+
+def coverage():
+    """Explicit handler inventory. These are bounded contexts, not full rules."""
+    from .coverage_map import HANDLERS
+    ids = {s.id for s in load()}
+    unknown = set(HANDLERS) - ids
+    if unknown:
+        raise ValueError("handler references missing from catalogue: " + repr(unknown))
+    chapters = {}
+    for chapter in range(1,9):
+        total = sum(rule_key(i)[0] == chapter for i in ids)
+        bounded = sum(rule_key(i)[0] == chapter for i in HANDLERS)
+        chapters[str(chapter)] = {"catalogue":total,"bounded_handlers":bounded}
+    return {"catalogue":len(ids),"bounded_handler_rules":len(HANDLERS),
+            "without_mapped_handler":len(ids)-len(HANDLERS),"chapters":chapters,
+            "handlers":dict(sorted(HANDLERS.items(),key=lambda kv:rule_key(kv[0])))}
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    sub = p.add_subparsers(dest="command",required=True)
+    q=sub.add_parser("get"); q.add_argument("rule")
+    q=sub.add_parser("list"); q.add_argument("--chapter",type=int,choices=range(1,9))
+    c=sub.add_parser("coverage")
+    c.add_argument("--all",action="store_true",help="emit per-sūtra TSV ledger")
+    q=sub.add_parser("install"); q.add_argument("database")
+    args=p.parse_args()
+    if args.command == "get":
+        s=lookup(args.rule); print(s.id,s.text)
+    elif args.command == "list":
+        for s in load():
+            if args.chapter is None or rule_key(s.id)[0] == args.chapter:
+                print(s.id,s.text,sep="\t")
+    elif args.command == "coverage":
+        if args.all:
+            from .coverage_map import HANDLERS
+            print("rule_id\tstatus\thandler")
+            for s in load():
+                print(s.id,"bounded" if s.id in HANDLERS else "unmapped",
+                      HANDLERS.get(s.id,""),sep="\t")
+        else:
+            print(json.dumps(coverage(),ensure_ascii=False,indent=2))
+    else:
+        from .corpus import connect
+        db=connect(args.database)
+        try: print("Imported",install(db),"sūtras")
+        finally: db.close()
+
+if __name__ == "__main__":
+    main()
