@@ -27,9 +27,9 @@ checksum-verified catalogue. An ID check establishes identity only.
 ## Execution boundaries
 
 The bundled definitions cover five bounded vowel junction rules,
-it-marker deletion after markers have been identified, and two vowel
-designations. The affix and designation adapters use the same compiler
-as the vowel adapter. Other subsystems still use their existing code.
+it-marker deletion after markers have been identified, two vowel designations, and the supported pada-final jaś conversion in
+stop sandhi. The affix, designation and 8.2.39 stop-sandhi paths use the same compiler
+as the vowel adapter. The later 8.4 stop operations remain procedural.
 
 The compiler does not infer grammatical interpretations, lexical
 eligibility, marker identification, full anuvṛtti, or general Tripādī

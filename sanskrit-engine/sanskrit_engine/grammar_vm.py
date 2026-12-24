@@ -131,7 +131,7 @@ def main():
     core_grammar()  # validate the bundled definitions before reporting them
     print(json.dumps({"source_version": VERSION, "source_sha256": SHA256,
                       "compiled_rules": [r["id"] for r in doc["rules"]],
-                      "scope": "bounded supplied-context rewrites and designations"},
+                      "scope": "bounded supplied-context rewrites, deletion and designations"},
                      ensure_ascii=False, indent=2))
 
 

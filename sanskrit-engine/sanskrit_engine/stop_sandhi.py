@@ -36,11 +36,14 @@ def join_stops(left, right, *, pada_boundary=False, samhita=False, script="iast"
         return StopResult("unsupported",None,(),"Dental-retroflex assimilation required")
     if y in PALATAL and PLACE[x] != 2:
         return StopResult("unsupported",None,(),"Only dental-to-palatal assimilation supported")
-    voiced = ROWS[PLACE[x]][2]
+    from .grammar_vm import core_grammar
     before = render(a,script)+" + "+render(b,script)
-    intermediate = render(a[:-1]+(voiced,),script)+" + "+render(b,script)
+    rewritten, applied = core_grammar().run(a+("#",)+b, context={
+        "domain":"stop", "pada_boundary":pada_boundary, "samhita":samhita})
+    voiced = rewritten[len(a)-1]
+    intermediate = render(rewritten[:len(a)]+rewritten[len(a)+1:],script)
     trace = []
-    if x != voiced:
+    if applied:
         trace.append(Event("8.2.39","Replace pada-final stop with corresponding jaś",before,intermediate))
     final = voiced
     if y in PALATAL:

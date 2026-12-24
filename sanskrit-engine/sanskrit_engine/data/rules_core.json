@@ -101,6 +101,51 @@
       "a",
       "e",
       "o"
+    ],
+    "voiceless_supported_stops": [
+      "k",
+      "kh",
+      "ṭ",
+      "ṭh",
+      "t",
+      "th",
+      "p",
+      "ph"
+    ],
+    "supported_following": [
+      "a",
+      "ā",
+      "i",
+      "ī",
+      "u",
+      "ū",
+      "ṛ",
+      "ṝ",
+      "ḷ",
+      "e",
+      "o",
+      "ai",
+      "au",
+      "k",
+      "kh",
+      "g",
+      "gh",
+      "ṭ",
+      "ṭh",
+      "ḍ",
+      "ḍh",
+      "t",
+      "th",
+      "d",
+      "dh",
+      "p",
+      "ph",
+      "b",
+      "bh",
+      "c",
+      "ch",
+      "j",
+      "jh"
     ]
   },
   "transforms": {
@@ -177,6 +222,16 @@
         "ā",
         "v"
       ]
+    },
+    "jas": {
+      "k": "g",
+      "kh": "gh",
+      "ṭ": "ḍ",
+      "ṭh": "ḍh",
+      "t": "d",
+      "th": "dh",
+      "p": "b",
+      "ph": "bh"
     }
   },
   "rules": [
@@ -307,6 +362,31 @@
       ],
       "when": {
         "domain": "designation"
+      }
+    },
+    {
+      "id": "8.2.39",
+      "pattern": [
+        "@voiceless_supported_stops",
+        "#",
+        "@supported_following"
+      ],
+      "emit": [
+        {
+          "ref": 0,
+          "transform": "jas"
+        },
+        {
+          "ref": 1
+        },
+        {
+          "ref": 2
+        }
+      ],
+      "when": {
+        "domain": "stop",
+        "pada_boundary": true,
+        "samhita": true
       }
     }
   ],

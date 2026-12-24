@@ -1,6 +1,6 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-23, version 0.18.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-23, version 0.19.0. Branch `feature/sanskrit-engine`.
 
 ## Coverage
 
@@ -17,7 +17,7 @@ fully authenticated rules.
 | Area | Status | Evidence and limits |
 |---|---|---|
 | Sūtra catalogue | Complete for pinned transcription | Checksum-verified text, exact identifiers, versioned SQLite import. Edition variants and commentary collation remain open. |
-| Declarative compiler | Partial | Eight bounded definitions compile from JSON, covering vowel junctions, it-marker deletion and vowel designations. Other rules remain procedural or unmapped. See [compiler format](DECLARATIVE_GRAMMAR.md). |
+| Declarative compiler | Partial | Nine bounded definitions compile from JSON, covering vowel junctions, it-marker deletion, vowel designations and the 8.2.39 stop conversion. Other rules remain procedural or unmapped. See [compiler format](DECLARATIVE_GRAMMAR.md). |
 | Rule execution | Partial | Scoped scheduling, conflict detection, optional branches, insertions and deletions. Rule conditions and precedence require explicit curation. |
 | Anuvṛtti and asiddha | Partial | Curated inheritance, versioned precedence, variable-width visibility. General exceptions remain open. |
 | Sandhi | Partial | Five bounded vowel rules, external stop voicing and dental-to-palatal assimilation. Other consonant and visarga contexts remain open. |
@@ -43,7 +43,7 @@ python3 -m sanskrit_engine.catalogue get 1.1.1
 python3 -m sanskrit_engine.catalogue install /tmp/panini.sqlite
 ```
 
-117 tests passed. The shared compiler also has tests for validation, context, insertion, deletion, conflicts, optional choices, marker removal and designations. The declarative vowel scheduler is compared against the
+118 tests passed. The shared compiler also has tests for validation, context, insertion, deletion, conflicts, optional choices, marker removal, designations and stop conversion. The declarative vowel scheduler is compared against the
 existing implementation for 432 context/vowel combinations. Feminine
 paradigm fixtures cover 24 case/number cells. These are software checks,
 including internal consistency checks, and do not authenticate every rule.
