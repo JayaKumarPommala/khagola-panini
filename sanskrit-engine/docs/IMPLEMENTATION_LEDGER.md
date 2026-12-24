@@ -17,7 +17,7 @@ fully authenticated rules.
 | Area | Status | Evidence and limits |
 |---|---|---|
 | Sūtra catalogue | Complete for pinned transcription | Checksum-verified text, exact identifiers, versioned SQLite import. Edition variants and commentary collation remain open. |
-| Declarative compiler | Partial | Nine bounded definitions compile from JSON, covering vowel junctions, it-marker deletion, vowel designations and the 8.2.39 stop conversion. Other rules remain procedural or unmapped. See [compiler format](DECLARATIVE_GRAMMAR.md). |
+| Declarative compiler | Partial | Eleven bounded definitions compile from JSON, covering vowel junctions, it-marker deletion, vowel designations and the supported stop rules 8.2.39, 8.4.40 and 8.4.55. Other rules remain procedural or unmapped. See [compiler format](DECLARATIVE_GRAMMAR.md). |
 | Rule execution | Partial | Scoped scheduling, conflict detection, optional branches, insertions and deletions. Rule conditions and precedence require explicit curation. |
 | Anuvṛtti and asiddha | Partial | Curated inheritance, versioned precedence, variable-width visibility. General exceptions remain open. |
 | Sandhi | Partial | Five bounded vowel rules, external stop voicing and dental-to-palatal assimilation. Other consonant and visarga contexts remain open. |
@@ -43,12 +43,19 @@ python3 -m sanskrit_engine.catalogue get 1.1.1
 python3 -m sanskrit_engine.catalogue install /tmp/panini.sqlite
 ```
 
-118 tests passed. The shared compiler also has tests for validation, context, insertion, deletion, conflicts, optional choices, marker removal, designations and stop conversion. The declarative vowel scheduler is compared against the
+119 tests passed. The shared compiler also has tests for validation, context, insertion, deletion, conflicts, optional choices, marker removal, designations and stop conversion and staged stop assimilation. The declarative vowel scheduler is compared against the
 existing implementation for 432 context/vowel combinations. Feminine
 paradigm fixtures cover 24 case/number cells. These are software checks,
 including internal consistency checks, and do not authenticate every rule.
 
-The wheel was built and inspected to confirm the catalogue is packaged.
+A version 0.19.0 wheel was built and inspected. A local benchmark run
+used Python 3.12.16 on Linux x86_64 with 10,000 iterations and five
+repeats. Median times were 14,628 ns per call for the reference vowel join,
+54,996 ns for the compiled vowel junction and 92,130 ns for the compiled
+stop chain. The compiled vowel path was about 3.8 times slower in this run.
+This compiler implementation improves rule-definition reuse and validation,
+and has not shown a performance gain. Reproduce the measurement with
+python3 benchmarks/bench_grammar_vm.py --iterations 10000 --repeats 5.
 
 ## Source
 

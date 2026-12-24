@@ -27,9 +27,10 @@ checksum-verified catalogue. An ID check establishes identity only.
 ## Execution boundaries
 
 The bundled definitions cover five bounded vowel junction rules,
-it-marker deletion after markers have been identified, two vowel designations, and the supported pada-final jaś conversion in
-stop sandhi. The affix, designation and 8.2.39 stop-sandhi paths use the same compiler
-as the vowel adapter. The later 8.4 stop operations remain procedural.
+it-marker deletion after markers have been identified, two vowel designations, and the three supported stop rules (8.2.39, 8.4.40 and 8.4.55). The affix, designation and supported stop-sandhi paths use the same compiler
+as the vowel adapter. Stop rules run in explicitly declared stages. Stage
+order is authored in the JSON document and is not inferred from rule numbers.
+When a caller supplies a domain, definitions for other domains are skipped.
 
 The compiler does not infer grammatical interpretations, lexical
 eligibility, marker identification, full anuvṛtti, or general Tripādī
@@ -41,4 +42,6 @@ exercise compiler mechanics and do not assert Sanskrit rules.
 The reference vowel implementation remains available through `join`.
 The grid comparison checks 432 vowel/context combinations against it.
 This checks implementation agreement and does not independently establish
-historical or textual correctness.
+historical or textual correctness. The local benchmark is documented in the
+implementation ledger. The general compiler currently adds runtime overhead
+compared with the specialized reference vowel path.

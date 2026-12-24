@@ -37,23 +37,23 @@ def join_stops(left, right, *, pada_boundary=False, samhita=False, script="iast"
     if y in PALATAL and PLACE[x] != 2:
         return StopResult("unsupported",None,(),"Only dental-to-palatal assimilation supported")
     from .grammar_vm import core_grammar
-    before = render(a,script)+" + "+render(b,script)
-    rewritten, applied = core_grammar().run(a+("#",)+b, context={
+    initial = a + ("#",) + b
+    rewritten, applied = core_grammar().run(initial, context={
         "domain":"stop", "pada_boundary":pada_boundary, "samhita":samhita})
-    voiced = rewritten[len(a)-1]
-    intermediate = render(rewritten[:len(a)]+rewritten[len(a)+1:],script)
-    trace = []
-    if applied:
-        trace.append(Event("8.2.39","Replace pada-final stop with corresponding jaś",before,intermediate))
-    final = voiced
-    if y in PALATAL:
-        final = "j"
-        after = render(a[:-1]+(final,),script)+" + "+render(b,script)
-        trace.append(Event("8.4.40","Assimilate dental stop to palatal place",intermediate,after))
-        intermediate = after
-    if (y in PLACE or y in PALATAL) and y not in VOICED:
-        final = "c" if y in PALATAL else ROWS[PLACE[x]][0]
-        trace.append(Event("8.4.55","Replace stop with corresponding car before khar",
-                           intermediate,render(a[:-1]+(final,),script)+" + "+render(b,script)))
-    out = render(a[:-1]+(final,)+b,script)
-    return StopResult("applied",out,tuple(trace),"Bounded external stop junction")
+
+    def display(tokens):
+        boundary_index = tokens.index("#")
+        left_part = render(tokens[:boundary_index],script)
+        right_part = render(tokens[boundary_index+1:],script)
+        return left_part+" + "+right_part
+
+    descriptions = {
+        "8.2.39":"Replace pada-final stop with corresponding jaś",
+        "8.4.40":"Assimilate dental stop to palatal place",
+        "8.4.55":"Replace stop with corresponding car before khar",
+    }
+    trace = tuple(Event(event.proposal.rule,descriptions[event.proposal.rule],
+                        display(event.before),display(event.after))
+                  for event in applied)
+    out = render(rewritten[:rewritten.index("#")] + rewritten[rewritten.index("#")+1:],script)
+    return StopResult("applied",out,trace,"Bounded external stop junction")

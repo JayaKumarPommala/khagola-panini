@@ -51,4 +51,4 @@ only when its acceptance evidence is recorded.
 | 0.17.0 | Added bounded kāraka/case selection, causative roles, technical designations and persisted role traces. 111 tests passed. |
 
 | 0.18.0 | Added a shared declarative compiler for eight bounded rules and 117 passing tests. Full grammar execution remains incomplete. |
-| 0.19.0 | Routed bounded 8.2.39 stop conversion through the declarative compiler. 118 tests passed. |
+| 0.19.0 | Routed bounded stop rules 8.2.39, 8.4.40 and 8.4.55 through explicitly ordered compiler stages. 119 tests passed. |

@@ -146,6 +146,40 @@
       "ch",
       "j",
       "jh"
+    ],
+    "dental_jaś": [
+      "d",
+      "dh"
+    ],
+    "palatal_stops": [
+      "c",
+      "ch",
+      "j",
+      "jh"
+    ],
+    "voiced_stops": [
+      "g",
+      "gh",
+      "ḍ",
+      "ḍh",
+      "d",
+      "dh",
+      "b",
+      "bh",
+      "j",
+      "jh"
+    ],
+    "khar_stops": [
+      "k",
+      "kh",
+      "ṭ",
+      "ṭh",
+      "t",
+      "th",
+      "p",
+      "ph",
+      "c",
+      "ch"
     ]
   },
   "transforms": {
@@ -232,6 +266,22 @@
       "th": "dh",
       "p": "b",
       "ph": "bh"
+    },
+    "palatal_dental": {
+      "d": "j",
+      "dh": "j"
+    },
+    "car_before_khar": {
+      "g": "k",
+      "gh": "k",
+      "ḍ": "ṭ",
+      "ḍh": "ṭ",
+      "d": "t",
+      "dh": "t",
+      "b": "p",
+      "bh": "p",
+      "j": "c",
+      "jh": "c"
     }
   },
   "rules": [
@@ -258,7 +308,8 @@
       ],
       "scope": "6.1.72",
       "when": {
-        "context": "samhita"
+        "context": "samhita",
+        "domain": "vowel"
       }
     },
     {
@@ -277,7 +328,10 @@
           "ref": 2
         }
       ],
-      "scope": "6.1.77"
+      "scope": "6.1.77",
+      "when": {
+        "domain": "vowel"
+      }
     },
     {
       "id": "6.1.87",
@@ -292,7 +346,10 @@
           "transform": "guna"
         }
       ],
-      "scope": "6.1.72"
+      "scope": "6.1.72",
+      "when": {
+        "domain": "vowel"
+      }
     },
     {
       "id": "6.1.88",
@@ -307,7 +364,10 @@
           "transform": "vrddhi"
         }
       ],
-      "scope": "6.1.72"
+      "scope": "6.1.72",
+      "when": {
+        "domain": "vowel"
+      }
     },
     {
       "id": "6.1.78",
@@ -327,7 +387,8 @@
       ],
       "scope": "6.1.78",
       "when": {
-        "boundary": "internal"
+        "boundary": "internal",
+        "domain": "vowel"
       }
     },
     {
@@ -387,6 +448,59 @@
         "domain": "stop",
         "pada_boundary": true,
         "samhita": true
+      },
+      "phase": "stop_jas"
+    },
+    {
+      "id": "8.4.40",
+      "phase": "stop_palatal",
+      "pattern": [
+        "@dental_jaś",
+        "#",
+        "@palatal_stops"
+      ],
+      "emit": [
+        {
+          "ref": 0,
+          "transform": "palatal_dental"
+        },
+        {
+          "ref": 1
+        },
+        {
+          "ref": 2
+        }
+      ],
+      "when": {
+        "domain": "stop",
+        "pada_boundary": true,
+        "samhita": true
+      }
+    },
+    {
+      "id": "8.4.55",
+      "phase": "stop_khar",
+      "pattern": [
+        "@voiced_stops",
+        "#",
+        "@khar_stops"
+      ],
+      "emit": [
+        {
+          "ref": 0,
+          "transform": "car_before_khar"
+        },
+        {
+          "ref": 1
+        },
+        {
+          "ref": 2
+        }
+      ],
+      "when": {
+        "domain": "stop",
+        "pada_boundary": true,
+        "samhita": true
       }
     }
   ],
@@ -398,5 +512,11 @@
       "source": "6.1.101",
       "explanation": "Supported homogeneous vowels take the long substitute instead of yaṇ."
     }
+  ],
+  "phase_order": [
+    "default",
+    "stop_jas",
+    "stop_palatal",
+    "stop_khar"
   ]
 }

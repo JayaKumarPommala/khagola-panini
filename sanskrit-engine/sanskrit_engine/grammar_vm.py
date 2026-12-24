@@ -28,12 +28,62 @@ class Rule:
     relations: tuple
     scope: str | None
     optional: bool
+    phase: str
+
+
+@dataclass(frozen=True)
+class CompiledGrammar:
+    stages: tuple
+
+    @staticmethod
+    def _domain_matches(required, context):
+        present, value = required
+        return (not present or "domain" not in context or context["domain"] == value)
+
+    def run(self, tokens, *, context=None, options=None, max_steps=100, visible=None):
+        context = {} if context is None else context
+        state = tuple(tokens)
+        trace = []
+        for required_domain, scheduler in self.stages:
+            if not self._domain_matches(required_domain, context):
+                continue
+            state, applied = scheduler.run(state, context=context, options=options,
+                                           max_steps=max_steps, visible=visible)
+            trace.extend(applied)
+        return state, tuple(trace)
+
+    def alternatives(self, tokens, *, context=None, options=None, max_branches=64,
+                     max_steps=100, visible=None):
+        from .engine import Alternative, RewriteLimit
+        states = [(tuple(tokens), (), dict(options or {}))]
+        context = {} if context is None else context
+        for required_domain, scheduler in self.stages:
+            if not self._domain_matches(required_domain, context):
+                continue
+            next_states = []
+            for state, trace, choices in states:
+                results = scheduler.alternatives(
+                    state, context=context, options=choices, max_branches=max_branches,
+                    max_steps=max_steps, visible=visible)
+                for result in results:
+                    merged = dict(choices)
+                    merged.update(result.choices)
+                    next_states.append((result.output, trace + result.trace, merged))
+                    if len(next_states) > max_branches:
+                        raise RewriteLimit("alternative branch limit reached")
+            states = next_states
+        return tuple(Alternative(state, trace, tuple(sorted(choices.items())))
+                     for state, trace, choices in states)
 
 
 def compile_grammar(document, *, source_ids, scopes=None):
     """Validate a grammar document and compile it into a scheduler."""
     classes = {k: frozenset(v) for k, v in document["classes"].items()}
     transforms = document["transforms"]
+    phases = tuple(document.get("phase_order", ("default",)))
+    if not phases or len(set(phases)) != len(phases) or not all(
+            isinstance(phase, str) and phase for phase in phases):
+        raise ValueError("phase_order must contain distinct phase names")
     rules = []
     seen = set()
     for item in document["rules"]:
@@ -65,9 +115,12 @@ def compile_grammar(document, *, source_ids, scopes=None):
                     or any(type(i) is not int or not 0 <= i < len(pattern)
                            for i in (rel["left"], rel["right"]))):
                 raise ValueError(f"invalid relation in {rid}")
+        phase = item.get("phase", "default")
+        if phase not in phases:
+            raise ValueError(f"unknown phase in {rid}")
         rules.append(Rule(rid, pattern, focus, emit,
                           tuple(item.get("when", {}).items()), relations,
-                          item.get("scope"), bool(item.get("optional", False))))
+                          item.get("scope"), bool(item.get("optional", False)), phase))
 
     grounds = []
     for g in document.get("grounds", ()):
@@ -75,6 +128,13 @@ def compile_grammar(document, *, source_ids, scopes=None):
                 or g["source"] not in source_ids or not g["explanation"].strip()):
             raise ValueError("invalid precedence ground")
         grounds.append(Ground(**g))
+
+    phase_of = {rule.id: rule.phase for rule in rules}
+    domain_of = {rule.id: ("domain" in dict(rule.when), dict(rule.when).get("domain"))
+                 for rule in rules}
+    if any(phase_of[g.winner] != phase_of[g.loser]
+           or domain_of[g.winner] != domain_of[g.loser] for g in grounds):
+        raise ValueError("precedence grounds must share phase and domain")
 
     def operation(rule):
         def propose(tokens, context):
@@ -115,7 +175,20 @@ def compile_grammar(document, *, source_ids, scopes=None):
                 start, stop = rule.focus
                 yield pos + start, pos + stop, tuple(out)
         return Operation(rule.id, propose, rule.scope, rule.optional)
-    return Scheduler((operation(r) for r in rules), grounds=grounds, scopes=scopes)
+    stages = []
+    for phase in phases:
+        phase_rules = tuple(r for r in rules if r.phase == phase)
+        domains = tuple(dict.fromkeys(domain_of[r.id] for r in phase_rules))
+        for required_domain in domains:
+            stage_rules = tuple(r for r in phase_rules
+                                if domain_of[r.id] == required_domain)
+            stage_grounds = tuple(g for g in grounds
+                                  if phase_of[g.winner] == phase
+                                  and domain_of[g.winner] == required_domain)
+            stages.append((required_domain, Scheduler(
+                (operation(r) for r in stage_rules),
+                grounds=stage_grounds, scopes=scopes)))
+    return CompiledGrammar(tuple(stages))
 
 
 @lru_cache(maxsize=1)
@@ -131,7 +204,7 @@ def main():
     core_grammar()  # validate the bundled definitions before reporting them
     print(json.dumps({"source_version": VERSION, "source_sha256": SHA256,
                       "compiled_rules": [r["id"] for r in doc["rules"]],
-                      "scope": "bounded supplied-context rewrites, deletion and designations"},
+                      "scope": "bounded supplied-context rewrites, staged rules, deletion and designations"},
                      ensure_ascii=False, indent=2))
 
 
