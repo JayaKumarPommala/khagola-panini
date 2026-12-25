@@ -1,14 +1,22 @@
 # Pāṇini engine status ledger
 
-## Current checkpoint — 2026-12-23
+## Current checkpoint — 2026-12-25
 
-Engine version 0.21.0. Branch `feature/sanskrit-engine`.
+Engine version 0.22.0. Branch `feature/sanskrit-engine`.
 Status describes executable code and local tests. Textual authentication
 remains a separate requirement.
 
 See [implementation ledger](IMPLEMENTATION_LEDGER.md) for the current
 components, verification and remaining gaps. The historical checkpoint below
 records the earlier bounded grammar work.
+
+### Current mapping milestone
+
+95 native bounded mappings remain. 877 rules have validated, reproducible
+Vidyut reference witnesses (828 new, 49 overlap); combined 923 of 3,983.
+3,060 lack either mapping. 3,888 still lack native handlers.
+See [reference backend](REFERENCE_BACKEND.md) for the strict two-track
+coverage policy, benchmark and source limitations.
 
 ### Previous checkpoint — 0.13.1
 
@@ -49,8 +57,8 @@ only when its acceptance evidence is recorded.
 | 0.15.0 | Added bounded stop sandhi, insertion/deletion, optional paths, persisted scope and precedence policies and version freezing. 89 tests passed. |
 | 0.16.0 | Pinned all 3,983 sūtra texts, added per-rule coverage ledger, feminine āp morphology, lexical analysis and bounded segmentation. 98 tests passed. |
 | 0.17.0 | Added bounded kāraka/case selection, causative roles, technical designations and persisted role traces. 111 tests passed. |
-
 | 0.18.0 | Added a shared declarative compiler for eight bounded rules and 117 passing tests. Full grammar execution remains incomplete. |
 | 0.19.0 | Routed bounded stop rules 8.2.39, 8.4.40 and 8.4.55 through explicitly ordered compiler stages. 119 tests passed. |
 | 0.20.0 | Added typed it identification, grade blocking, full suP and tiṅ instruction inventories and marker traces. 129 tests passed. |
 | 0.21.0 | Added positional designations and augment placement in nominal derivations. 133 tests passed. Restored the complete repository tree after identifying missing files in earlier branch commits. |
+| 0.22.0 | Added optional pinned Vidyut backend and 877 source-matched reference witnesses, 828 new mapped IDs, including 689 new term-changing trace events. 141 passing tests with the optional backend. Native count unchanged; 3,060 lack either mapping. |

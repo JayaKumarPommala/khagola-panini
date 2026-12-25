@@ -4,9 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "khagola-sanskrit-engine"
-version = "0.21.0"
+version = "0.22.0"
 description = "Bounded Pāṇinian Sanskrit sandhi and surface inflection engine"
 requires-python = ">=3.10"
+
+[project.optional-dependencies]
+reference = ["vidyut==0.4.0"]
 
 [project.scripts]
 sanskrit-engine = "sanskrit_engine.__main__:main"

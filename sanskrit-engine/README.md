@@ -1,7 +1,8 @@
 # Sanskrit engine
 
 An executable, bounded Sanskrit grammar prototype based on Pāṇini's
-Aṣṭādhyāyī. Python 3.10+ and the standard library suffice.
+Aṣṭādhyāyī. Python 3.10+ and the standard library suffice for native execution.
+An optional pinned reference backend provides wider traced derivations.
 
 ## Run
 
@@ -150,3 +151,20 @@ and interpretations.
 
 [Augment placement](docs/AUGMENTS.md) describes the supported ṭit, kit and
 mit placements, along with the ṭi and upadhā selectors.
+
+## Version 0.22.0 — large reference-mapping milestone
+
+95 native bounded handler mappings plus 877 independently replayable
+Vidyut reference rule witnesses, with 49 IDs in both sets: 923 unique
+mapped IDs out of 3,983. 828 newly mapped reference IDs, including 689
+showing an observable term change. 3,060 have neither mapping; 3,888
+still lack native handlers. Reference execution is explicit and optional.
+
+```sh
+python -m pip install '.[reference]'
+python -m sanskrit_engine.reference_backend verify
+python -m sanskrit_engine.reference_backend rule 3.1.68
+```
+
+See [reference backend](docs/REFERENCE_BACKEND.md) for sources, replay,
+benchmarks, and limitations. No claim of full Aṣṭādhyāyī execution.

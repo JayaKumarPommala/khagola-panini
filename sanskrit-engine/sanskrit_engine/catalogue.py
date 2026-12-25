@@ -66,19 +66,34 @@ def install(db):
     return len(values)
 
 def coverage():
-    """Explicit handler inventory. These are bounded contexts, not full rules."""
+    """Separate native bounded handlers and replay-witnessed reference coverage."""
     from .coverage_map import HANDLERS
+    from .reference_backend import witness_data
+    _, reference = witness_data()
     ids = {s.id for s in load()}
     unknown = set(HANDLERS) - ids
     if unknown:
         raise ValueError("handler references missing from catalogue: " + repr(unknown))
+    combined = set(HANDLERS) | set(reference)
+    overlap = set(HANDLERS) & set(reference)
     chapters = {}
     for chapter in range(1,9):
         total = sum(rule_key(i)[0] == chapter for i in ids)
         bounded = sum(rule_key(i)[0] == chapter for i in HANDLERS)
-        chapters[str(chapter)] = {"catalogue":total,"bounded_handlers":bounded}
+        ref = sum(rule_key(i)[0] == chapter for i in reference)
+        union = sum(rule_key(i)[0] == chapter for i in combined)
+        chapters[str(chapter)] = {"catalogue":total,"bounded_handlers":bounded,
+                                  "reference_witnessed":ref,"combined_mapped":union,
+                                  "without_either_mapping":total-union}
     return {"catalogue":len(ids),"bounded_handler_rules":len(HANDLERS),
-            "without_mapped_handler":len(ids)-len(HANDLERS),"chapters":chapters,
+            "without_mapped_handler":len(ids)-len(HANDLERS),
+            "reference_witnessed_rules": len(reference),
+            "reference_new_rules":len(set(reference)-set(HANDLERS)),
+            "reference_term_change_rules":sum(r["event_kind"]=="changed_terms" for r in reference.values()),
+            "reference_overlap_native":len(overlap),
+            "combined_mapped_rules":len(combined),
+            "without_either_mapping":len(ids)-len(combined),
+            "chapters":chapters,
             "handlers":dict(sorted(HANDLERS.items(),key=lambda kv:rule_key(kv[0])))}
 
 def main():
@@ -99,10 +114,16 @@ def main():
     elif args.command == "coverage":
         if args.all:
             from .coverage_map import HANDLERS
-            print("rule_id\tstatus\thandler")
+            from .reference_backend import witness_data
+            _, reference = witness_data()
+            print("rule_id\tstatus\thandler\treference_status\treference_witness\treference_event\tcombined_status")
             for s in load():
-                print(s.id,"bounded" if s.id in HANDLERS else "unmapped",
-                      HANDLERS.get(s.id,""),sep="\t")
+                ref = reference.get(s.id, {})
+                native = s.id in HANDLERS
+                combined = "both" if native and ref else "native" if native else "reference" if ref else "unmapped"
+                print(s.id, "bounded" if native else "unmapped",
+                      HANDLERS.get(s.id,""), "witnessed" if ref else "unmapped",
+                      ref.get("case_id",""), ref.get("event_kind",""), combined, sep="\t")
         else:
             print(json.dumps(coverage(),ensure_ascii=False,indent=2))
     else:

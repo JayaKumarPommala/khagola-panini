@@ -1,0 +1,3596 @@
+{
+  "backend_version": "0.4.0",
+  "source_tag": "py-0.4.0",
+  "dhatupatha_sha256": "bb2013ead0ea536dc7f887164c385c703cb0014ccf6e5af35b87e6d3049ba380",
+  "sutrapatha_sha256": "f2ff798707e8b8ea20dd5cf20a7bbcc4b849f0ab4d726a0a4af890ef87b7e87c",
+  "survey_requests": 193454,
+  "survey_only_ids": [],
+  "survey_empty_requests": 49485,
+  "unmatched_observed_ids": [
+    "1.1.5",
+    "2.3.48",
+    "3.1.52",
+    "3.1.58",
+    "3.1.82",
+    "3.1.109",
+    "3.2.74",
+    "3.2.78",
+    "3.2.123",
+    "3.3.57",
+    "3.3.95",
+    "3.3.139",
+    "3.4.109",
+    "3.4.114",
+    "4.1.2",
+    "4.1.103",
+    "4.1.172",
+    "5.2.24",
+    "5.2.36",
+    "5.2.40.1",
+    "5.2.40.2",
+    "5.2.49",
+    "5.3.5",
+    "5.3.42",
+    "5.3.44",
+    "5.3.69",
+    "5.4.17",
+    "6.4.20",
+    "6.4.25",
+    "7.1.35",
+    "7.2.2",
+    "7.2.54",
+    "7.3.36",
+    "7.3.52",
+    "7.3.60",
+    "7.3.75",
+    "7.4.12",
+    "7.4.41",
+    "7.4.95",
+    "8.2.66",
+    "8.4.54",
+    "8.4.68",
+    "???",
+    "7.4.92:rIk",
+    "7.4.92:rik",
+    "3.1.40:2",
+    "7.4.92:ruk",
+    "3.1.40:1",
+    "1.3.21.v7",
+    "7.4.91:ruk",
+    "7.4.91:rik",
+    "3.3.100:1",
+    "3.3.100:3",
+    "3.1.40:kf"
+  ],
+  "cases": {
+    "R0001": {
+      "kind": "tinanta",
+      "root": "ciY",
+      "gana": "Curadi",
+      "root_id": "10.0124",
+      "prefixes": [
+        "anu"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0002": {
+      "kind": "tinanta",
+      "root": "zasja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0229",
+      "sanadi": [
+        "yaN"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0003": {
+      "kind": "tinanta",
+      "root": "SFY",
+      "gana": "Kryadi",
+      "root_id": "09.0015",
+      "prayoga": "Kartari",
+      "lakara": "VidhiLin",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0004": {
+      "kind": "tinanta",
+      "root": "guhU~^",
+      "gana": "Bhvadi",
+      "root_id": "01.1043",
+      "prefixes": [
+        "A"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0005": {
+      "kind": "tinanta",
+      "root": "Ri\\ji~^r",
+      "gana": "Juhotyadi",
+      "root_id": "03.0012",
+      "prayoga": "Kartari",
+      "lakara": "Lot",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0006": {
+      "kind": "tinanta",
+      "root": "De\\w",
+      "gana": "Bhvadi",
+      "root_id": "01.1050",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0007": {
+      "kind": "tinanta",
+      "root": "Bra\\sja~^",
+      "gana": "Tudadi",
+      "root_id": "06.0004",
+      "prayoga": "Kartari",
+      "lakara": "AshirLin",
+      "purusha": "Uttama",
+      "vacana": "Eka"
+    },
+    "R0008": {
+      "kind": "tinanta",
+      "root": "kramu~",
+      "gana": "Bhvadi",
+      "root_id": "01.0545",
+      "prayoga": "Kartari",
+      "lakara": "Lot",
+      "purusha": "Uttama",
+      "vacana": "Eka"
+    },
+    "R0009": {
+      "kind": "tinanta",
+      "root": "CfdI~",
+      "gana": "Curadi",
+      "root_id": "10.0352",
+      "antargana": "Adhrshiya",
+      "sanadi": [
+        "yaNluk"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0010": {
+      "kind": "taddhitanta",
+      "stem": "sukha",
+      "taddhita": "Wak"
+    },
+    "R0011": {
+      "kind": "tinanta",
+      "root": "fti",
+      "gana": "Bhvadi",
+      "root_id": "01.1166",
+      "prayoga": "Kartari",
+      "lakara": "Lrt",
+      "purusha": "Madhyama",
+      "vacana": "Dvi"
+    },
+    "R0012": {
+      "kind": "tinanta",
+      "root": "hisi~",
+      "gana": "Rudhadi",
+      "root_id": "07.0019",
+      "prayoga": "Kartari",
+      "lakara": "Lan",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0013": {
+      "kind": "subanta",
+      "stem": "adas",
+      "linga": "Napumsaka",
+      "vibhakti": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0014": {
+      "kind": "krdanta",
+      "root": "ancu~",
+      "gana": "Curadi",
+      "root_id": "10.0266",
+      "krt": "kta"
+    },
+    "R0015": {
+      "kind": "tinanta",
+      "root": "df\\Si~r",
+      "gana": "Bhvadi",
+      "root_id": "01.1143",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Madhyama",
+      "vacana": "Dvi"
+    },
+    "R0016": {
+      "kind": "krdanta",
+      "root": "pf\\N",
+      "gana": "Tudadi",
+      "root_id": "06.0138",
+      "krt": "SAnac"
+    },
+    "R0017": {
+      "kind": "krdanta",
+      "root": "pfRa~",
+      "gana": "Tudadi",
+      "root_id": "06.0055",
+      "krt": "kvip"
+    },
+    "R0018": {
+      "kind": "subanta",
+      "stem": "azwan",
+      "linga": "Pum",
+      "vibhakti": "Dvitiya",
+      "vacana": "Bahu"
+    },
+    "R0019": {
+      "kind": "tinanta",
+      "root": "Ra\\Sa~",
+      "gana": "Divadi",
+      "root_id": "04.0091",
+      "prayoga": "Kartari",
+      "lakara": "Lut",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0020": {
+      "kind": "tinanta",
+      "root": "ve\\Y",
+      "gana": "Bhvadi",
+      "root_id": "01.1161",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Uttama",
+      "vacana": "Eka"
+    },
+    "R0021": {
+      "kind": "tinanta",
+      "root": "qukf\\Y",
+      "gana": "Tanadi",
+      "root_id": "08.0010",
+      "prayoga": "Kartari",
+      "lakara": "VidhiLin",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0022": {
+      "kind": "krdanta",
+      "root": "va\\sa~",
+      "gana": "Bhvadi",
+      "root_id": "01.1160",
+      "krt": "ktvA"
+    },
+    "R0023": {
+      "kind": "tinanta",
+      "root": "dA\\R",
+      "gana": "Bhvadi",
+      "root_id": "01.1079",
+      "sanadi": [
+        "san"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0024": {
+      "kind": "taddhitanta",
+      "stem": "vAyu",
+      "taddhita": "YyaN"
+    },
+    "R0025": {
+      "kind": "taddhitanta",
+      "stem": "idam",
+      "taddhita": "kan"
+    },
+    "R0026": {
+      "kind": "krdanta",
+      "root": "ha\\na~",
+      "gana": "Adadi",
+      "root_id": "02.0002",
+      "krt": "Rvul"
+    },
+    "R0027": {
+      "kind": "krdanta",
+      "root": "Bf\\Y",
+      "gana": "Bhvadi",
+      "root_id": "01.1045",
+      "krt": "kyap"
+    },
+    "R0028": {
+      "kind": "taddhitanta",
+      "stem": "Svan",
+      "taddhita": "KaY"
+    },
+    "R0029": {
+      "kind": "taddhitanta",
+      "stem": "vfdDa",
+      "taddhita": "Iyasun"
+    },
+    "R0030": {
+      "kind": "tinanta",
+      "root": "hve\\Y",
+      "gana": "Bhvadi",
+      "root_id": "01.1163",
+      "sanadi": [
+        "Ric"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0031": {
+      "kind": "tinanta",
+      "root": "vFY",
+      "gana": "Kryadi",
+      "root_id": "09.0019",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0032": {
+      "kind": "tinanta",
+      "root": "do\\",
+      "gana": "Divadi",
+      "root_id": "04.0043",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Uttama",
+      "vacana": "Eka"
+    },
+    "R0033": {
+      "kind": "subanta",
+      "stem": "yuvati",
+      "linga": "Stri",
+      "vibhakti": "Panchami",
+      "vacana": "Eka"
+    },
+    "R0034": {
+      "kind": "taddhitanta",
+      "stem": "anaquh",
+      "taddhita": "Sas"
+    },
+    "R0035": {
+      "kind": "subanta",
+      "stem": "Pala",
+      "linga": "Napumsaka",
+      "vibhakti": "Sambodhana",
+      "vacana": "Eka"
+    },
+    "R0036": {
+      "kind": "krdanta",
+      "root": "YitvarA~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0884",
+      "antargana": "Ghatadi",
+      "krt": "kta"
+    },
+    "R0037": {
+      "kind": "krdanta",
+      "root": "kava~",
+      "gana": "Bhvadi",
+      "root_id": "01.0265",
+      "krt": "ktin"
+    },
+    "R0038": {
+      "kind": "taddhitanta",
+      "stem": "yuvan",
+      "taddhita": "izWan"
+    },
+    "R0039": {
+      "kind": "tinanta",
+      "root": "ya\\ma~",
+      "gana": "Bhvadi",
+      "root_id": "01.1031",
+      "prefixes": [
+        "sam"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0040": {
+      "kind": "subanta",
+      "stem": "idam",
+      "linga": "Pum",
+      "vibhakti": "Dvitiya",
+      "vacana": "Bahu"
+    },
+    "R0041": {
+      "kind": "subanta",
+      "stem": "idam",
+      "linga": "Pum",
+      "vibhakti": "Sasthi",
+      "vacana": "Bahu"
+    },
+    "R0042": {
+      "kind": "subanta",
+      "stem": "tri",
+      "linga": "Pum",
+      "vibhakti": "Sasthi",
+      "vacana": "Bahu"
+    },
+    "R0043": {
+      "kind": "tinanta",
+      "root": "f\\",
+      "gana": "Juhotyadi",
+      "root_id": "03.0017",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0044": {
+      "kind": "tinanta",
+      "root": "Sli\\za~",
+      "gana": "Divadi",
+      "root_id": "04.0083",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0045": {
+      "kind": "krdanta",
+      "root": "aja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0262",
+      "krt": "tumun"
+    },
+    "R0046": {
+      "kind": "krdanta",
+      "root": "ci\\Y",
+      "gana": "Svadi",
+      "root_id": "05.0005",
+      "krt": "GaY"
+    },
+    "R0047": {
+      "kind": "krdanta",
+      "root": "asa~",
+      "gana": "Adadi",
+      "root_id": "02.0060",
+      "krt": "Ryat"
+    },
+    "R0048": {
+      "kind": "krdanta",
+      "root": "kamu~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0511",
+      "krt": "yat"
+    },
+    "R0049": {
+      "kind": "taddhitanta",
+      "stem": "catur",
+      "taddhita": "tayap"
+    },
+    "R0050": {
+      "kind": "taddhitanta",
+      "stem": "cakzus",
+      "taddhita": "Wan"
+    },
+    "R0051": {
+      "kind": "tinanta",
+      "root": "sPurCA~",
+      "gana": "Bhvadi",
+      "root_id": "01.0241",
+      "sanadi": [
+        "yaNluk"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0052": {
+      "kind": "taddhitanta",
+      "stem": "pitf",
+      "taddhita": "aY"
+    },
+    "R0053": {
+      "kind": "tinanta",
+      "root": "kfpU~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0866",
+      "prayoga": "Kartari",
+      "lakara": "Lut",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0054": {
+      "kind": "tinanta",
+      "root": "dIDIN",
+      "gana": "Adadi",
+      "root_id": "02.0071",
+      "prayoga": "Kartari",
+      "lakara": "Lut",
+      "purusha": "Uttama",
+      "vacana": "Eka"
+    },
+    "R0055": {
+      "kind": "taddhitanta",
+      "stem": "uras",
+      "taddhita": "matup"
+    },
+    "R0056": {
+      "kind": "subanta",
+      "stem": "adas",
+      "linga": "Pum",
+      "vibhakti": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0057": {
+      "kind": "subanta",
+      "stem": "mAtf",
+      "linga": "Stri",
+      "vibhakti": "Panchami",
+      "vacana": "Eka"
+    },
+    "R0058": {
+      "kind": "subanta",
+      "stem": "strI",
+      "linga": "Stri",
+      "vibhakti": "Saptami",
+      "vacana": "Eka"
+    },
+    "R0059": {
+      "kind": "subanta",
+      "stem": "nAman",
+      "linga": "Napumsaka",
+      "vibhakti": "Prathama",
+      "vacana": "Dvi"
+    },
+    "R0060": {
+      "kind": "tinanta",
+      "root": "i\\N",
+      "gana": "Adadi",
+      "root_id": "02.0041",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0061": {
+      "kind": "tinanta",
+      "root": "janI~\\",
+      "gana": "Divadi",
+      "root_id": "04.0044",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0062": {
+      "kind": "tinanta",
+      "root": "zaRu~^",
+      "gana": "Tanadi",
+      "root_id": "08.0002",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0063": {
+      "kind": "krdanta",
+      "root": "o~pyAyI~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0561",
+      "krt": "kta"
+    },
+    "R0064": {
+      "kind": "krdanta",
+      "root": "brUY",
+      "gana": "Adadi",
+      "root_id": "02.0039",
+      "krt": "Ryat"
+    },
+    "R0065": {
+      "kind": "krdanta",
+      "root": "zaha~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0988",
+      "krt": "tavya"
+    },
+    "R0066": {
+      "kind": "taddhitanta",
+      "stem": "pitf",
+      "taddhita": "cvi"
+    },
+    "R0067": {
+      "kind": "taddhitanta",
+      "stem": "zaw",
+      "taddhita": "sAti"
+    },
+    "R0068": {
+      "kind": "tinanta",
+      "root": "Sa\\dx~",
+      "gana": "Tudadi",
+      "root_id": "06.0164",
+      "prefixes": [
+        "nis"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0069": {
+      "kind": "subanta",
+      "stem": "rAma",
+      "linga": "Pum",
+      "vibhakti": "Caturthi",
+      "vacana": "Eka"
+    },
+    "R0070": {
+      "kind": "subanta",
+      "stem": "idam",
+      "linga": "Pum",
+      "vibhakti": "Trtiya",
+      "vacana": "Eka"
+    },
+    "R0071": {
+      "kind": "subanta",
+      "stem": "adas",
+      "linga": "Pum",
+      "vibhakti": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0072": {
+      "kind": "subanta",
+      "stem": "kim",
+      "linga": "Pum",
+      "vibhakti": "Trtiya",
+      "vacana": "Bahu"
+    },
+    "R0073": {
+      "kind": "subanta",
+      "stem": "paYcan",
+      "linga": "Pum",
+      "vibhakti": "Sasthi",
+      "vacana": "Bahu"
+    },
+    "R0074": {
+      "kind": "subanta",
+      "stem": "anaquh",
+      "linga": "Pum",
+      "vibhakti": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0075": {
+      "kind": "subanta",
+      "stem": "svasf",
+      "linga": "Stri",
+      "vibhakti": "Prathama",
+      "vacana": "Dvi"
+    },
+    "R0076": {
+      "kind": "subanta",
+      "stem": "yuvati",
+      "linga": "Stri",
+      "vibhakti": "Saptami",
+      "vacana": "Eka"
+    },
+    "R0077": {
+      "kind": "tinanta",
+      "root": "Sru\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1092",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0078": {
+      "kind": "tinanta",
+      "root": "SIN",
+      "gana": "Adadi",
+      "root_id": "02.0026",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0079": {
+      "kind": "tinanta",
+      "root": "ru",
+      "gana": "Adadi",
+      "root_id": "02.0028",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0080": {
+      "kind": "tinanta",
+      "root": "paRa~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0507",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0081": {
+      "kind": "tinanta",
+      "root": "o~pyAyI~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0561",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0082": {
+      "kind": "tinanta",
+      "root": "tF",
+      "gana": "Bhvadi",
+      "root_id": "01.1124",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0083": {
+      "kind": "tinanta",
+      "root": "a\\da~",
+      "gana": "Adadi",
+      "root_id": "02.0001",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0084": {
+      "kind": "tinanta",
+      "root": "i\\R",
+      "gana": "Adadi",
+      "root_id": "02.0040",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0085": {
+      "kind": "tinanta",
+      "root": "jAgf",
+      "gana": "Adadi",
+      "root_id": "02.0067",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0086": {
+      "kind": "tinanta",
+      "root": "quBf\\Y",
+      "gana": "Juhotyadi",
+      "root_id": "03.0006",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0087": {
+      "kind": "tinanta",
+      "root": "ancu~",
+      "gana": "Curadi",
+      "root_id": "10.0266",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0088": {
+      "kind": "tinanta",
+      "root": "SAsu~",
+      "gana": "Adadi",
+      "root_id": "02.0070",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0089": {
+      "kind": "tinanta",
+      "root": "vida~",
+      "gana": "Adadi",
+      "root_id": "02.0059",
+      "prayoga": "Kartari",
+      "lakara": "Lot",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0090": {
+      "kind": "tinanta",
+      "root": "tfha~",
+      "gana": "Rudhadi",
+      "root_id": "07.0018",
+      "prayoga": "Kartari",
+      "lakara": "Lot",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0091": {
+      "kind": "tinanta",
+      "root": "rudi~r",
+      "gana": "Adadi",
+      "root_id": "02.0062",
+      "prayoga": "Kartari",
+      "lakara": "Lan",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0092": {
+      "kind": "tinanta",
+      "root": "ca\\kzi~\\N",
+      "gana": "Adadi",
+      "root_id": "02.0007",
+      "prayoga": "Kartari",
+      "lakara": "AshirLin",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0093": {
+      "kind": "tinanta",
+      "root": "stf\\Y",
+      "gana": "Svadi",
+      "root_id": "05.0006",
+      "prayoga": "Kartari",
+      "lakara": "AshirLin",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0094": {
+      "kind": "krdanta",
+      "root": "dI\\N",
+      "gana": "Divadi",
+      "root_id": "04.0029",
+      "krt": "Rvul"
+    },
+    "R0095": {
+      "kind": "krdanta",
+      "root": "jaBI~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0453",
+      "krt": "GaY"
+    },
+    "R0096": {
+      "kind": "krdanta",
+      "root": "gupa~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1125",
+      "krt": "lyuw"
+    },
+    "R0097": {
+      "kind": "krdanta",
+      "root": "lI\\N",
+      "gana": "Divadi",
+      "root_id": "04.0034",
+      "krt": "yat"
+    },
+    "R0098": {
+      "kind": "krdanta",
+      "root": "mfjU~",
+      "gana": "Curadi",
+      "root_id": "10.0386",
+      "antargana": "Adhrshiya",
+      "krt": "ac"
+    },
+    "R0099": {
+      "kind": "taddhitanta",
+      "stem": "go",
+      "taddhita": "mayaw"
+    },
+    "R0100": {
+      "kind": "taddhitanta",
+      "stem": "mahat",
+      "taddhita": "imanic"
+    },
+    "R0101": {
+      "kind": "taddhitanta",
+      "stem": "mahat",
+      "taddhita": "mAtrac"
+    },
+    "R0102": {
+      "kind": "taddhitanta",
+      "stem": "sUrya",
+      "taddhita": "astAti"
+    },
+    "R0103": {
+      "kind": "taddhitanta",
+      "stem": "sUrya",
+      "taddhita": "Yyaw"
+    },
+    "R0104": {
+      "kind": "taddhitanta",
+      "stem": "vidvas",
+      "taddhita": "ka"
+    },
+    "R0105": {
+      "kind": "taddhitanta",
+      "stem": "vidvas",
+      "taddhita": "deSya"
+    },
+    "R0106": {
+      "kind": "taddhitanta",
+      "stem": "tad",
+      "taddhita": "vatup"
+    },
+    "R0107": {
+      "kind": "taddhitanta",
+      "stem": "idam",
+      "taddhita": "tasil"
+    },
+    "R0108": {
+      "kind": "taddhitanta",
+      "stem": "idam",
+      "taddhita": "Tamu"
+    },
+    "R0109": {
+      "kind": "taddhitanta",
+      "stem": "kim",
+      "taddhita": "at"
+    },
+    "R0110": {
+      "kind": "taddhitanta",
+      "stem": "kim",
+      "taddhita": "tral"
+    },
+    "R0111": {
+      "kind": "taddhitanta",
+      "stem": "sarva",
+      "taddhita": "dA"
+    },
+    "R0112": {
+      "kind": "taddhitanta",
+      "stem": "dvi",
+      "taddhita": "DA"
+    },
+    "R0113": {
+      "kind": "taddhitanta",
+      "stem": "catur",
+      "taddhita": "rUpap"
+    },
+    "R0114": {
+      "kind": "taddhitanta",
+      "stem": "div",
+      "taddhita": "caRap"
+    },
+    "R0115": {
+      "kind": "taddhitanta",
+      "stem": "rE",
+      "taddhita": "Tamu"
+    },
+    "R0116": {
+      "kind": "taddhitanta",
+      "stem": "duhitf",
+      "taddhita": "aY"
+    },
+    "R0117": {
+      "kind": "taddhitanta",
+      "stem": "manas",
+      "taddhita": "cvi"
+    },
+    "R0118": {
+      "kind": "taddhitanta",
+      "stem": "aSva",
+      "taddhita": "Ca"
+    },
+    "R0119": {
+      "kind": "taddhitanta",
+      "stem": "pAwaliputra",
+      "taddhita": "PiY"
+    },
+    "R0120": {
+      "kind": "taddhitanta",
+      "stem": "bahu",
+      "taddhita": "izWan"
+    },
+    "R0121": {
+      "kind": "taddhitanta",
+      "stem": "pAda",
+      "taddhita": "yat"
+    },
+    "R0122": {
+      "kind": "taddhitanta",
+      "stem": "vyAkaraRa",
+      "taddhita": "aR"
+    },
+    "R0123": {
+      "kind": "taddhitanta",
+      "stem": "Sreyas",
+      "taddhita": "aR"
+    },
+    "R0124": {
+      "kind": "tinanta",
+      "root": "li\\pa~^",
+      "gana": "Tudadi",
+      "root_id": "06.0169",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0125": {
+      "kind": "krdanta",
+      "root": "pUN",
+      "gana": "Bhvadi",
+      "root_id": "01.1121",
+      "krt": "kta"
+    },
+    "R0126": {
+      "kind": "krdanta",
+      "root": "kramu~",
+      "gana": "Bhvadi",
+      "root_id": "01.0545",
+      "krt": "ktvA"
+    },
+    "R0127": {
+      "kind": "tinanta",
+      "root": "BU",
+      "gana": "Curadi",
+      "root_id": "10.0382",
+      "antargana": "Adhrshiya",
+      "sanadi": [
+        "san"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0128": {
+      "kind": "subanta",
+      "stem": "go",
+      "linga": "Pum",
+      "vibhakti": "Dvitiya",
+      "vacana": "Eka"
+    },
+    "R0129": {
+      "kind": "subanta",
+      "stem": "idam",
+      "linga": "Pum",
+      "vibhakti": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0130": {
+      "kind": "tinanta",
+      "root": "brUY",
+      "gana": "Adadi",
+      "root_id": "02.0039",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0131": {
+      "kind": "tinanta",
+      "root": "aSU~\\",
+      "gana": "Svadi",
+      "root_id": "05.0020",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0132": {
+      "kind": "tinanta",
+      "root": "jYA\\",
+      "gana": "Kryadi",
+      "root_id": "09.0043",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0133": {
+      "kind": "tinanta",
+      "root": "zWA\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1077",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0134": {
+      "kind": "tinanta",
+      "root": "gaRa",
+      "gana": "Curadi",
+      "root_id": "10.0391",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0135": {
+      "kind": "tinanta",
+      "root": "mf\\N",
+      "gana": "Tudadi",
+      "root_id": "06.0139",
+      "prayoga": "Kartari",
+      "lakara": "Lrt",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0136": {
+      "kind": "krdanta",
+      "root": "GrA\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1075",
+      "krt": "kta"
+    },
+    "R0137": {
+      "kind": "krdanta",
+      "root": "dru\\ha~",
+      "gana": "Divadi",
+      "root_id": "04.0094",
+      "krt": "ktvA"
+    },
+    "R0138": {
+      "kind": "krdanta",
+      "root": "graha~^",
+      "gana": "Kryadi",
+      "root_id": "09.0071",
+      "krt": "ktvA"
+    },
+    "R0139": {
+      "kind": "krdanta",
+      "root": "gfja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0281",
+      "krt": "kyap"
+    },
+    "R0140": {
+      "kind": "krdanta",
+      "root": "camu~",
+      "gana": "Bhvadi",
+      "root_id": "01.0540",
+      "krt": "Ryat"
+    },
+    "R0141": {
+      "kind": "taddhitanta",
+      "stem": "rAjan",
+      "taddhita": "yat"
+    },
+    "R0142": {
+      "kind": "taddhitanta",
+      "stem": "Atman",
+      "taddhita": "Ka"
+    },
+    "R0143": {
+      "kind": "taddhitanta",
+      "stem": "paYcan",
+      "taddhita": "aR"
+    },
+    "R0144": {
+      "kind": "taddhitanta",
+      "stem": "nadI",
+      "taddhita": "tamap"
+    },
+    "R0145": {
+      "kind": "taddhitanta",
+      "stem": "aSva",
+      "taddhita": "zwarac"
+    },
+    "R0146": {
+      "kind": "tinanta",
+      "root": "syandU~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0865",
+      "prefixes": [
+        "anu"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0147": {
+      "kind": "tinanta",
+      "root": "ya\\ma~",
+      "gana": "Bhvadi",
+      "root_id": "01.1031",
+      "prefixes": [
+        "upa"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0148": {
+      "kind": "subanta",
+      "stem": "rAma",
+      "linga": "Pum",
+      "vibhakti": "Sasthi",
+      "vacana": "Dvi"
+    },
+    "R0149": {
+      "kind": "subanta",
+      "stem": "hari",
+      "linga": "Pum",
+      "vibhakti": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0150": {
+      "kind": "subanta",
+      "stem": "hari",
+      "linga": "Pum",
+      "vibhakti": "Trtiya",
+      "vacana": "Eka"
+    },
+    "R0151": {
+      "kind": "subanta",
+      "stem": "hari",
+      "linga": "Pum",
+      "vibhakti": "Sambodhana",
+      "vacana": "Eka"
+    },
+    "R0152": {
+      "kind": "subanta",
+      "stem": "pitf",
+      "linga": "Pum",
+      "vibhakti": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0153": {
+      "kind": "subanta",
+      "stem": "Svan",
+      "linga": "Pum",
+      "vibhakti": "Dvitiya",
+      "vacana": "Bahu"
+    },
+    "R0154": {
+      "kind": "subanta",
+      "stem": "saKi",
+      "linga": "Pum",
+      "vibhakti": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0155": {
+      "kind": "subanta",
+      "stem": "saKi",
+      "linga": "Pum",
+      "vibhakti": "Panchami",
+      "vacana": "Eka"
+    },
+    "R0156": {
+      "kind": "subanta",
+      "stem": "saKi",
+      "linga": "Pum",
+      "vibhakti": "Saptami",
+      "vacana": "Eka"
+    },
+    "R0157": {
+      "kind": "subanta",
+      "stem": "vidvas",
+      "linga": "Pum",
+      "vibhakti": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0158": {
+      "kind": "subanta",
+      "stem": "vidvas",
+      "linga": "Pum",
+      "vibhakti": "Saptami",
+      "vacana": "Bahu"
+    },
+    "R0159": {
+      "kind": "subanta",
+      "stem": "tad",
+      "linga": "Pum",
+      "vibhakti": "Caturthi",
+      "vacana": "Eka"
+    },
+    "R0160": {
+      "kind": "subanta",
+      "stem": "tad",
+      "linga": "Pum",
+      "vibhakti": "Panchami",
+      "vacana": "Eka"
+    },
+    "R0161": {
+      "kind": "subanta",
+      "stem": "catur",
+      "linga": "Pum",
+      "vibhakti": "Sambodhana",
+      "vacana": "Eka"
+    },
+    "R0162": {
+      "kind": "subanta",
+      "stem": "nadI",
+      "linga": "Stri",
+      "vibhakti": "Sambodhana",
+      "vacana": "Eka",
+      "nyap": true
+    },
+    "R0163": {
+      "kind": "subanta",
+      "stem": "latA",
+      "linga": "Stri",
+      "vibhakti": "Prathama",
+      "vacana": "Dvi",
+      "nyap": true
+    },
+    "R0164": {
+      "kind": "subanta",
+      "stem": "latA",
+      "linga": "Stri",
+      "vibhakti": "Trtiya",
+      "vacana": "Eka",
+      "nyap": true
+    },
+    "R0165": {
+      "kind": "subanta",
+      "stem": "latA",
+      "linga": "Stri",
+      "vibhakti": "Caturthi",
+      "vacana": "Eka",
+      "nyap": true
+    },
+    "R0166": {
+      "kind": "subanta",
+      "stem": "latA",
+      "linga": "Stri",
+      "vibhakti": "Sambodhana",
+      "vacana": "Eka",
+      "nyap": true
+    },
+    "R0167": {
+      "kind": "subanta",
+      "stem": "div",
+      "linga": "Stri",
+      "vibhakti": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0168": {
+      "kind": "subanta",
+      "stem": "strI",
+      "linga": "Stri",
+      "vibhakti": "Dvitiya",
+      "vacana": "Eka"
+    },
+    "R0169": {
+      "kind": "subanta",
+      "stem": "ap",
+      "linga": "Stri",
+      "vibhakti": "Trtiya",
+      "vacana": "Dvi"
+    },
+    "R0170": {
+      "kind": "subanta",
+      "stem": "vAri",
+      "linga": "Napumsaka",
+      "vibhakti": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0171": {
+      "kind": "subanta",
+      "stem": "vAri",
+      "linga": "Napumsaka",
+      "vibhakti": "Prathama",
+      "vacana": "Dvi"
+    },
+    "R0172": {
+      "kind": "subanta",
+      "stem": "vAri",
+      "linga": "Napumsaka",
+      "vibhakti": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0173": {
+      "kind": "subanta",
+      "stem": "sakTi",
+      "linga": "Napumsaka",
+      "vibhakti": "Trtiya",
+      "vacana": "Eka"
+    },
+    "R0174": {
+      "kind": "subanta",
+      "stem": "payas",
+      "linga": "Napumsaka",
+      "vibhakti": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0175": {
+      "kind": "tinanta",
+      "root": "Divi~",
+      "gana": "Bhvadi",
+      "root_id": "01.0677",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0176": {
+      "kind": "tinanta",
+      "root": "akzU~",
+      "gana": "Bhvadi",
+      "root_id": "01.0742",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0177": {
+      "kind": "tinanta",
+      "root": "takzU~",
+      "gana": "Bhvadi",
+      "root_id": "01.0743",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0178": {
+      "kind": "tinanta",
+      "root": "YimidA~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0844",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0179": {
+      "kind": "tinanta",
+      "root": "mAna~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1127",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0180": {
+      "kind": "tinanta",
+      "root": "ra\\nja~^",
+      "gana": "Bhvadi",
+      "root_id": "01.1154",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0181": {
+      "kind": "tinanta",
+      "root": "du\\ha~^",
+      "gana": "Adadi",
+      "root_id": "02.0004",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0182": {
+      "kind": "tinanta",
+      "root": "UrRuY",
+      "gana": "Adadi",
+      "root_id": "02.0034",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0183": {
+      "kind": "tinanta",
+      "root": "vida~",
+      "gana": "Adadi",
+      "root_id": "02.0059",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0184": {
+      "kind": "tinanta",
+      "root": "rudi~r",
+      "gana": "Adadi",
+      "root_id": "02.0062",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0185": {
+      "kind": "tinanta",
+      "root": "daridrA",
+      "gana": "Adadi",
+      "root_id": "02.0068",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Madhyama",
+      "vacana": "Dvi"
+    },
+    "R0186": {
+      "kind": "tinanta",
+      "root": "YiBI\\",
+      "gana": "Juhotyadi",
+      "root_id": "03.0002",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Madhyama",
+      "vacana": "Dvi"
+    },
+    "R0187": {
+      "kind": "tinanta",
+      "root": "o~hA\\k",
+      "gana": "Juhotyadi",
+      "root_id": "03.0009",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Madhyama",
+      "vacana": "Dvi"
+    },
+    "R0188": {
+      "kind": "tinanta",
+      "root": "quDA\\Y",
+      "gana": "Juhotyadi",
+      "root_id": "03.0011",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0189": {
+      "kind": "tinanta",
+      "root": "Basa~",
+      "gana": "Juhotyadi",
+      "root_id": "03.0019",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0190": {
+      "kind": "tinanta",
+      "root": "gA\\",
+      "gana": "Juhotyadi",
+      "root_id": "03.0026",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0191": {
+      "kind": "tinanta",
+      "root": "Samu~",
+      "gana": "Divadi",
+      "root_id": "04.0098",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0192": {
+      "kind": "tinanta",
+      "root": "yasu~",
+      "gana": "Divadi",
+      "root_id": "04.0107",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0193": {
+      "kind": "tinanta",
+      "root": "gF",
+      "gana": "Tudadi",
+      "root_id": "06.0146",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0194": {
+      "kind": "tinanta",
+      "root": "mu\\cx~^",
+      "gana": "Tudadi",
+      "root_id": "06.0166",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0195": {
+      "kind": "tinanta",
+      "root": "pUY",
+      "gana": "Kryadi",
+      "root_id": "09.0014",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0196": {
+      "kind": "tinanta",
+      "root": "eDa~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0002",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0197": {
+      "kind": "tinanta",
+      "root": "aya~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0546",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0198": {
+      "kind": "tinanta",
+      "root": "ji\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0642",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0199": {
+      "kind": "tinanta",
+      "root": "dyuta~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0842",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0200": {
+      "kind": "tinanta",
+      "root": "vyaTa~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0868",
+      "antargana": "Ghatadi",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0201": {
+      "kind": "tinanta",
+      "root": "smf\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0919",
+      "antargana": "Ghatadi",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0202": {
+      "kind": "tinanta",
+      "root": "svana~",
+      "gana": "Bhvadi",
+      "root_id": "01.0932",
+      "antargana": "Ghatadi",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0203": {
+      "kind": "tinanta",
+      "root": "Bramu~",
+      "gana": "Bhvadi",
+      "root_id": "01.0985",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0204": {
+      "kind": "tinanta",
+      "root": "de\\N",
+      "gana": "Bhvadi",
+      "root_id": "01.1117",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0205": {
+      "kind": "tinanta",
+      "root": "hve\\Y",
+      "gana": "Bhvadi",
+      "root_id": "01.1163",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0206": {
+      "kind": "tinanta",
+      "root": "wuo~Svi",
+      "gana": "Bhvadi",
+      "root_id": "01.1165",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0207": {
+      "kind": "tinanta",
+      "root": "ha\\na~",
+      "gana": "Adadi",
+      "root_id": "02.0002",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0208": {
+      "kind": "tinanta",
+      "root": "i\\N",
+      "gana": "Adadi",
+      "root_id": "02.0041",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0209": {
+      "kind": "tinanta",
+      "root": "dI\\N",
+      "gana": "Divadi",
+      "root_id": "04.0029",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0210": {
+      "kind": "tinanta",
+      "root": "ci\\Y",
+      "gana": "Svadi",
+      "root_id": "05.0005",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0211": {
+      "kind": "tinanta",
+      "root": "hi\\",
+      "gana": "Svadi",
+      "root_id": "05.0012",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0212": {
+      "kind": "tinanta",
+      "root": "rA\\Da~",
+      "gana": "Svadi",
+      "root_id": "05.0018",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0213": {
+      "kind": "tinanta",
+      "root": "aSU~\\",
+      "gana": "Svadi",
+      "root_id": "05.0020",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0214": {
+      "kind": "tinanta",
+      "root": "patx~",
+      "gana": "Bhvadi",
+      "root_id": "01.0979",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0215": {
+      "kind": "tinanta",
+      "root": "kf\\za~",
+      "gana": "Bhvadi",
+      "root_id": "01.1145",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0216": {
+      "kind": "tinanta",
+      "root": "wuo~Svi",
+      "gana": "Bhvadi",
+      "root_id": "01.1165",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0217": {
+      "kind": "tinanta",
+      "root": "a\\da~",
+      "gana": "Adadi",
+      "root_id": "02.0001",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0218": {
+      "kind": "tinanta",
+      "root": "ha\\na~",
+      "gana": "Adadi",
+      "root_id": "02.0002",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0219": {
+      "kind": "tinanta",
+      "root": "zwu\\Y",
+      "gana": "Adadi",
+      "root_id": "02.0038",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0220": {
+      "kind": "tinanta",
+      "root": "brUY",
+      "gana": "Adadi",
+      "root_id": "02.0039",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0221": {
+      "kind": "tinanta",
+      "root": "i\\R",
+      "gana": "Adadi",
+      "root_id": "02.0040",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0222": {
+      "kind": "tinanta",
+      "root": "Ra\\ha~^",
+      "gana": "Divadi",
+      "root_id": "04.0062",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0223": {
+      "kind": "tinanta",
+      "root": "pa\\da~\\",
+      "gana": "Divadi",
+      "root_id": "04.0065",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0224": {
+      "kind": "tinanta",
+      "root": "anjU~",
+      "gana": "Rudhadi",
+      "root_id": "07.0021",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0225": {
+      "kind": "tinanta",
+      "root": "pIqa~",
+      "gana": "Curadi",
+      "root_id": "10.0017",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0226": {
+      "kind": "tinanta",
+      "root": "kFta~",
+      "gana": "Curadi",
+      "root_id": "10.0155",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0227": {
+      "kind": "tinanta",
+      "root": "ga\\mx~",
+      "gana": "Bhvadi",
+      "root_id": "01.1137",
+      "prayoga": "Kartari",
+      "lakara": "Lrt",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0228": {
+      "kind": "tinanta",
+      "root": "a\\da~",
+      "gana": "Adadi",
+      "root_id": "02.0001",
+      "prayoga": "Kartari",
+      "lakara": "Lan",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0229": {
+      "kind": "tinanta",
+      "root": "dvi\\za~^",
+      "gana": "Adadi",
+      "root_id": "02.0003",
+      "prayoga": "Kartari",
+      "lakara": "Lan",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0230": {
+      "kind": "tinanta",
+      "root": "UrRuY",
+      "gana": "Adadi",
+      "root_id": "02.0034",
+      "prayoga": "Kartari",
+      "lakara": "Lan",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0231": {
+      "kind": "tinanta",
+      "root": "yA\\",
+      "gana": "Adadi",
+      "root_id": "02.0044",
+      "prayoga": "Kartari",
+      "lakara": "Lan",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0232": {
+      "kind": "tinanta",
+      "root": "jAgf",
+      "gana": "Adadi",
+      "root_id": "02.0067",
+      "prayoga": "Kartari",
+      "lakara": "Lan",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0233": {
+      "kind": "tinanta",
+      "root": "zaRa~",
+      "gana": "Bhvadi",
+      "root_id": "01.0535",
+      "prayoga": "Kartari",
+      "lakara": "AshirLin",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0234": {
+      "kind": "tinanta",
+      "root": "De\\w",
+      "gana": "Bhvadi",
+      "root_id": "01.1050",
+      "prayoga": "Kartari",
+      "lakara": "AshirLin",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0235": {
+      "kind": "tinanta",
+      "root": "ha\\na~",
+      "gana": "Adadi",
+      "root_id": "02.0002",
+      "prayoga": "Kartari",
+      "lakara": "AshirLin",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0236": {
+      "kind": "tinanta",
+      "root": "o~hA\\k",
+      "gana": "Juhotyadi",
+      "root_id": "03.0009",
+      "prayoga": "Kartari",
+      "lakara": "VidhiLin",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0237": {
+      "kind": "krdanta",
+      "root": "kzIbf~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0442",
+      "krt": "kta"
+    },
+    "R0238": {
+      "kind": "krdanta",
+      "root": "sPAyI~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0560",
+      "krt": "kta"
+    },
+    "R0239": {
+      "kind": "krdanta",
+      "root": "kzE\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1061",
+      "krt": "kta"
+    },
+    "R0240": {
+      "kind": "krdanta",
+      "root": "zWA\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1077",
+      "krt": "kta"
+    },
+    "R0241": {
+      "kind": "krdanta",
+      "root": "dA\\R",
+      "gana": "Bhvadi",
+      "root_id": "01.1079",
+      "krt": "kta"
+    },
+    "R0242": {
+      "kind": "krdanta",
+      "root": "qupa\\ca~^z",
+      "gana": "Bhvadi",
+      "root_id": "01.1151",
+      "krt": "kta"
+    },
+    "R0243": {
+      "kind": "krdanta",
+      "root": "a\\da~",
+      "gana": "Adadi",
+      "root_id": "02.0001",
+      "krt": "kta"
+    },
+    "R0244": {
+      "kind": "krdanta",
+      "root": "quDA\\Y",
+      "gana": "Juhotyadi",
+      "root_id": "03.0011",
+      "krt": "kta"
+    },
+    "R0245": {
+      "kind": "krdanta",
+      "root": "divu~",
+      "gana": "Divadi",
+      "root_id": "04.0001",
+      "krt": "kta"
+    },
+    "R0246": {
+      "kind": "krdanta",
+      "root": "kliSa~\\",
+      "gana": "Divadi",
+      "root_id": "04.0057",
+      "krt": "kta"
+    },
+    "R0247": {
+      "kind": "krdanta",
+      "root": "Su\\za~",
+      "gana": "Divadi",
+      "root_id": "04.0080",
+      "krt": "kta"
+    },
+    "R0248": {
+      "kind": "krdanta",
+      "root": "lUY",
+      "gana": "Kryadi",
+      "root_id": "09.0016",
+      "krt": "kta"
+    },
+    "R0249": {
+      "kind": "krdanta",
+      "root": "kzI\\z",
+      "gana": "Kryadi",
+      "root_id": "09.0042",
+      "krt": "kta"
+    },
+    "R0250": {
+      "kind": "krdanta",
+      "root": "zva\\nja~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1131",
+      "krt": "ktvA"
+    },
+    "R0251": {
+      "kind": "krdanta",
+      "root": "o~hA\\k",
+      "gana": "Juhotyadi",
+      "root_id": "03.0009",
+      "krt": "ktvA"
+    },
+    "R0252": {
+      "kind": "krdanta",
+      "root": "jFz",
+      "gana": "Divadi",
+      "root_id": "04.0025",
+      "krt": "ktvA"
+    },
+    "R0253": {
+      "kind": "krdanta",
+      "root": "ra\\Ba~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1129",
+      "krt": "Rvul"
+    },
+    "R0254": {
+      "kind": "krdanta",
+      "root": "qula\\Ba~\\z",
+      "gana": "Bhvadi",
+      "root_id": "01.1130",
+      "krt": "Rvul"
+    },
+    "R0255": {
+      "kind": "krdanta",
+      "root": "vida~",
+      "gana": "Adadi",
+      "root_id": "02.0059",
+      "krt": "Satf"
+    },
+    "R0256": {
+      "kind": "krdanta",
+      "root": "Asa~\\",
+      "gana": "Adadi",
+      "root_id": "02.0011",
+      "krt": "SAnac"
+    },
+    "R0257": {
+      "kind": "krdanta",
+      "root": "BU",
+      "gana": "Bhvadi",
+      "root_id": "01.0001",
+      "krt": "GaY"
+    },
+    "R0258": {
+      "kind": "krdanta",
+      "root": "japa~",
+      "gana": "Bhvadi",
+      "root_id": "01.0463",
+      "krt": "GaY"
+    },
+    "R0259": {
+      "kind": "krdanta",
+      "root": "syandU~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0865",
+      "krt": "GaY"
+    },
+    "R0260": {
+      "kind": "krdanta",
+      "root": "sf\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1085",
+      "krt": "GaY"
+    },
+    "R0261": {
+      "kind": "krdanta",
+      "root": "ra\\nja~^",
+      "gana": "Bhvadi",
+      "root_id": "01.1154",
+      "krt": "GaY"
+    },
+    "R0262": {
+      "kind": "krdanta",
+      "root": "a\\da~",
+      "gana": "Adadi",
+      "root_id": "02.0001",
+      "krt": "GaY"
+    },
+    "R0263": {
+      "kind": "krdanta",
+      "root": "i\\N",
+      "gana": "Adadi",
+      "root_id": "02.0041",
+      "krt": "GaY"
+    },
+    "R0264": {
+      "kind": "krdanta",
+      "root": "pa\\da~\\",
+      "gana": "Divadi",
+      "root_id": "04.0065",
+      "krt": "GaY"
+    },
+    "R0265": {
+      "kind": "krdanta",
+      "root": "sPura~",
+      "gana": "Tudadi",
+      "root_id": "06.0121",
+      "antargana": "Kutadi",
+      "krt": "GaY"
+    },
+    "R0266": {
+      "kind": "krdanta",
+      "root": "BrAjf~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0205",
+      "krt": "kvip"
+    },
+    "R0267": {
+      "kind": "krdanta",
+      "root": "zWA\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1077",
+      "krt": "kvip"
+    },
+    "R0268": {
+      "kind": "krdanta",
+      "root": "ga\\mx~",
+      "gana": "Bhvadi",
+      "root_id": "01.1137",
+      "krt": "kvip"
+    },
+    "R0269": {
+      "kind": "krdanta",
+      "root": "yu\\ja~\\",
+      "gana": "Divadi",
+      "root_id": "04.0074",
+      "krt": "kvip"
+    },
+    "R0270": {
+      "kind": "krdanta",
+      "root": "Cada~",
+      "gana": "Curadi",
+      "root_id": "10.0370",
+      "antargana": "Adhrshiya",
+      "krt": "kvip"
+    },
+    "R0271": {
+      "kind": "krdanta",
+      "root": "vraja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0286",
+      "krt": "kyap"
+    },
+    "R0272": {
+      "kind": "krdanta",
+      "root": "Kanu~^",
+      "gana": "Bhvadi",
+      "root_id": "01.1020",
+      "krt": "kyap"
+    },
+    "R0273": {
+      "kind": "krdanta",
+      "root": "SIN",
+      "gana": "Adadi",
+      "root_id": "02.0026",
+      "krt": "kyap"
+    },
+    "R0274": {
+      "kind": "krdanta",
+      "root": "qukf\\Y",
+      "gana": "Tanadi",
+      "root_id": "08.0010",
+      "krt": "kyap"
+    },
+    "R0275": {
+      "kind": "krdanta",
+      "root": "fca~",
+      "gana": "Tudadi",
+      "root_id": "06.0022",
+      "krt": "Ryat"
+    },
+    "R0276": {
+      "kind": "krdanta",
+      "root": "gada~",
+      "gana": "Bhvadi",
+      "root_id": "01.0054",
+      "krt": "yat"
+    },
+    "R0277": {
+      "kind": "krdanta",
+      "root": "zaha~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0988",
+      "krt": "yat"
+    },
+    "R0278": {
+      "kind": "krdanta",
+      "root": "f\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1086",
+      "krt": "yat"
+    },
+    "R0279": {
+      "kind": "krdanta",
+      "root": "va\\ha~^",
+      "gana": "Bhvadi",
+      "root_id": "01.1159",
+      "krt": "yat"
+    },
+    "R0280": {
+      "kind": "krdanta",
+      "root": "japa~",
+      "gana": "Bhvadi",
+      "root_id": "01.0463",
+      "krt": "ap"
+    },
+    "R0281": {
+      "kind": "krdanta",
+      "root": "paRa~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0507",
+      "krt": "ap"
+    },
+    "R0282": {
+      "kind": "krdanta",
+      "root": "kvaRa~",
+      "gana": "Bhvadi",
+      "root_id": "01.0518",
+      "krt": "ap"
+    },
+    "R0283": {
+      "kind": "krdanta",
+      "root": "hase~",
+      "gana": "Bhvadi",
+      "root_id": "01.0822",
+      "krt": "ap"
+    },
+    "R0284": {
+      "kind": "krdanta",
+      "root": "madI~",
+      "gana": "Bhvadi",
+      "root_id": "01.0927",
+      "antargana": "Ghatadi",
+      "krt": "ap"
+    },
+    "R0285": {
+      "kind": "krdanta",
+      "root": "ga\\mx~",
+      "gana": "Bhvadi",
+      "root_id": "01.1137",
+      "krt": "ap"
+    },
+    "R0286": {
+      "kind": "krdanta",
+      "root": "hve\\Y",
+      "gana": "Bhvadi",
+      "root_id": "01.1163",
+      "krt": "ap"
+    },
+    "R0287": {
+      "kind": "krdanta",
+      "root": "ha\\na~",
+      "gana": "Adadi",
+      "root_id": "02.0002",
+      "krt": "ap"
+    },
+    "R0288": {
+      "kind": "krdanta",
+      "root": "muda~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0016",
+      "krt": "ka"
+    },
+    "R0289": {
+      "kind": "krdanta",
+      "root": "graha~^",
+      "gana": "Kryadi",
+      "root_id": "09.0071",
+      "krt": "ka"
+    },
+    "R0290": {
+      "kind": "krdanta",
+      "root": "du\\ha~^",
+      "gana": "Adadi",
+      "root_id": "02.0004",
+      "krt": "kap"
+    },
+    "R0291": {
+      "kind": "krdanta",
+      "root": "wunadi~",
+      "gana": "Bhvadi",
+      "root_id": "01.0070",
+      "krt": "Rini"
+    },
+    "R0292": {
+      "kind": "krdanta",
+      "root": "Ga\\sx~",
+      "gana": "Bhvadi",
+      "root_id": "01.0812",
+      "krt": "kmarac"
+    },
+    "R0293": {
+      "kind": "krdanta",
+      "root": "ji\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0642",
+      "krt": "kvarap"
+    },
+    "R0294": {
+      "kind": "krdanta",
+      "root": "ga\\mx~",
+      "gana": "Bhvadi",
+      "root_id": "01.1137",
+      "krt": "kvarap"
+    },
+    "R0295": {
+      "kind": "krdanta",
+      "root": "df\\Si~r",
+      "gana": "Bhvadi",
+      "root_id": "01.1143",
+      "krt": "kvanip"
+    },
+    "R0296": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "iY"
+    },
+    "R0297": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "ini"
+    },
+    "R0298": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "caraw"
+    },
+    "R0299": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "Ca"
+    },
+    "R0300": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "tal"
+    },
+    "R0301": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "tasi"
+    },
+    "R0302": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "trA"
+    },
+    "R0303": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "bahuc"
+    },
+    "R0304": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "mayaw"
+    },
+    "R0305": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "pASap"
+    },
+    "R0306": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "rUpya"
+    },
+    "R0307": {
+      "kind": "taddhitanta",
+      "stem": "rAma",
+      "taddhita": "valac"
+    },
+    "R0308": {
+      "kind": "taddhitanta",
+      "stem": "deva",
+      "taddhita": "aY"
+    },
+    "R0309": {
+      "kind": "taddhitanta",
+      "stem": "nara",
+      "taddhita": "iY"
+    },
+    "R0310": {
+      "kind": "taddhitanta",
+      "stem": "nara",
+      "taddhita": "Pak"
+    },
+    "R0311": {
+      "kind": "taddhitanta",
+      "stem": "hari",
+      "taddhita": "Qak"
+    },
+    "R0312": {
+      "kind": "taddhitanta",
+      "stem": "hari",
+      "taddhita": "Sa"
+    },
+    "R0313": {
+      "kind": "taddhitanta",
+      "stem": "guru",
+      "taddhita": "aY"
+    },
+    "R0314": {
+      "kind": "taddhitanta",
+      "stem": "pitf",
+      "taddhita": "WaY"
+    },
+    "R0315": {
+      "kind": "taddhitanta",
+      "stem": "pitf",
+      "taddhita": "yat"
+    },
+    "R0316": {
+      "kind": "taddhitanta",
+      "stem": "go",
+      "taddhita": "ya"
+    },
+    "R0317": {
+      "kind": "taddhitanta",
+      "stem": "go",
+      "taddhita": "yat"
+    },
+    "R0318": {
+      "kind": "taddhitanta",
+      "stem": "rAjan",
+      "taddhita": "vuY"
+    },
+    "R0319": {
+      "kind": "taddhitanta",
+      "stem": "mahat",
+      "taddhita": "jAtIyar"
+    },
+    "R0320": {
+      "kind": "taddhitanta",
+      "stem": "pati",
+      "taddhita": "Rya"
+    },
+    "R0321": {
+      "kind": "taddhitanta",
+      "stem": "vidvas",
+      "taddhita": "vini"
+    },
+    "R0322": {
+      "kind": "taddhitanta",
+      "stem": "tad",
+      "taddhita": "akac"
+    },
+    "R0323": {
+      "kind": "taddhitanta",
+      "stem": "tad",
+      "taddhita": "qatarac"
+    },
+    "R0324": {
+      "kind": "taddhitanta",
+      "stem": "tad",
+      "taddhita": "qatamac"
+    },
+    "R0325": {
+      "kind": "taddhitanta",
+      "stem": "tad",
+      "taddhita": "dAnIm"
+    },
+    "R0326": {
+      "kind": "taddhitanta",
+      "stem": "idam",
+      "taddhita": "dAnIm"
+    },
+    "R0327": {
+      "kind": "taddhitanta",
+      "stem": "idam",
+      "taddhita": "rhil"
+    },
+    "R0328": {
+      "kind": "taddhitanta",
+      "stem": "idam",
+      "taddhita": "vatup"
+    },
+    "R0329": {
+      "kind": "taddhitanta",
+      "stem": "idam",
+      "taddhita": "ha"
+    },
+    "R0330": {
+      "kind": "taddhitanta",
+      "stem": "kim",
+      "taddhita": "qati"
+    },
+    "R0331": {
+      "kind": "taddhitanta",
+      "stem": "kim",
+      "taddhita": "Tamu"
+    },
+    "R0332": {
+      "kind": "taddhitanta",
+      "stem": "kim",
+      "taddhita": "ha"
+    },
+    "R0333": {
+      "kind": "taddhitanta",
+      "stem": "sarva",
+      "taddhita": "Ra"
+    },
+    "R0334": {
+      "kind": "taddhitanta",
+      "stem": "eka",
+      "taddhita": "Akinic"
+    },
+    "R0335": {
+      "kind": "taddhitanta",
+      "stem": "eka",
+      "taddhita": "kan"
+    },
+    "R0336": {
+      "kind": "taddhitanta",
+      "stem": "eka",
+      "taddhita": "qaw"
+    },
+    "R0337": {
+      "kind": "taddhitanta",
+      "stem": "eka",
+      "taddhita": "qatarac"
+    },
+    "R0338": {
+      "kind": "taddhitanta",
+      "stem": "eka",
+      "taddhita": "yaY"
+    },
+    "R0339": {
+      "kind": "taddhitanta",
+      "stem": "eka",
+      "taddhita": "suc"
+    },
+    "R0340": {
+      "kind": "taddhitanta",
+      "stem": "dvi",
+      "taddhita": "tayap"
+    },
+    "R0341": {
+      "kind": "taddhitanta",
+      "stem": "dvi",
+      "taddhita": "tIya"
+    },
+    "R0342": {
+      "kind": "taddhitanta",
+      "stem": "dvi",
+      "taddhita": "suc"
+    },
+    "R0343": {
+      "kind": "taddhitanta",
+      "stem": "tri",
+      "taddhita": "tIya"
+    },
+    "R0344": {
+      "kind": "taddhitanta",
+      "stem": "tri",
+      "taddhita": "mayaw"
+    },
+    "R0345": {
+      "kind": "taddhitanta",
+      "stem": "kati",
+      "taddhita": "WaY"
+    },
+    "R0346": {
+      "kind": "taddhitanta",
+      "stem": "prAc",
+      "taddhita": "yat"
+    },
+    "R0347": {
+      "kind": "taddhitanta",
+      "stem": "suhfd",
+      "taddhita": "matup"
+    },
+    "R0348": {
+      "kind": "taddhitanta",
+      "stem": "nadI",
+      "taddhita": "Qak"
+    },
+    "R0349": {
+      "kind": "taddhitanta",
+      "stem": "latA",
+      "taddhita": "lac"
+    },
+    "R0350": {
+      "kind": "taddhitanta",
+      "stem": "strI",
+      "taddhita": "naY"
+    },
+    "R0351": {
+      "kind": "taddhitanta",
+      "stem": "vaDU",
+      "taddhita": "vuY"
+    },
+    "R0352": {
+      "kind": "taddhitanta",
+      "stem": "svasf",
+      "taddhita": "Ca"
+    },
+    "R0353": {
+      "kind": "taddhitanta",
+      "stem": "BUmi",
+      "taddhita": "aR"
+    },
+    "R0354": {
+      "kind": "taddhitanta",
+      "stem": "SrI",
+      "taddhita": "lac"
+    },
+    "R0355": {
+      "kind": "taddhitanta",
+      "stem": "maDu",
+      "taddhita": "aY"
+    },
+    "R0356": {
+      "kind": "taddhitanta",
+      "stem": "maDu",
+      "taddhita": "matup"
+    },
+    "R0357": {
+      "kind": "taddhitanta",
+      "stem": "maDu",
+      "taddhita": "yaY"
+    },
+    "R0358": {
+      "kind": "taddhitanta",
+      "stem": "karman",
+      "taddhita": "aWac"
+    },
+    "R0359": {
+      "kind": "taddhitanta",
+      "stem": "karman",
+      "taddhita": "Ra"
+    },
+    "R0360": {
+      "kind": "taddhitanta",
+      "stem": "aSva",
+      "taddhita": "Qak"
+    },
+    "R0361": {
+      "kind": "taddhitanta",
+      "stem": "aSva",
+      "taddhita": "PaY"
+    },
+    "R0362": {
+      "kind": "taddhitanta",
+      "stem": "aSva",
+      "taddhita": "zWan"
+    },
+    "R0363": {
+      "kind": "taddhitanta",
+      "stem": "aja",
+      "taddhita": "Tyan"
+    },
+    "R0364": {
+      "kind": "taddhitanta",
+      "stem": "hastin",
+      "taddhita": "daGnac"
+    },
+    "R0365": {
+      "kind": "taddhitanta",
+      "stem": "kASi",
+      "taddhita": "YiWa"
+    },
+    "R0366": {
+      "kind": "taddhitanta",
+      "stem": "vatsa",
+      "taddhita": "lac"
+    },
+    "R0367": {
+      "kind": "taddhitanta",
+      "stem": "aSvapati",
+      "taddhita": "aR"
+    },
+    "R0368": {
+      "kind": "taddhitanta",
+      "stem": "manu",
+      "taddhita": "aY"
+    },
+    "R0369": {
+      "kind": "taddhitanta",
+      "stem": "BrAtf",
+      "taddhita": "Ca"
+    },
+    "R0370": {
+      "kind": "taddhitanta",
+      "stem": "BrAtf",
+      "taddhita": "vyan"
+    },
+    "R0371": {
+      "kind": "taddhitanta",
+      "stem": "soma",
+      "taddhita": "wyaR"
+    },
+    "R0372": {
+      "kind": "taddhitanta",
+      "stem": "sinDu",
+      "taddhita": "kan"
+    },
+    "R0373": {
+      "kind": "taddhitanta",
+      "stem": "daDi",
+      "taddhita": "Wak"
+    },
+    "R0374": {
+      "kind": "taddhitanta",
+      "stem": "guqa",
+      "taddhita": "WaY"
+    },
+    "R0375": {
+      "kind": "taddhitanta",
+      "stem": "yava",
+      "taddhita": "ini"
+    },
+    "R0376": {
+      "kind": "taddhitanta",
+      "stem": "anna",
+      "taddhita": "Ra"
+    },
+    "R0377": {
+      "kind": "taddhitanta",
+      "stem": "lavaRa",
+      "taddhita": "WaY"
+    },
+    "R0378": {
+      "kind": "taddhitanta",
+      "stem": "Sabda",
+      "taddhita": "matup"
+    },
+    "R0379": {
+      "kind": "taddhitanta",
+      "stem": "dfQa",
+      "taddhita": "izWan"
+    },
+    "R0380": {
+      "kind": "taddhitanta",
+      "stem": "grAma",
+      "taddhita": "KaY"
+    },
+    "R0381": {
+      "kind": "taddhitanta",
+      "stem": "grAma",
+      "taddhita": "tal"
+    },
+    "R0382": {
+      "kind": "taddhitanta",
+      "stem": "deSa",
+      "taddhita": "yat"
+    },
+    "R0383": {
+      "kind": "taddhitanta",
+      "stem": "parvata",
+      "taddhita": "Ca"
+    },
+    "R0384": {
+      "kind": "taddhitanta",
+      "stem": "vana",
+      "taddhita": "ya"
+    },
+    "R0385": {
+      "kind": "taddhitanta",
+      "stem": "pAda",
+      "taddhita": "kan"
+    },
+    "R0386": {
+      "kind": "taddhitanta",
+      "stem": "pAda",
+      "taddhita": "Tamu"
+    },
+    "R0387": {
+      "kind": "taddhitanta",
+      "stem": "aNga",
+      "taddhita": "Ca"
+    },
+    "R0388": {
+      "kind": "taddhitanta",
+      "stem": "karRa",
+      "taddhita": "kan"
+    },
+    "R0389": {
+      "kind": "taddhitanta",
+      "stem": "Dana",
+      "taddhita": "kan"
+    },
+    "R0390": {
+      "kind": "taddhitanta",
+      "stem": "yuga",
+      "taddhita": "yat"
+    },
+    "R0391": {
+      "kind": "taddhitanta",
+      "stem": "mAsa",
+      "taddhita": "KaY"
+    },
+    "R0392": {
+      "kind": "taddhitanta",
+      "stem": "vasanta",
+      "taddhita": "vuY"
+    },
+    "R0393": {
+      "kind": "taddhitanta",
+      "stem": "yajYa",
+      "taddhita": "Ga"
+    },
+    "R0394": {
+      "kind": "taddhitanta",
+      "stem": "pada",
+      "taddhita": "vun"
+    },
+    "R0395": {
+      "kind": "taddhitanta",
+      "stem": "brAhmaRa",
+      "taddhita": "yan"
+    },
+    "R0396": {
+      "kind": "taddhitanta",
+      "stem": "Sakti",
+      "taddhita": "Ikak"
+    },
+    "R0397": {
+      "kind": "tinanta",
+      "root": "liKa~",
+      "gana": "Tudadi",
+      "root_id": "06.0092",
+      "prefixes": [
+        "ud"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0398": {
+      "kind": "tinanta",
+      "root": "ziDa~",
+      "gana": "Bhvadi",
+      "root_id": "01.0049",
+      "prefixes": [
+        "anu"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0399": {
+      "kind": "tinanta",
+      "root": "cezwa~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0289",
+      "sanadi": [
+        "Ric"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0400": {
+      "kind": "tinanta",
+      "root": "kaRa~",
+      "gana": "Bhvadi",
+      "root_id": "01.0517",
+      "sanadi": [
+        "yaN"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0401": {
+      "kind": "tinanta",
+      "root": "Rivi~",
+      "gana": "Bhvadi",
+      "root_id": "01.0673",
+      "prefixes": [
+        "pra"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0402": {
+      "kind": "tinanta",
+      "root": "ru\\ha~",
+      "gana": "Bhvadi",
+      "root_id": "01.0995",
+      "sanadi": [
+        "Ric"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0403": {
+      "kind": "tinanta",
+      "root": "zu\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1091",
+      "sanadi": [
+        "san"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0404": {
+      "kind": "tinanta",
+      "root": "Df\\N",
+      "gana": "Bhvadi",
+      "root_id": "01.1115",
+      "sanadi": [
+        "san"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0405": {
+      "kind": "tinanta",
+      "root": "hve\\Y",
+      "gana": "Bhvadi",
+      "root_id": "01.1163",
+      "sanadi": [
+        "Ric"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0406": {
+      "kind": "tinanta",
+      "root": "vA\\",
+      "gana": "Adadi",
+      "root_id": "02.0045",
+      "sanadi": [
+        "Ric"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0407": {
+      "kind": "tinanta",
+      "root": "f\\",
+      "gana": "Juhotyadi",
+      "root_id": "03.0017",
+      "sanadi": [
+        "san"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0408": {
+      "kind": "tinanta",
+      "root": "f\\",
+      "gana": "Juhotyadi",
+      "root_id": "03.0017",
+      "sanadi": [
+        "yaN"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0409": {
+      "kind": "tinanta",
+      "root": "srivu~",
+      "gana": "Divadi",
+      "root_id": "04.0003",
+      "sanadi": [
+        "san"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0410": {
+      "kind": "tinanta",
+      "root": "Sa\\dx~",
+      "gana": "Tudadi",
+      "root_id": "06.0164",
+      "sanadi": [
+        "Ric"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0411": {
+      "kind": "tinanta",
+      "root": "tanu~^",
+      "gana": "Tanadi",
+      "root_id": "08.0001",
+      "sanadi": [
+        "san"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0412": {
+      "kind": "tinanta",
+      "root": "SFY",
+      "gana": "Kryadi",
+      "root_id": "09.0015",
+      "sanadi": [
+        "san"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0413": {
+      "kind": "tinanta",
+      "root": "brUY",
+      "gana": "Adadi",
+      "root_id": "02.0039",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Bahu"
+    },
+    "R0414": {
+      "kind": "tinanta",
+      "root": "aja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0262",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0415": {
+      "kind": "tinanta",
+      "root": "GrA\\",
+      "gana": "Bhvadi",
+      "root_id": "01.1075",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0416": {
+      "kind": "tinanta",
+      "root": "aja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0262",
+      "prayoga": "Kartari",
+      "lakara": "AshirLin",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0417": {
+      "kind": "krdanta",
+      "root": "aja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0262",
+      "krt": "kta"
+    },
+    "R0418": {
+      "kind": "krdanta",
+      "root": "hrI\\",
+      "gana": "Juhotyadi",
+      "root_id": "03.0003",
+      "krt": "kta"
+    },
+    "R0419": {
+      "kind": "krdanta",
+      "root": "aja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0262",
+      "krt": "ktvA"
+    },
+    "R0420": {
+      "kind": "krdanta",
+      "root": "aja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0262",
+      "krt": "kvip"
+    },
+    "R0421": {
+      "kind": "krdanta",
+      "root": "aja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0262",
+      "krt": "Ryat"
+    },
+    "R0422": {
+      "kind": "krdanta",
+      "root": "aja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0262",
+      "krt": "ktin"
+    },
+    "R0423": {
+      "kind": "taddhitanta",
+      "stem": "hari",
+      "taddhita": "cvi"
+    },
+    "R0424": {
+      "kind": "tinanta",
+      "root": "UrRuY",
+      "gana": "Adadi",
+      "root_id": "02.0034",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0425": {
+      "kind": "tinanta",
+      "root": "vftu~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0862",
+      "prayoga": "Kartari",
+      "lakara": "Lrt",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0426": {
+      "kind": "krdanta",
+      "root": "vancu~",
+      "gana": "Bhvadi",
+      "root_id": "01.0216",
+      "krt": "ktvA"
+    },
+    "R0427": {
+      "kind": "subanta",
+      "stem": "rAjan",
+      "linga": "Pum",
+      "vibhakti": "Sambodhana",
+      "vacana": "Eka"
+    },
+    "R0428": {
+      "kind": "subanta",
+      "stem": "Atman",
+      "linga": "Pum",
+      "vibhakti": "Dvitiya",
+      "vacana": "Bahu"
+    },
+    "R0429": {
+      "kind": "subanta",
+      "stem": "saKi",
+      "linga": "Pum",
+      "vibhakti": "Prathama",
+      "vacana": "Dvi"
+    },
+    "R0430": {
+      "kind": "subanta",
+      "stem": "idam",
+      "linga": "Pum",
+      "vibhakti": "Trtiya",
+      "vacana": "Bahu"
+    },
+    "R0431": {
+      "kind": "tinanta",
+      "root": "vada~",
+      "gana": "Bhvadi",
+      "root_id": "01.1164",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0432": {
+      "kind": "tinanta",
+      "root": "tfpa~",
+      "gana": "Svadi",
+      "root_id": "05.0028",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0433": {
+      "kind": "tinanta",
+      "root": "Bu\\ja~",
+      "gana": "Rudhadi",
+      "root_id": "07.0017",
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0434": {
+      "kind": "tinanta",
+      "root": "vye\\Y",
+      "gana": "Bhvadi",
+      "root_id": "01.1162",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0435": {
+      "kind": "tinanta",
+      "root": "ca\\kzi~\\N",
+      "gana": "Adadi",
+      "root_id": "02.0007",
+      "prayoga": "Kartari",
+      "lakara": "Lit",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0436": {
+      "kind": "tinanta",
+      "root": "kramu~",
+      "gana": "Bhvadi",
+      "root_id": "01.0545",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0437": {
+      "kind": "tinanta",
+      "root": "asu~",
+      "gana": "Divadi",
+      "root_id": "04.0106",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0438": {
+      "kind": "tinanta",
+      "root": "o~vijI~\\",
+      "gana": "Tudadi",
+      "root_id": "06.0009",
+      "prayoga": "Kartari",
+      "lakara": "Lun",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0439": {
+      "kind": "tinanta",
+      "root": "nftI~",
+      "gana": "Divadi",
+      "root_id": "04.0010",
+      "prayoga": "Kartari",
+      "lakara": "Lrt",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0440": {
+      "kind": "tinanta",
+      "root": "ra\\Da~",
+      "gana": "Divadi",
+      "root_id": "04.0090",
+      "prayoga": "Kartari",
+      "lakara": "Lrt",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0441": {
+      "kind": "tinanta",
+      "root": "zUN",
+      "gana": "Adadi",
+      "root_id": "02.0025",
+      "prayoga": "Kartari",
+      "lakara": "Lot",
+      "purusha": "Uttama",
+      "vacana": "Eka"
+    },
+    "R0442": {
+      "kind": "tinanta",
+      "root": "vfY",
+      "gana": "Svadi",
+      "root_id": "05.0008",
+      "prayoga": "Kartari",
+      "lakara": "AshirLin",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0443": {
+      "kind": "tinanta",
+      "root": "zu\\Y",
+      "gana": "Svadi",
+      "root_id": "05.0001",
+      "prayoga": "Kartari",
+      "lakara": "Lrn",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0444": {
+      "kind": "krdanta",
+      "root": "murCA~",
+      "gana": "Bhvadi",
+      "root_id": "01.0240",
+      "krt": "kta"
+    },
+    "R0445": {
+      "kind": "krdanta",
+      "root": "Guzi~r",
+      "gana": "Bhvadi",
+      "root_id": "01.0741",
+      "krt": "kta"
+    },
+    "R0446": {
+      "kind": "krdanta",
+      "root": "midf~^",
+      "gana": "Bhvadi",
+      "root_id": "01.1006",
+      "krt": "kta"
+    },
+    "R0447": {
+      "kind": "krdanta",
+      "root": "mfza~^",
+      "gana": "Divadi",
+      "root_id": "04.0060",
+      "krt": "kta"
+    },
+    "R0448": {
+      "kind": "krdanta",
+      "root": "SraTi~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0035",
+      "krt": "ktvA"
+    },
+    "R0449": {
+      "kind": "krdanta",
+      "root": "mfzu~",
+      "gana": "Bhvadi",
+      "root_id": "01.0804",
+      "krt": "ktvA"
+    },
+    "R0450": {
+      "kind": "krdanta",
+      "root": "syandU~\\",
+      "gana": "Bhvadi",
+      "root_id": "01.0865",
+      "krt": "ktvA"
+    },
+    "R0451": {
+      "kind": "krdanta",
+      "root": "aja~",
+      "gana": "Bhvadi",
+      "root_id": "01.0262",
+      "krt": "lyuw"
+    },
+    "R0452": {
+      "kind": "krdanta",
+      "root": "va\\ca~",
+      "gana": "Adadi",
+      "root_id": "02.0058",
+      "krt": "Ryat"
+    },
+    "R0453": {
+      "kind": "krdanta",
+      "root": "mfjU~",
+      "gana": "Adadi",
+      "root_id": "02.0061",
+      "krt": "Ryat"
+    },
+    "R0454": {
+      "kind": "krdanta",
+      "root": "Bu\\ja~",
+      "gana": "Rudhadi",
+      "root_id": "07.0017",
+      "krt": "Ryat"
+    },
+    "R0455": {
+      "kind": "taddhitanta",
+      "stem": "hastin",
+      "taddhita": "aR"
+    },
+    "R0456": {
+      "kind": "tinanta",
+      "root": "ziDa~",
+      "gana": "Bhvadi",
+      "root_id": "01.0049",
+      "prefixes": [
+        "vi"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0457": {
+      "kind": "tinanta",
+      "root": "kzevu~",
+      "gana": "Bhvadi",
+      "root_id": "01.0649",
+      "prefixes": [
+        "nis"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0458": {
+      "kind": "tinanta",
+      "root": "dA\\R",
+      "gana": "Bhvadi",
+      "root_id": "01.1079",
+      "prefixes": [
+        "sam"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0459": {
+      "kind": "tinanta",
+      "root": "ku\\N",
+      "gana": "Bhvadi",
+      "root_id": "01.1103",
+      "sanadi": [
+        "yaN"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0460": {
+      "kind": "tinanta",
+      "root": "hve\\Y",
+      "gana": "Bhvadi",
+      "root_id": "01.1163",
+      "prefixes": [
+        "sam"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    },
+    "R0461": {
+      "kind": "tinanta",
+      "root": "f\\",
+      "gana": "Juhotyadi",
+      "root_id": "03.0017",
+      "prefixes": [
+        "sam"
+      ],
+      "prayoga": "Kartari",
+      "lakara": "Lat",
+      "purusha": "Prathama",
+      "vacana": "Eka"
+    }
+  }
+}
