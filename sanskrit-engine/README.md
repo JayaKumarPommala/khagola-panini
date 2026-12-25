@@ -193,3 +193,19 @@ coverage. 1,953 remain pending; native bounded coverage stays at 95.
 151 local tests passed. The 500-ID target was not met in this batch.
 The new protocol-2 bridge is opt-in and separate from the tagged Rust
 and Python backends. See [current reference report](docs/CURRENT_REFERENCE_BACKEND.md).
+
+
+## Version 0.25.0 — metarules, contextual grammar and typed reference execution
+
+127 newly mapped native IDs and 104 previously unmapped source-aligned
+PaniniVM reference IDs produce **2,261 / 3,983 (56.77%)** combined
+coverage, with 1,722 pending. Native bounded coverage is 222, reference
+coverage 2,088, with 49 overlaps. The 500-ID target was not met. The new
+contextual operations require explicit semantic/morphological facts;
+the fourth reference interface replays pinned upstream JUnit tests
+rather than accepting arbitrary generation requests.
+
+See [implementation ledger](docs/IMPLEMENTATION_LEDGER.md),
+[native evidence](sanskrit_engine/data/native_extension_025.tsv),
+[PaniniVM reference setup and evidence](docs/PANINI_VM_REFERENCE.md),
+and [per-sūtra ledger](docs/RULE_COVERAGE.tsv).

@@ -1,0 +1,10 @@
+gradle.projectsEvaluated {
+    def p = gradle.rootProject.project(':ashtadhyayi')
+    p.tasks.register('khagolaClasspath') {
+        doLast {
+            def output = System.getenv('PVM_CLASSPATH_FILE')
+            if (!output) throw new GradleException('set PVM_CLASSPATH_FILE')
+            p.file(output).text = p.tasks.named('test').get().classpath.asPath
+        }
+    }
+}

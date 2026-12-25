@@ -2,7 +2,7 @@
 
 ## Current checkpoint — 2026-12-25
 
-Engine version 0.24.0. Branch `feature/sanskrit-engine`.
+Engine version 0.25.0. Branch `feature/sanskrit-engine`.
 Status describes executable code and local tests. Textual authentication
 remains a separate requirement.
 
@@ -12,13 +12,14 @@ records the earlier bounded grammar work.
 
 ### Current mapping milestone
 
-95 native bounded mappings remain. 1,984 reference IDs are replayable:
-877 Python, 834 tagged Rust, 273 current Rust revision, 49 overlaps
-with native. Combined 2,030 of 3,983 (50.97%), with 1,953 remaining.
-This run adds 273 verified IDs (below the 500 target), of which 45 have
-explicit orthographic collation rather than literal text equality.
-See [current reference report](CURRENT_REFERENCE_BACKEND.md) and
-[remaining-rule audit](REMAINING_RULES.tsv).
+222 native bounded mappings. 2,088 reference IDs are replayable:
+877 Python, 834 tagged Rust, 273 current Rust, 104 PaniniVM.
+49 overlap with native. Combined 2,261 of 3,983 (56.77%), with 1,722
+remaining. This run adds 231 verified unique IDs (127 native, 104 typed
+reference), below the 500 target. Native additions are bounded and rely
+on explicit context. See [PaniniVM report](PANINI_VM_REFERENCE.md),
+[native source/fixture map](../sanskrit_engine/data/native_extension_025.tsv)
+and [remaining-rule audit](REMAINING_RULES.tsv).
 
 ### Previous checkpoint — 0.13.1
 
@@ -66,3 +67,4 @@ only when its acceptance evidence is recorded.
 | 0.22.0 | Added optional pinned Vidyut backend and 877 source-matched reference witnesses, 828 new mapped IDs, including 689 new term-changing trace events. 141 passing tests with the optional backend. Native count unchanged; 3,060 lack either mapping. |
 | 0.23.0 | Added pinned Rust typed replay bridge and 834 new, source-matched rule IDs from passing integration-test traces; 707 term-changing. 146 local tests passed, 3,096 upstream tests passed. Union 1,757, 2,226 remaining. |
 | 0.24.0 | New pinned Rust protocol-2 bridge, 273 net reference mappings, 218 visible term changes; 151 local tests and 3,456 upstream tests passed. Union 2,030, 1,953 remaining. |
+| 0.25.0 | 127 new bounded native IDs and 104 exact-source live PaniniVM reference IDs; union 2,261 with 1,722 remaining. 170 local tests passed; 938 targeted upstream tests passed in each of two independent executions. |

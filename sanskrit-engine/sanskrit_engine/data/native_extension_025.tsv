@@ -1,0 +1,128 @@
+rule_id	source_text	handler	positive_negative_fixture
+1.1.3	इको गुणवृद्धी	metarules.grade_ik	test_metarules_native.MetaRulesNativeTests.test_ik_grade_and_rapara
+1.1.7	हलोऽनन्तराः संयोगः	metarules.consonant_clusters	test_metarules_native.MetaRulesNativeTests.test_phonetic_designations
+1.1.8	मुखनासिकावचनोऽनुनासिकः	metarules.nasal_designation	test_metarules_native.MetaRulesNativeTests.test_phonetic_designations
+1.1.9	तुल्यास्यप्रयत्नं सवर्णम्	metarules.savarna_pair	test_metarules_native.MetaRulesNativeTests.test_phonetic_designations
+1.1.10	नाज्झलौ	metarules.savarna_pair	test_metarules_native.MetaRulesNativeTests.test_phonetic_designations
+1.1.44	न वेति विभाषा	metarules.optional_instruction	test_metarules_native.MetaRulesNativeTests.test_option_and_replacement
+1.1.45	इग्यणः सम्प्रसारणम्	metarules.samprasarana	test_metarules_native.MetaRulesNativeTests.test_option_and_replacement
+1.1.48	एच इग्घ्रस्वादेशे	metarules.ec_shortening	test_metarules_native.MetaRulesNativeTests.test_option_and_replacement
+1.1.49	षष्ठी स्थानेयोगा	metarules.instruction_target	test_metarules_native.MetaRulesNativeTests.test_case_addressing
+1.1.50	स्थानेऽन्तरतमः	metarules.closest_substitute	test_metarules_native.MetaRulesNativeTests.test_case_addressing
+1.1.51	उरँण् रपरः	metarules.grade_ik	test_metarules_native.MetaRulesNativeTests.test_ik_grade_and_rapara
+1.1.54	आदेः परस्य	metarules.replace_initial	test_metarules_native.MetaRulesNativeTests.test_case_addressing
+1.1.56	स्थानिवदादेशोऽनल्विधौ	metarules.retained_features	test_metarules_native.MetaRulesNativeTests.test_case_addressing
+1.1.60	अदर्शनं लोपः	metarules.lopa	test_metarules_native.MetaRulesNativeTests.test_lopa_provenance
+1.1.61	प्रत्ययस्य लुक्‌श्लुलुपः	metarules.lopa	test_metarules_native.MetaRulesNativeTests.test_lopa_provenance
+1.1.62	प्रत्ययलोपे प्रत्ययलक्षणम्	metarules.affix_effect	test_metarules_native.MetaRulesNativeTests.test_lopa_provenance
+1.1.63	न लुमताऽङ्गस्य	metarules.affix_effect	test_metarules_native.MetaRulesNativeTests.test_lopa_provenance
+1.1.66	तस्मिन्निति निर्दिष्टे पूर्वस्य	metarules.instruction_target	test_metarules_native.MetaRulesNativeTests.test_case_addressing
+1.1.67	तस्मादित्युत्तरस्य	metarules.instruction_target	test_metarules_native.MetaRulesNativeTests.test_case_addressing
+1.1.68	स्वं रूपं शब्दस्याशब्दसंज्ञा	metarules.expression_matches	test_metarules_native.MetaRulesNativeTests.test_reference_meaning
+1.1.69	अणुदित् सवर्णस्य चाप्रत्ययः	metarules.eligible_savarna	test_metarules_native.MetaRulesNativeTests.test_reference_meaning
+1.1.70	तपरस्तत्कालस्य	metarules.tapara	test_metarules_native.MetaRulesNativeTests.test_reference_meaning
+1.1.71	आदिरन्त्येन सहेता	metarules.pratyahara	test_metarules_native.MetaRulesNativeTests.test_reference_meaning
+1.1.72	येन विधिस्तदन्तस्य	metarules.ending_target	test_metarules_native.MetaRulesNativeTests.test_reference_meaning
+1.2.27	ऊकालोऽज्झ्रस्वदीर्घप्लुतः	metarules.vowel_quantity	test_metarules_native.MetaRulesNativeTests.test_vowel_quantity_and_accent
+1.2.28	अचश्च	metarules.vowel_quantity	test_metarules_native.MetaRulesNativeTests.test_vowel_quantity_and_accent
+1.2.29	उच्चैरुदात्तः	metarules.accent_designation	test_metarules_native.MetaRulesNativeTests.test_vowel_quantity_and_accent
+1.2.30	नीचैरनुदात्तः	metarules.accent_designation	test_metarules_native.MetaRulesNativeTests.test_vowel_quantity_and_accent
+1.2.31	समाहारः स्वरितः	metarules.accent_designation	test_metarules_native.MetaRulesNativeTests.test_vowel_quantity_and_accent
+1.2.32	तस्यादित उदात्तमर्धह्रस्वम्	metarules.svarita_initial	test_metarules_native.MetaRulesNativeTests.test_vowel_quantity_and_accent
+1.2.41	अपृक्त एकाल् प्रत्ययः	metarules.aprkta	test_metarules_native.MetaRulesNativeTests.test_aprkta_and_compound
+1.2.43	प्रथमानिर्दिष्टं समास उपसर्जनम्	metarules.upasarjana	test_metarules_native.MetaRulesNativeTests.test_aprkta_and_compound
+1.3.10	यथासंख्यमनुदेशः समानाम्	metarules.yathasamkhya	test_metarules_native.MetaRulesNativeTests.test_aprkta_and_compound
+1.4.2	विप्रतिषेधे परं कार्यम्	paribhasha.equal_strength_pair	test_metarules_native.MetaRulesNativeTests.test_boundary_and_precedence
+1.4.26	पराजेरसोढः	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.27	वारणार्थानां ईप्सितः	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.28	अन्तर्द्धौ येनादर्शनमिच्छति	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.29	आख्यातोपयोगे	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.30	जनिकर्तुः प्रकृतिः	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.31	भुवः प्रभवः	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.34	श्लाघह्नुङ्स्थाशपां ज्ञीप्स्यमानः	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.39	राधीक्ष्योर्यस्य विप्रश्नः	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.40	प्रत्याङ्भ्यां श्रुवः पूर्वस्य कर्ता	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.41	अनुप्रतिगृणश्च	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.43	दिवः कर्म च	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.44	परिक्रयणे सम्प्रदानमन्यतरस्याम्	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.46	अधिशीङ्स्थाऽऽसां कर्म	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.47	अभिनिविशश्च	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.48	उपान्वध्याङ्वसः	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.51	अकथितं च	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.53	हृक्रोरन्यतरस्याम्	contextual_rules.contextual_roles	test_contextual_native.ContextualNativeTests.test_karaka_positive_and_near_miss
+1.4.84	अनुर्लक्षणे	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.85	तृतीयाऽर्थे	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.86	हीने	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.87	उपोऽधिके च	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.88	अपपरी वर्जने	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.89	आङ् मर्यादावचने	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.90	लक्षणेत्थम्भूताख्यानभागवीप्सासु प्रतिपर्यनवः	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.91	अभिरभागे	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.92	प्रतिः प्रतिनिधिप्रतिदानयोः	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.93	अधिपरी अनर्थकौ	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.94	सुः पूजायाम्	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.95	अतिरतिक्रमणे च	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.96	अपिः पदार्थसम्भावनान्ववसर्गगर्हासमुच्चयेषु	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.97	अधिरीश्वरे	contextual_rules.particle_designation	test_contextual_native.ContextualNativeTests.test_particle_conditions
+1.4.101	तिङस्त्रीणि त्रीणि प्रथममध्यमोत्तमाः	metarules.ting_designations	test_metarules_native.MetaRulesNativeTests.test_suffix_position_and_person
+1.4.102	तान्येकवचनद्विवचनबहुवचनान्येकशः	metarules.ting_designations	test_metarules_native.MetaRulesNativeTests.test_suffix_position_and_person
+1.4.103	सुपः	metarules.sup_designations	test_metarules_native.MetaRulesNativeTests.test_suffix_position_and_person
+1.4.104	विभक्तिश्च	metarules.ting_designations	test_metarules_native.MetaRulesNativeTests.test_suffix_position_and_person
+1.4.105	युष्मद्युपपदे समानाधिकरणे स्थानिन्यपि मध्यमः	metarules.verb_person	test_metarules_native.MetaRulesNativeTests.test_suffix_position_and_person
+1.4.107	अस्मद्युत्तमः	metarules.verb_person	test_metarules_native.MetaRulesNativeTests.test_suffix_position_and_person
+1.4.108	शेषे प्रथमः	metarules.verb_person	test_metarules_native.MetaRulesNativeTests.test_suffix_position_and_person
+1.4.109	परः संनिकर्षः संहिता	metarules.speech_boundary	test_metarules_native.MetaRulesNativeTests.test_boundary_and_precedence
+1.4.110	विरामोऽवसानम्	metarules.speech_boundary	test_metarules_native.MetaRulesNativeTests.test_boundary_and_precedence
+2.3.3	तृतीया च होश्छन्दसि	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.4	अन्तराऽन्तरेण युक्ते	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.7	सप्तमीपञ्चम्यौ कारकमध्ये	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.8	कर्मप्रवचनीययुक्ते द्वितीया	contextual_rules.particle_case	test_contextual_native.ContextualNativeTests.test_particle_case
+2.3.9	यस्मादधिकं यस्य चेश्वरवचनं तत्र सप्तमी	contextual_rules.particle_case	test_contextual_native.ContextualNativeTests.test_particle_case
+2.3.10	पञ्चमी अपाङ्परिभिः	contextual_rules.particle_case	test_contextual_native.ContextualNativeTests.test_particle_case
+2.3.11	प्रतिनिधिप्रतिदाने च यस्मात्‌	contextual_rules.particle_case	test_contextual_native.ContextualNativeTests.test_particle_case
+2.3.14	क्रियार्थोपपदस्य च कर्मणि स्थानिनः	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.15	तुमर्थाच्च भाववचनात्‌	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.17	मन्यकर्मण्यनादरे विभाषाऽप्राणिषु	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.20	येनाङ्गविकारः	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.22	संज्ञोऽन्यतरस्यां कर्मणि	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.24	अकर्तर्यृणे पञ्चमी	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.25	विभाषा गुणेऽस्त्रियाम्‌	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.29	अन्यारादितरर्त्तेदिक्‌शब्दाञ्चूत्तरपदाजाहियुक्ते	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.30	षष्ठ्यतसर्थप्रत्ययेन	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.31	एनपा द्वितीया	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.32	पृथग्विनानानाभिस्तृतीयाऽन्यतरस्याम्‌	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.33	करणे च स्तोकाल्पकृच्छ्रकतिपयस्यासत्त्ववचनस्य	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.34	दूरान्तिकार्थैः षष्ठ्यन्यतरस्याम्‌	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.35	दूरान्तिकार्थेभ्यो द्वितीया च	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.37	यस्य च भावेन भावलक्षणम्‌	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.38	षष्ठी चानादरे	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.39	स्वामीश्वराधिपतिदायादसाक्षिप्रतिभूप्रसूतैश्च	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.40	आयुक्तकुशलाभ्यां चासेवायाम्‌	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.41	यतश्च निर्धारणम्‌	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.42	पञ्चमी विभक्ते	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.43	साधुनिपुणाभ्याम् अर्चायां सप्तम्यप्रतेः	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.44	प्रसितोत्सुकाभ्यां तृतीया च	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.45	नक्षत्रे च लुपि	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.51	ज्ञोऽविदर्थस्य करणे	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.52	अधीगर्थदयेशां कर्मणि	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.53	कृञः प्रतियत्ने	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.54	रुजार्थानां भाववचनानामज्वरेः	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.55	आशिषि नाथः	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.56	जासिनिप्रहणनाटक्राथपिषां हिंसायाम्‌	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.57	व्यवहृपणोः समर्थयोः	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.58	दिवस्तदर्थस्य	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.59	विभाषोपसर्गे	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.60	द्वितीया ब्राह्मणे	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.61	प्रेष्यब्रुवोर्हविषो देवतासम्प्रदाने	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.62	चतुर्थ्यर्थे बहुलं छन्दसि	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.63	यजेश्च करणे	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.64	कृत्वोऽर्थप्रयोगे कालेऽधिकरणे	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.65	कर्तृकर्मणोः कृति	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.66	उभयप्राप्तौ कर्मणि	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.67	क्तस्य च वर्तमाने	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.68	अधिकरणवाचिनश्च	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.69	न लोकाव्ययनिष्ठाखलर्थतृनाम्‌	contextual_rules.genitive_prohibition	test_contextual_native.ContextualNativeTests.test_prohibitions
+2.3.70	अकेनोर्भविष्यदाधमर्ण्ययोः	contextual_rules.genitive_prohibition	test_contextual_native.ContextualNativeTests.test_prohibitions
+2.3.71	कृत्यानां कर्तरि वा	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.72	तुल्यार्थैरतुलोपमाभ्यां तृतीयाऽन्यतरस्याम्‌	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases
+2.3.73	चतुर्थी चाशिष्यायुष्यमद्रभद्रकुशलसुखार्थहितैः	contextual_rules.specific_cases	test_contextual_native.ContextualNativeTests.test_special_cases

@@ -1,14 +1,14 @@
 rule_id	status	handler	reference_status	reference_witness	reference_event	combined_status	reference_backend	reference_source_alignment
 1.1.1	bounded	designations.designation: vṛddhi in the supported vowel inventory	unmapped			native		
 1.1.2	bounded	designations.designation: guṇa in the supported vowel inventory	unmapped			native		
-1.1.3	unmapped		unmapped			unmapped		
+1.1.3	bounded	metarules.grade_ik: bounded explicit-context operation	unmapped			native		
 1.1.4	bounded	designations.grade_before: block grade when root deletion before ārdhadhātuka is established	unmapped			native		
 1.1.5	bounded	designations.grade_before: block grade before kit, git or ṅit suffixes	unmapped			native		
 1.1.6	bounded	designations.grade_before: block grade for dīdhī, vevī and the iṭ augment	witnessed	R0054	unchanged_or_initial_terms	both	python	exact
-1.1.7	unmapped		unmapped			unmapped		
-1.1.8	unmapped		unmapped			unmapped		
-1.1.9	unmapped		unmapped			unmapped		
-1.1.10	unmapped		unmapped			unmapped		
+1.1.7	bounded	metarules.consonant_clusters: bounded explicit-context operation	unmapped			native		
+1.1.8	bounded	metarules.nasal_designation: bounded explicit-context operation	unmapped			native		
+1.1.9	bounded	metarules.savarna_pair: bounded explicit-context operation	unmapped			native		
+1.1.10	bounded	metarules.savarna_pair: bounded explicit-context operation	unmapped			native		
 1.1.11	unmapped		witnessed	X0626	unchanged_or_initial_terms	reference	rust	exact
 1.1.12	unmapped		witnessed	X0627	unchanged_or_initial_terms	reference	rust	exact
 1.1.13	unmapped		unmapped			unmapped		
@@ -42,35 +42,35 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 1.1.41	unmapped		witnessed	X0017	unchanged_or_initial_terms	reference	rust	exact
 1.1.42	unmapped		witnessed	R0013	unchanged_or_initial_terms	reference	python	exact
 1.1.43	unmapped		witnessed	R0001	unchanged_or_initial_terms	reference	python	exact
-1.1.44	unmapped		unmapped			unmapped		
-1.1.45	unmapped		unmapped			unmapped		
+1.1.44	bounded	metarules.optional_instruction: bounded explicit-context operation	unmapped			native		
+1.1.45	bounded	metarules.samprasarana: bounded explicit-context operation	unmapped			native		
 1.1.46	bounded	augments.attach: place ṭit and kit augments	unmapped			native		
 1.1.47	bounded	augments.attach: place mit augment after final vowel	unmapped			native		
-1.1.48	unmapped		unmapped			unmapped		
-1.1.49	unmapped		unmapped			unmapped		
-1.1.50	unmapped		unmapped			unmapped		
-1.1.51	unmapped		unmapped			unmapped		
+1.1.48	bounded	metarules.ec_shortening: bounded explicit-context operation	unmapped			native		
+1.1.49	bounded	metarules.instruction_target: bounded explicit-context operation	unmapped			native		
+1.1.50	bounded	metarules.closest_substitute: bounded explicit-context operation	unmapped			native		
+1.1.51	bounded	metarules.grade_ik: bounded explicit-context operation	unmapped			native		
 1.1.52	unmapped		witnessed	Y0052	changed_terms	reference	rust_current	exact
 1.1.53	unmapped		witnessed	Y0005	changed_terms	reference	rust_current	exact
-1.1.54	unmapped		unmapped			unmapped		
+1.1.54	bounded	metarules.replace_initial: bounded explicit-context operation	unmapped			native		
 1.1.55	unmapped		witnessed	Y0016	changed_terms	reference	rust_current	exact
-1.1.56	unmapped		unmapped			unmapped		
+1.1.56	bounded	metarules.retained_features: bounded explicit-context operation	unmapped			native		
 1.1.57	unmapped		unmapped			unmapped		
 1.1.58	unmapped		unmapped			unmapped		
 1.1.59	unmapped		unmapped			unmapped		
-1.1.60	unmapped		unmapped			unmapped		
-1.1.61	unmapped		unmapped			unmapped		
-1.1.62	unmapped		unmapped			unmapped		
-1.1.63	unmapped		unmapped			unmapped		
+1.1.60	bounded	metarules.lopa: bounded explicit-context operation	unmapped			native		
+1.1.61	bounded	metarules.lopa: bounded explicit-context operation	unmapped			native		
+1.1.62	bounded	metarules.affix_effect: bounded explicit-context operation	unmapped			native		
+1.1.63	bounded	metarules.affix_effect: bounded explicit-context operation	unmapped			native		
 1.1.64	bounded	positions.ti: final vowel and following phonemes	unmapped			native		
 1.1.65	bounded	positions.upadha: penultimate phoneme	unmapped			native		
-1.1.66	unmapped		unmapped			unmapped		
-1.1.67	unmapped		unmapped			unmapped		
-1.1.68	unmapped		unmapped			unmapped		
-1.1.69	unmapped		unmapped			unmapped		
-1.1.70	unmapped		unmapped			unmapped		
-1.1.71	unmapped		unmapped			unmapped		
-1.1.72	unmapped		unmapped			unmapped		
+1.1.66	bounded	metarules.instruction_target: bounded explicit-context operation	unmapped			native		
+1.1.67	bounded	metarules.instruction_target: bounded explicit-context operation	unmapped			native		
+1.1.68	bounded	metarules.expression_matches: bounded explicit-context operation	unmapped			native		
+1.1.69	bounded	metarules.eligible_savarna: bounded explicit-context operation	unmapped			native		
+1.1.70	bounded	metarules.tapara: bounded explicit-context operation	unmapped			native		
+1.1.71	bounded	metarules.pratyahara: bounded explicit-context operation	unmapped			native		
+1.1.72	bounded	metarules.ending_target: bounded explicit-context operation	unmapped			native		
 1.1.73	unmapped		witnessed	R0419	changed_terms	reference	python	exact
 1.1.74	unmapped		witnessed	R0013	unchanged_or_initial_terms	reference	python	exact
 1.1.75	unmapped		unmapped			unmapped		
@@ -100,12 +100,12 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 1.2.24	unmapped		witnessed	R0426	unchanged_or_initial_terms	reference	python	exact
 1.2.25	unmapped		witnessed	R0449	unchanged_or_initial_terms	reference	python	exact
 1.2.26	unmapped		witnessed	R0137	unchanged_or_initial_terms	reference	python	exact
-1.2.27	unmapped		unmapped			unmapped		
-1.2.28	unmapped		unmapped			unmapped		
-1.2.29	unmapped		unmapped			unmapped		
-1.2.30	unmapped		unmapped			unmapped		
-1.2.31	unmapped		unmapped			unmapped		
-1.2.32	unmapped		unmapped			unmapped		
+1.2.27	bounded	metarules.vowel_quantity: bounded explicit-context operation	unmapped			native		
+1.2.28	bounded	metarules.vowel_quantity: bounded explicit-context operation	unmapped			native		
+1.2.29	bounded	metarules.accent_designation: bounded explicit-context operation	unmapped			native		
+1.2.30	bounded	metarules.accent_designation: bounded explicit-context operation	unmapped			native		
+1.2.31	bounded	metarules.accent_designation: bounded explicit-context operation	unmapped			native		
+1.2.32	bounded	metarules.svarita_initial: bounded explicit-context operation	unmapped			native		
 1.2.33	unmapped		unmapped			unmapped		
 1.2.34	unmapped		unmapped			unmapped		
 1.2.35	unmapped		unmapped			unmapped		
@@ -114,9 +114,9 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 1.2.38	unmapped		unmapped			unmapped		
 1.2.39	unmapped		unmapped			unmapped		
 1.2.40	unmapped		unmapped			unmapped		
-1.2.41	unmapped		unmapped			unmapped		
+1.2.41	bounded	metarules.aprkta: bounded explicit-context operation	unmapped			native		
 1.2.42	unmapped		witnessed	X0008	unchanged_or_initial_terms	reference	rust	exact
-1.2.43	unmapped		unmapped			unmapped		
+1.2.43	bounded	metarules.upasarjana: bounded explicit-context operation	unmapped			native		
 1.2.44	unmapped		unmapped			unmapped		
 1.2.45	bounded	samjna.pratipadika: meaningful non-root non-affix	witnessed	R0001	unchanged_or_initial_terms	both	python	exact
 1.2.46	bounded	samjna.pratipadika: kṛt, taddhita and compounds	witnessed	R0010	unchanged_or_initial_terms	both	python	exact
@@ -156,7 +156,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 1.3.7	bounded	it_rules.identify: initial cuṭū of a suffix with explicit retention	witnessed	R0001	unchanged_or_initial_terms	both	python	exact
 1.3.8	bounded	it_rules.identify: initial laśaku of a suffix excluding taddhita	witnessed	R0003	unchanged_or_initial_terms	both	python	exact
 1.3.9	bounded	affixes.strip_markers: deletion of designated it sounds	witnessed	R0001	changed_terms	both	python	exact
-1.3.10	unmapped		unmapped			unmapped		
+1.3.10	bounded	metarules.yathasamkhya: bounded explicit-context operation	unmapped			native		
 1.3.11	unmapped		unmapped			unmapped		
 1.3.12	unmapped		witnessed	R0002	unchanged_or_initial_terms	reference	python	exact
 1.3.13	unmapped		witnessed	Y0032	unchanged_or_initial_terms	reference	rust_current	reviewed_orthographic_variant
@@ -241,7 +241,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 1.3.92	unmapped		witnessed	R0425	unchanged_or_initial_terms	reference	python	exact
 1.3.93	unmapped		witnessed	R0053	unchanged_or_initial_terms	reference	python	exact
 1.4.1	unmapped		unmapped			unmapped		
-1.4.2	unmapped		unmapped			unmapped		
+1.4.2	bounded	paribhasha.equal_strength_pair: bounded explicit-context operation	unmapped			native		
 1.4.3	unmapped		witnessed	R0058	unchanged_or_initial_terms	reference	python	exact
 1.4.4	unmapped		witnessed	X0624	unchanged_or_initial_terms	reference	rust	exact
 1.4.5	unmapped		witnessed	X0661	unchanged_or_initial_terms	reference	rust	exact
@@ -265,34 +265,34 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 1.4.23	unmapped		unmapped			unmapped		
 1.4.24	bounded	karaka.designate: stable reference at separation	unmapped			native		
 1.4.25	bounded	karaka.designate: cause of fear	unmapped			native		
-1.4.26	unmapped		unmapped			unmapped		
-1.4.27	unmapped		unmapped			unmapped		
-1.4.28	unmapped		unmapped			unmapped		
-1.4.29	unmapped		unmapped			unmapped		
-1.4.30	unmapped		unmapped			unmapped		
-1.4.31	unmapped		unmapped			unmapped		
+1.4.26	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
+1.4.27	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
+1.4.28	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
+1.4.29	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
+1.4.30	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
+1.4.31	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
 1.4.32	bounded	karaka.designate: intended recipient	unmapped			native		
 1.4.33	bounded	karaka.designate: pleased experiencer	unmapped			native		
-1.4.34	unmapped		unmapped			unmapped		
+1.4.34	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
 1.4.35	bounded	karaka.designate: creditor in dhṛ construction	unmapped			native		
 1.4.36	bounded	karaka.designate: desired with spṛh	unmapped			native		
 1.4.37	bounded	karaka.designate: target of anger and related predicates	unmapped			native		
 1.4.38	bounded	karaka.designate: prefixed krudh and druh	unmapped			native		
-1.4.39	unmapped		unmapped			unmapped		
-1.4.40	unmapped		unmapped			unmapped		
-1.4.41	unmapped		unmapped			unmapped		
+1.4.39	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
+1.4.40	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
+1.4.41	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
 1.4.42	bounded	karaka.designate: most effective means	unmapped			native		
-1.4.43	unmapped		unmapped			unmapped		
-1.4.44	unmapped		unmapped			unmapped		
+1.4.43	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
+1.4.44	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
 1.4.45	bounded	karaka.designate: locus of action	unmapped			native		
-1.4.46	unmapped		unmapped			unmapped		
-1.4.47	unmapped		unmapped			unmapped		
-1.4.48	unmapped		unmapped			unmapped		
+1.4.46	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
+1.4.47	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
+1.4.48	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
 1.4.49	bounded	karaka.designate: most desired object	unmapped			native		
 1.4.50	bounded	karaka.designate: unwanted equally connected object	unmapped			native		
-1.4.51	unmapped		unmapped			unmapped		
+1.4.51	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
 1.4.52	bounded	karaka.causative_roles: causee in specified root classes	unmapped			native		
-1.4.53	unmapped		unmapped			unmapped		
+1.4.53	bounded	contextual_rules.contextual_roles: bounded explicit-context operation	unmapped			native		
 1.4.54	bounded	karaka.designate: independent doer	unmapped			native		
 1.4.55	bounded	karaka.causative_roles: instigator	unmapped			native		
 1.4.56	unmapped		unmapped			unmapped		
@@ -323,33 +323,33 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 1.4.81	unmapped		unmapped			unmapped		
 1.4.82	unmapped		unmapped			unmapped		
 1.4.83	unmapped		unmapped			unmapped		
-1.4.84	unmapped		unmapped			unmapped		
-1.4.85	unmapped		unmapped			unmapped		
-1.4.86	unmapped		unmapped			unmapped		
-1.4.87	unmapped		unmapped			unmapped		
-1.4.88	unmapped		unmapped			unmapped		
-1.4.89	unmapped		unmapped			unmapped		
-1.4.90	unmapped		unmapped			unmapped		
-1.4.91	unmapped		unmapped			unmapped		
-1.4.92	unmapped		unmapped			unmapped		
-1.4.93	unmapped		unmapped			unmapped		
-1.4.94	unmapped		unmapped			unmapped		
-1.4.95	unmapped		unmapped			unmapped		
-1.4.96	unmapped		unmapped			unmapped		
-1.4.97	unmapped		unmapped			unmapped		
+1.4.84	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.85	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.86	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.87	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.88	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.89	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.90	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.91	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.92	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.93	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.94	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.95	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.96	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
+1.4.97	bounded	contextual_rules.particle_designation: bounded explicit-context operation	unmapped			native		
 1.4.98	unmapped		unmapped			unmapped		
 1.4.99	unmapped		witnessed	Y0028	unchanged_or_initial_terms	reference	rust_current	exact
 1.4.100	unmapped		witnessed	Y0005	unchanged_or_initial_terms	reference	rust_current	exact
-1.4.101	unmapped		unmapped			unmapped		
-1.4.102	unmapped		unmapped			unmapped		
-1.4.103	unmapped		unmapped			unmapped		
-1.4.104	unmapped		unmapped			unmapped		
-1.4.105	unmapped		unmapped			unmapped		
+1.4.101	bounded	metarules.ting_designations: bounded explicit-context operation	unmapped			native		
+1.4.102	bounded	metarules.ting_designations: bounded explicit-context operation	unmapped			native		
+1.4.103	bounded	metarules.sup_designations: bounded explicit-context operation	unmapped			native		
+1.4.104	bounded	metarules.ting_designations: bounded explicit-context operation	unmapped			native		
+1.4.105	bounded	metarules.verb_person: bounded explicit-context operation	unmapped			native		
 1.4.106	unmapped		unmapped			unmapped		
-1.4.107	unmapped		unmapped			unmapped		
-1.4.108	unmapped		unmapped			unmapped		
-1.4.109	unmapped		unmapped			unmapped		
-1.4.110	unmapped		unmapped			unmapped		
+1.4.107	bounded	metarules.verb_person: bounded explicit-context operation	unmapped			native		
+1.4.108	bounded	metarules.verb_person: bounded explicit-context operation	unmapped			native		
+1.4.109	bounded	metarules.speech_boundary: bounded explicit-context operation	unmapped			native		
+1.4.110	bounded	metarules.speech_boundary: bounded explicit-context operation	unmapped			native		
 2.1.1	unmapped		unmapped			unmapped		
 2.1.2	unmapped		unmapped			unmapped		
 2.1.3	unmapped		unmapped			unmapped		
@@ -392,7 +392,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 2.1.40	unmapped		witnessed	X0664	unchanged_or_initial_terms	reference	rust	exact
 2.1.41	unmapped		witnessed	X0674	unchanged_or_initial_terms	reference	rust	exact
 2.1.42	unmapped		witnessed	X0675	unchanged_or_initial_terms	reference	rust	exact
-2.1.43	unmapped		unmapped			unmapped		
+2.1.43	unmapped		witnessed	dev.panini.sutra.CompoundAffixIdentityTest#debt compound requires locative yat and obligation together	compound_formed	reference	panini_vm	exact
 2.1.44	unmapped		witnessed	X0622	unchanged_or_initial_terms	reference	rust	exact
 2.1.45	unmapped		unmapped			unmapped		
 2.1.46	unmapped		witnessed	Y0201	unchanged_or_initial_terms	reference	rust_current	exact
@@ -404,12 +404,12 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 2.1.52	unmapped		witnessed	Y0004	unchanged_or_initial_terms	reference	rust_current	exact
 2.1.53	unmapped		unmapped			unmapped		
 2.1.54	unmapped		witnessed	X0676	unchanged_or_initial_terms	reference	rust	exact
-2.1.55	unmapped		unmapped			unmapped		
-2.1.56	unmapped		unmapped			unmapped		
+2.1.55	unmapped		witnessed	dev.panini.ashtadhyayi.SamasaDerivationTest#test UpamananiSamanyavacanaihSutra matches and forms Upamana compound	compound_formed	reference	panini_vm	exact
+2.1.56	unmapped		witnessed	dev.panini.ashtadhyayi.SamasaDerivationTest#test UpamitamVyaghradibhihSutra matches and forms Upamita compound	compound_formed	reference	panini_vm	exact
 2.1.57	unmapped		witnessed	X0066	unchanged_or_initial_terms	reference	rust	exact
 2.1.58	unmapped		unmapped			unmapped		
 2.1.59	unmapped		unmapped			unmapped		
-2.1.60	unmapped		unmapped			unmapped		
+2.1.60	unmapped		witnessed	dev.panini.ashtadhyayi.adhyaya2.KtaNanjStructureTest#classification preserves member spelling and explicit structure before boundary sandhi	compound_formed	reference	panini_vm	exact
 2.1.61	unmapped		witnessed	X0008	unchanged_or_initial_terms	reference	rust	exact
 2.1.62	unmapped		unmapped			unmapped		
 2.1.63	unmapped		unmapped			unmapped		
@@ -419,9 +419,9 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 2.1.67	unmapped		witnessed	X0677	unchanged_or_initial_terms	reference	rust	exact
 2.1.68	unmapped		unmapped			unmapped		
 2.1.69	unmapped		unmapped			unmapped		
-2.1.70	unmapped		unmapped			unmapped		
+2.1.70	unmapped		witnessed	dev.panini.ashtadhyayi.SamasaDerivationTest#test KumarahShramanadibhihSutra forms Tatpurusa compound with Shramanadi members	compound_formed	reference	panini_vm	exact
 2.1.71	unmapped		unmapped			unmapped		
-2.1.72	unmapped		unmapped			unmapped		
+2.1.72	unmapped		witnessed	dev.panini.ashtadhyayi.SamasaDerivationTest#test MayuravyamsakadayascaSutra matches and forms Mayuravyamsakadi compound	compound_formed	reference	panini_vm	exact
 2.2.1	unmapped		unmapped			unmapped		
 2.2.2	unmapped		unmapped			unmapped		
 2.2.3	unmapped		unmapped			unmapped		
@@ -441,98 +441,98 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 2.2.17	unmapped		unmapped			unmapped		
 2.2.18	unmapped		witnessed	X0040	unchanged_or_initial_terms	reference	rust	exact
 2.2.19	unmapped		witnessed	X0009	unchanged_or_initial_terms	reference	rust	exact
-2.2.20	unmapped		unmapped			unmapped		
+2.2.20	unmapped		witnessed	dev.panini.sutra.NamulUpapadaIdentityTest#exclusive namul prescription licenses the indeclinable compound	compound_formed	reference	panini_vm	exact
 2.2.21	unmapped		unmapped			unmapped		
 2.2.22	unmapped		unmapped			unmapped		
 2.2.23	unmapped		unmapped			unmapped		
 2.2.24	unmapped		witnessed	X0002	unchanged_or_initial_terms	reference	rust	exact
-2.2.25	unmapped		unmapped			unmapped		
+2.2.25	unmapped		witnessed	dev.panini.ashtadhyayi.SamasaDerivationTest#test SamkhyayaAsannaduradhikaSutra forms approximate Bahuvrihi compound	compound_formed	reference	panini_vm	exact
 2.2.26	unmapped		unmapped			unmapped		
-2.2.27	unmapped		unmapped			unmapped		
+2.2.27	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#combat vowel changes preserve preceding consonants and both member identities	compound_formed	reference	panini_vm	exact
 2.2.28	unmapped		witnessed	Y0026	unchanged_or_initial_terms	reference	rust_current	exact
 2.2.29	unmapped		witnessed	Y0002	unchanged_or_initial_terms	reference	rust_current	reviewed_orthographic_variant
-2.2.30	unmapped		unmapped			unmapped		
+2.2.30	unmapped		witnessed	dev.panini.derivation.SamasaEngineTest#derives Pancami Tatpurusa compound chora-bhayam	compound_formed	reference	panini_vm	exact
 2.2.31	unmapped		unmapped			unmapped		
 2.2.32	unmapped		unmapped			unmapped		
 2.2.33	unmapped		unmapped			unmapped		
-2.2.34	unmapped		unmapped			unmapped		
+2.2.34	unmapped		witnessed	dev.panini.derivation.SamasaEngineTest#derives Dvandva compound ramalaksmanau	compound_formed	reference	panini_vm	exact
 2.2.35	unmapped		unmapped			unmapped		
 2.2.36	unmapped		unmapped			unmapped		
 2.2.37	unmapped		unmapped			unmapped		
 2.2.38	unmapped		unmapped			unmapped		
 2.3.1	unmapped		unmapped			unmapped		
 2.3.2	bounded	karaka.select_case: unexpressed object	unmapped			native		
-2.3.3	unmapped		unmapped			unmapped		
-2.3.4	unmapped		unmapped			unmapped		
+2.3.3	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.4	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
 2.3.5	bounded	karaka.special_case: continuous extent	unmapped			native		
 2.3.6	bounded	karaka.special_case: completed result and extent	unmapped			native		
-2.3.7	unmapped		unmapped			unmapped		
-2.3.8	unmapped		unmapped			unmapped		
-2.3.9	unmapped		unmapped			unmapped		
-2.3.10	unmapped		unmapped			unmapped		
-2.3.11	unmapped		unmapped			unmapped		
+2.3.7	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.8	bounded	contextual_rules.particle_case: bounded explicit-context operation	unmapped			native		
+2.3.9	bounded	contextual_rules.particle_case: bounded explicit-context operation	unmapped			native		
+2.3.10	bounded	contextual_rules.particle_case: bounded explicit-context operation	unmapped			native		
+2.3.11	bounded	contextual_rules.particle_case: bounded explicit-context operation	unmapped			native		
 2.3.12	bounded	karaka.select_case: motion destination alternatives	unmapped			native		
 2.3.13	bounded	karaka.select_case: recipient	unmapped			native		
-2.3.14	unmapped		unmapped			unmapped		
-2.3.15	unmapped		unmapped			unmapped		
+2.3.14	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.15	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
 2.3.16	bounded	karaka.governed_case: licensed governors	unmapped			native		
-2.3.17	unmapped		unmapped			unmapped		
+2.3.17	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
 2.3.18	bounded	karaka.select_case: agent and instrument	unmapped			native		
 2.3.19	bounded	karaka.special_case: subordinate accompaniment	unmapped			native		
-2.3.20	unmapped		unmapped			unmapped		
+2.3.20	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
 2.3.21	bounded	karaka.special_case: characteristic of a state	unmapped			native		
-2.3.22	unmapped		unmapped			unmapped		
+2.3.22	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
 2.3.23	bounded	karaka.cause_case: ordinary cause	unmapped			native		
-2.3.24	unmapped		unmapped			unmapped		
-2.3.25	unmapped		unmapped			unmapped		
+2.3.24	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.25	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
 2.3.26	bounded	karaka.cause_case: explicit hetu	unmapped			native		
 2.3.27	bounded	karaka.cause_case: pronoun alternative	unmapped			native		
 2.3.28	bounded	karaka.select_case: source	unmapped			native		
-2.3.29	unmapped		unmapped			unmapped		
-2.3.30	unmapped		unmapped			unmapped		
-2.3.31	unmapped		unmapped			unmapped		
-2.3.32	unmapped		unmapped			unmapped		
-2.3.33	unmapped		unmapped			unmapped		
-2.3.34	unmapped		unmapped			unmapped		
-2.3.35	unmapped		unmapped			unmapped		
+2.3.29	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.30	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.31	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.32	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.33	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.34	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.35	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
 2.3.36	bounded	karaka.select_case: locus	unmapped			native		
-2.3.37	unmapped		unmapped			unmapped		
-2.3.38	unmapped		unmapped			unmapped		
-2.3.39	unmapped		unmapped			unmapped		
-2.3.40	unmapped		unmapped			unmapped		
-2.3.41	unmapped		unmapped			unmapped		
-2.3.42	unmapped		unmapped			unmapped		
-2.3.43	unmapped		unmapped			unmapped		
-2.3.44	unmapped		unmapped			unmapped		
-2.3.45	unmapped		unmapped			unmapped		
+2.3.37	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.38	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.39	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.40	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.41	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.42	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.43	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.44	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.45	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
 2.3.46	bounded	karaka.select_case: licensed stem-only nominative	unmapped			native		
 2.3.47	bounded	karaka.special_case: address	unmapped			native		
 2.3.48	unmapped		witnessed	Y0008	unchanged_or_initial_terms	reference	rust_current	reviewed_orthographic_variant
 2.3.49	unmapped		witnessed	R0035	unchanged_or_initial_terms	reference	python	exact
 2.3.50	bounded	karaka.special_case: residual relation	unmapped			native		
-2.3.51	unmapped		unmapped			unmapped		
-2.3.52	unmapped		unmapped			unmapped		
-2.3.53	unmapped		unmapped			unmapped		
-2.3.54	unmapped		unmapped			unmapped		
-2.3.55	unmapped		unmapped			unmapped		
-2.3.56	unmapped		unmapped			unmapped		
-2.3.57	unmapped		unmapped			unmapped		
-2.3.58	unmapped		unmapped			unmapped		
-2.3.59	unmapped		unmapped			unmapped		
-2.3.60	unmapped		unmapped			unmapped		
-2.3.61	unmapped		unmapped			unmapped		
-2.3.62	unmapped		unmapped			unmapped		
-2.3.63	unmapped		unmapped			unmapped		
-2.3.64	unmapped		unmapped			unmapped		
-2.3.65	unmapped		unmapped			unmapped		
-2.3.66	unmapped		unmapped			unmapped		
-2.3.67	unmapped		unmapped			unmapped		
-2.3.68	unmapped		unmapped			unmapped		
-2.3.69	unmapped		unmapped			unmapped		
-2.3.70	unmapped		unmapped			unmapped		
-2.3.71	unmapped		unmapped			unmapped		
-2.3.72	unmapped		unmapped			unmapped		
-2.3.73	unmapped		unmapped			unmapped		
+2.3.51	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.52	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.53	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.54	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.55	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.56	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.57	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.58	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.59	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.60	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.61	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.62	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.63	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.64	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.65	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.66	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.67	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.68	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.69	bounded	contextual_rules.genitive_prohibition: bounded explicit-context operation	unmapped			native		
+2.3.70	bounded	contextual_rules.genitive_prohibition: bounded explicit-context operation	unmapped			native		
+2.3.71	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.72	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
+2.3.73	bounded	contextual_rules.specific_cases: bounded explicit-context operation	unmapped			native		
 2.4.1	unmapped		witnessed	Y0004	unchanged_or_initial_terms	reference	rust_current	exact
 2.4.2	unmapped		unmapped			unmapped		
 2.4.3	unmapped		unmapped			unmapped		
@@ -618,7 +618,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 2.4.83	unmapped		witnessed	X0017	changed_terms	reference	rust	exact
 2.4.84	unmapped		unmapped			unmapped		
 2.4.85	unmapped		witnessed	R0019	changed_terms	reference	python	exact
-3.1.1	unmapped		unmapped			unmapped		
+3.1.1	unmapped		witnessed	dev.panini.ashtadhyayi.SandhiPhonologicalTransformationTest#visarga rule consumes recorded rutva provenance	state_change	reference	panini_vm	exact
 3.1.2	unmapped		unmapped			unmapped		
 3.1.3	unmapped		witnessed	X0004	changed_terms	reference	rust	exact
 3.1.4	unmapped		unmapped			unmapped		
@@ -629,13 +629,13 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 3.1.9	unmapped		witnessed	X0625	unchanged_or_initial_terms	reference	rust	exact
 3.1.10	unmapped		unmapped			unmapped		
 3.1.11	unmapped		witnessed	X0070	unchanged_or_initial_terms	reference	rust	exact
-3.1.12	unmapped		unmapped			unmapped		
+3.1.12	unmapped		witnessed	dev.panini.ganapatha.GanaPathaTest#batch patronymic sutras select their distinct affixes	state_change	reference	panini_vm	exact
 3.1.13	unmapped		witnessed	Y0195	unchanged_or_initial_terms	reference	rust_current	reviewed_orthographic_variant
 3.1.14	unmapped		witnessed	X0712	unchanged_or_initial_terms	reference	rust	exact
 3.1.15	unmapped		witnessed	Y0204	unchanged_or_initial_terms	reference	rust_current	reviewed_orthographic_variant
 3.1.16	unmapped		unmapped			unmapped		
 3.1.17	unmapped		witnessed	X0713	unchanged_or_initial_terms	reference	rust	exact
-3.1.18	unmapped		unmapped			unmapped		
+3.1.18	unmapped		witnessed	dev.panini.ganapatha.GanaPathaTest#batch patronymic sutras select their distinct affixes	state_change	reference	panini_vm	exact
 3.1.19	unmapped		witnessed	X0679	unchanged_or_initial_terms	reference	rust	exact
 3.1.20	unmapped		witnessed	X0120	changed_terms	reference	rust	exact
 3.1.21	unmapped		unmapped			unmapped		
@@ -702,7 +702,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 3.1.82	unmapped		unmapped			unmapped		
 3.1.83	unmapped		witnessed	X0027	changed_terms	reference	rust	exact
 3.1.84	unmapped		unmapped			unmapped		
-3.1.85	unmapped		unmapped			unmapped		
+3.1.85	unmapped		witnessed	dev.panini.derivation.ThirdPadaEndingVarnaTest#vedic mi substitute preserves untouched vowel and ending identity	state_change	reference	panini_vm	exact
 3.1.86	unmapped		unmapped			unmapped		
 3.1.87	unmapped		unmapped			unmapped		
 3.1.88	unmapped		unmapped			unmapped		
@@ -710,7 +710,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 3.1.90	unmapped		unmapped			unmapped		
 3.1.91	unmapped		unmapped			unmapped		
 3.1.92	unmapped		unmapped			unmapped		
-3.1.93	unmapped		unmapped			unmapped		
+3.1.93	unmapped		witnessed	dev.panini.derivation.AshirlingTest#vidhiling is unchanged	state_change	reference	panini_vm	exact
 3.1.94	unmapped		unmapped			unmapped		
 3.1.95	unmapped		unmapped			unmapped		
 3.1.96	unmapped		witnessed	R0065	changed_terms	reference	python	exact
@@ -893,7 +893,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 3.2.123	unmapped		unmapped			unmapped		
 3.2.124	unmapped		witnessed	R0016	changed_terms	reference	python	exact
 3.2.125	unmapped		unmapped			unmapped		
-3.2.126	unmapped		unmapped			unmapped		
+3.2.126	unmapped		witnessed	dev.panini.ashtadhyayi.adhyaya3.Batch10KrtSutrasTest#derives śatṛ affix via LaksanaghetvohKriyahSutra	state_change	reference	panini_vm	exact
 3.2.127	unmapped		witnessed	R0016	unchanged_or_initial_terms	reference	python	exact
 3.2.128	unmapped		witnessed	X0132	changed_terms	reference	rust	exact
 3.2.129	unmapped		witnessed	Y0023	changed_terms	reference	rust_current	exact
@@ -1069,7 +1069,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 3.3.111	unmapped		unmapped			unmapped		
 3.3.112	unmapped		unmapped			unmapped		
 3.3.113	unmapped		unmapped			unmapped		
-3.3.114	unmapped		unmapped			unmapped		
+3.3.114	unmapped		witnessed	dev.panini.ashtadhyayi.adhyaya3.Batch10GerundInfinitiveMoodSutrasTest#derives kta affix via NapumsakeBhaveKtahSutra	state_change	reference	panini_vm	exact
 3.3.115	unmapped		witnessed	R0096	changed_terms	reference	python	exact
 3.3.116	unmapped		unmapped			unmapped		
 3.3.117	unmapped		witnessed	Y0055	changed_terms	reference	rust_current	exact
@@ -1113,7 +1113,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 3.3.155	unmapped		unmapped			unmapped		
 3.3.156	unmapped		unmapped			unmapped		
 3.3.157	unmapped		unmapped			unmapped		
-3.3.158	unmapped		unmapped			unmapped		
+3.3.158	unmapped		witnessed	dev.panini.derivation.KrdantaEngineTest#tumun generates bhavitum and kartum	state_change	reference	panini_vm	exact
 3.3.159	unmapped		unmapped			unmapped		
 3.3.160	unmapped		unmapped			unmapped		
 3.3.161	unmapped		witnessed	R0003	changed_terms	reference	python	exact
@@ -1122,7 +1122,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 3.3.164	unmapped		unmapped			unmapped		
 3.3.165	unmapped		unmapped			unmapped		
 3.3.166	unmapped		unmapped			unmapped		
-3.3.167	unmapped		unmapped			unmapped		
+3.3.167	unmapped		witnessed	dev.panini.ashtadhyayi.adhyaya3.Batch10GerundInfinitiveMoodSutrasTest#derives tumun affix via KalaSamayaVelashuTumunSutra	state_change	reference	panini_vm	exact
 3.3.168	unmapped		unmapped			unmapped		
 3.3.169	unmapped		unmapped			unmapped		
 3.3.170	unmapped		unmapped			unmapped		
@@ -1216,7 +1216,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 3.4.82	unmapped		witnessed	R0002	changed_terms	reference	python	exact
 3.4.83	unmapped		witnessed	R0183	changed_terms	reference	python	exact
 3.4.84	unmapped		witnessed	R0130	unchanged_or_initial_terms	reference	python	exact
-3.4.85	unmapped		unmapped			unmapped		
+3.4.85	unmapped		witnessed	dev.panini.derivation.TingEndingVarnaConditionTest#lot ending tables preserve final vowels and stage gates	state_change	reference	panini_vm	exact
 3.4.86	unmapped		witnessed	R0005	changed_terms	reference	python	exact
 3.4.87	unmapped		witnessed	X0011	changed_terms	reference	rust	exact
 3.4.88	unmapped		unmapped			unmapped		
@@ -1304,7 +1304,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 4.1.53	unmapped		unmapped			unmapped		
 4.1.54	unmapped		unmapped			unmapped		
 4.1.55	unmapped		unmapped			unmapped		
-4.1.56	unmapped		unmapped			unmapped		
+4.1.56	unmapped		witnessed	dev.panini.ganapatha.GanaPathaTest#batch patronymic sutras select their distinct affixes	state_change	reference	panini_vm	exact
 4.1.57	unmapped		unmapped			unmapped		
 4.1.58	unmapped		unmapped			unmapped		
 4.1.59	unmapped		unmapped			unmapped		
@@ -1399,10 +1399,10 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 4.1.148	unmapped		unmapped			unmapped		
 4.1.149	unmapped		unmapped			unmapped		
 4.1.150	unmapped		unmapped			unmapped		
-4.1.151	unmapped		unmapped			unmapped		
+4.1.151	unmapped		witnessed	dev.panini.ganapatha.GanaPathaTest#batch patronymic sutras select their distinct affixes	state_change	reference	panini_vm	exact
 4.1.152	unmapped		unmapped			unmapped		
 4.1.153	unmapped		unmapped			unmapped		
-4.1.154	unmapped		unmapped			unmapped		
+4.1.154	unmapped		witnessed	dev.panini.ganapatha.GanaPathaTest#batch patronymic sutras select their distinct affixes	state_change	reference	panini_vm	exact
 4.1.155	unmapped		unmapped			unmapped		
 4.1.156	unmapped		unmapped			unmapped		
 4.1.157	unmapped		witnessed	R0119	changed_terms	reference	python	exact
@@ -1486,10 +1486,10 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 4.2.57	unmapped		unmapped			unmapped		
 4.2.58	unmapped		unmapped			unmapped		
 4.2.59	unmapped		witnessed	X0291	changed_terms	reference	rust	exact
-4.2.60	unmapped		unmapped			unmapped		
+4.2.60	unmapped		witnessed	dev.panini.ganapatha.GanaPathaTest#batch patronymic sutras select their distinct affixes	state_change	reference	panini_vm	exact
 4.2.61	unmapped		witnessed	R0394	changed_terms	reference	python	exact
 4.2.62	unmapped		unmapped			unmapped		
-4.2.63	unmapped		unmapped			unmapped		
+4.2.63	unmapped		witnessed	dev.panini.ganapatha.GanaPathaTest#batch patronymic sutras select their distinct affixes	state_change	reference	panini_vm	exact
 4.2.64	unmapped		unmapped			unmapped		
 4.2.65	unmapped		unmapped			unmapped		
 4.2.66	unmapped		unmapped			unmapped		
@@ -1503,7 +1503,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 4.2.74	unmapped		unmapped			unmapped		
 4.2.75	unmapped		witnessed	Y0153	changed_terms	reference	rust_current	exact
 4.2.76	unmapped		unmapped			unmapped		
-4.2.77	unmapped		unmapped			unmapped		
+4.2.77	unmapped		witnessed	dev.panini.ganapatha.GanaPathaTest#batch patronymic sutras select their distinct affixes	state_change	reference	panini_vm	exact
 4.2.78	unmapped		witnessed	Y0163	changed_terms	reference	rust_current	exact
 4.2.79	unmapped		unmapped			unmapped		
 4.2.80	unmapped		unmapped			unmapped		
@@ -1516,7 +1516,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 4.2.87	unmapped		witnessed	Y0122	changed_terms	reference	rust_current	exact
 4.2.88	unmapped		unmapped			unmapped		
 4.2.89	unmapped		unmapped			unmapped		
-4.2.90	unmapped		unmapped			unmapped		
+4.2.90	unmapped		witnessed	dev.panini.ganapatha.GanaPathaTest#batch patronymic sutras select their distinct affixes	state_change	reference	panini_vm	exact
 4.2.91	unmapped		unmapped			unmapped		
 4.2.92	unmapped		unmapped			unmapped		
 4.2.93	unmapped		witnessed	X0293	changed_terms	reference	rust	exact
@@ -1644,7 +1644,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 4.3.70	unmapped		unmapped			unmapped		
 4.3.71	unmapped		unmapped			unmapped		
 4.3.72	unmapped		unmapped			unmapped		
-4.3.73	unmapped		unmapped			unmapped		
+4.3.73	unmapped		witnessed	dev.panini.ganapatha.GanaPathaTest#batch patronymic sutras select their distinct affixes	state_change	reference	panini_vm	exact
 4.3.74	unmapped		witnessed	X0344	changed_terms	reference	rust	exact
 4.3.75	unmapped		unmapped			unmapped		
 4.3.76	unmapped		witnessed	X0345	changed_terms	reference	rust	exact
@@ -2348,84 +2348,84 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 5.4.67	unmapped		witnessed	Y0107	changed_terms	reference	rust_current	exact
 5.4.68	unmapped		unmapped			unmapped		
 5.4.69	unmapped		unmapped			unmapped		
-5.4.70	unmapped		unmapped			unmapped		
+5.4.70	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
 5.4.71	unmapped		unmapped			unmapped		
-5.4.72	unmapped		unmapped			unmapped		
-5.4.73	unmapped		unmapped			unmapped		
-5.4.74	unmapped		unmapped			unmapped		
+5.4.72	unmapped		witnessed	dev.panini.sutra.CanonicalSamasantaSemanticTest#5 4 72 restores optional pathin branch	compound_formed	reference	panini_vm	exact
+5.4.73	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#numerical bahuvrihi selects explicit a suffix	compound_formed	reference	panini_vm	exact
+5.4.74	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
 5.4.75	unmapped		witnessed	Y0108	changed_terms	reference	rust_current	exact
 5.4.76	unmapped		witnessed	Y0038	changed_terms	reference	rust_current	exact
-5.4.77	unmapped		unmapped			unmapped		
+5.4.77	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#acaturadi prescriptions record suffix and member operations explicitly	compound_formed	reference	panini_vm	exact
 5.4.78	unmapped		witnessed	X0511	changed_terms	reference	rust	exact
 5.4.79	unmapped		witnessed	X0512	changed_terms	reference	rust	exact
 5.4.80	unmapped		witnessed	X0513	changed_terms	reference	rust	exact
 5.4.81	unmapped		witnessed	X0514	changed_terms	reference	rust	exact
-5.4.82	unmapped		unmapped			unmapped		
-5.4.83	unmapped		unmapped			unmapped		
-5.4.84	unmapped		unmapped			unmapped		
-5.4.85	unmapped		unmapped			unmapped		
-5.4.86	unmapped		unmapped			unmapped		
-5.4.87	unmapped		unmapped			unmapped		
-5.4.88	unmapped		unmapped			unmapped		
+5.4.82	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
+5.4.83	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
+5.4.84	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#altar nipatana requires the specific relative dimension sense	compound_formed	reference	panini_vm	exact
+5.4.85	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
+5.4.86	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#regular samasanta members leave joining sandhi to its own rules	compound_formed	reference	panini_vm	exact
+5.4.87	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#regular samasanta edits retain final member boundaries	compound_formed	reference	panini_vm	exact
+5.4.88	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
 5.4.89	unmapped		unmapped			unmapped		
-5.4.90	unmapped		unmapped			unmapped		
+5.4.90	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
 5.4.91	unmapped		witnessed	Y0109	changed_terms	reference	rust_current	reviewed_orthographic_variant
 5.4.92	unmapped		witnessed	Y0004	changed_terms	reference	rust_current	exact
-5.4.93	unmapped		unmapped			unmapped		
+5.4.93	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
 5.4.94	unmapped		unmapped			unmapped		
 5.4.95	unmapped		witnessed	X0516	changed_terms	reference	rust	exact
 5.4.96	unmapped		witnessed	X0517	changed_terms	reference	rust	exact
-5.4.97	unmapped		unmapped			unmapped		
+5.4.97	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
 5.4.98	unmapped		witnessed	X0066	changed_terms	reference	rust	exact
-5.4.99	unmapped		unmapped			unmapped		
+5.4.99	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#samasanta lexical alternants use exact final member varnas	compound_formed	reference	panini_vm	exact
 5.4.100	unmapped		witnessed	X0065	changed_terms	reference	rust	exact
-5.4.101	unmapped		unmapped			unmapped		
+5.4.101	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
 5.4.102	unmapped		unmapped			unmapped		
-5.4.103	unmapped		unmapped			unmapped		
-5.4.104	unmapped		unmapped			unmapped		
-5.4.105	unmapped		unmapped			unmapped		
+5.4.103	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#vedic an and as prescriptions require their exact phonological suffixes	compound_formed	reference	panini_vm	exact
+5.4.104	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#country brahman prescription uses the correct lexical stem	compound_formed	reference	panini_vm	exact
+5.4.105	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
 5.4.106	unmapped		witnessed	Y0039	changed_terms	reference	rust_current	reviewed_orthographic_variant
-5.4.107	unmapped		unmapped			unmapped		
+5.4.107	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#sarat gana uses lexical membership and explicit varna operations	compound_formed	reference	panini_vm	exact
 5.4.108	unmapped		witnessed	X0017	changed_terms	reference	rust	exact
-5.4.109	unmapped		unmapped			unmapped		
-5.4.110	unmapped		unmapped			unmapped		
+5.4.109	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
+5.4.110	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
 5.4.111	unmapped		witnessed	X0496	changed_terms	reference	rust	exact
 5.4.112	unmapped		witnessed	X0497	changed_terms	reference	rust	exact
 5.4.113	unmapped		witnessed	Y0103	changed_terms	reference	rust_current	exact
-5.4.114	unmapped		unmapped			unmapped		
+5.4.114	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
 5.4.115	unmapped		witnessed	X0498	changed_terms	reference	rust	exact
-5.4.116	unmapped		unmapped			unmapped		
+5.4.116	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
 5.4.117	unmapped		witnessed	X0499	changed_terms	reference	rust	exact
-5.4.118	unmapped		unmapped			unmapped		
-5.4.119	unmapped		unmapped			unmapped		
-5.4.120	unmapped		unmapped			unmapped		
-5.4.121	unmapped		unmapped			unmapped		
-5.4.122	unmapped		unmapped			unmapped		
-5.4.123	unmapped		unmapped			unmapped		
+5.4.118	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.119	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.120	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#prescribed 120 forms retain members and operate on exact varna positions	compound_formed	reference	panini_vm	exact
+5.4.121	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.122	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.123	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
 5.4.124	unmapped		witnessed	Y0146	changed_terms	reference	rust_current	exact
 5.4.125	unmapped		witnessed	X0500	changed_terms	reference	rust	exact
-5.4.126	unmapped		unmapped			unmapped		
-5.4.127	unmapped		unmapped			unmapped		
-5.4.128	unmapped		unmapped			unmapped		
+5.4.126	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#hunter nipatana requires irma and leaves guna to boundary sandhi	compound_formed	reference	panini_vm	exact
+5.4.127	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.128	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
 5.4.129	unmapped		witnessed	X0501	changed_terms	reference	rust	exact
 5.4.130	unmapped		witnessed	X0502	changed_terms	reference	rust	exact
-5.4.131	unmapped		unmapped			unmapped		
+5.4.131	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
 5.4.132	unmapped		witnessed	X0503	changed_terms	reference	rust	exact
-5.4.133	unmapped		unmapped			unmapped		
-5.4.134	unmapped		unmapped			unmapped		
+5.4.133	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.134	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
 5.4.135	unmapped		witnessed	X0504	changed_terms	reference	rust	exact
-5.4.136	unmapped		unmapped			unmapped		
-5.4.137	unmapped		unmapped			unmapped		
-5.4.138	unmapped		unmapped			unmapped		
-5.4.139	unmapped		unmapped			unmapped		
+5.4.136	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.137	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.138	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.139	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
 5.4.140	unmapped		witnessed	X0002	changed_terms	reference	rust	exact
-5.4.141	unmapped		unmapped			unmapped		
-5.4.142	unmapped		unmapped			unmapped		
-5.4.143	unmapped		unmapped			unmapped		
-5.4.144	unmapped		unmapped			unmapped		
-5.4.145	unmapped		unmapped			unmapped		
-5.4.146	unmapped		unmapped			unmapped		
-5.4.147	unmapped		unmapped			unmapped		
+5.4.141	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.142	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.143	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.144	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.145	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.146	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
+5.4.147	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#trikakut elision preserves the compound members before final devoicing	compound_formed	reference	panini_vm	exact
 5.4.148	unmapped		witnessed	X0505	changed_terms	reference	rust	exact
 5.4.149	unmapped		witnessed	X0506	changed_terms	reference	rust	exact
 5.4.150	unmapped		witnessed	X0507	changed_terms	reference	rust	exact
@@ -2438,7 +2438,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 5.4.157	unmapped		unmapped			unmapped		
 5.4.158	unmapped		unmapped			unmapped		
 5.4.159	unmapped		unmapped			unmapped		
-5.4.160	unmapped		unmapped			unmapped		
+5.4.160	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#nispravani nipatana preserves both independently addressable members	compound_formed	reference	panini_vm	exact
 6.1.1	unmapped		unmapped			unmapped		
 6.1.2	unmapped		unmapped			unmapped		
 6.1.3	unmapped		unmapped			unmapped		
@@ -2519,8 +2519,8 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.1.78	bounded	sandhi.join_tokens: internal ec before vowel	witnessed	R0001	changed_terms	both	python	exact
 6.1.79	unmapped		witnessed	R0024	changed_terms	reference	python	exact
 6.1.80	unmapped		witnessed	R0047	changed_terms	reference	python	exact
-6.1.81	unmapped		unmapped			unmapped		
-6.1.82	unmapped		unmapped			unmapped		
+6.1.81	unmapped		witnessed	dev.panini.derivation.YatVantadeshaTest#kshi and ji take ay only in the shakya sense (6_1_81)	state_change	reference	panini_vm	exact
+6.1.82	unmapped		witnessed	dev.panini.derivation.YatVantadeshaTest#kri takes ay only when set out for purchase (6_1_82)	state_change	reference	panini_vm	exact
 6.1.83	unmapped		unmapped			unmapped		
 6.1.84	unmapped		unmapped			unmapped		
 6.1.85	unmapped		unmapped			unmapped		
@@ -2565,12 +2565,12 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.1.124	unmapped		unmapped			unmapped		
 6.1.125	unmapped		witnessed	X0621	unchanged_or_initial_terms	reference	rust	exact
 6.1.126	unmapped		unmapped			unmapped		
-6.1.127	unmapped		unmapped			unmapped		
-6.1.128	unmapped		unmapped			unmapped		
+6.1.127	unmapped		witnessed	dev.panini.derivation.KrdantaEngineTest#the inner upasarga derives with the root and each outer one joins as a prefix	state_change	reference	panini_vm	exact
+6.1.128	unmapped		witnessed	dev.panini.ashtadhyayi.SandhiPhonologicalTransformationTest#ad guna joins implicit a with initial vocalic r	state_change	reference	panini_vm	exact
 6.1.129	unmapped		unmapped			unmapped		
 6.1.130	unmapped		unmapped			unmapped		
 6.1.131	unmapped		witnessed	R0114	changed_terms	reference	python	exact
-6.1.132	unmapped		unmapped			unmapped		
+6.1.132	unmapped		witnessed	dev.panini.derivation.PronounSuLopaVarnaTest#su deletion requires a forward derived pronoun and preserves identity and exact trace	state_change	reference	panini_vm	exact
 6.1.133	unmapped		unmapped			unmapped		
 6.1.134	unmapped		unmapped			unmapped		
 6.1.135	unmapped		unmapped			unmapped		
@@ -2892,7 +2892,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.3.29	unmapped		witnessed	Y0114	changed_terms	reference	rust_current	exact
 6.3.30	unmapped		witnessed	Y0115	changed_terms	reference	rust_current	exact
 6.3.31	unmapped		witnessed	Y0116	changed_terms	reference	rust_current	exact
-6.3.32	unmapped		unmapped			unmapped		
+6.3.32	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#dvandva substitutions retain independently addressable members	compound_formed	reference	panini_vm	exact
 6.3.33	unmapped		unmapped			unmapped		
 6.3.34	unmapped		unmapped			unmapped		
 6.3.35	unmapped		unmapped			unmapped		
@@ -2904,24 +2904,24 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.3.41	unmapped		unmapped			unmapped		
 6.3.42	unmapped		unmapped			unmapped		
 6.3.43	unmapped		witnessed	R0144	changed_terms	reference	python	exact
-6.3.44	unmapped		unmapped			unmapped		
-6.3.45	unmapped		unmapped			unmapped		
+6.3.44	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#feminine shortening observes phonological syllable count and residual nadi domain	compound_formed	reference	panini_vm	exact
+6.3.45	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#feminine shortening observes phonological syllable count and residual nadi domain	compound_formed	reference	panini_vm	exact
 6.3.46	unmapped		witnessed	R0319	changed_terms	reference	python	exact
 6.3.47	unmapped		witnessed	Y0117	changed_terms	reference	rust_current	exact
 6.3.48	unmapped		unmapped			unmapped		
-6.3.49	unmapped		unmapped			unmapped		
+6.3.49	unmapped		witnessed	dev.panini.derivation.CompoundNumeralVarnaTest#optional numeral substitution retains both branches without reapplying	state_change	reference	panini_vm	exact
 6.3.50	unmapped		witnessed	X0043	changed_terms	reference	rust	exact
 6.3.51	unmapped		unmapped			unmapped		
-6.3.52	unmapped		unmapped			unmapped		
+6.3.52	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#6 3 50 to 60 lexical substitutions do not overmatch	compound_formed	reference	panini_vm	exact
 6.3.53	unmapped		witnessed	R0121	changed_terms	reference	python	exact
 6.3.54	unmapped		unmapped			unmapped		
 6.3.55	unmapped		unmapped			unmapped		
 6.3.56	unmapped		unmapped			unmapped		
 6.3.57	unmapped		unmapped			unmapped		
-6.3.58	unmapped		unmapped			unmapped		
+6.3.58	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#6 3 50 to 60 lexical substitutions do not overmatch	compound_formed	reference	panini_vm	exact
 6.3.59	unmapped		unmapped			unmapped		
-6.3.60	unmapped		unmapped			unmapped		
-6.3.61	unmapped		unmapped			unmapped		
+6.3.60	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#6 3 50 to 60 lexical substitutions do not overmatch	compound_formed	reference	panini_vm	exact
+6.3.61	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#shortening treats independent and dependent vowels equally	compound_formed	reference	panini_vm	exact
 6.3.62	unmapped		unmapped			unmapped		
 6.3.63	unmapped		unmapped			unmapped		
 6.3.64	unmapped		unmapped			unmapped		
@@ -2975,13 +2975,13 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.3.112	unmapped		witnessed	R0065	changed_terms	reference	python	exact
 6.3.113	unmapped		unmapped			unmapped		
 6.3.114	unmapped		unmapped			unmapped		
-6.3.115	unmapped		unmapped			unmapped		
+6.3.115	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#ownership mark lengthening preserves inherent a and excludes consonant finals	compound_formed	reference	panini_vm	exact
 6.3.116	unmapped		witnessed	Y0111	changed_terms	reference	rust_current	exact
 6.3.117	unmapped		unmapped			unmapped		
 6.3.118	unmapped		witnessed	R0307	changed_terms	reference	python	exact
 6.3.119	unmapped		unmapped			unmapped		
 6.3.120	unmapped		unmapped			unmapped		
-6.3.121	unmapped		unmapped			unmapped		
+6.3.121	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#ik lengthening treats every short and long vowel as a phonological token	compound_formed	reference	panini_vm	exact
 6.3.122	unmapped		witnessed	X0038	changed_terms	reference	rust	exact
 6.3.123	unmapped		witnessed	X0545	changed_terms	reference	rust	exact
 6.3.124	unmapped		witnessed	X0054	changed_terms	reference	rust	exact
@@ -2997,7 +2997,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.3.134	unmapped		unmapped			unmapped		
 6.3.135	unmapped		unmapped			unmapped		
 6.3.136	unmapped		unmapped			unmapped		
-6.3.137	unmapped		unmapped			unmapped		
+6.3.137	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#combat vowel changes preserve preceding consonants and both member identities	compound_formed	reference	panini_vm	exact
 6.3.138	unmapped		witnessed	X0020	changed_terms	reference	rust	exact
 6.3.139	unmapped		unmapped			unmapped		
 6.4.1	unmapped		unmapped			unmapped		
@@ -3141,7 +3141,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.4.139	unmapped		witnessed	Y0062	changed_terms	reference	rust_current	exact
 6.4.140	unmapped		witnessed	X0555	changed_terms	reference	rust	exact
 6.4.141	unmapped		unmapped			unmapped		
-6.4.142	unmapped		unmapped			unmapped		
+6.4.142	unmapped		witnessed	dev.panini.derivation.AngaVowelAnnotationTest#vimshati deletion preserves annotated prefix and projects final sign	state_change	reference	panini_vm	exact
 6.4.143	unmapped		witnessed	R0019	changed_terms	reference	python	exact
 6.4.144	unmapped		witnessed	R0028	changed_terms	reference	python	exact
 6.4.145	unmapped		witnessed	X0515	changed_terms	reference	rust	exact
@@ -3340,7 +3340,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 7.2.60	unmapped		witnessed	R0053	unchanged_or_initial_terms	reference	python	exact
 7.2.61	unmapped		witnessed	X0522	changed_terms	reference	rust	exact
 7.2.62	unmapped		witnessed	X0023	changed_terms	reference	rust	exact
-7.2.63	unmapped		unmapped			unmapped		
+7.2.63	unmapped		witnessed	dev.panini.derivation.AdadiAngaSutrasTest#uvang after a clustered shnu, yan after hu and a plain shnu, yan by 6_4_82 for bhi	state_change	reference	panini_vm	exact
 7.2.64	unmapped		witnessed	X0617	changed_terms	reference	rust	exact
 7.2.65	unmapped		unmapped			unmapped		
 7.2.66	unmapped		witnessed	X0532	changed_terms	reference	rust	exact
@@ -3510,7 +3510,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 7.3.112	unmapped		witnessed	R0033	changed_terms	reference	python	exact
 7.3.113	bounded	feminine.inflect_ap: selected ṅit endings	witnessed	R0165	changed_terms	both	python	exact
 7.3.114	unmapped		witnessed	X0590	changed_terms	reference	rust	exact
-7.3.115	unmapped		unmapped			unmapped		
+7.3.115	unmapped		witnessed	dev.panini.derivation.OrdinalApSyatAlternativesTest#ordinal ngit derives both authentic branches independently	state_change	reference	panini_vm	exact
 7.3.116	bounded	feminine.inflect_ap: locative singular	witnessed	R0058	changed_terms	both	python	exact
 7.3.117	unmapped		witnessed	R0076	changed_terms	reference	python	exact
 7.3.118	unmapped		witnessed	R0156	changed_terms	reference	python	exact
@@ -3608,7 +3608,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 7.4.90	unmapped		witnessed	R0009	changed_terms	reference	python	exact
 7.4.91	unmapped		unmapped			unmapped		
 7.4.92	unmapped		unmapped			unmapped		
-7.4.93	unmapped		unmapped			unmapped		
+7.4.93	unmapped		witnessed	dev.panini.derivation.CangAoristTest#7 4 3 makes the upadha shortening optional for bhraj and the others	state_change	reference	panini_vm	exact
 7.4.94	unmapped		witnessed	R0001	changed_terms	reference	python	exact
 7.4.95	unmapped		unmapped			unmapped		
 7.4.96	unmapped		witnessed	R0399	changed_terms	reference	python	exact
@@ -3833,15 +3833,15 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 8.3.36	unmapped		witnessed	R0068	changed_terms	reference	python	exact
 8.3.37	unmapped		unmapped			unmapped		
 8.3.38	unmapped		witnessed	R0104	changed_terms	reference	python	exact
-8.3.39	unmapped		unmapped			unmapped		
+8.3.39	unmapped		witnessed	dev.panini.derivation.SamasaVisargaTest#8_3_38 and 8_3_39 before the paasha kalpa ka kaamya affixes	state_change	reference	panini_vm	exact
 8.3.40	unmapped		witnessed	X0060	changed_terms	reference	rust	exact
 8.3.41	unmapped		witnessed	R0050	changed_terms	reference	python	exact
 8.3.42	unmapped		witnessed	X0026	changed_terms	reference	rust	exact
 8.3.43	unmapped		unmapped			unmapped		
 8.3.44	unmapped		unmapped			unmapped		
-8.3.45	unmapped		unmapped			unmapped		
+8.3.45	unmapped		witnessed	dev.panini.derivation.SamasaVisargaTest#8_3_45 gives sh in a compound for is and us	state_change	reference	panini_vm	exact
 8.3.46	unmapped		witnessed	X0009	changed_terms	reference	rust	exact
-8.3.47	unmapped		unmapped			unmapped		
+8.3.47	unmapped		witnessed	dev.panini.derivation.SamasaVisargaTest#8_3_47 gives s for adhas and shiras before pada	state_change	reference	panini_vm	exact
 8.3.48	unmapped		witnessed	X0156	changed_terms	reference	rust	exact
 8.3.49	unmapped		unmapped			unmapped		
 8.3.50	unmapped		unmapped			unmapped		
@@ -3959,8 +3959,8 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 8.4.43	unmapped		witnessed	X0710	unchanged_or_initial_terms	reference	rust	exact
 8.4.44	unmapped		witnessed	R0131	unchanged_or_initial_terms	reference	python	exact
 8.4.45	unmapped		witnessed	R0101	changed_terms	reference	python	exact
-8.4.46	unmapped		unmapped			unmapped		
-8.4.47	unmapped		unmapped			unmapped		
+8.4.46	unmapped		witnessed	dev.panini.derivation.PronominalStemsTest#derives tad pronominal paradigm forms	state_change	reference	panini_vm	exact
+8.4.47	unmapped		witnessed	dev.panini.derivation.PurvasavarnaDualTest#short ik duals derive through canonical purvasavarna	state_change	reference	panini_vm	exact
 8.4.48	unmapped		unmapped			unmapped		
 8.4.49	unmapped		unmapped			unmapped		
 8.4.50	unmapped		unmapped			unmapped		
@@ -3970,7 +3970,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 8.4.54	unmapped		witnessed	Y0009	changed_terms	reference	rust_current	reviewed_orthographic_variant
 8.4.55	bounded	stop_sandhi.join_stops: supported stops before khar	witnessed	R0005	changed_terms	both	python	exact
 8.4.56	unmapped		witnessed	R0001	changed_terms	reference	python	exact
-8.4.57	unmapped		unmapped			unmapped		
+8.4.57	unmapped		witnessed	dev.panini.ashtadhyayi.KrtSutraDerivationTest#ka and namul derive whole forms	state_change	reference	panini_vm	exact
 8.4.58	unmapped		witnessed	R0002	changed_terms	reference	python	exact
 8.4.59	unmapped		witnessed	R0025	unchanged_or_initial_terms	reference	python	exact
 8.4.60	unmapped		witnessed	R0397	changed_terms	reference	python	exact

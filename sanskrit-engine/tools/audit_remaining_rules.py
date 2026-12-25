@@ -18,6 +18,7 @@ from sanskrit_engine.catalogue import load
 from sanskrit_engine.coverage_map import HANDLERS
 from sanskrit_engine.reference_backend import witness_data, _normalized
 from sanskrit_engine.tripadi import rule_key
+from sanskrit_engine.pvm_reference import witness_data as pvm_witnesses
 
 
 def audit(upstream, destination):
@@ -33,7 +34,7 @@ def audit(upstream, destination):
     for p in (upstream / "src").rglob("*.rs"):
         refs.update(re.findall(r'"([1-8]\.[1-4]\.\d+)"', p.read_text(encoding="utf-8")))
     _, rules = witness_data()
-    remaining = set(catalogue) - set(rules) - set(HANDLERS)
+    remaining = set(catalogue) - set(rules) - set(HANDLERS) - set(pvm_witnesses())
     metadata = json.loads(files("sanskrit_engine").joinpath("data/reference_witnesses.json").read_text(encoding="utf-8"))
     observed = set(metadata["unmatched_observed_ids"])
     for survey in metadata.get("rust_surveys", []):

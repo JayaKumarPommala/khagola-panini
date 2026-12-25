@@ -73,28 +73,34 @@ def coverage():
     from .rust_reference import reference_backend_name
     rust_ids = {rid for rid,row in reference.items() if reference_backend_name(cases[row["case_id"]]) == "rust"}
     current_ids = {rid for rid,row in reference.items() if reference_backend_name(cases[row["case_id"]]) == "rust_current"}
+    from .pvm_reference import witness_data as pvm_witnesses
+    pvm = pvm_witnesses()
+    references = set(reference) | set(pvm)
+    if set(reference) & set(pvm):
+        raise ValueError("duplicate reference mapping across backends")
     ids = {s.id for s in load()}
-    unknown = set(HANDLERS) - ids
+    unknown = (set(HANDLERS) | references) - ids
     if unknown:
         raise ValueError("handler references missing from catalogue: " + repr(unknown))
-    combined = set(HANDLERS) | set(reference)
-    overlap = set(HANDLERS) & set(reference)
+    combined = set(HANDLERS) | references
+    overlap = set(HANDLERS) & references
     chapters = {}
     for chapter in range(1,9):
         total = sum(rule_key(i)[0] == chapter for i in ids)
         bounded = sum(rule_key(i)[0] == chapter for i in HANDLERS)
-        ref = sum(rule_key(i)[0] == chapter for i in reference)
+        ref = sum(rule_key(i)[0] == chapter for i in references)
         union = sum(rule_key(i)[0] == chapter for i in combined)
         chapters[str(chapter)] = {"catalogue":total,"bounded_handlers":bounded,
                                   "reference_witnessed":ref,"combined_mapped":union,
                                   "without_either_mapping":total-union}
     return {"catalogue":len(ids),"bounded_handler_rules":len(HANDLERS),
             "without_mapped_handler":len(ids)-len(HANDLERS),
-            "reference_witnessed_rules": len(reference),
+            "reference_witnessed_rules": len(references),
+            "reference_pvm_rules":len(pvm),
             "reference_python_rules":len(reference)-len(rust_ids)-len(current_ids),
             "reference_rust_rules":len(rust_ids),
             "reference_current_rules":len(current_ids),
-            "reference_new_rules":len(set(reference)-set(HANDLERS)),
+            "reference_new_rules":len(references-set(HANDLERS)),
             "reference_term_change_rules":sum(r["event_kind"]=="changed_terms" for r in reference.values()),
             "reference_overlap_native":len(overlap),
             "combined_mapped_rules":len(combined),
@@ -123,10 +129,19 @@ def main():
             from .reference_backend import witness_data, _collated_pairs
             cases, reference = witness_data()
             from .rust_reference import reference_backend_name
+            from .pvm_reference import witness_data as pvm_witnesses
+            pvm = pvm_witnesses()
             print("rule_id\tstatus\thandler\treference_status\treference_witness\treference_event\tcombined_status\treference_backend\treference_source_alignment")
             for s in load():
                 ref = reference.get(s.id, {})
                 native = s.id in HANDLERS
+                pvm_ref = pvm.get(s.id)
+                if pvm_ref:
+                    print(s.id, "bounded" if native else "unmapped",
+                          HANDLERS.get(s.id,""), "witnessed", pvm_ref.test,
+                          pvm_ref.event_kind, "both" if native else "reference",
+                          "panini_vm", "exact", sep="\t")
+                    continue
                 combined = "both" if native and ref else "native" if native else "reference" if ref else "unmapped"
                 backend = reference_backend_name(cases[ref["case_id"]]) if ref else ""
                 alignment = ("reviewed_orthographic_variant" if s.id in _collated_pairs() else "exact") if ref else ""
