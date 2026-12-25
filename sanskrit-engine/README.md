@@ -221,3 +221,15 @@ See [native extension report and benchmark](docs/NATIVE_ACCENT_AFFIX_026.md),
 [per-rule source evidence](sanskrit_engine/data/native_extension_026.tsv),
 and [implementation ledger](docs/IMPLEMENTATION_LEDGER.md). Full arbitrary
 grammatical derivation and independent textual authentication remain open.
+
+
+## Version 0.27.0 — typed native contextual proposals
+
+525 new native bounded IDs across chapters 1–5 and 8, meeting the
+500-ID target. Combined **3,355 / 3,983 (84.23%)**, with 628 pending.
+Native bounded mappings: 1,316; reference witnesses: 2,088; overlap: 49.
+180 local tests passed with all four reference interfaces configured.
+See [native context proposal report and benchmark](docs/NATIVE_CONTEXT_PROPOSALS_027.md),
+[rule-level source/fixture evidence](sanskrit_engine/data/context_proposals_027.tsv)
+and [implementation ledger](docs/IMPLEMENTATION_LEDGER.md). Full arbitrary
+derivation and independent textual authentication remain open.

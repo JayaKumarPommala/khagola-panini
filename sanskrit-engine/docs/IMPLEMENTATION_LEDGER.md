@@ -1,14 +1,14 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-25, version 0.26.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-25, version 0.27.0. Branch `feature/sanskrit-engine`.
 
 ## Coverage
 
 The pinned catalogue contains 3,983 sūtras across eight adhyāyas and
-32 pādas. Native bounded mappings: 791 (3,192 lack native handlers).
+32 pādas. Native bounded mappings: 1,316 (2,667 lack native handlers).
 Reference witnesses: 2,088 (877 Python, 834 tagged Rust, 273 current
 Rust, 104 typed PaniniVM). Native/reference overlap: 49. The union is
-**2,830 unique IDs (71.05%)**, leaving **1,153** without either mapping.
+**3,355 unique IDs (84.23%)**, leaving **628** without either mapping.
 Full execution and independent textual authentication remain incomplete.
 
 | Checkpoint | Newly mapped distinct IDs | Combined mappings | Pending |
@@ -19,15 +19,16 @@ Full execution and independent textual authentication remain incomplete.
 | 0.24.0 | 273 | 2,030 | 1,953 |
 | 0.25.0 | 231 | 2,261 | 1,722 |
 | 0.26.0 | 569 | 2,830 | 1,153 |
+| 0.27.0 | 525 | 3,355 | 628 |
 
-This run adds 569 previously unmapped bounded native operations:
-390 affix prescriptions and 179 compound-accent proposals.
-499 have normalized exact source agreement and 70 documented variants.
-28 unresolved textual differences were excluded. The 500-ID target is met.
-Each included rule has a positive and a negative execution fixture.
-Reference coverage is unchanged. See [native extension report](NATIVE_ACCENT_AFFIX_026.md),
-[per-rule source evidence](../sanskrit_engine/data/native_extension_026.tsv),
-[per-sūtra ledger](RULE_COVERAGE.tsv) and
+This run adds 525 previously unmapped typed native contextual operations
+across adhyāyas 1–5 and 8. 433 normalized-exact source rows and 92
+documented variants are retained; 53 unresolved alignment candidates
+were excluded. The 500-ID target is met. Each new rule has a positive
+and negative execution fixture. Reference coverage remains unchanged.
+See [contextual proposal report and benchmark](NATIVE_CONTEXT_PROPOSALS_027.md),
+[per-rule source and fixture table](../sanskrit_engine/data/context_proposals_027.tsv),
+[per-sūtra ledger](RULE_COVERAGE.tsv), and
 [remaining-rule audit](REMAINING_RULES.tsv).
 
 | Area | Status | Evidence and limits |
@@ -37,6 +38,7 @@ Reference coverage is unchanged. See [native extension report](NATIVE_ACCENT_AFF
 | It markers and grade blocking | Partial | Typed instruction forms apply 1.3.2–1.3.9 with explicit retention, and 1.1.4–1.1.6 block licensed grades in supported contexts. See [marker rules](IT_MARKER_RULES.md). |
 | Augment placement | Partial | 1.1.46–47 place licensed ṭit, kit and mit augments. 1.1.64–65 select ṭi and upadhā spans. Nominal genitive and neuter plural paths use the placement engine. See [positions](AUGMENTS.md). |
 | Reference execution | Partial, optional | 1,984 Vidyut rule IDs through 1,396 stored requests plus 104 PaniniVM typed test witnesses. Four interfaces separately labeled; no native-handler inflation. |
+| Context proposals | Partial | 525 new bounded operations for verbal affixes, case/voice and compound features, repetition, accent, pluta, and phoneme substitution; explicit context only. |
 | Rule execution | Partial | Scoped scheduling, conflict detection, optional branches, insertions and deletions. Rule conditions and precedence require explicit curation. |
 | Anuvṛtti and asiddha | Partial | Curated inheritance, versioned precedence, variable-width visibility. General exceptions remain open. |
 | Sandhi | Partial | Five bounded vowel rules, external stop voicing and dental-to-palatal assimilation. Other consonant and visarga contexts remain open. |
@@ -63,7 +65,9 @@ python3 -m sanskrit_engine.catalogue get 1.1.1
 python3 -m sanskrit_engine.catalogue install /tmp/panini.sqlite
 ```
 
-176 local tests passed with all four reference interfaces configured. The new 569 rows have 1,138 positive/negative execution checks. Native proposal benchmarks are documented in [the extension report](NATIVE_ACCENT_AFFIX_026.md).
+180 local tests passed with all four reference interfaces configured. The 525 new rows have 1,050 positive/negative rule-context tests; see [context proposal report](NATIVE_CONTEXT_PROPOSALS_027.md).
+
+At 0.26.0, 176 local tests passed with all four reference interfaces configured. The new 569 rows have 1,138 positive/negative execution checks. Native proposal benchmarks are documented in [the extension report](NATIVE_ACCENT_AFFIX_026.md).
 
 At 0.25.0, 170 local tests passed with all four reference interfaces configured. The new upstream PaniniVM targeted suites comprise 375 and 563 tests, each independently run twice with all tests passing. The bundled witness set also passes the live replay test.
 

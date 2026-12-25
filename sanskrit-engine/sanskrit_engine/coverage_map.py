@@ -251,3 +251,13 @@ def _register_026():
                 HANDLERS[rid] = handler + ": bounded explicit-context proposal"
 
 _register_026()
+
+# Version 0.27: typed bounded verbal, compound and phonological proposals.
+def _register_027():
+    from .context_proposals import rules
+    for rule in rules():
+        if rule.id in HANDLERS:
+            raise ValueError("duplicate native mapping: " + rule.id)
+        HANDLERS[rule.id] = "context_proposals.propose: bounded explicit-context proposal"
+
+_register_027()
