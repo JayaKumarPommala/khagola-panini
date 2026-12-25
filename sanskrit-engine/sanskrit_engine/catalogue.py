@@ -69,7 +69,9 @@ def coverage():
     """Separate native bounded handlers and replay-witnessed reference coverage."""
     from .coverage_map import HANDLERS
     from .reference_backend import witness_data
-    _, reference = witness_data()
+    cases, reference = witness_data()
+    from .rust_reference import is_rust_request
+    rust_ids = {rid for rid,row in reference.items() if is_rust_request(cases[row["case_id"]])}
     ids = {s.id for s in load()}
     unknown = set(HANDLERS) - ids
     if unknown:
@@ -88,6 +90,8 @@ def coverage():
     return {"catalogue":len(ids),"bounded_handler_rules":len(HANDLERS),
             "without_mapped_handler":len(ids)-len(HANDLERS),
             "reference_witnessed_rules": len(reference),
+            "reference_python_rules":len(reference)-len(rust_ids),
+            "reference_rust_rules":len(rust_ids),
             "reference_new_rules":len(set(reference)-set(HANDLERS)),
             "reference_term_change_rules":sum(r["event_kind"]=="changed_terms" for r in reference.values()),
             "reference_overlap_native":len(overlap),
@@ -115,15 +119,17 @@ def main():
         if args.all:
             from .coverage_map import HANDLERS
             from .reference_backend import witness_data
-            _, reference = witness_data()
-            print("rule_id\tstatus\thandler\treference_status\treference_witness\treference_event\tcombined_status")
+            cases, reference = witness_data()
+            from .rust_reference import is_rust_request
+            print("rule_id\tstatus\thandler\treference_status\treference_witness\treference_event\tcombined_status\treference_backend")
             for s in load():
                 ref = reference.get(s.id, {})
                 native = s.id in HANDLERS
                 combined = "both" if native and ref else "native" if native else "reference" if ref else "unmapped"
+                backend = ("rust" if is_rust_request(cases[ref["case_id"]]) else "python") if ref else ""
                 print(s.id, "bounded" if native else "unmapped",
                       HANDLERS.get(s.id,""), "witnessed" if ref else "unmapped",
-                      ref.get("case_id",""), ref.get("event_kind",""), combined, sep="\t")
+                      ref.get("case_id",""), ref.get("event_kind",""), combined, backend, sep="\t")
         else:
             print(json.dumps(coverage(),ensure_ascii=False,indent=2))
     else:

@@ -1,5 +1,9 @@
 # Pāṇini reference execution and witness mapping (0.22.0)
 
+This document records the first, Python-interface mapping milestone.
+For current v0.23.0 coverage and the full Rust replay setup see
+[RUST_REFERENCE_BACKEND.md](RUST_REFERENCE_BACKEND.md). Counts below are historical.
+
 ## Scope and trust boundary
 
 Two execution paths coexist. The original Khagola Python interpreter and its
@@ -21,7 +25,7 @@ From `sanskrit-engine/`:
 
 ```sh
 python -m pip install '.[reference]'
-python -m sanskrit_engine.reference_backend verify
+python -m sanskrit_engine.reference_backend verify --backend python
 python -m sanskrit_engine.reference_backend rule 3.1.68
 python -m sanskrit_engine.reference_backend derive '{"kind":"tinanta","root":"BU","gana":"Bhvadi","lakara":"Lat","prayoga":"Kartari","purusha":"Prathama","vacana":"Eka"}'
 python -m sanskrit_engine.catalogue coverage
@@ -121,9 +125,9 @@ data; the full upstream tables are not vendored.
 
 ```sh
 PYTHONPATH=. python tools/generate_reference_witnesses.py /path/to/source-tsvs /tmp/rebuilt-reference
-python -m sanskrit_engine.reference_backend verify
+python -m sanskrit_engine.reference_backend verify --backend python
 python -m unittest discover -s tests -q
-python benchmarks/bench_reference.py --iterations 10000 --repeats 5
+python benchmarks/bench_reference.py --iterations 10000 --repeats 5 --backend python
 ```
 
 The existing NSU test fixtures provide an additional comparison independent

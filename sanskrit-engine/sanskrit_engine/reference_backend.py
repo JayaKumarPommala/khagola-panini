@@ -123,16 +123,35 @@ def _argument(p, req):
 class ReferenceEngine:
     """Explicit opt-in to the pinned backend; does not change native dispatch."""
 
-    def __init__(self):
+    def __init__(self, rust_executable=None):
+        self._rust_executable = rust_executable
+        self._rust = None
         self._p = _backend()
         self._engine = self._p.Vyakarana(log_steps=True, is_chandasi=False,
                                          use_svaras=False, nlp_mode=False)
 
     def derive(self, request):
+        from .rust_reference import RustReplay, is_rust_request, check_request
+        if is_rust_request(request):
+            check_request(request)
+            if self._rust is None:
+                self._rust = RustReplay(self._rust_executable)
+            return self._rust.derive(request)
         arg = _argument(self._p, request)
         return tuple(Derivation(x.text, tuple(Step(s.source.name, s.code, tuple(s.result))
                                               for s in x.history))
                      for x in self._engine.derive(arg))
+
+    def close(self):
+        if self._rust is not None:
+            self._rust.close()
+            self._rust = None
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        self.close()
 
     def derive_for_rule(self, rule_id, request=None):
         """Run a full derivation; return only branches that actually report rule_id.
@@ -179,16 +198,24 @@ def witness_data():
     return deepcopy(_witness_data())
 
 
-def validate_witnesses(engine=None):
+def validate_witnesses(engine=None, *, backend="all"):
     """Re-run all witness cases and verify rule step, branch hash and source text.
 
     Validation is behavioral regression evidence from this backend, not
     independent philological proof. May raise on a single missing witness.
     """
     from .catalogue import load
-    engine = engine or ReferenceEngine()
+    if backend not in {"all", "python", "rust"}:
+        raise ValueError("unknown verification backend")
+    from .rust_reference import is_rust_request
+    if engine is None:
+        with ReferenceEngine() as local:
+            return validate_witnesses(local, backend=backend)
     from vidyut.lipi import Scheme, transliterate
     cases, rules = witness_data()
+    cases = {key: req for key, req in cases.items() if backend == "all" or
+             (is_rust_request(req) == (backend == "rust"))}
+    rules = {rid: row for rid, row in rules.items() if row["case_id"] in cases}
     results = {key: {d.fingerprint: d for d in engine.derive(req)} for key, req in cases.items()}
     text = {s.id: s.text for s in load()}
     counts = {"rules": len(rules), "cases": len(cases), "changed_terms": 0,
@@ -221,20 +248,21 @@ def main():
     r = sub.add_parser("rule")
     r.add_argument("rule_id")
     r.add_argument("--request", help="override default witness with a JSON request")
-    sub.add_parser("verify")
+    v = sub.add_parser("verify")
+    v.add_argument("--backend", choices=("all", "python", "rust"), default="all")
     args = p.parse_args()
-    engine = ReferenceEngine()
-    if args.command == "verify":
-        print(json.dumps(validate_witnesses(engine), indent=2))
-        return
-    if args.command == "rule":
-        results = engine.derive_for_rule(args.rule_id, json.loads(args.request) if args.request else None)
-    else:
-        results = engine.derive(json.loads(args.request))
-    from dataclasses import asdict
-    print(json.dumps([asdict(d) for d in results], ensure_ascii=False, indent=2))
-    if not results:
-        raise SystemExit(1)
+    with ReferenceEngine() as engine:
+        if args.command == "verify":
+            print(json.dumps(validate_witnesses(engine, backend=args.backend), indent=2))
+            return
+        if args.command == "rule":
+            results = engine.derive_for_rule(args.rule_id, json.loads(args.request) if args.request else None)
+        else:
+            results = engine.derive(json.loads(args.request))
+        from dataclasses import asdict
+        print(json.dumps([asdict(d) for d in results], ensure_ascii=False, indent=2))
+        if not results:
+            raise SystemExit(1)
 
 
 if __name__ == "__main__":

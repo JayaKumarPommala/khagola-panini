@@ -31,6 +31,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--iterations", type=int, default=10000)
     parser.add_argument("--repeats", type=int, default=5)
+    parser.add_argument("--backend", choices=("all", "python", "rust"), default="all")
     args = parser.parse_args()
     if args.iterations < 1 or args.repeats < 1:
         parser.error("iterations and repeats must be positive")
@@ -43,6 +44,10 @@ def main():
     assert inflect("rāma", "nominative", "singular").output == "rāmaḥ"
     assert {p.text for p in e.derive(rama)} == {"rAmaH"}
     cases, rules = witness_data()
+    from sanskrit_engine.rust_reference import is_rust_request
+    cases = {key:req for key,req in cases.items() if args.backend == "all" or
+             (is_rust_request(req) == (args.backend == "rust"))}
+    rules = {k:r for k,r in rules.items() if r["case_id"] in cases}
     workloads = {
         "native_bhu": lambda: conjugate("bhū", "prathama", "singular"),
         "reference_bhu": lambda: e.derive(bhu),
@@ -55,8 +60,11 @@ def main():
         print(name, *measure(fn, args.iterations, args.repeats))
     # Recompute every mapped trace and compare source, branch hash and event.
     print("witness_suite median_ns/suite min max")
-    print("validate", *measure(lambda: validate_witnesses(e), 1, args.repeats))
-    print(f"cases={len(cases)} rules={len(rules)}")
+    try:
+        print("validate", *measure(lambda: validate_witnesses(e, backend=args.backend), 1, args.repeats))
+        print(f"backend={args.backend} cases={len(cases)} rules={len(rules)}")
+    finally:
+        e.close()
 
 
 if __name__ == "__main__":

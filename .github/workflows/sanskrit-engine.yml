@@ -32,5 +32,26 @@ jobs:
         working-directory: sanskrit-engine
       - run: python -m unittest discover -s tests -v
         working-directory: sanskrit-engine
+      - run: python -m sanskrit_engine.reference_backend verify --backend python
+        working-directory: sanskrit-engine
+  rust-reference:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install '.[reference]'
+        working-directory: sanskrit-engine
+      - run: |
+          rustup toolchain install 1.85.1 --profile minimal
+          curl --fail --location https://codeload.github.com/ambuda-org/vidyut/tar.gz/refs/tags/py-0.4.0 -o "$RUNNER_TEMP/vidyut.tar.gz"
+          python tools/prepare_vidyut_rust.py "$RUNNER_TEMP/vidyut.tar.gz" "$RUNNER_TEMP/upstream"
+          cd "$RUNNER_TEMP/upstream/vidyut-py-0.4.0"
+          CARGO_PROFILE_RELEASE_DEBUG=0 cargo +1.85.1 build -p vidyut-prakriya --example khagola_replay --release --locked
+          echo "KHAGOLA_VIDYUT_RUST_REPLAY=$PWD/target/release/examples/khagola_replay" >> "$GITHUB_ENV"
+        working-directory: sanskrit-engine
+      - run: python -m unittest discover -s tests -v
+        working-directory: sanskrit-engine
       - run: python -m sanskrit_engine.reference_backend verify
         working-directory: sanskrit-engine

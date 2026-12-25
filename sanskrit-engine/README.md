@@ -152,7 +152,7 @@ and interpretations.
 [Augment placement](docs/AUGMENTS.md) describes the supported ṭit, kit and
 mit placements, along with the ṭi and upadhā selectors.
 
-## Version 0.22.0 — large reference-mapping milestone
+## Version 0.22.0 — first reference-mapping milestone (historical)
 
 95 native bounded handler mappings plus 877 independently replayable
 Vidyut reference rule witnesses, with 49 IDs in both sets: 923 unique
@@ -162,9 +162,24 @@ still lack native handlers. Reference execution is explicit and optional.
 
 ```sh
 python -m pip install '.[reference]'
-python -m sanskrit_engine.reference_backend verify
+python -m sanskrit_engine.reference_backend verify --backend python
 python -m sanskrit_engine.reference_backend rule 3.1.68
 ```
 
 See [reference backend](docs/REFERENCE_BACKEND.md) for sources, replay,
 benchmarks, and limitations. No claim of full Aṣṭādhyāyī execution.
+
+## Version 0.23.0 — second large mapping run
+
+834 additional distinct source-matched rule IDs through the optional
+typed Rust Vidyut interface. All 834 replayed, including 707 with
+visible term-list changes. Combined **1,757 / 3,983 (44.11%)**, with
+2,226 IDs lacking either mapping. The 95 native mappings are unchanged.
+The two reference interfaces now have 1,711 rule witnesses
+across 1,174 requests, including 49 native overlaps.
+146 local tests passed, and 3,096 upstream tests passed.
+
+Read the [Rust reference setup and evidence](docs/RUST_REFERENCE_BACKEND.md)
+and [remaining-rule audit](docs/REMAINING_RULES.tsv). Full verification uses
+a locally built, pinned Rust replay executable in addition to the optional
+Python reference wheel; no automatic fallback or native-handler claim.

@@ -1,32 +1,31 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-25, version 0.22.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-25, version 0.23.0. Branch `feature/sanskrit-engine`.
 
 ## Coverage
 
-The pinned catalogue contains 3,983 sūtras across all eight adhyāyas and
-32 pādas. The native engine retains 95 bounded mappings; 3,888 rules
-lack a native handler. The optional Vidyut reference path has 877 replayed
-rule witnesses, including 828 new relative to the native map and 49
-overlapping it. Combined distinct mappings: 923 (23.17%).
-3,060 entries lack either mapping. This remains incomplete
-Aṣṭādhyāyī execution; reference mappings are not native implementations.
+The pinned catalogue contains 3,983 sūtras across eight adhyāyas and
+32 pādas. The native engine retains 95 bounded mappings (3,888 rules
+lack native handlers). There are 1,711 source-aligned reference witnesses:
+877 through the Python interface and 834 additional through the Rust
+interface. Their overlap with native is 49. The union is **1,757 unique
+IDs (44.11%)**, leaving **2,226** without either mapping. Full execution
+and independent textual authentication remain incomplete.
 
-| Metric | Before | Now |
-|---|---:|---:|
-| Native bounded mappings | 95 | 95 |
-| Reference mappings | 0 | 877 |
-| Newly mapped IDs (reference only) | 0 | 828 |
-| Combined distinct mappings | 95 | 923 |
-| Without either mapping | 3,888 | 3,060 |
-| Without native handler | 3,888 | 3,888 |
+| Checkpoint | Newly mapped distinct IDs | Combined mappings | Pending |
+|---|---:|---:|---:|
+| 0.21.0 | — | 95 | 3,888 |
+| 0.22.0 | 828 | 923 | 3,060 |
+| 0.23.0 | 834 | 1,757 | 2,226 |
 
-[Per-sūtra ledger](RULE_COVERAGE.tsv) includes separate native and reference
-columns. The [reference integration](REFERENCE_BACKEND.md) explains
-witness source, reproduction and validation. Of the 828 additional
-reference IDs, 689 have a term-changing observed step and 139 an
-initial/unchanged-term step. We do not count the latter as proved
-transformations, nor any reference mapping as a native handler.
+This run exceeds the requested minimum of 500 new IDs. It preserves the
+prior 877 reference witnesses, adds 834 distinct IDs on 713 new inputs,
+and verifies 707 new term-changing steps plus 127 initial/unchanged-term
+steps. Native mappings are unchanged. The new [Rust reference report](RUST_REFERENCE_BACKEND.md)
+documents the reproducible survey, trace acceptance gate and limitations.
+The [per-sūtra ledger](RULE_COVERAGE.tsv) shows native, Python reference,
+and Rust reference status; [remaining-rule audit](REMAINING_RULES.tsv)
+prioritizes the outstanding 2,226 without counting search hints as maps.
 
 | Area | Status | Evidence and limits |
 |---|---|---|
@@ -34,7 +33,7 @@ transformations, nor any reference mapping as a native handler.
 | Declarative compiler | Partial | Eleven bounded definitions compile from JSON, covering vowel junctions, it-marker deletion, vowel designations and the supported stop rules 8.2.39, 8.4.40 and 8.4.55. Other rules remain procedural or unmapped. See [compiler format](DECLARATIVE_GRAMMAR.md). |
 | It markers and grade blocking | Partial | Typed instruction forms apply 1.3.2–1.3.9 with explicit retention, and 1.1.4–1.1.6 block licensed grades in supported contexts. See [marker rules](IT_MARKER_RULES.md). |
 | Augment placement | Partial | 1.1.46–47 place licensed ṭit, kit and mit augments. 1.1.64–65 select ṭi and upadhā spans. Nominal genitive and neuter plural paths use the placement engine. See [positions](AUGMENTS.md). |
-| Reference execution | Partial, optional | 877 source-matched rule IDs verified through 461 stored requests; 828 new IDs compared with native coverage. Not independent philological proof. |
+| Reference execution | Partial, optional | 1,711 source-matched rule IDs verified through 1,174 stored requests; 834 additional IDs in this run. Python and Rust interfaces separately labeled; no native-handler inflation. |
 | Rule execution | Partial | Scoped scheduling, conflict detection, optional branches, insertions and deletions. Rule conditions and precedence require explicit curation. |
 | Anuvṛtti and asiddha | Partial | Curated inheritance, versioned precedence, variable-width visibility. General exceptions remain open. |
 | Sandhi | Partial | Five bounded vowel rules, external stop voicing and dental-to-palatal assimilation. Other consonant and visarga contexts remain open. |
@@ -44,7 +43,7 @@ transformations, nor any reference mapping as a native handler.
 | Kāraka and case | Partial | `karaka.py` maps explicit semantic judgments to roles, handles selected exceptions and causatives, selects ordinary and selected special cases, and realizes inflections. Semantic judgments and exception licensing remain caller-supplied. |
 | Technical designations | Partial | `samjna.py` handles bounded laghu/guru, number, pada, aṅga and prātipadika designations. Other contexts remain open. |
 | Syntax | Partial | Caller-supplied role frames and agreement, with case decisions connected to sentence roles. General semantic inference remains open. |
-| Vedic grammar | Partial | Source-labelled accent annotation only. Vedic rule execution remains open. |
+| Vedic grammar | Partial | Native source-labelled accent annotation only. Optional Rust references can use explicit chāndasa and svara flags; general Vedic execution remains open. |
 | Corpus | Partial | Versioned rules and traces, frozen used versions, SQLite FTS5. External v3.1 compatibility remains unverified. |
 | Textual validation | Partial | Digital transcription pinned. Independent manuscript and commentary review remains open. |
 
@@ -60,11 +59,21 @@ python3 -m sanskrit_engine.catalogue get 1.1.1
 python3 -m sanskrit_engine.catalogue install /tmp/panini.sqlite
 ```
 
-141 tests passed with the optional backend installed, including all
-877 rule-step checks across 461 replayed witness inputs. Without the
-dependency, 137 tests passed and 4 reference tests were skipped.
-Existing NSU fixture comparison: 77 literal matches and one documented
-citation-form spelling difference. See [benchmark and methodology](REFERENCE_BACKEND.md).
+146 local tests passed with both reference interfaces installed.
+Python-only: 143 passed and 3 skipped. Neither optional dependency:
+139 passed and 7 skipped. The upstream pinned Rust integration suite
+passed 3,096 tests, zero failures, 181 ignored. The 15,073 nonempty
+passing-test derivations yielded 834 new exact-match replay witnesses,
+all verified through actual execution; 82 text discrepancies and 19
+noncanonical/unknown IDs were not counted from those observations.
+The 77 literal NSU matches and one documented citation-form spelling
+difference are preserved.
+
+Full replay and validation of 1,174 requests and 1,711 rule records took
+a median 286.08 ms (five repeats). See [benchmark and method](RUST_REFERENCE_BACKEND.md).
+The Python-only verification mode is still available using
+`python -m sanskrit_engine.reference_backend verify --backend python`.
+The complete verification requires the configured Rust executable.
 
 The previous native release passed 133 tests. The shared compiler also has tests for validation, context, insertion, deletion, conflicts, optional choices, marker removal, designations and stop conversion and staged stop assimilation. The declarative vowel scheduler is compared against the
 existing implementation for 432 context/vowel combinations. Feminine
