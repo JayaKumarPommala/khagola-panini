@@ -18,7 +18,7 @@ ENUM = {"gender":{"masculine","feminine","neuter"},"lg":{"masculine","feminine",
         "case":{"nominative","accusative","instrumental","dative","ablative","genitive","locative","vocative"},
         "voice":{"parasmaipada","atmanepada"}}
 WORD_FIELDS={"stem","root","prefix","up","left","right"}
-DERIVED_FIELDS={"start","end","pen","tail","n","firstv"}
+DERIVED_FIELDS={"start","end","pen","tail","n","firstv","lastv","rightstart","rightsecond","righttail","leftend","contains"}
 
 @dataclass(frozen=True)
 class Context:
@@ -119,6 +119,15 @@ def _values(c,key):
     if key=="tail":return {"".join(c.phonemes[i:]) for i in range(len(c.phonemes))}
     if key=="n":return {str(len(c.vowels))}
     if key=="firstv":return {c.vowels[0]} if c.vowels else set()
+    if key=="lastv":return {c.vowels[-1]} if c.vowels else set()
+    if key in {"rightstart","rightsecond","righttail","leftend"}:
+        word=c.left if key=="leftend" else c.right
+        if not word:return set()
+        seg=parse(word,"devanagari")
+        if key=="righttail":return {"".join(seg[i:]) for i in range(len(seg))}
+        ix={"rightstart":0,"rightsecond":1,"leftend":-1}[key]
+        return {seg[ix]} if ix<len(seg) else set()
+    if key=="contains":return {"/".join(c.phonemes[i:j]) for i in range(len(c.phonemes)) for j in range(i+1,len(c.phonemes)+1)}
     raise ValueError("unknown guard key "+key)
 
 @lru_cache(maxsize=None)

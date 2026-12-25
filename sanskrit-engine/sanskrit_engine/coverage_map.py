@@ -261,3 +261,23 @@ def _register_027():
         HANDLERS[rule.id] = "context_proposals.propose: bounded explicit-context proposal"
 
 _register_027()
+
+# 0.28: further bounded phonological proposals and explicit scope inheritance.
+def _register_028():
+    import csv
+    from importlib.resources import files
+    from .context_proposals_028 import rules
+    from .scope_bindings_028 import ranges
+    mappings={r.id:"context_proposals_028.propose: bounded explicit-context proposal" for r in rules()}
+    for r in ranges():
+        if r.rule_id in mappings:raise ValueError("duplicate 0.28 mapping "+r.rule_id)
+        mappings[r.rule_id]="scope_bindings_028.inherited: explicit commentary-located scope instruction"
+    with files("sanskrit_engine").joinpath("data/meta_028.tsv").open(encoding="utf8",newline="") as f:
+        for row in csv.DictReader(f,delimiter="\t"):
+            rid=row["rule_id"]
+            if rid in mappings:raise ValueError("duplicate 0.28 mapping "+rid)
+            mappings[rid]="meta_028."+row["handler"]+": bounded grammatical instruction"
+    if set(mappings)&HANDLERS.keys():raise ValueError("duplicate prior mapping")
+    HANDLERS.update(mappings)
+
+_register_028()

@@ -233,3 +233,16 @@ See [native context proposal report and benchmark](docs/NATIVE_CONTEXT_PROPOSALS
 [rule-level source/fixture evidence](sanskrit_engine/data/context_proposals_027.tsv)
 and [implementation ledger](docs/IMPLEMENTATION_LEDGER.md). Full arbitrary
 derivation and independent textual authentication remain open.
+
+## Version 0.28.0 — phonology, explicit scope and metarules
+
+371 new native bounded IDs; combined **3,726 / 3,983 (93.55%)**, with
+257 pending. Native bounded mappings: 1,687; reference witnesses: 2,088;
+overlap: 49. 185 local tests passed with all four reference interfaces
+configured. This run misses the 500-ID target rather than counting
+unsupported candidates. See [execution and benchmark report](docs/NATIVE_CONTEXT_PROPOSALS_028.md),
+[context source/fixture table](sanskrit_engine/data/context_proposals_028.tsv),
+[scope source table](sanskrit_engine/data/scope_bindings_028.tsv),
+[metarule source table](sanskrit_engine/data/meta_028.tsv),
+and [implementation ledger](docs/IMPLEMENTATION_LEDGER.md).
+Full arbitrary derivation and independent textual authentication remain open.

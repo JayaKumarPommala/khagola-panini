@@ -1,0 +1,36 @@
+rule_id	source_text	vritti_sutra	alignment	collation	end	endpoint	name	value
+1.4.1	आ कडारादेका संज्ञा	आकडारादेका संज्ञा	normalized_exact	NFC and layout only	2.2.38	inclusive	designation_policy	one_designation
+1.4.56	प्राग्रीश्वरान्निपाताः	प्राग्रीश्वरान्निपाताः	normalized_exact	NFC and layout only	1.4.97	inclusive	designation	nipata
+1.4.83	कर्मप्रवचनीयाः	कर्मप्रवचनीयाः	normalized_exact	NFC and layout only	1.4.97	inclusive	designation	karmapravacaniya
+2.1.3	प्राक् कडारात्‌ समासः	प्राक्कडारात्समासः	normalized_exact	NFC and layout only	2.2.38	exclusive	designation	samasa
+2.1.22	तत्पुरुषः	तत्पुरुषः	normalized_exact	NFC and layout only	2.2.23	exclusive	compound_kind	tatpurusha
+2.4.35	आर्द्धधातुके	आर्द्धधातुके	normalized_exact	NFC and layout only	2.4.58	inclusive	affix_kind	ardhadhatuka
+3.1.95	कृत्याः प्राङ् ण्वुलः	कृत्याः प्राङ्ण्वुलः	normalized_exact	NFC and layout only	3.1.133	exclusive	affix_kind	krtya
+3.2.134	आक्वेस्तच्छीलतद्धर्मतत्साधुकारिषु	आ क्वेस्तच्छीलतद्धर्मतत्साधुकारिषु	normalized_exact	NFC and layout only	3.2.177	inclusive	meaning	habit_nature_skill_agent
+3.3.141	वोताप्योः	वोताप्योः	normalized_exact	NFC and layout only	3.3.152	inclusive	lin_lrn_alternative	optional_with_uta_api
+4.1.1	ङ्याप्प्रातिपदिकात्‌	ङ्याप्प्रातिपदिकात्	normalized_exact	NFC and layout only	5.4.160	inclusive	base_kind	ngi_ap_pratipadika
+4.4.1	प्राग्वहतेष्ठक्	प्राग्वहतेष्ठक्	normalized_exact	NFC and layout only	4.4.76	exclusive	default_affix	ठक्
+4.4.75	प्राग्घिताद्यत्‌	प्राग्घिताद्यत्	normalized_exact	NFC and layout only	5.1.5	exclusive	default_affix	यत्
+5.1.120	आ च त्वात्‌	आ च त्वात्	normalized_exact	NFC and layout only	5.1.136	inclusive	default_affix	त्व_तल्
+5.3.1	प्राग्दिशो विभक्तिः	प्राग्दिशो विभक्तिः	normalized_exact	NFC and layout only	5.3.27	exclusive	designation	vibhakti
+6.1.72	संहितायाम्	संहितायाम्	normalized_exact	NFC and layout only	6.1.157	inclusive	context	samhita
+6.1.84	एकः पूर्वपरयोः	एकः पूर्वपरयोः	normalized_exact	NFC and layout only	6.1.111	inclusive	replacement_target	single_for_both
+6.1.135	सुट् कात्‌ पूर्वः	सुट् कात्पूर्वः	normalized_exact	NFC and layout only	6.1.157	inclusive	augmentation	sut_before_k
+6.2.64	आदिरुदात्तः	आदिरुदात्तः	normalized_exact	NFC and layout only	6.2.91	inclusive	accent	nominative_first_udatta
+6.2.92	अन्तः	अन्तः	normalized_exact	NFC and layout only	6.2.110	inclusive	accent	nominative_final_udatta
+6.2.111	उत्तरपदादिः	उत्तरपदादिः	normalized_exact	NFC and layout only	6.2.136	inclusive	accent	second_member_first_udatta
+6.2.143	अन्तः	अन्तः	normalized_exact	NFC and layout only	6.2.199	inclusive	accent	second_member_final_udatta
+6.3.1	अलुगुत्तरपदे	अलुगुत्तरपदे	normalized_exact	NFC and layout only	6.3.24	inclusive	affix_elision	retain_before_second_member
+6.3.114	संहितायाम्	संहितायाम्	normalized_exact	NFC and layout only	6.3.139	inclusive	context	samhita
+6.4.1	अङ्गस्य	अङ्गस्य	normalized_exact	NFC and layout only	7.4.97	inclusive	target	anga
+6.4.46	आर्धधातुके	आर्द्धधातुके	reviewed_variant	consonant gemination	6.4.68	inclusive	affix_kind	ardhadhatuka
+6.4.129	भस्य	भस्य	normalized_exact	NFC and layout only	6.4.175	inclusive	target	bha
+7.2.91	मपर्यन्तस्य	मपर्यन्तस्य	normalized_exact	NFC and layout only	7.2.98	inclusive	replacement_target	through_m
+7.3.10	उत्तरपदस्य	उत्तरपदस्य	normalized_exact	NFC and layout only	7.3.31	inclusive	vrddhi_target	second_member_first_vowel
+8.1.1	सर्वस्य द्वे	सर्वस्य द्वे	normalized_exact	NFC and layout only	8.1.15	inclusive	repeat_target	whole_word
+8.1.17	पदात्‌	पदात्	normalized_exact	NFC and layout only	8.1.68	inclusive	context	after_pada
+8.1.18	अनुदात्तं सर्वमपादादौ	अनुदात्तं सर्वमपादादौ	normalized_exact	NFC and layout only	8.1.74	inclusive	accent	whole_anudatta_unless_verse_initial
+8.2.82	वाक्यस्य टेः प्लुत उदात्तः	वाक्यस्य टेः प्लुत उदात्तः	normalized_exact	NFC and layout only	8.2.108	inclusive	accent	sentence_final_pluta_udatta
+8.3.55	अपदान्तस्य मूर्धन्यः	अपदान्तस्य मूर्द्धन्यः	reviewed_variant	consonant gemination	8.3.119	inclusive	replacement_target	non_pada_final_retroflex
+8.3.57	इण्कोः	इण्कोः	normalized_exact	NFC and layout only	8.3.119	inclusive	trigger	in_or_ku
+8.3.63	प्राक्सितादड्व्यवायेऽपि	प्राक्सितादड्व्यवायेऽपि	normalized_exact	NFC and layout only	8.3.70	exclusive	satva_intervening	at_allowed
