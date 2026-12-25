@@ -1,0 +1,14 @@
+rule_id	source_text	handler	vritti_sutra	alignment	collation
+1.2.53	तदशिष्यं संज्ञाप्रमाणत्वात्	conventional_features	तदशिष्यं संज्ञाप्रमाणत्वात्	normalized_exact	Kāśikāvṛtti GRETIL lines 2185–2193; Conventional names and lexical number/gender; not productive agreement.
+1.2.54	लुब्योगाप्रख्यानात्	conventional_derivation	लुब् योगाप्रख्यानात्	normalized_exact	Kāśikāvṛtti GRETIL lines 2195–2205; Do not posit taddhita then lup when established name does not denote the relationship.
+1.2.55	योगप्रमाणे च तदभावेऽदर्शनं स्यात्	evaluate_yoga_hypothesis	योगप्रमाणे च तदभावेऽदर्शनं स्यात्	normalized_exact	Kāśikāvṛtti GRETIL lines 2207–2214; Counterexample to etymological necessity; not a deletion operation.
+1.2.56	प्रधानप्रत्ययार्थवचनमर्थस्यान्यप्रमाणत्वात्	conventional_meaning	प्रधानप्रत्ययार्थवचनमर्थस्यान्यप्रमाणत्वात्	normalized_exact	Kāśikāvṛtti GRETIL lines 2216–2228; Established referent of rajapurusha and aupagava; not component alone.
+1.2.57	कालोपसर्जने च तुल्यम्	usage_meaning	कालोपसर्जने च तुल्यम्	normalized_exact	Kāśikāvṛtti GRETIL lines 2230–2250; Established temporal and subordinate sense; Vasu doubled j orthography.
+1.2.69	नपुंसकमनपुंसकेनैकवच्चास्यान्यतरस्याम्	mixed_gender_retention	नपुंसकमनपुंसकेनैकवच्चास्यान्यतरस्याम्	normalized_exact	Kāśikāvṛtti GRETIL lines 2408–2414; GRETIL heading and examples establish ekavac; Vasu heading omits ka.
+2.4.19	तत्पुरुषोऽनञ्‌ कर्मधारयः	neuter_domain	तत्पुरुषोऽनञ्कर्मधारयः	normalized_exact	Kāśikāvṛtti GRETIL lines 8287–8294; Source-listed domain 2.4.20–25; excludes negative and karmadharaya.
+3.4.1	धातुसम्बन्धे प्रत्ययाः	temporal_licence	धातुसम्बन्धे प्रत्ययाः	normalized_exact	Kāśikāvṛtti GRETIL lines 15711–15716; Qualifier may follow main predicate time, not reverse; includes matup.
+3.4.4	यथाविध्यनुप्रयोगः पूर्वस्मिन्	repeated_root	यथाविध्यनुप्रयोगः पूर्वस्मिन्	normalized_exact	Kāśikāvṛtti GRETIL lines 15766–15774; GRETIL heading includes purvasmin omitted from Vasu heading.
+3.4.5	समुच्चये सामान्यवचनस्य	coordinated_root	समुच्चये सामान्यवचनस्य	normalized_exact	Kāśikāvṛtti GRETIL lines 15776–15782; Source eating/drinking/chewing and wandering examples; limited taxonomy.
+3.4.75	ताभ्यामन्यत्रोणादयः	unadi_role_eligible	ताभ्यामन्यत्रोणादयः	normalized_exact	Kāśikāvṛtti GRETIL lines 16590–16598; Eligibility excludes recipient and source; does not license a new affix.
+4.2.66	छन्दोब्राह्मणानि च तद्विषयाणि	prokta_subject_use	छन्दोब्राह्मणानि च तद्विषयाणि	normalized_exact	Kāśikāvṛtti GRETIL lines 21338–21366; Restrict to known cited Vedic text names and study/knowledge relationship; excludes Yajnavalkya and other unhandled exceptions.
+5.3.119	ञ्य्आदयस्तद्राजाः	tadraja	ञ्यादयस्तद्राजाः	reviewed_variant	Kāśikāvṛtti GRETIL lines 31705–31843; Designation of affixes introduced 5.3.112–118; 5.3.113 introduces nya also after cphan; terminal marker in 5.3.114 is T not D.

@@ -258,3 +258,23 @@ possible in this run. See [execution and benchmark report](docs/NATIVE_CONTEXT_P
 [per-sūtra ledger](docs/RULE_COVERAGE.tsv), [remaining-rule audit](docs/REMAINING_RULES.tsv),
 and [implementation ledger](docs/IMPLEMENTATION_LEDGER.md). Full native
 derivation and independent textual authentication remain incomplete.
+
+
+## Version 0.30.0 — catalogue mapping milestone complete
+
+The final 72 previously unmapped IDs have bounded native handlers:
+59 contextual proposals and 13 grammatical reasoning operations.
+**3,983 / 3,983 unique IDs mapped (100%); zero unmapped.** Native bounded
+mappings: 1,944; reference witnesses: 2,088; overlap: 49; reference-only:
+2,039. All 205 local tests passed with the four reference interfaces
+configured. See [0.30 execution and benchmark report](docs/NATIVE_CONTEXT_PROPOSALS_030.md),
+[implementation ledger](docs/IMPLEMENTATION_LEDGER.md),
+[full rule ledger](docs/RULE_COVERAGE.tsv), and
+[empty unmapped queue](docs/REMAINING_RULES.tsv).
+
+This completes the ID mapping acceptance criterion, not complete native
+execution of every grammatical context. The native handlers require
+explicit contexts and are bounded; alternative readings are documented
+but not silently substituted into the pinned catalogue. General
+derivations, exception coverage, independent textual authentication
+and contextual conflict resolution remain open.

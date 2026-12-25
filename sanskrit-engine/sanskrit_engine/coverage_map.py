@@ -302,3 +302,21 @@ def _register_029():
     HANDLERS.update(mappings)
 
 _register_029()
+
+
+def _register_030():
+    import csv
+    from importlib.resources import files
+    from .context_proposals_030 import rules
+    from . import meta_030
+    mappings={r.id:"context_proposals_030.propose: bounded explicit-context proposal" for r in rules()}
+    with files("sanskrit_engine").joinpath("data/meta_030.tsv").open(encoding="utf8",newline="") as f:
+        for row in csv.DictReader(f,delimiter="\t"):
+            rid=row["rule_id"]
+            if rid in mappings:raise ValueError("duplicate 0.30 mapping "+rid)
+            if not callable(getattr(meta_030,row["handler"],None)):raise ValueError("missing handler "+rid)
+            mappings[rid]="meta_030."+row["handler"]+": bounded grammatical reasoning"
+    if set(mappings)&HANDLERS.keys():raise ValueError("duplicate prior mapping")
+    HANDLERS.update(mappings)
+
+_register_030()
