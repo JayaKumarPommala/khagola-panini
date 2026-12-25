@@ -246,3 +246,15 @@ unsupported candidates. See [execution and benchmark report](docs/NATIVE_CONTEXT
 [metarule source table](sanskrit_engine/data/meta_028.tsv),
 and [implementation ledger](docs/IMPLEMENTATION_LEDGER.md).
 Full arbitrary derivation and independent textual authentication remain open.
+
+
+## Version 0.29.0 — final-stage bounded mapping
+
+185 new native IDs; combined **3,911 / 3,983 (98.19%)**, with 72 pending.
+Native bounded mappings: 1,872; reference witnesses: 2,088; overlap: 49.
+190 tests passed with all four reference interfaces configured. The
+previous checkpoint had only 257 unmapped IDs, so 500 new IDs is not
+possible in this run. See [execution and benchmark report](docs/NATIVE_CONTEXT_PROPOSALS_029.md),
+[per-sūtra ledger](docs/RULE_COVERAGE.tsv), [remaining-rule audit](docs/REMAINING_RULES.tsv),
+and [implementation ledger](docs/IMPLEMENTATION_LEDGER.md). Full native
+derivation and independent textual authentication remain incomplete.

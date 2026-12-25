@@ -1,14 +1,14 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-25, version 0.28.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-25, version 0.29.0. Branch `feature/sanskrit-engine`.
 
 ## Coverage
 
 The pinned catalogue contains 3,983 sūtras across eight adhyāyas and
-32 pādas. Native bounded mappings: 1,687 (2,296 lack native handlers).
+32 pādas. Native bounded mappings: 1,872 (2,111 lack native handlers).
 Reference witnesses: 2,088 (877 Python, 834 tagged Rust, 273 current
 Rust, 104 typed PaniniVM). Native/reference overlap: 49. The union is
-**3,726 unique IDs (93.55%)**, leaving **257** without either mapping.
+**3,911 unique IDs (98.19%)**, leaving **72** without either mapping.
 Full execution and independent textual authentication remain incomplete.
 
 | Checkpoint | Newly mapped distinct IDs | Combined mappings | Pending |
@@ -21,13 +21,13 @@ Full execution and independent textual authentication remain incomplete.
 | 0.26.0 | 569 | 2,830 | 1,153 |
 | 0.27.0 | 525 | 3,355 | 628 |
 | 0.28.0 | 371 | 3,726 | 257 |
+| 0.29.0 | 185 | 3,911 | 72 |
 
-This run adds 371 previously unmapped native IDs: 330 typed contextual
-proposals, 35 explicit commentary-located scope instructions, and six
-metarule operations. The 500-ID target was not met; unresolved source
-variants and rule-specific contexts were not counted as mappings.
-Reference coverage remains unchanged. See the
-[0.28 execution and benchmark report](NATIVE_CONTEXT_PROPOSALS_028.md),
+This run adds 185 previously unmapped native IDs: 158 typed contextual
+proposals, 18 explicit source-listed scope instructions, and nine
+metarule operations. The run began with 257 remaining, so 500 new IDs
+is no longer possible. Reference coverage remains unchanged. See the
+[0.29 execution and benchmark report](NATIVE_CONTEXT_PROPOSALS_029.md),
 [per-sūtra ledger](RULE_COVERAGE.tsv), and
 [remaining-rule audit](REMAINING_RULES.tsv).
 
@@ -38,9 +38,9 @@ Reference coverage remains unchanged. See the
 | It markers and grade blocking | Partial | Typed instruction forms apply 1.3.2–1.3.9 with explicit retention, and 1.1.4–1.1.6 block licensed grades in supported contexts. See [marker rules](IT_MARKER_RULES.md). |
 | Augment placement | Partial | 1.1.46–47 place licensed ṭit, kit and mit augments. 1.1.64–65 select ṭi and upadhā spans. Nominal genitive and neuter plural paths use the placement engine. See [positions](AUGMENTS.md). |
 | Reference execution | Partial, optional | 1,984 Vidyut rule IDs through 1,396 stored requests plus 104 PaniniVM typed test witnesses. Four interfaces separately labeled; no native-handler inflation. |
-| Context proposals | Partial | 855 bounded operations across versions 0.27–0.28 for verbal affixes, case/voice, compound features, repetition, accent, pluta, phoneme substitution and vowel grading; explicit context only. |
+| Context proposals | Partial | 1,013 bounded operations across versions 0.27–0.29 for verbal affixes, case/voice, compound features, repetition, accent, pluta, phoneme substitution and vowel grading; explicit context only. |
 | Rule execution | Partial | Scoped scheduling, conflict detection, optional branches, insertions and deletions. Rule conditions and precedence require explicit curation. |
-| Anuvṛtti and asiddha | Partial | Curated inheritance, 35 explicit commentary-located scope ranges, versioned precedence, variable-width visibility and bounded asiddhavat policy. General exceptions remain open. |
+| Anuvṛtti and asiddha | Partial | Curated inheritance, 35 explicit commentary-located scope ranges and 18 source-listed scope instructions, versioned precedence, variable-width visibility and bounded asiddhavat policy. General exceptions remain open. |
 | Sandhi | Partial | Five bounded vowel rules, external stop voicing and dental-to-palatal assimilation. Other consonant and visarga contexts remain open. |
 | Affix prescriptions | Partial | 390 explicit-context affix conditions, including selection, prohibition, elision and substitution. No general derivation composition or inference. |
 | Morphology | Partial | Masculine and neuter a-stems, feminine āp-stems, class-1 parasmaipada laṭ for listed roots. Other stems, voices, tenses and derivations remain open. |
@@ -65,7 +65,9 @@ python3 -m sanskrit_engine.catalogue get 1.1.1
 python3 -m sanskrit_engine.catalogue install /tmp/panini.sqlite
 ```
 
-185 local tests passed with all four reference interfaces configured. The 330 new contextual rows have 660 positive/negative rule-context checks; all 35 ranges have boundary checks and all six metarules have direct contrasts. See [0.28 report](NATIVE_CONTEXT_PROPOSALS_028.md).
+190 local tests passed with all four reference interfaces configured. The 158 new contextual rows have 316 positive/negative rule-context checks; all 18 scope membership sets are checked and all nine metarules have direct contrasts. See [0.29 report](NATIVE_CONTEXT_PROPOSALS_029.md).
+
+At 0.28.0, 185 local tests passed with all four reference interfaces configured. The 330 new contextual rows have 660 positive/negative rule-context checks; all 35 ranges have boundary checks and all six metarules have direct contrasts. See [0.28 report](NATIVE_CONTEXT_PROPOSALS_028.md).
 
 At 0.26.0, 176 local tests passed with all four reference interfaces configured. The new 569 rows have 1,138 positive/negative execution checks. Native proposal benchmarks are documented in [the extension report](NATIVE_ACCENT_AFFIX_026.md).
 

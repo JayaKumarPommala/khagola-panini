@@ -2,7 +2,7 @@
 
 ## Current checkpoint — 2026-12-25
 
-Engine version 0.28.0. Branch `feature/sanskrit-engine`.
+Engine version 0.29.0. Branch `feature/sanskrit-engine`.
 Status describes executable code and local tests. Textual authentication
 remains a separate requirement.
 
@@ -12,15 +12,16 @@ records the earlier bounded grammar work.
 
 ### Current mapping milestone
 
-1,687 native bounded mappings. 2,088 reference IDs are replayable:
+1,872 native bounded mappings. 2,088 reference IDs are replayable:
 877 Python, 834 tagged Rust, 273 current Rust, 104 PaniniVM.
-49 overlap with native. Combined 3,726 of 3,983 (93.55%), with 257
-remaining. This run adds 371 previously unmapped native IDs; it does
-not meet the 500 target. Ambiguous or unsupported rules remain pending.
-The new operations require explicit contexts and do not compose into
-arbitrary derivations. Scope bindings are inherited instructions, not
-automatic conflict resolution. See [0.28 report](NATIVE_CONTEXT_PROPOSALS_028.md)
-and [remaining-rule audit](REMAINING_RULES.tsv).
+49 overlap with native. Combined 3,911 of 3,983 (98.19%), with 72
+remaining. This run adds 185 previously unmapped native IDs from the
+257 pending at its start; 500 is no longer possible per run. Ambiguous
+or unsupported rules remain pending. The new operations require explicit
+contexts and do not compose into arbitrary derivations. Scope bindings
+are explicit source-listed instructions, not automatic conflict
+resolution. See [0.29 report](NATIVE_CONTEXT_PROPOSALS_029.md) and
+[remaining-rule audit](REMAINING_RULES.tsv).
 
 ### Previous checkpoint — 0.13.1
 
@@ -72,3 +73,4 @@ only when its acceptance evidence is recorded.
 | 0.26.0 | 569 new bounded native affix and compound-accent mappings; 499 normalized-exact source rows and 70 documented variants. 176 local tests passed. Union 2,830, 1,153 remaining. |
 | 0.27.0 | 525 new bounded native verbal, compound and phonological proposals; 433 normalized-exact source rows and 92 documented variants. 180 local tests passed. Union 3,355, 628 remaining. |
 | 0.28.0 | 371 new native IDs: 330 contextual proposals, 35 explicit commentary-located scope bindings, six metarule operations. 185 local tests passed; 257 pending. The 500-ID target was not met. |
+| 0.29.0 | 185 new bounded native IDs: 158 contextual proposals, 18 source-listed scope instructions, nine metarules. 190 local tests passed; union 3,911, 72 pending. |

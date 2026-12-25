@@ -281,3 +281,24 @@ def _register_028():
     HANDLERS.update(mappings)
 
 _register_028()
+
+# 0.29: source-aligned local instructions, explicit adhikara edges and
+# rule-specific metarule operations, separate from external reference traces.
+def _register_029():
+    import csv
+    from importlib.resources import files
+    from .context_proposals_029 import rules
+    from .scope_bindings_029 import scopes
+    mappings={r.id:"context_proposals_029.propose: bounded explicit-context proposal" for r in rules()}
+    for r in scopes():
+        if r.rule_id in mappings:raise ValueError("duplicate 0.29 mapping "+r.rule_id)
+        mappings[r.rule_id]="scope_bindings_029.inherited: explicit source-listed scope"
+    with files("sanskrit_engine").joinpath("data/meta_029.tsv").open(encoding="utf8",newline="") as f:
+        for row in csv.DictReader(f,delimiter="\t"):
+            rid=row["rule_id"]
+            if rid in mappings:raise ValueError("duplicate 0.29 mapping "+rid)
+            mappings[rid]="meta_029."+row["handler"]+": bounded grammatical instruction"
+    if set(mappings)&HANDLERS.keys():raise ValueError("duplicate prior mapping")
+    HANDLERS.update(mappings)
+
+_register_029()

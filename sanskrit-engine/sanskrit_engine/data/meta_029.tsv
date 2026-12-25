@@ -1,0 +1,10 @@
+rule_id	source_text	vritti_sutra	alignment	collation	handler
+1.1.21	आद्यन्तवदेकस्मिन्	अद्यन्तवदेकस्मिन्	reviewed_variant	Initial long ā spelling differs; commentary confirms both first and last coordinates	single_edges
+1.1.57	अचः परस्मिन् पूर्वविधौ	अचः परस्मिन्पूर्वविधौ	normalized_exact	NFC/layout only	previous_vowel_view
+1.1.58	न पदान्तद्विर्वचनवरेयलोपस्वरसवर्णानुस्वारदीर्घजश्चर्विधिषु	न पदान्तद्विर्वचनवरेयलोपस्वरसवर्णानुस्वारदीर्घजश्चर्विधिषु	normalized_exact	NFC/layout only	previous_vowel_view
+1.1.59	द्विर्वचनेऽचि	द्विर्वचनेऽचि	normalized_exact	NFC/layout only	previous_vowel_view
+6.1.85	अन्तादिवच्च	अन्तादिवच्च	normalized_exact	NFC/layout only	joint_edges
+6.1.86	षत्वतुकोरसिद्धः	षत्वतुकोरसिद्धः	normalized_exact	NFC/layout only	joint_view
+8.2.2	नलोपः सुप्स्वरसंज्ञातुग्विधिषु कृति	नलोपः सुप्स्वरसंज्ञातुग्विधिषु कृति	normalized_exact	NFC/layout only	final_n_view
+8.2.3	न मु ने	न मु ने	normalized_exact	NFC/layout only	mu_visible
+8.4.67	नोदात्तस्वरितोदयमगार्ग्यकाश्यपगालवानाम्‌	नोदात्तस्वरितोदयमगार्ग्यकाश्यपगालवानाम्	normalized_exact	NFC/layout only	svarita_after_udatta
