@@ -209,3 +209,15 @@ See [implementation ledger](docs/IMPLEMENTATION_LEDGER.md),
 [native evidence](sanskrit_engine/data/native_extension_025.tsv),
 [PaniniVM reference setup and evidence](docs/PANINI_VM_REFERENCE.md),
 and [per-sūtra ledger](docs/RULE_COVERAGE.tsv).
+
+
+## Version 0.26.0 — native affix and compound-accent operations
+
+569 new native bounded IDs (390 affix, 179 compound accent), meeting the
+500-ID target. Combined **2,830 / 3,983 (71.05%)**, with 1,153 pending.
+Native bounded mappings: 791; reference witnesses: 2,088; overlap: 49.
+176 local tests passed with all four reference interfaces configured.
+See [native extension report and benchmark](docs/NATIVE_ACCENT_AFFIX_026.md),
+[per-rule source evidence](sanskrit_engine/data/native_extension_026.tsv),
+and [implementation ledger](docs/IMPLEMENTATION_LEDGER.md). Full arbitrary
+grammatical derivation and independent textual authentication remain open.

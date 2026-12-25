@@ -1,0 +1,180 @@
+rule_id	source_text	action	guard	positive	negative	vritti_sutra
+6.2.1	बहुव्रीहौ प्रकृत्या पूर्वपदम्	L	kind=bahuvrihi	l=पीत;r=अम्बर;kind=bahuvrihi	kind=tatpurusa	बहुव्रीहौ प्रकृत्या पूर्वपदम्
+6.2.2	तत्पुरुषे तुल्यार्थतृतीयासप्तम्युपमानाव्ययद्वितीयाकृत्याः	L	kind=tatpurusa;lcase=instrumental,locative,accusative|kind=tatpurusa;rel=resemblance,comparison|kind=tatpurusa;ltag=indeclinable|kind=tatpurusa;laffix=krtya	l=शङ्कुला;r=खण्ड;kind=tatpurusa;lcase=instrumental	lcase=genitive	तत्पुरुषे तुल्यार्थतृतीयासप्तम्युपमानाव्ययद्वितीयाकृत्याः
+6.2.3	वर्णः वर्णेष्वनेते	L	kind=tatpurusa;ltag=color;rtag=color;r!=एत	l=नील;r=लोहित;kind=tatpurusa;ltag=color;rtag=color	r=एत	वर्णोवर्णेष्वनेते
+6.2.4	गाधलवणयोः प्रमाणे	L	kind=tatpurusa;r=गाध,लवण;rel=measure	l=द्रोण;r=लवण;kind=tatpurusa;rel=measure	rel=quality	गाधलवणयोः प्रमाणे
+6.2.5	दायाद्यं दायादे	L	kind=tatpurusa;r=दायाद;ltag=inheritance	l=धन;r=दायाद;kind=tatpurusa;ltag=inheritance	ltag=property	दायाद्यं दायादे
+6.2.6	प्रतिबन्धि चिरकृच्छ्रयोः	L	kind=tatpurusa;r=चिर,कृच्छ्र;ltag=obstructed	l=कार्य;r=चिर;kind=tatpurusa;ltag=obstructed	ltag=unobstructed	प्रतिबन्धि चिरकृच्छ्रयोः
+6.2.7	पदेऽपदेशे	L	kind=tatpurusa;r=पद;rel=pretext	l=धर्म;r=पद;kind=tatpurusa;rel=pretext	rel=foot	पदेऽपदेशे
+6.2.8	निवाते वातत्राणे	L	kind=tatpurusa;r=निवात;rel=wind_protection	l=गृह;r=निवात;kind=tatpurusa;rel=wind_protection	rel=calm	निवाते वातत्राणे
+6.2.9	शारदेअनार्तवे	L	kind=tatpurusa;r=शारद;rel!=autumnal	l=वस्त्र;r=शारद;kind=tatpurusa;rel=new	rel=autumnal	शारदेऽनार्तवे
+6.2.10	अध्वर्युकषाययोर्जातौ	L	kind=tatpurusa;r=अध्वर्यु,कषाय;rel=genus	l=कृष्ण;r=कषाय;kind=tatpurusa;rel=genus	rel=quality	अध्वर्युकषाययोर्जातौ
+6.2.11	सदृशप्रतिरूपयोः सादृश्ये	L	kind=tatpurusa;r=सदृश,प्रतिरूप;rel=resemblance	l=देव;r=सदृश;kind=tatpurusa;rel=resemblance	rel=identity	सदृशप्रतिरूपयोः सादृश्ये
+6.2.12	द्विगौ प्रमाणे	L	kind=tatpurusa;rtag=dvigu;rel=measure	l=घृत;r=त्रिपात्र;kind=tatpurusa;rtag=dvigu;rel=measure	rel=name	द्विगौ प्रमाणे
+6.2.13	गन्तव्यपण्यं वाणिजे	L	kind=tatpurusa;r=वाणिज;ltag=destination,merchandise	l=कम्बल;r=वाणिज;kind=tatpurusa;ltag=merchandise	ltag=owner	गन्तव्यपण्यं वाणिजे
+6.2.14	मात्रोपज्ञोपक्रमच्छाये नपुंसके	L	kind=tatpurusa;r=मात्रा,उपज्ञा,उपक्रम,छाया;gender=neuter	l=वृक्ष;r=छाया;kind=tatpurusa;gender=neuter	gender=feminine	मात्रोपज्ञोपक्रमच्छाये नपुंसके
+6.2.15	सुखप्रिययोर्हिते	L	kind=tatpurusa;r=सुख,प्रिय;rel=beneficial	l=लोक;r=प्रिय;kind=tatpurusa;rel=beneficial	rel=affection	सुखप्रिययोर्हिते
+6.2.16	प्रीतौ च	L	kind=tatpurusa;r=सुख,प्रिय;rel=affection,desired	l=जन;r=प्रिय;kind=tatpurusa;rel=affection	rel=harmful	प्रीतौ च
+6.2.17	स्वं स्वामिनि	L	kind=tatpurusa;r=स्वामिन्;ltag=possessed	l=धन;r=स्वामिन्;kind=tatpurusa;ltag=possessed	ltag=possessor	स्वं स्वामिनि
+6.2.18	पत्यावैश्वर्ये	L	kind=tatpurusa;r=पति;rel=lordship	l=ग्राम;r=पति;kind=tatpurusa;rel=lordship	rel=marriage	पत्यावैश्वर्ये
+6.2.19	न भूवाक्चिद्दिधिषु	!6.2.18	kind=tatpurusa;r=पति;rel=lordship;l=भू,वाक्,चित्,दिधिषु,दिधिषू	l=भू;r=पति;kind=tatpurusa;rel=lordship	l=ग्राम	न भू वाक्चिद्दिधिषु
+6.2.20	वा भुवनम्	L?	kind=tatpurusa;r=पति;rel=lordship;l=भुवन	l=भुवन;r=पति;kind=tatpurusa;rel=lordship	l=ग्राम	वा भुवनम्
+6.2.21	आशङ्काबाधनेदीयस्सु संभावने	L	kind=tatpurusa;r=आशङ्क,आबाध,नेदीयस्;rel=supposition	l=चोर;r=आशङ्क;kind=tatpurusa;rel=supposition	rel=certainty	आशङ्काबाधनेदीयस्सु संभावने
+6.2.22	पूर्वे भूतपूर्वे	L	kind=tatpurusa;r=पूर्व;rel=former_state	l=राजा;r=पूर्व;kind=tatpurusa;rel=former_state	rel=direction	पूर्वे भूतपूर्वे
+6.2.23	सविधसनीडसमर्यादसवेशसदेशेषु सामीप्ये	L	kind=tatpurusa;r=सविध,सनीड,समर्याद,सवेश,सदेश;rel=proximity	l=ग्राम;r=सविध;kind=tatpurusa;rel=proximity	rel=name	सविधसनीडसमर्यादसवेशसदेशेषु सामीप्ये
+6.2.24	विस्पष्टादीनि गुणवचनेषु	L	l=विस्पष्ट;rtag=adjective	l=विस्पष्ट;r=शुक्ल;kind=karmadharaya;rtag=adjective	rtag=person	विस्पष्टादीनि गुणवचनेषु
+6.2.25	श्रज्याऽवमकन्पापवत्सु भावे कर्मधारये	L	kind=karmadharaya;ltag=action_noun;raffix=śra,jya,avama,kan|kind=karmadharaya;ltag=action_noun;rtag=papa_derived	l=गमन;r=पापीयस्;kind=karmadharaya;ltag=action_noun;rtag=papa_derived	ltag=object	श्रज्यावमकन्पापवत्सु भावे कर्मधारये
+6.2.26	कुमारश्च	L	kind=karmadharaya;l=कुमार	l=कुमार;r=ब्राह्मण;kind=karmadharaya	kind=dvandva	कुमारश्च
+6.2.29	इगन्तकालकपालभगालशरावेषु द्विगौ	L	kind=dvigu;rend=i,ī,u,ū,ṛ,ṝ,ḷ|kind=dvigu;rtag=time|kind=dvigu;r=कपाल,भगाल,शराव	l=त्रि;r=कपाल;kind=dvigu	r=घट	इगन्तकालकपालभगालशरावेषु द्विगौ
+6.2.30	बह्वन्यतरस्याम्	L?	kind=dvigu;l=बहु;rend=i,ī,u,ū,ṛ,ṝ,ḷ|kind=dvigu;l=बहु;rtag=time|kind=dvigu;l=बहु;r=कपाल,भगाल,शराव	l=बहु;r=कपाल;kind=dvigu	l=त्रि	बह्वन्यतरस्याम्
+6.2.31	दिष्टिवितस्त्योश्च	L?	kind=dvigu;r=दिष्टि,वितस्ति	l=द्वि;r=वितस्ति;kind=dvigu	r=कपाल	दिष्टिवितस्त्योश्च
+6.2.32	सप्तमी सिद्धशुष्कपक्वबन्धेष्वकालात्‌	L	lcase=locative;ltag=non_time;r=सिद्ध,शुष्क,पक्व,बन्ध	l=स्थाली;r=पक्व;kind=tatpurusa;lcase=locative;ltag=place,non_time	ltag=time	सप्तमी सिद्धशुष्कपक्वबन्धेष्वकालात्
+6.2.33	परिप्रत्युपापा वर्ज्यमानाहोरात्रावयवेषु	L	l=परि,प्रति,उप,अप;rel=exclusion,day_part,night_part	l=परि;r=रात्रि;kind=avyayibhava;rel=night_part	rel=proximity	परिप्रत्युपापा वर्ज्यमानाहोरात्रावयवेषु
+6.2.34	राजन्यबहुवचनद्वंद्वेऽन्धकवृष्णिषु	L	kind=dvandva;tag=plural_ksatriya;ltag=andhaka,vrsni	l=आन्धक;r=वृष्णि;kind=dvandva;tag=plural_ksatriya;ltag=andhaka	tag=singular	राजन्यबहुवचनद्वन्द्वेन्धकवृष्णिषु
+6.2.35	संख्या	L	kind=dvandva;ltag=numeral	l=द्वि;r=त्रि;kind=dvandva;ltag=numeral	ltag=direction	संख्या
+6.2.36	आचार्योपसर्जनश्चान्तेवासी	L	kind=dvandva;ltag=teacher_named_student;rtag=teacher_named_student	l=पाणिनीय;r=काशकृत्स्नीय;kind=dvandva;ltag=teacher_named_student;rtag=teacher_named_student	rtag=teacher	आचार्योपसर्जनश्चान्तेवासी
+6.2.37	कार्तकौजपादयश्च	L	kind=dvandva;l=कार्त;r=कौजप	l=कार्त;r=कौजप;kind=dvandva	r=अन्य	कार्तकौजपादयश्च
+6.2.39	क्षुल्लकश्च वैश्वदेवे	L	l=महत्,क्षुल्लक;r=वैश्वदेव	l=क्षुल्लक;r=वैश्वदेव;kind=tatpurusa	r=देव	क्षुल्लकश्च वैश्वदेवे
+6.2.40	उष्ट्रः सादिवाम्योः	L	l=उष्ट्र;r=सादि,वाम्य	l=उष्ट्र;r=सादि;kind=tatpurusa	r=वाहक	उष्ट्रः सादिवाम्योः
+6.2.41	गौः सादसादिसारथिषु	L	l=गो;r=साद,सादि,सारथि	l=गो;r=सारथि;kind=tatpurusa	r=पाल	गौः सादसादिसारथिषु
+6.2.43	चतुर्थी तदर्थे	L	lcase=dative;rel=fit_for	l=यज्ञ;r=दारु;kind=tatpurusa;lcase=dative;rel=fit_for	lcase=genitive	चतुर्थी तदर्थे
+6.2.44	अर्थे	L	lcase=dative;r=अर्थ	l=धर्म;r=अर्थ;kind=tatpurusa;lcase=dative	lcase=genitive	अर्थे
+6.2.45	क्ते च	L	lcase=dative;raffix=kta	l=ब्राह्मण;r=दत्त;kind=tatpurusa;lcase=dative;raffix=kta	raffix=ktavatu	क्तेच
+6.2.46	कर्मधारयेऽनिष्ठा	L	kind=karmadharaya;ltag=non_nistha;raffix=kta	l=नील;r=कृत;kind=karmadharaya;ltag=non_nistha;raffix=kta	ltag=nistha	कर्मधारयेऽनिष्ठा
+6.2.47	अहीने द्वितीया	L	lcase=accusative;raffix=kta;rel!=separation	l=ग्राम;r=गत;kind=tatpurusa;lcase=accusative;raffix=kta;rel=motion	rel=separation	अहीने द्वितीया
+6.2.48	तृतीया कर्मणि	L	lcase=instrumental;raffix=kta;rtag=passive	l=देव;r=दत्त;kind=tatpurusa;lcase=instrumental;raffix=kta;rtag=passive	rtag=active	तृतीया कर्मणि
+6.2.49	गतिरनन्तरः	L	ltag=gati;raffix=kta;rtag=passive;tag=adjacent	l=प्र;r=कृत;kind=tatpurusa;ltag=gati;raffix=kta;rtag=passive;tag=adjacent	tag=separated	गतिरनन्तरः
+6.2.50	तादौ च निति कृत्यतौ	L	ltag=gati;tag=adjacent;rtag=t_initial_nit_krt;raffix!=tu	l=प्र;r=कर्तव्य;kind=tatpurusa;ltag=gati;tag=adjacent;rtag=t_initial_nit_krt;raffix=tavya	raffix=tu	तादौ च निति कृत्यतौ
+6.2.51	तवै चान्तश्च युगपत्‌	L+RF	ltag=gati;tag=adjacent;raffix=tavai	l=प्र;r=कर्तवै;kind=tatpurusa;ltag=gati;tag=adjacent;raffix=tavai	raffix=tumun	तवै चान्तश्च युगपत्
+6.2.52	अनिगन्तोऽञ्चतौ वप्रत्यये	L	ltag=gati;lend!=i,ī,u,ū,ṛ,ṝ,ḷ;rroot=अञ्च्;raffix=va	l=प्र;r=अञ्च;kind=tatpurusa;ltag=gati;rroot=अञ्च्;raffix=va	l=अनु	अनिगन्तोञ्चतौ वप्रत्यये
+6.2.53	न्यधी च	L	l=नि,अधि;ltag=gati;rroot=अञ्च्;raffix=va	l=अधि;r=अञ्च;kind=tatpurusa;ltag=gati;rroot=अञ्च्;raffix=va	l=अनु	न्यधी च
+6.2.54	ईषदन्यतरस्याम्	L?	l=ईषत्	l=ईषत्;r=पक्व;kind=karmadharaya	l=अति	ईषदन्यतरस्याम्
+6.2.55	हिरण्यपरिमाणं धने	L?	ltag=gold_measure;r=धन	l=निष्क;r=धन;kind=tatpurusa;ltag=gold_measure	ltag=grain_measure	हिरण्यपरिमाणं धने
+6.2.56	प्रथमोऽचिरोपसम्पत्तौ	L?	l=प्रथम;rel=novice	l=प्रथम;r=शिष्य;kind=tatpurusa;rel=novice	rel=ordinal	प्रथमोऽचिरोपसंपत्तौ
+6.2.57	कतरकतमौ कर्मधारये	L?	kind=karmadharaya;l=कतर,कतम	l=कतर;r=ब्राह्मण;kind=karmadharaya	kind=dvandva	कतरकतमौ कर्मधारये
+6.2.58	आर्यो ब्राह्मणकुमारयोः	L?	kind=karmadharaya;l=आर्य;r=ब्राह्मण,कुमार	l=आर्य;r=कुमार;kind=karmadharaya	r=राजन्	आर्यो ब्राह्मणकुमारयोः
+6.2.59	राजा च	L?	kind=karmadharaya;l=राजन्;r=ब्राह्मण,कुमार	l=राजन्;r=कुमार;kind=karmadharaya	r=देव	राजा च
+6.2.60	षष्ठी प्रत्येनसि	L?	l=राजन्;lcase=genitive;r=प्रत्येनस्	l=राजन्;r=प्रत्येनस्;kind=tatpurusa;lcase=genitive	lcase=dative	षष्ठी प्रत्येनसि
+6.2.61	क्ते नित्यार्थे	L?	ltag=always;raffix=kta	l=सदा;r=कृत;kind=tatpurusa;ltag=always;raffix=kta	ltag=occasionally	क्ते नित्यार्थे
+6.2.62	ग्रामः शिल्पिनि	L?	l=ग्राम;rtag=profession	l=ग्राम;r=तक्षन्;kind=tatpurusa;rtag=profession	rtag=place	ग्रामः शिल्पिनि
+6.2.63	राजा च प्रशंसायाम्	L?	l=राजन्;rtag=profession;rel=praise	l=राजन्;r=तक्षन्;kind=tatpurusa;rtag=profession;rel=praise	rel=neutral	राजा च प्रशंसायाम्
+6.2.65	सप्तमीहारिणौ धर्म्येऽहरणे	LI	lcase=locative;rtag=lawful;r!=हरण|ltag=tax_receiver;rtag=lawful;r!=हरण	l=ग्राम;r=बलि;kind=tatpurusa;lcase=locative;rtag=lawful	r=हरण	सप्तमीहारिणौ धर्म्येऽहरणे
+6.2.66	युक्ते च	LI	rel=regulator	l=ग्राम;r=युक्त;kind=tatpurusa;rel=regulator	rel=connection	युक्ते च
+6.2.67	विभाषाऽध्यक्षे	LI?	r=अध्यक्ष	l=ग्राम;r=अध्यक्ष;kind=tatpurusa	r=पाल	विभाषाऽध्यक्षे
+6.2.68	पापं च शिल्पिनि	LI?	l=पाप;rtag=profession	l=पाप;r=तक्षन्;kind=karmadharaya;rtag=profession	rtag=quality	पापं च शिल्पिनि
+6.2.69	गोत्रान्तेवासिमाणवब्राह्मणेषु क्षेपे	LI	rel=reproach;rtag=patronymic,scholar|rel=reproach;r=माणव,ब्राह्मण	l=दुष्ट;r=ब्राह्मण;kind=karmadharaya;rel=reproach	rel=praise	गोत्रान्तेवासिमाणवब्राह्मणेषु क्षेपे
+6.2.70	अङ्गानि मैरेये	LI	r=मैरेय;ltag=ingredient	l=गुड;r=मैरेय;kind=tatpurusa;ltag=ingredient	ltag=vessel	अङ्गानि मैरेये
+6.2.71	भक्ताख्यास्तदर्थेषु	LI	ltag=food;rtag=container;rel=fit_for	l=भक्त;r=पात्र;kind=tatpurusa;ltag=food;rtag=container;rel=fit_for	rel=possession	भक्ताख्यास्तदर्थेषु
+6.2.72	गोबिडालसिंहसैन्धवेषूपमाने	LI	r=गो,बिडाल,सिंह,सैन्धव;rel=comparison	l=व्याघ्र;r=सिंह;kind=karmadharaya;rel=comparison	rel=identity	गोबिडालसिंहसैन्धवेषूपमाने
+6.2.73	अके जीविकाऽर्थे	LI	raffix=aka;rel=livelihood	l=वस्त्र;r=विक्रायक;kind=tatpurusa;raffix=aka;rel=livelihood	rel=sport	अके जीविकार्थे
+6.2.74	प्राचां क्रीडायाम्	LI	raffix=aka;rel=sport;tag=eastern	l=शलाका;r=खेलक;kind=tatpurusa;raffix=aka;rel=sport;tag=eastern	tag=northern	प्राचां क्रीडायाम्
+6.2.75	अणि नियुक्ते	LI	raffix=aṇ;rel=appointed_functionary	l=ग्राम;r=पाल;kind=tatpurusa;raffix=aṇ;rel=appointed_functionary	rel=profession	अणि नियुक्ते
+6.2.76	शिल्पिनि चाकृञः	LI	raffix=aṇ;rel=profession;rroot!=कृ	l=काष्ठ;r=तक्ष;kind=tatpurusa;raffix=aṇ;rel=profession;rroot=तक्ष्	rroot=कृ	शिल्पिनि चाकृञः
+6.2.78	गोतन्तियवं पाले	LI	l=गो,तन्ति,यव;r=पाल	l=गो;r=पाल;kind=tatpurusa	l=अश्व	गोतन्तियवं पाले
+6.2.79	णिनि	LI	raffix=ṇini	l=वस्त्र;r=धारिन्;kind=tatpurusa;raffix=ṇini	raffix=aka	णिनि
+6.2.80	उपमानं शब्दार्थप्रकृतावेव	LI	rel=comparison;raffix=ṇini;rtag=prefixless_sound_radical	l=कोकिल;r=वादिन्;kind=tatpurusa;rel=comparison;raffix=ṇini;rtag=prefixless_sound_radical	rtag=prefixed_sound_radical	उपमानं शब्दार्थप्रकृतावेव
+6.2.82	दीर्घकाशतुषभ्राष्ट्रवटं जे	LI	r=ज;lendlong=yes|r=ज;l=काश,तुष,भ्राष्ट्र,वट	l=वट;r=ज;kind=tatpurusa	l=गृह	दीर्घकाशतुषभ्राष्ट्रवटं जे
+6.2.83	अन्त्यात्‌ पूर्वं बह्वचः	LP	r=ज;lpoly=yes	l=वनस्पति;r=ज;kind=tatpurusa	l=गृह	अन्त्यात्पूर्वं बह्वचः
+6.2.84	ग्रामेऽनिवसन्तः	LI	r=ग्राम;rel!=inhabitants	l=देव;r=ग्राम;kind=tatpurusa;rel=place	rel=inhabitants	ग्रामेऽनिवसन्तः
+6.2.86	छात्र्यादयः शालायाम्	LI	l=छात्रि;r=शाला	l=छात्रि;r=शाला;kind=tatpurusa	r=गृह	छात्र्यादयः शालायाम्
+6.2.87	प्रस्थेऽवृद्धमकर्क्यादीनाम्‌	LI	r=प्रस्थ;lv0vrddhi=no;ltag=not_karkyadi	l=कुरु;r=प्रस्थ;kind=tatpurusa;ltag=not_karkyadi	l=कौरव	प्रस्थेऽवृद्धमकर्क्यादीनाम्
+6.2.88	मालाऽऽदीनां च	LI	l=माला;r=प्रस्थ	l=माला;r=प्रस्थ;kind=tatpurusa	l=कुरु	मालादीनां च
+6.2.89	अमहन्नवं नगरेऽनुदीचाम्	LI	r=नगर;l!=महत्,महा,नव;tag=non_northern	l=देव;r=नगर;kind=tatpurusa;tag=non_northern	tag=northern	अमहन्नवं नगरेऽनुदीचाम्
+6.2.90	अर्मे चावर्णं द्व्यच्त्र्यच्	LI	r=अर्म;lend=a,ā;ln=2,3;l!=महत्,महा,नव	l=देव;r=अर्म;kind=tatpurusa	l=नव	अर्मे चावर्णं द्व्यच्त्र्यच्
+6.2.93	सर्वं गुणकार्त्स्न्ये	LF	l=सर्व;rtag=adjective;rel=quality_totality	l=सर्व;r=शुक्ल;kind=karmadharaya;rtag=adjective;rel=quality_totality	rel=number	सर्वं गुणकार्त्स्न्ये
+6.2.94	संज्ञायां गिरिनिकाययोः	LF	r=गिरि,निकाय;rel=name	l=देव;r=गिरि;kind=tatpurusa;rel=name	rel=place	संज्ञायां गिरिनिकाययोः
+6.2.95	कुमार्यां वयसि	LF	r=कुमारी;rel=age	l=दश;r=कुमारी;kind=tatpurusa;rel=age	rel=name	कुमार्यां वयसि
+6.2.96	उदकेऽकेवले	LF	r=उदक;rel=mixture	l=दधि;r=उदक;kind=tatpurusa;rel=mixture	rel=pure	उदकेऽकेवले
+6.2.97	द्विगौ क्रतौ	LF	rtag=dvigu;rel=sacrifice	l=सोम;r=त्रिरात्र;kind=tatpurusa;rtag=dvigu;rel=sacrifice	rel=measure	द्विगौ क्रतौ
+6.2.98	सभायां नपुंसके	LF	r=सभा;gender=neuter	l=राजन्;r=सभा;kind=tatpurusa;gender=neuter	gender=feminine	सभायां नपुंसके
+6.2.99	पुरे प्राचाम्	LF	r=पुर;tag=eastern_city	l=देव;r=पुर;kind=tatpurusa;tag=eastern_city	tag=western_city	पुरे प्राचाम्
+6.2.100	अरिष्टगौडपूर्वे च	LF	l=अरिष्ट,गौड;r=पुर	l=गौड;r=पुर;kind=tatpurusa	l=देव	अरिष्टगौडपूर्वे च
+6.2.101	न हास्तिनफलकमार्देयाः	!6.2.99,6.2.100	l=हास्तिन,फलक,मार्देय;r=पुर	l=हास्तिन;r=पुर;kind=tatpurusa;tag=eastern_city	l=देव	न हास्तिनफलकमार्देयाः
+6.2.102	कुसूलकूपकुम्भशालं बिले	LF	l=कुसूल,कूप,कुम्भ,शाला;r=बिल	l=कुम्भ;r=बिल;kind=tatpurusa	r=गृह	कुसूलकूपकुम्भशालं बिले
+6.2.103	दिक्‌शब्दा ग्रामजनपदाख्यानचानराटेषु	LF	ltag=direction;rtag=village,country,narrative|ltag=direction;r=चानराट	l=पूर्व;r=ग्राम;kind=tatpurusa;ltag=direction;rtag=village	rtag=person	दिक्शब्दा ग्रामजनपदाख्यानचानराटेषु
+6.2.104	आचार्योपसर्जनश्चान्तेवासिनि	LF	ltag=direction;rtag=teacher_named_student	l=पूर्व;r=पाणिनीय;kind=tatpurusa;ltag=direction;rtag=teacher_named_student	rtag=teacher	आचार्योपसर्जनश्चान्तेवासिनि
+6.2.105	उत्तरपदवृद्धौ सर्वं च	LF	ltag=direction;rtag=uttarapada_vrddhi_7_3_12_13|l=सर्व;rtag=uttarapada_vrddhi_7_3_12_13	l=सर्व;r=पाञ्चाल;kind=tatpurusa;rtag=uttarapada_vrddhi_7_3_12_13	rtag=ungraded	उत्तरपदवृद्धौ सर्वं च
+6.2.107	उदराश्वेषुषु	LF	kind=bahuvrihi;r=उदर,अश्व,इषु;rel=name	l=कृष्ण;r=अश्व;kind=bahuvrihi;rel=name	rel=description	उदराश्वेषुषु
+6.2.108	क्षेपे	LF	kind=bahuvrihi;r=उदर,अश्व,इषु;rel=reproach	l=लम्ब;r=उदर;kind=bahuvrihi;rel=reproach	rel=praise	क्षेपे
+6.2.109	नदी बन्धुनि	LF	kind=bahuvrihi;r=बन्धु;ltag=nadi	l=नदी;r=बन्धु;kind=bahuvrihi;ltag=nadi	ltag=masculine	नदी बन्धुनि
+6.2.110	निष्ठोपसर्गपूर्वमन्यतरस्याम्‌	LF?	kind=bahuvrihi;ltag=nistha;ltag=prefixed	l=प्रकृत;r=कार्य;kind=bahuvrihi;ltag=nistha,prefixed	ltag=nistha	निष्ठोपसर्गपूर्वमन्यतरस्याम्
+6.2.112	कर्णो वर्णलक्षणात्‌	RI	kind=bahuvrihi;r=कर्ण;ltag=color,mark	l=कृष्ण;r=कर्ण;kind=bahuvrihi;ltag=color	ltag=number	कर्णो वर्णलक्षणात्
+6.2.113	संज्ञौपम्ययोश्च	RI	kind=bahuvrihi;r=कर्ण;rel=name,comparison	l=शङ्ख;r=कर्ण;kind=bahuvrihi;rel=comparison	rel=possession	संज्ञौपम्ययोश्च
+6.2.114	कण्ठपृष्ठग्रीवाजंघं च	RI	kind=bahuvrihi;r=कण्ठ,पृष्ठ,ग्रीवा,जङ्घा;rel=name,comparison	l=नील;r=कण्ठ;kind=bahuvrihi;rel=name	rel=description	कण्ठपृष्ठग्रीवाजङ्घं च
+6.2.115	शृङ्गमवस्थायां च	RI	kind=bahuvrihi;r=शृङ्ग;rel=age,name,comparison	l=नव;r=शृङ्ग;kind=bahuvrihi;rel=age	rel=possession	शृङ्गमवस्थायां च
+6.2.116	नञो जरमरमित्रमृताः	RI	kind=bahuvrihi;ltag=negative;r=जर,मर,मित्र,मृत	l=अ;r=मित्र;kind=bahuvrihi;ltag=negative	r=बन्धु	नञो जरमरमित्रमृताः
+6.2.117	सोर्मनसी अलोमोषसी	RI	kind=bahuvrihi;l=सु;rtail=man,as;r!=लोमन्,उषस्	l=सु;r=मनस्;kind=bahuvrihi	r=उषस्	सोर्मनसी अलोमोषसी
+6.2.118	क्रत्वादयश्च	RI	kind=bahuvrihi;l=सु;r=क्रतु	l=सु;r=क्रतु;kind=bahuvrihi	r=कर्म	क्रत्वादयश्च
+6.2.119	आद्युदात्तं द्व्यच् छन्दसि	RI	kind=bahuvrihi;l=सु;register=vedic;rn=2;rfirsttone=udātta	l=सु;r=मनस्;kind=bahuvrihi;register=vedic;ra=0	register=classical	आद्युदात्तं द्व्यच्छन्दसि
+6.2.120	वीरवीर्यौ च	RI	kind=bahuvrihi;l=सु;register=vedic;r=वीर,वीर्य	l=सु;r=वीर;kind=bahuvrihi;register=vedic	register=classical	वीरवीर्यौच
+6.2.122	कंसमन्थशूर्पपाय्यकाण्डं द्विगौ	RI	kind=dvigu;r=कंस,मन्थ,शूर्प,पाय्य,काण्ड	l=द्वि;r=काण्ड;kind=dvigu	kind=dvandva	कंसमन्थशूर्पपाय्यकाण्डं द्विगौ
+6.2.123	तत्पुरुषे शालायां नपुंसके	RI	kind=tatpurusa;r=शाला;gender=neuter	l=ग्राम;r=शाला;kind=tatpurusa;gender=neuter	gender=feminine	तत्पुरुषे शालायां नपुंसके
+6.2.124	कन्था च	RI	kind=tatpurusa;r=कन्था;gender=neuter	l=ग्राम;r=कन्था;kind=tatpurusa;gender=neuter	gender=feminine	कन्था च
+6.2.125	आदिश्चिहणादीनाम्	LI	kind=tatpurusa;l=चिहण;r=कन्था;gender=neuter	l=चिहण;r=कन्था;kind=tatpurusa;gender=neuter	l=ग्राम	आदिश्चिहणादीनाम्
+6.2.126	चेलखेटकटुककाण्डं गर्हायाम्	RI	kind=tatpurusa;r=चेल,खेट,कटुक,काण्ड;rel=reproach	l=पाप;r=चेल;kind=tatpurusa;rel=reproach	rel=praise	चेलखेटकटुककाण्डं गर्हायाम्
+6.2.127	चीरमुपमानम्‌	RI	kind=tatpurusa;r=चीर;rel=comparison	l=वस्त्र;r=चीर;kind=tatpurusa;rel=comparison	rel=identity	चीरमुपमानम्
+6.2.128	पललसूपशाकं मिश्रे	RI	kind=tatpurusa;r=पलल,सूप,शाक;rel=mixed_food	l=दधि;r=शाक;kind=tatpurusa;rel=mixed_food	rel=pure	पललसूपशाकं मिश्रे
+6.2.129	कूलसूदस्थलकर्षाः संज्ञायाम्	RI	kind=tatpurusa;r=कूल,सूद,स्थल,कर्ष;rel=name	l=गङ्गा;r=कूल;kind=tatpurusa;rel=name	rel=description	कूलसूदस्थलकर्षाः संज्ञायाम्
+6.2.130	अकर्मधारये राज्यम्	RI	kind=tatpurusa;kind!=karmadharaya;r=राज्य	l=देव;r=राज्य;kind=tatpurusa	kind=karmadharaya	अकर्मधारये राज्यम्
+6.2.131	वर्ग्यादयश्च	RI	kind=tatpurusa;kind!=karmadharaya;r=वर्ग्य	l=देव;r=वर्ग्य;kind=tatpurusa	kind=karmadharaya	वर्ग्यादयश्च
+6.2.132	पुत्रः पुंभ्यः	RI	kind=tatpurusa;r=पुत्र;lgender=masculine	l=देव;r=पुत्र;kind=tatpurusa;lgender=masculine	lgender=feminine	पुत्रः पुम्भ्यः
+6.2.133	नाचार्यराजर्त्विक्संयुक्तज्ञात्याख्येभ्यः	!6.2.132	kind=tatpurusa;r=पुत्र;ltag=teacher,king,priest,wifes_relation,kinsman	l=राजन्;r=पुत्र;kind=tatpurusa;ltag=king	ltag=merchant	नाचार्यराजर्त्विक्संयुक्तज्ञात्याख्येभ्यः
+6.2.134	चूर्णादीन्यप्राणिषष्ठ्याः	RI	kind=tatpurusa;r=चूर्ण;lcase=genitive;ltag=inanimate	l=यव;r=चूर्ण;kind=tatpurusa;lcase=genitive;ltag=inanimate	ltag=animate	चूर्णादीन्यप्राणिषष्ठ्याः
+6.2.135	षट् च काण्डादीनि	RI	kind=tatpurusa;r=काण्ड,चीर,पलल,सूप,शाक,कूल;lcase=genitive;ltag=inanimate	l=यव;r=सूप;kind=tatpurusa;lcase=genitive;ltag=inanimate	ltag=animate	षट् च काण्डादीनि
+6.2.136	कुण्डं वनम्	RI	kind=tatpurusa;r=कुण्ड;rel=forest	l=देव;r=कुण्ड;kind=tatpurusa;rel=forest	rel=vessel	कुण्डं वनम्
+6.2.137	प्रकृत्या भगालम्	R	kind=tatpurusa;r=भगाल	l=देव;r=भगाल;kind=tatpurusa	r=कपाल	प्रकृत्या भगालम्
+6.2.138	शितेर्नित्याबह्वज्बहुव्रीहावभसत्‌	R	kind=bahuvrihi;l=शिति;rn=1,2;rtag=inherently_short;r!=भसद्	l=शिति;r=पाद;kind=bahuvrihi;rtag=inherently_short	r=भसद्	शितेर्नित्याबह्वज् बहुव्रीहावभसत्
+6.2.139	गतिकारकोपपदात्‌ कृत्‌	R	kind=tatpurusa;ltag=gati,karaka,upapada;rtag=krt	l=प्र;r=कृत;kind=tatpurusa;ltag=gati;rtag=krt	rtag=taddhita	गतिकारकोपपदात्कृत्
+6.2.140	उभे वनस्पत्यादिषु युगपत्‌	L+R	l=वन;r=पति	l=वन;r=पति;kind=tatpurusa	r=पाल	उभे वनस्पत्यादिषु युगपत्
+6.2.141	देवताद्वंद्वे च	L+R	kind=dvandva;ltag=deity;rtag=deity	l=मित्र;r=वरुण;kind=dvandva;ltag=deity;rtag=deity	rtag=human	देवताद्वन्द्वे च
+6.2.142	नोत्तरपदेऽनुदात्तादावपृथिवीरुद्रपूषमन्थिषु	!6.2.141	kind=dvandva;ltag=deity;rtag=deity;rfirsttone=anudātta;r!=पृथिवी,रुद्र,पूषन्,मन्थिन्	l=इन्द्र;r=अग्नि;kind=dvandva;ltag=deity;rtag=deity;ra=1	r=रुद्र	नोत्तरपदेऽनुदात्तादावपृथिवीरुद्रपूषमन्थिषु
+6.2.144	थाथघञ्क्ताजबित्रकाणाम्	RF	kind=tatpurusa;ltag=gati,karaka,upapada;raffix=tha,atha,ghañ,kta,ac,ap,itra,ka	l=ग्राम;r=गमन;kind=tatpurusa;ltag=karaka;raffix=ghañ	raffix=ṇini	थाथघञ्क्ताजबित्रकाणाम्
+6.2.145	सूपमानात्‌ क्तः	RF	raffix=kta;l=सु|raffix=kta;rel=comparison	l=सु;r=कृत;kind=tatpurusa;raffix=kta	raffix=ktavatu	सूपमानात् क्तः
+6.2.146	संज्ञायामनाचितादीनाम्‌	RF	ltag=gati,karaka,upapada;raffix=kta;rel=name;rtag=not_acitadi	l=देव;r=दत्त;kind=tatpurusa;ltag=karaka;raffix=kta;rel=name;rtag=not_acitadi	rel=description	संज्ञायामनाचितादीनाम्
+6.2.147	प्रवृद्धादीनां च	RF	r=प्रवृद्ध;raffix=kta	l=अति;r=प्रवृद्ध;kind=tatpurusa;raffix=kta	r=कृत	प्रवृद्धादीनां च
+6.2.148	कारकाद्दत्तश्रुतयोरेवाशिषि	RF	ltag=karaka;r=दत्त,श्रुत;raffix=kta;rel=benedictive_name	l=देव;r=दत्त;kind=tatpurusa;ltag=karaka;raffix=kta;rel=benedictive_name	rel=ordinary_action	कारकाद्दत्तश्रुतयोरेवाशिषि
+6.2.149	इत्थम्भूतेन कृतमिति च	RF	raffix=kta;rel=done_in_condition	l=उन्मत्त;r=कृत;kind=tatpurusa;raffix=kta;rel=done_in_condition	rel=ordinary_action	इत्थंभूतेन कृतमिति च
+6.2.150	अनो भावकर्मवचनः	RF	ltag=karaka;raffix=ana;rtag=abstract_action,passive_object	l=ग्राम;r=गमन;kind=tatpurusa;ltag=karaka;raffix=ana;rtag=abstract_action	rtag=agent	अनो भावकर्मवचनः
+6.2.151	मन्क्तिन्व्याख्यानशयनासनस्थानयाजकादिक्रीताः	RF	ltag=karaka;raffix=man,ktin|ltag=karaka;r=व्याख्यान,शयन,आसन,स्थान,क्रीत,याजक	l=देव;r=स्थान;kind=tatpurusa;ltag=karaka	ltag=direction	मन्क्तिन्व्याख्यानशयनासनस्थानयाजकादिक्रीताः
+6.2.152	सप्तम्याः पुण्यम्	RF	lcase=locative;r=पुण्य	l=तीर्थ;r=पुण्य;kind=tatpurusa;lcase=locative	lcase=genitive	सप्तम्याः पुण्यम्
+6.2.153	ऊनार्थकलहं तृतीयायाः	RF	lcase=instrumental;rtag=deficient|lcase=instrumental;r=कलह	l=धन;r=ऊन;kind=tatpurusa;lcase=instrumental;rtag=deficient	lcase=genitive	ऊनार्थकलहं तृतीयायाः
+6.2.154	मिश्रं चानुपसर्गमसंधौ	RF	lcase=instrumental;r=मिश्र;rtag=prefixless;rel!=alliance	l=दधि;r=मिश्र;kind=tatpurusa;lcase=instrumental;rtag=prefixless;rel=mixture	rel=alliance	मिश्रं चानुपसर्गमसंधौ
+6.2.155	नञो गुणप्रतिषेधे सम्पाद्यर्हहितालमर्थास्तद्धिताः	RF	ltag=negative;rtag=taddhita;rel=attribute_negation;rtag=fitted,deserving,beneficial,capable	l=अ;r=हित;kind=tatpurusa;ltag=negative;rtag=taddhita,beneficial;rel=attribute_negation	rel=entity_negation	नञो गुणप्रतिषेधे संपाद्यर्हहितालमर्थास्तद्धिताः
+6.2.156	ययतोश्चातदर्थे	RF	ltag=negative;raffix=ya,yat;rtag=not_useful_for;rel=attribute_negation	l=अ;r=न्याय्य;kind=tatpurusa;ltag=negative;raffix=yat;rtag=not_useful_for;rel=attribute_negation	rtag=useful_for	ययतोश्चातदर्थे
+6.2.157	अच्कावशक्तौ	RF	ltag=negative;raffix=ac,ka;rel=incapacity	l=अ;r=कर;kind=tatpurusa;ltag=negative;raffix=ka;rel=incapacity	rel=ability	अच्कावशक्तौ
+6.2.158	आक्रोशे च	RF	ltag=negative;raffix=ac,ka;rel=abuse	l=अ;r=कर;kind=tatpurusa;ltag=negative;raffix=ka;rel=abuse	rel=praise	आक्रोशे च
+6.2.159	संज्ञायाम्	RF	ltag=negative;rel=abusive_name	l=अ;r=मित्र;kind=tatpurusa;ltag=negative;rel=abusive_name	rel=ordinary_name	संज्ञायाम्
+6.2.160	कृत्योकेष्णुच्चार्वादयश्च	RF	ltag=negative;raffix=krtya,uka,iṣṇuc|ltag=negative;r=चारु	l=अ;r=चारु;kind=tatpurusa;ltag=negative	r=मित्र	कृत्योकेष्णुच्चार्वादयश्च
+6.2.161	विभाषा तृन्नन्नतीक्ष्णशुचिषु	RF?	ltag=negative;raffix=tṛn|ltag=negative;r=अन्न,तीक्ष्ण,शुचि	l=अ;r=शुचि;kind=tatpurusa;ltag=negative	r=मित्र	विभाषा तृन्नन्नतीक्ष्णशुचिषु
+6.2.163	संख्यायाः स्तनः	RF	kind=bahuvrihi;ltag=numeral;r=स्तन	l=द्वि;r=स्तन;kind=bahuvrihi;ltag=numeral	ltag=color	संख्यायाः स्तनः
+6.2.164	विभाषा छन्दसि	RF?	kind=bahuvrihi;ltag=numeral;r=स्तन;register=vedic	l=द्वि;r=स्तन;kind=bahuvrihi;ltag=numeral;register=vedic	register=classical	विभाषा छन्दसि
+6.2.165	संज्ञायां मित्राजिनयोः	RF	kind=bahuvrihi;r=मित्र,अजिन;rel=name	l=देव;r=मित्र;kind=bahuvrihi;rel=name	rel=description	संज्ञायां मित्राजिनयोः
+6.2.166	व्यवायिनोऽन्तरम्	RF	kind=bahuvrihi;r=अन्तर;ltag=interposed	l=पर्वत;r=अन्तर;kind=bahuvrihi;ltag=interposed	ltag=exterior	व्यवायिनोऽन्तरम्
+6.2.167	मुखं स्वाङ्गम्	RF	kind=bahuvrihi;r=मुख;rtag=literal_body_part	l=दीर्घ;r=मुख;kind=bahuvrihi;rtag=literal_body_part	rtag=figurative	मुखं स्वाङ्गम्
+6.2.168	नाव्ययदिक्‌शब्दगोमहत्स्थूलमुष्टिपृथुवत्सेभ्यः	!6.2.167	kind=bahuvrihi;r=मुख;rtag=literal_body_part;ltag=indeclinable,direction|kind=bahuvrihi;r=मुख;rtag=literal_body_part;l=गो,महत्,स्थूल,मुष्टि,पृथु,वत्स	l=गो;r=मुख;kind=bahuvrihi;rtag=literal_body_part	l=दीर्घ	नाव्ययदिक्शब्दगोमहत्स्थूलमुष्टिपृथुवत्सेभ्यः
+6.2.169	निष्ठोपमानादन्यतरस्याम्	RF?	kind=bahuvrihi;r=मुख;rtag=literal_body_part;ltag=nistha|kind=bahuvrihi;r=मुख;rtag=literal_body_part;rel=comparison	l=शङ्ख;r=मुख;kind=bahuvrihi;rtag=literal_body_part;rel=comparison	rel=possession	निष्ठोपमानादन्यतरस्याम्
+6.2.170	जातिकालसुखादिभ्योऽनाच्छादनात्‌ क्तोऽकृतमितप्रतिपन्नाः	RF	kind=bahuvrihi;ltag=species;ltag=non_covering;raffix=kta;r!=कृत,मित,प्रतिपन्न|kind=bahuvrihi;ltag=time;raffix=kta;r!=कृत,मित,प्रतिपन्न|kind=bahuvrihi;l=सुख;raffix=kta;r!=कृत,मित,प्रतिपन्न	l=दिवस;r=भुक्त;kind=bahuvrihi;ltag=time;raffix=kta	r=कृत	जातिकालसुखादिभ्योऽनाच्छादनात् क्तोऽकृतमितप्रतिपन्नाः
+6.2.171	वा जाते	RF?	kind=bahuvrihi;ltag=species;ltag=non_covering;r=जात|kind=bahuvrihi;ltag=time;r=जात|kind=bahuvrihi;l=सुख;r=जात	l=दिवस;r=जात;kind=bahuvrihi;ltag=time	r=भुक्त	वा जाते
+6.2.172	नञ्सुभ्याम्	RF	kind=bahuvrihi;ltag=negative|kind=bahuvrihi;l=सु	l=सु;r=मुख;kind=bahuvrihi	l=दु	नञ्सुभ्याम्
+6.2.173	कपि पूर्वम्	RF	kind=bahuvrihi;suffix=kap;ltag=negative|kind=bahuvrihi;suffix=kap;l=सु	l=सु;r=मुख;kind=bahuvrihi;suffix=kap	suffix=none	कपि पूर्वम्
+6.2.174	ह्रस्वान्तेऽन्त्यात्‌ पूर्वम्	RP	kind=bahuvrihi;suffix=kap;rendshort=yes;ltag=negative|kind=bahuvrihi;suffix=kap;rendshort=yes;l=सु	l=सु;r=मुख;kind=bahuvrihi;suffix=kap	r=मुखी	ह्रस्वान्तेऽन्त्यात्पूर्वम्
+6.2.175	बहोर्नञ्वदुत्तरपदभूम्नि	RF	kind=bahuvrihi;l=बहु;rel=abundance	l=बहु;r=धान्य;kind=bahuvrihi;rel=abundance	rel=number	बहोर्नञ्वदुत्तरपदभूम्नि
+6.2.176	न गुणादयोऽवयवाः	!6.2.175	kind=bahuvrihi;l=बहु;r=गुण;rel=abundance;rtag=component	l=बहु;r=गुण;kind=bahuvrihi;rel=abundance;rtag=component	rtag=whole	न गुणादयोऽवयवाः
+6.2.177	उपसर्गात्‌ स्वाङ्गं ध्रुवमपर्शु	RF	kind=bahuvrihi;ltag=preposition;rtag=permanent_body_part;r!=पर्शु	l=प्र;r=मुख;kind=bahuvrihi;ltag=preposition;rtag=permanent_body_part	r=पर्शु	उपसर्गात् स्वाङ्गं ध्रुवमपर्शु
+6.2.178	वनं समासे	RF	ltag=preposition;r=वन	l=प्र;r=वन;kind=tatpurusa;ltag=preposition	r=ग्राम	वनं समासे
+6.2.179	अन्तः	RF	l=अन्तर्;r=वन	l=अन्तर्;r=वन;kind=tatpurusa	r=ग्राम	अन्तः
+6.2.180	अन्तश्च	RF	ltag=preposition;r=अन्तर्	l=प्र;r=अन्तर्;kind=tatpurusa;ltag=preposition	r=वन	अन्तश्च
+6.2.181	न निविभ्याम्	!6.2.180	l=नि,वि;r=अन्तर्	l=नि;r=अन्तर्;kind=tatpurusa;ltag=preposition	l=प्र	न निविभ्याम्
+6.2.182	परेरभितोभाविमण्डलम्	RF	l=परि;rtag=both_sides|l=परि;r=मण्डल	l=परि;r=मण्डल;kind=tatpurusa	r=पुर	परेरभितोभावि मण्डलम्
+6.2.183	प्रादस्वाङ्गं संज्ञायाम्	RF	l=प्र;rtag=non_body_part;rel=name	l=प्र;r=ग्राम;kind=tatpurusa;rtag=non_body_part;rel=name	rel=description	प्रादस्वाङ्गं संज्ञायाम्
+6.2.184	निरुदकादीनि च	RF	l=निर्;r=उदक	l=निर्;r=उदक;kind=tatpurusa	r=ग्राम	निरुदकादीनि च
+6.2.188	अधेरुपरिस्थम्	RF	l=अधि;rtag=overlying	l=अधि;r=स्थान;kind=tatpurusa;rtag=overlying	rtag=underlying	अधेरुपरिस्थम्
+6.2.189	अनोरप्रधानकनीयसी	RF	l=अनु;rtag=subordinate|l=अनु;r=कनीयस्	l=अनु;r=कनीयस्;kind=tatpurusa	l=प्र	अनोरप्रधानकनीयसी
+6.2.190	पुरुषश्चान्वादिष्टः	RF	l=अनु;r=पुरुष;rel=previously_mentioned	l=अनु;r=पुरुष;kind=tatpurusa;rel=previously_mentioned	rel=new	पुरुषश्चान्वादिष्टः
+6.2.191	अतेरकृत्पदे	RF	l=अति;rtag=non_krt|l=अति;r=पद	l=अति;r=पद;kind=tatpurusa	l=प्र	अतेरकृत्पदे
+6.2.192	नेरनिधाने	RF	l=नि;rel=not_laying_down	l=नि;r=गमन;kind=tatpurusa;rel=not_laying_down	rel=laying_down	नेरनिधाने
+6.2.193	प्रतेरंश्वादयस्तत्पुरुषे	RF	kind=tatpurusa;l=प्रति;r=अंशु	l=प्रति;r=अंशु;kind=tatpurusa	r=ग्राम	प्रतेरंश्वादयस्तत्पुरुषे
+6.2.194	उपाद् द्व्यजजिनमगौरादयः	RF	kind=tatpurusa;l=उप;rn=2;rtag=not_gauradi|kind=tatpurusa;l=उप;r=अजिन;rtag=not_gauradi	l=उप;r=ग्राम;kind=tatpurusa;rtag=not_gauradi	rtag=gauradi	उपाद् द्व्यजजिनमगौरादयः
+6.2.195	सोरवक्षेपणे	RF	kind=tatpurusa;l=सु;rel=reproach	l=सु;r=कुमार;kind=tatpurusa;rel=reproach	rel=praise	सोरवक्षेपणे
+6.2.196	विभाषोत्पुच्छे	RF?	kind=tatpurusa;l=उत्;r=पुच्छ	l=उत्;r=पुच्छ;kind=tatpurusa	r=मुख	विभाषोत्पुच्छे
+6.2.198	सक्थं चाक्रान्तात्‌	RF?	kind=bahuvrihi;r=सक्थ;ltail!=kra	l=दीर्घ;r=सक्थ;kind=bahuvrihi	l=चक्र	सक्थं चाक्रान्तात्

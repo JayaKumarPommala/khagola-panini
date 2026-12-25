@@ -1,0 +1,570 @@
+rule_id	handler	source_text	vritti_sutra	source_alignment	collation_note	commentary_path	fixture_table
+4.1.12	affix_licensing.propose	अनो बहुव्रीहेः	अनो बहुव्रीहेः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.12.md	affix_licensing_026.tsv
+4.1.16	affix_licensing.propose	यञश्च	यञश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.16.md	affix_licensing_026.tsv
+4.1.19	affix_licensing.propose	कौरव्यमाण्डूकाभ्यां च	कौरव्यमाण्डूकाभ्यांच	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.19.md	affix_licensing_026.tsv
+4.1.23	affix_licensing.propose	काण्डान्तात्‌ क्षेत्रे	काण्डान्तात् क्षेत्रे	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.23.md	affix_licensing_026.tsv
+4.1.24	affix_licensing.propose	पुरुषात्‌ प्रमाणेऽन्यतरस्याम्	पुरुषात्प्रमाणेऽन्यतरस्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.24.md	affix_licensing_026.tsv
+4.1.25	affix_licensing.propose	बहुव्रीहेरूधसो ङीष्।	बहुव्रीहेरूधसो ङीष्	reviewed_variant	punctuation or word boundary	vAsu-summary/pada-4.1/4.1.25.md	affix_licensing_026.tsv
+4.1.26	affix_licensing.propose	संख्याऽव्ययादेर्ङीप्‌	संख्याव्ययादे र्ङीप्	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-4.1/4.1.26.md	affix_licensing_026.tsv
+4.1.27	affix_licensing.propose	दामहायनान्ताच्च	दामहायनान्ताच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.27.md	affix_licensing_026.tsv
+4.1.28	affix_licensing.propose	अन उपधालोपिनोन्यतरस्याम्	अन उपधालोपिनोऽन्यतरस्याम्	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-4.1/4.1.28.md	affix_licensing_026.tsv
+4.1.29	affix_licensing.propose	नित्यं संज्ञाछन्दसोः	नित्यम् संज्ञाछन्दसोः	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-4.1/4.1.29.md	affix_licensing_026.tsv
+4.1.31	affix_licensing.propose	रात्रेश्चाजसौ	रात्रेश्चाजसौ	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.31.md	affix_licensing_026.tsv
+4.1.32	affix_licensing.propose	अन्तर्वत्पतिवतोर्नुक्	अन्तर्वत्पतिवतोर्नुक्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.32.md	affix_licensing_026.tsv
+4.1.33	affix_licensing.propose	पत्युर्नो यज्ञसंयोगे	पत्युर्नोयज्ञसंयोगे	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.33.md	affix_licensing_026.tsv
+4.1.34	affix_licensing.propose	विभाषा सपूर्वस्य	विभाषासपूर्वस्य	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.34.md	affix_licensing_026.tsv
+4.1.35	affix_licensing.propose	नित्यं सपत्न्य्आदिषु	नित्यंसपत्न्यादिषु	reviewed_variant	punctuation or word boundary	vAsu-summary/pada-4.1/4.1.35.md	affix_licensing_026.tsv
+4.1.36	affix_licensing.propose	पूतक्रतोरै च	पूतक्रतोरैच	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.36.md	affix_licensing_026.tsv
+4.1.38	affix_licensing.propose	मनोरौ वा	मनोरौवा	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.38.md	affix_licensing_026.tsv
+4.1.40	affix_licensing.propose	अन्यतो ङीष्।	अन्यतोङीष्	reviewed_variant	punctuation or word boundary	vAsu-summary/pada-4.1/4.1.40.md	affix_licensing_026.tsv
+4.1.43	affix_licensing.propose	शोणात्‌ प्राचाम्	शोणात् प्राचाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.43.md	affix_licensing_026.tsv
+4.1.44	affix_licensing.propose	वोतो गुणवचनात्‌	वोतो गुणवचनात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.44.md	affix_licensing_026.tsv
+4.1.46	affix_licensing.propose	नित्यं छन्दसि	नित्यं छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.46.md	affix_licensing_026.tsv
+4.1.47	affix_licensing.propose	भुवश्च	भुवश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.47.md	affix_licensing_026.tsv
+4.1.48	affix_licensing.propose	पुंयोगादाख्यायाम्	पुंयोगादाख्यायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.48.md	affix_licensing_026.tsv
+4.1.50	affix_licensing.propose	क्रीतात्‌ करणपूर्वात्‌	क्रीतात्करणपूर्वात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.50.md	affix_licensing_026.tsv
+4.1.51	affix_licensing.propose	क्तादल्पाख्यायाम्	क्तादल्पाख्यायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.51.md	affix_licensing_026.tsv
+4.1.52	affix_licensing.propose	बहुव्रीहेश्चान्तोदात्तात्‌	बहुव्रीहेश्चान्तोदात्तात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.52.md	affix_licensing_026.tsv
+4.1.53	affix_licensing.propose	अस्वाङ्गपूर्वपदाद्वा	अस्वाङ्ग पूर्वपदाद्वा	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.53.md	affix_licensing_026.tsv
+4.1.54	affix_licensing.propose	स्वाङ्गाच्चोपसर्जनादसंयोगोपधात्‌	स्वाङ्गाच्चोपसर्जनादसंयोगोपधात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.54.md	affix_licensing_026.tsv
+4.1.55	affix_licensing.propose	नासिकोदरौष्ठजङ्घादन्तकर्णशृङ्गाच्च	नासिकोदरौष्ठजङ्घादन्तकर्णशृंगाच्च	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-4.1/4.1.55.md	affix_licensing_026.tsv
+4.1.57	affix_licensing.propose	सहनञ्विद्यमानपूर्वाच्च	सहनञ् विद्यमानपूर्वाच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.57.md	affix_licensing_026.tsv
+4.1.58	affix_licensing.propose	नखमुखात्‌ संज्ञायाम्	नखमुखात्संज्ञायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.58.md	affix_licensing_026.tsv
+4.1.59	affix_licensing.propose	दीर्घजिह्वी च च्छन्दसि	दीर्घजिह्वी च छन्दसि	reviewed_variant	consonant gemination	vAsu-summary/pada-4.1/4.1.59.md	affix_licensing_026.tsv
+4.1.60	affix_licensing.propose	दिक्पूर्वपदान्ङीप्‌	दिक्पूर्वपदान् ङीप्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.60.md	affix_licensing_026.tsv
+4.1.61	affix_licensing.propose	वाहः	वाहः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.61.md	affix_licensing_026.tsv
+4.1.63	affix_licensing.propose	जातेरस्त्रीविषयादयोपधात्‌	जातेरस्त्री विषयादयोपधात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.63.md	affix_licensing_026.tsv
+4.1.67	affix_licensing.propose	बाह्वन्तात्‌ संज्ञायाम्	बाह्वन्तात्संज्ञायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.67.md	affix_licensing_026.tsv
+4.1.69	affix_licensing.propose	ऊरूत्तरपदादौपम्ये	ऊरूत्तरपदादौपम्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.69.md	affix_licensing_026.tsv
+4.1.70	affix_licensing.propose	संहितशफलक्षणवामादेश्च	संहितशफलक्षणवामादेश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.70.md	affix_licensing_026.tsv
+4.1.72	affix_licensing.propose	संज्ञायाम्	संज्ञायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.72.md	affix_licensing_026.tsv
+4.1.74	affix_licensing.propose	यङश्चाप्‌	यङश्चाप्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.74.md	affix_licensing_026.tsv
+4.1.77	affix_licensing.propose	यूनस्तिः	यूनस्तिः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.77.md	affix_licensing_026.tsv
+4.1.79	affix_licensing.propose	गोत्रावयवात्‌	गोत्रावयवात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.79.md	affix_licensing_026.tsv
+4.1.88	affix_licensing.propose	द्विगोर्लुगनपत्ये	द्विगोर्लुगनपत्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.88.md	affix_licensing_026.tsv
+4.1.89	affix_licensing.propose	गोत्रेऽलुगचि	गोत्रेऽलुगचि	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.89.md	affix_licensing_026.tsv
+4.1.90	affix_licensing.propose	यूनि लुक्	यूनि लुक्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.90.md	affix_licensing_026.tsv
+4.1.91	affix_licensing.propose	फक्फिञोरन्यतरस्याम्	फक्फिञोरन्यतरस्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.91.md	affix_licensing_026.tsv
+4.1.100	affix_licensing.propose	हरितादिभ्योऽञः	हरितादिभ्योऽञः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.100.md	affix_licensing_026.tsv
+4.1.101	affix_licensing.propose	यञिञोश्च	यञिञोश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.101.md	affix_licensing_026.tsv
+4.1.108	affix_licensing.propose	वतण्डाच्च	वतण्डाच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.108.md	affix_licensing_026.tsv
+4.1.114	affix_licensing.propose	ऋष्यन्धकवृष्णिकुरुभ्यश्च	ऋष्यन्धकवृष्णिकुरुभ्यश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.114.md	affix_licensing_026.tsv
+4.1.147	affix_licensing.propose	गोत्रस्त्रियाः कुत्सने ण च	गोत्रस्त्रियाः कुत्सने ण च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.147.md	affix_licensing_026.tsv
+4.1.149	affix_licensing.propose	फेश्छ च	फेश्छ च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.149.md	affix_licensing_026.tsv
+4.1.150	affix_licensing.propose	फाण्टाहृतिमिमताभ्यां णफिञौ	फाण्टाहृतिमिमताभ्यां णफिञौ	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.150.md	affix_licensing_026.tsv
+4.1.152	affix_licensing.propose	सेनान्तलक्षणकारिभ्यश्च	सेनान्तलक्षणकारिभ्यश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.152.md	affix_licensing_026.tsv
+4.1.153	affix_licensing.propose	उदीचामिञ्	उदीचामिञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.153.md	affix_licensing_026.tsv
+4.1.155	affix_licensing.propose	कौसल्यकार्मार्याभ्यां च	कौसल्यकार्मार्याभ्यां च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.155.md	affix_licensing_026.tsv
+4.1.177	affix_licensing.propose	अतश्च	अतश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.1/4.1.177.md	affix_licensing_026.tsv
+4.2.3	affix_licensing.propose	नक्षत्रेण युक्तः कालः	नक्षत्रेण युक्तः कालः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.3.md	affix_licensing_026.tsv
+4.2.4	affix_licensing.propose	लुबविशेषे	लुबविशेषे	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.4.md	affix_licensing_026.tsv
+4.2.6	affix_licensing.propose	द्वंद्वाच्छः	द्वन्द्वाच्छः	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-4.2/4.2.6.md	affix_licensing_026.tsv
+4.2.8	affix_licensing.propose	कलेर्ढक्	कलेर्ढक्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.8.md	affix_licensing_026.tsv
+4.2.9	affix_licensing.propose	वामदेवाड्ड्यड्ड्यौ	वामदेवाड्, ड्यड्, ड्यौ	reviewed_variant	punctuation or word boundary	vAsu-summary/pada-4.2/4.2.9.md	affix_licensing_026.tsv
+4.2.10	affix_licensing.propose	परिवृतो रथः	परिवृतो, रथः	reviewed_variant	punctuation or word boundary	vAsu-summary/pada-4.2/4.2.10.md	affix_licensing_026.tsv
+4.2.12	affix_licensing.propose	द्वैपवैयाघ्रादञ्	द्वैपवैयाघ्रादञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.12.md	affix_licensing_026.tsv
+4.2.13	affix_licensing.propose	कौमारापूर्ववचने	कौमारापूर्ववचने	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.13.md	affix_licensing_026.tsv
+4.2.14	affix_licensing.propose	तत्रोद्धृतममत्रेभ्यः	तत्रोद्धृतममत्रेभ्यः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.14.md	affix_licensing_026.tsv
+4.2.15	affix_licensing.propose	स्थण्डिलाच्छयितरि व्रते	स्थण्डिलाच्छयितरि व्रते	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.15.md	affix_licensing_026.tsv
+4.2.21	affix_licensing.propose	साऽस्मिन् पौर्णमासीति (संज्ञायाम्)	सास्मिन्पौर्णमासीतिसंज्ञायाम्	reviewed_variant	punctuation or word boundary	vAsu-summary/pada-4.2/4.2.21.md	affix_licensing_026.tsv
+4.2.22	affix_licensing.propose	आग्रहायण्यश्वत्थाट्ठक्	आग्रहायण्यश्वत्थाट्ठक्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.22.md	affix_licensing_026.tsv
+4.2.23	affix_licensing.propose	विभाषा फाल्गुनीश्रवणाकार्त्तिकीचैत्रीभ्यः	विभाषा फाल्गुनीश्रवणाकार्तिकीचैत्रीभ्यः	reviewed_variant	consonant gemination	vAsu-summary/pada-4.2/4.2.23.md	affix_licensing_026.tsv
+4.2.51	affix_licensing.propose	इनित्रकट्यचश्च	इनित्रकट्यचश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.51.md	affix_licensing_026.tsv
+4.2.55	affix_licensing.propose	सोऽस्यादिरिति च्छन्दसः प्रगाथेषु	सोस्यादिरितिच्छन्दसः प्रगाथेषु	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-4.2/4.2.55.md	affix_licensing_026.tsv
+4.2.56	affix_licensing.propose	संग्रामे प्रयोजनयोद्धृभ्यः	संग्रामे प्रयोजनयोद्धृभ्यः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.56.md	affix_licensing_026.tsv
+4.2.57	affix_licensing.propose	तदस्यां प्रहरणमिति क्रीडायाम् णः	तदस्यां प्रहरणमिति क्रीडायां णः	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-4.2/4.2.57.md	affix_licensing_026.tsv
+4.2.58	affix_licensing.propose	घञः साऽस्यां क्रियेति ञः	घञः सास्यां क्रियेति ञः	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-4.2/4.2.58.md	affix_licensing_026.tsv
+4.2.62	affix_licensing.propose	अनुब्राह्मणादिनिः	अनुब्राह्मणादिनिः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.62.md	affix_licensing_026.tsv
+4.2.64	affix_licensing.propose	प्रोक्ताल्लुक्	प्रोक्ताल्लुक्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.64.md	affix_licensing_026.tsv
+4.2.65	affix_licensing.propose	सूत्राच्च कोपधात्‌	सूत्राच्च कोपधात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.65.md	affix_licensing_026.tsv
+4.2.72	affix_licensing.propose	मतोश्च बह्वजङ्गात्‌	मतोश्च बह्वजङ्गात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.72.md	affix_licensing_026.tsv
+4.2.73	affix_licensing.propose	बह्वचः कूपेषु	बह्वचः कूपेषु	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.73.md	affix_licensing_026.tsv
+4.2.74	affix_licensing.propose	उदक् च विपाशः	उदक् च विपाशः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.74.md	affix_licensing_026.tsv
+4.2.79	affix_licensing.propose	कोपधाच्च	कोपधाच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.79.md	affix_licensing_026.tsv
+4.2.81	affix_licensing.propose	जनपदे लुप्‌	जनपदे लुप्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.81.md	affix_licensing_026.tsv
+4.2.82	affix_licensing.propose	वरणादिभ्यश्च	वरणादिभ्यश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.82.md	affix_licensing_026.tsv
+4.2.83	affix_licensing.propose	शर्कराया वा	शर्कराया वा	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.83.md	affix_licensing_026.tsv
+4.2.85	affix_licensing.propose	नद्यां मतुप्‌	नद्यां मतुप्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.85.md	affix_licensing_026.tsv
+4.2.88	affix_licensing.propose	नडशादाड्ड्वलच्	नडशादाड् ड्वलच्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.88.md	affix_licensing_026.tsv
+4.2.91	affix_licensing.propose	नडादीनां कुक् च	नडादीनां कुक् च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.91.md	affix_licensing_026.tsv
+4.2.107	affix_licensing.propose	दिक्पूर्वपदादसंज्ञायां ञः	दिक्पूर्वपदादसंज्ञायां ञः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.107.md	affix_licensing_026.tsv
+4.2.108	affix_licensing.propose	मद्रेभ्योऽञ्	मद्रेभ्योऽञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.108.md	affix_licensing_026.tsv
+4.2.109	affix_licensing.propose	उदीच्यग्रामाच्च बह्वचोऽन्तोदात्तात्‌	उदीच्यग्रामाच्चबह्वचोन्तोदात्तात्	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-4.2/4.2.109.md	affix_licensing_026.tsv
+4.2.110	affix_licensing.propose	प्रस्थोत्तरपदपलद्यादिकोपधादण्	प्रस्थोत्तरपदपलद्यादिकोपधादण्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.110.md	affix_licensing_026.tsv
+4.2.111	affix_licensing.propose	कण्वादिभ्यो गोत्रे	कण्वादिभ्यो गोत्रे	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.111.md	affix_licensing_026.tsv
+4.2.112	affix_licensing.propose	इञश्च	इञश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.112.md	affix_licensing_026.tsv
+4.2.113	affix_licensing.propose	न द्व्यचः प्राच्यभरतेषु	न द्व्यचः प्राच्यभरतेषु	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.113.md	affix_licensing_026.tsv
+4.2.118	affix_licensing.propose	विभाषोशीनरेषु	विभाषोशीनरेषु	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.118.md	affix_licensing_026.tsv
+4.2.119	affix_licensing.propose	ओर्देशे ठञ्	ओर्देशे ठञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.119.md	affix_licensing_026.tsv
+4.2.120	affix_licensing.propose	वृद्धात्‌ प्राचाम्	वृद्धात्प्राचाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.120.md	affix_licensing_026.tsv
+4.2.121	affix_licensing.propose	धन्वयोपधाद्वुञ्	धन्वयोपधाद्वुञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.121.md	affix_licensing_026.tsv
+4.2.122	affix_licensing.propose	प्रस्थपुरवहान्ताच्च	प्रस्थपुरवहान्ताच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.122.md	affix_licensing_026.tsv
+4.2.123	affix_licensing.propose	रोपधेतोः प्राचाम्	रोपधेतोः प्राचाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.123.md	affix_licensing_026.tsv
+4.2.124	affix_licensing.propose	जनपदतदवध्योश्च	जनपदतदवध्योश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.124.md	affix_licensing_026.tsv
+4.2.125	affix_licensing.propose	अवृद्धादपि बहुवचनविषयात्‌	अवृद्धादपि बहुवचनविषयात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.125.md	affix_licensing_026.tsv
+4.2.134	affix_licensing.propose	मनुष्यतत्स्थयोर्वुञ्	मनुष्यतत्स्थयोर्वुञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.134.md	affix_licensing_026.tsv
+4.2.135	affix_licensing.propose	अपदातौ साल्वात्‌	अपदातौ साल्वात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.135.md	affix_licensing_026.tsv
+4.2.136	affix_licensing.propose	गोयवाग्वोश्च	गोयवाग्वोश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.136.md	affix_licensing_026.tsv
+4.2.137	affix_licensing.propose	गर्तोत्तरपदाच्छः	गर्त्तोत्तरपदाच्छः	reviewed_variant	consonant gemination	vAsu-summary/pada-4.2/4.2.137.md	affix_licensing_026.tsv
+4.2.139	affix_licensing.propose	प्राचां कटादेः	प्राचां कटादेः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.139.md	affix_licensing_026.tsv
+4.2.140	affix_licensing.propose	राज्ञः क च	राज्ञः क च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.140.md	affix_licensing_026.tsv
+4.2.141	affix_licensing.propose	वृद्धादकेकान्तखोपधात्‌	वृद्धादकेकान्तखोपधात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.141.md	affix_licensing_026.tsv
+4.2.142	affix_licensing.propose	कन्थापलदनगरग्रामह्रदोत्तरपदात्‌	कन्थापलदनगरग्रामह्रदोत्तरपदात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.142.md	affix_licensing_026.tsv
+4.2.144	affix_licensing.propose	विभाषाऽमनुष्ये	विभाषा ऽमनुष्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.144.md	affix_licensing_026.tsv
+4.2.145	affix_licensing.propose	कृकणपर्णाद्भारद्वाजे	कृकणपर्णाद्भारद्वाजे	normalized_exact	NFC and layout only	vAsu-summary/pada-4.2/4.2.145.md	affix_licensing_026.tsv
+4.3.3	affix_licensing.propose	तवकममकावेकवचने	तवकममकावेकवचने	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.3.md	affix_licensing_026.tsv
+4.3.7	affix_licensing.propose	ग्रामजनपदैकदेशादञ्ठञौ	ग्रामजनपदैकदेशादञ्ठञौ	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.7.md	affix_licensing_026.tsv
+4.3.8	affix_licensing.propose	मध्यान्मः	मध्यान्मः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.8.md	affix_licensing_026.tsv
+4.3.9	affix_licensing.propose	अ साम्प्रतिके	अ सांप्रतिके	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-4.3/4.3.9.md	affix_licensing_026.tsv
+4.3.10	affix_licensing.propose	द्वीपादनुसमुद्रं यञ्	द्वीपादनुसमुद्रं यञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.10.md	affix_licensing_026.tsv
+4.3.11	affix_licensing.propose	कालाट्ठञ्	कालाट्ठञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.11.md	affix_licensing_026.tsv
+4.3.12	affix_licensing.propose	श्राद्धे शरदः	श्राद्धे शरदः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.12.md	affix_licensing_026.tsv
+4.3.13	affix_licensing.propose	विभाषा रोगातपयोः	विभाषा रोगातपयोः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.13.md	affix_licensing_026.tsv
+4.3.15	affix_licensing.propose	श्वसस्तुट् च	श्वसस्तुट् च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.15.md	affix_licensing_026.tsv
+4.3.19	affix_licensing.propose	छन्दसि ठञ्	छन्दसि ठञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.19.md	affix_licensing_026.tsv
+4.3.20	affix_licensing.propose	वसन्ताच्च	वसन्ताच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.20.md	affix_licensing_026.tsv
+4.3.21	affix_licensing.propose	हेमन्ताच्च	हेमन्ताच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.21.md	affix_licensing_026.tsv
+4.3.34	affix_licensing.propose	श्रविष्ठाफल्गुन्यनुराधास्वातितिष्यपुनर्वसुहस्तविशाखाऽषाढाबहुलाल्लुक्	श्रविष्ठाफल्गुन्यनुराधास्वातितिष्यपुनर्वसुहस्तविशाखाषाढाबहुलाल्लुक्	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-4.3/4.3.34.md	affix_licensing_026.tsv
+4.3.35	affix_licensing.propose	स्थानान्तगोशालखरशालाच्च	स्थानान्तगोशालखरशालाच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.35.md	affix_licensing_026.tsv
+4.3.36	affix_licensing.propose	वत्सशालाऽभिजिदश्वयुक्छतभिषजो वा	वत्सशालाभिजिदश्वयुक्छतभिषजो वा	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-4.3/4.3.36.md	affix_licensing_026.tsv
+4.3.48	affix_licensing.propose	कलाप्यश्वत्थयवबुसाद्वुन्	कलाप्यश्वत्थयवबुसाद्वुन्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.48.md	affix_licensing_026.tsv
+4.3.49	affix_licensing.propose	ग्रीष्मावरसमाद्वुञ्	ग्रीष्मावरसमाद्वुञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.49.md	affix_licensing_026.tsv
+4.3.50	affix_licensing.propose	संवत्सराग्रहायणीभ्यां ठञ् च	संवत्सराग्रहायणीभ्यां ठञ्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.50.md	affix_licensing_026.tsv
+4.3.55	affix_licensing.propose	शरीरावयवाच्च	शरीरावयवाच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.55.md	affix_licensing_026.tsv
+4.3.59	affix_licensing.propose	अव्ययीभावाच्च	अव्ययीभावाच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.59.md	affix_licensing_026.tsv
+4.3.60	affix_licensing.propose	अन्तःपूर्वपदाट्ठञ्	अन्तःपूर्वपदाट्ठञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.60.md	affix_licensing_026.tsv
+4.3.64	affix_licensing.propose	अशब्दे यत्खावन्यतरस्याम्	अशब्दे यत्खावन्यतरस्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.64.md	affix_licensing_026.tsv
+4.3.67	affix_licensing.propose	बह्वचोऽन्तोदात्ताट्ठञ्	बह्वचोन्तोदात्ताट्ठञ्	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-4.3/4.3.67.md	affix_licensing_026.tsv
+4.3.68	affix_licensing.propose	क्रतुयज्ञेभ्यश्च	क्रतुयज्ञेभ्यश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.68.md	affix_licensing_026.tsv
+4.3.69	affix_licensing.propose	अध्यायेष्वेवर्षेः	अद्ध्यायेष्वेवर्षेः	reviewed_variant	consonant gemination	vAsu-summary/pada-4.3/4.3.69.md	affix_licensing_026.tsv
+4.3.70	affix_licensing.propose	पौरोडाशपुरोडाशात् ष्ठन्	पौरोडाशपुरोडाशात् ष्ठन्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.70.md	affix_licensing_026.tsv
+4.3.71	affix_licensing.propose	छन्दसो यदणौ	छन्दसो यदणौ	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.71.md	affix_licensing_026.tsv
+4.3.72	affix_licensing.propose	द्व्यजृद्ब्राह्मणर्क्प्रथमाध्वरपुरश्चरणनामाख्याताट्ठक्	द्व्यजृद्ब्राह्मणर्क्प्रथमाध्वरपुरश्चरणनामाख्याताट् ठक्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.72.md	affix_licensing_026.tsv
+4.3.75	affix_licensing.propose	ठगायस्थानेभ्यः	ठगायस्थानेभ्यः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.75.md	affix_licensing_026.tsv
+4.3.77	affix_licensing.propose	विद्यायोनिसंबन्धेभ्यो वुञ्	विद्यायोनिसंबन्धेभ्यो वुञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.77.md	affix_licensing_026.tsv
+4.3.78	affix_licensing.propose	ऋतष्ठञ्	ऋतष्ठञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.78.md	affix_licensing_026.tsv
+4.3.81	affix_licensing.propose	हेतुमनुष्येभ्योऽन्यतरस्यां रूप्यः	हेतुमनुष्येभ्योऽन्यतरस्यां रूप्यः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.81.md	affix_licensing_026.tsv
+4.3.82	affix_licensing.propose	मयट् च	मयट् च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.82.md	affix_licensing_026.tsv
+4.3.84	affix_licensing.propose	विदूराञ्ञ्यः	विदूराञ्ञ्यः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.84.md	affix_licensing_026.tsv
+4.3.88	affix_licensing.propose	शिशुक्रन्दयमसभद्वंद्वेन्द्रजननादिभ्यश्छः	शिशुक्रन्दयमसभद्वन्द्वेन्द्रजननादिभ्यश्छः	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-4.3/4.3.88.md	affix_licensing_026.tsv
+4.3.91	affix_licensing.propose	आयुधजीविभ्यश्छः पर्वते	आयुधजीविभ्यश्छः पर्वते	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.91.md	affix_licensing_026.tsv
+4.3.96	affix_licensing.propose	अचित्ताददेशकालाट्ठक्	अचित्ताददेशकालाट्ठक्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.96.md	affix_licensing_026.tsv
+4.3.104	affix_licensing.propose	कलापिवैशम्पायनान्तेवासिभ्यश्च	कलापिवैशम्पायनान्तेवासिभ्यश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.104.md	affix_licensing_026.tsv
+4.3.105	affix_licensing.propose	पुराणप्रोक्तेषु ब्राह्मणकल्पेषु	पुराणप्रोक्तेषु ब्राह्मणकल्पेषु	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.105.md	affix_licensing_026.tsv
+4.3.106	affix_licensing.propose	शौनकादिभ्यश्छन्दसि	शौनकादिभ्यश्छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.106.md	affix_licensing_026.tsv
+4.3.113	affix_licensing.propose	तसिश्च	तसिश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.113.md	affix_licensing_026.tsv
+4.3.114	affix_licensing.propose	उरसो यच्च	उरसो यच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.114.md	affix_licensing_026.tsv
+4.3.122	affix_licensing.propose	पत्त्रपूर्वादञ्	पत्रपूर्वादञ्	reviewed_variant	consonant gemination	vAsu-summary/pada-4.3/4.3.122.md	affix_licensing_026.tsv
+4.3.125	affix_licensing.propose	द्वंद्वाद्वुन् वैरमैथुनिकयोः	द्वन्द्वाद्वुन् वैरमैथुनिकयोः	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-4.3/4.3.125.md	affix_licensing_026.tsv
+4.3.127	affix_licensing.propose	संघाङ्कलक्षणेष्वञ्यञिञामण्	संघाङ्कलक्षणेष्वञ्यञिञामण्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.127.md	affix_licensing_026.tsv
+4.3.128	affix_licensing.propose	शाकलाद्वा	शाकलाद्वा	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.128.md	affix_licensing_026.tsv
+4.3.130	affix_licensing.propose	न दण्डमाणवान्तेवासिषु	न दण्डमाणवान्तेवासिषु	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.130.md	affix_licensing_026.tsv
+4.3.133	affix_licensing.propose	आथर्वणिकस्येकलोपश्च	आथर्वणिकस्येकलोपश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.133.md	affix_licensing_026.tsv
+4.3.140	affix_licensing.propose	अनुदात्तादेश्च	अनुदात्तादेश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.140.md	affix_licensing_026.tsv
+4.3.143	affix_licensing.propose	मयड्वैतयोर्भाषायामभक्ष्याच्छादनयोः	मयड्वैतयोर्भाषायामभक्ष्याच्छादनयोः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.143.md	affix_licensing_026.tsv
+4.3.148	affix_licensing.propose	व्रीहेः पुरोडाशे	व्रीहेः पुरोडाशे	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.148.md	affix_licensing_026.tsv
+4.3.149	affix_licensing.propose	असंज्ञायां तिलयवाभ्याम्‌	असंज्ञायां तिलयवाभ्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.149.md	affix_licensing_026.tsv
+4.3.150	affix_licensing.propose	द्व्यचश्छन्दसि	द्व्यचश्छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.150.md	affix_licensing_026.tsv
+4.3.151	affix_licensing.propose	नोत्वद्वर्ध्रबिल्वात्‌	नोत्त्वद्वर्द्ध्रबिल्वात्	reviewed_variant	consonant gemination	vAsu-summary/pada-4.3/4.3.151.md	affix_licensing_026.tsv
+4.3.152	affix_licensing.propose	तालादिभ्योऽण्	तालादिभ्योण्	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-4.3/4.3.152.md	affix_licensing_026.tsv
+4.3.153	affix_licensing.propose	जातरूपेभ्यः परिमाणे	जातरूपेभ्यः परिमाणे	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.153.md	affix_licensing_026.tsv
+4.3.155	affix_licensing.propose	ञितश्च तत्प्रत्ययात्‌	ञितश्च तत्प्रत्ययात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.155.md	affix_licensing_026.tsv
+4.3.163	affix_licensing.propose	फले लुक्	फले लुक्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.163.md	affix_licensing_026.tsv
+4.3.166	affix_licensing.propose	लुप् च	लुप् च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.166.md	affix_licensing_026.tsv
+4.3.167	affix_licensing.propose	हरीतक्यादिभ्यश्च	हरीतक्यादिभ्यश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.167.md	affix_licensing_026.tsv
+4.3.168	affix_licensing.propose	कंसीयपरशव्ययोर्यञञौ लुक् च	कंसीयपरशव्ययोर्यञञौ लुक् च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.3/4.3.168.md	affix_licensing_026.tsv
+4.4.64	affix_licensing.propose	बह्वच्पूर्वपदाट्ठच्	बह्वच्पूर्वपदाट्ठच्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.64.md	affix_licensing_026.tsv
+4.4.71	affix_licensing.propose	अध्यायिन्यदेशकालात्‌	अध्यायिन्यदेशकालात्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.71.md	affix_licensing_026.tsv
+4.4.77	affix_licensing.propose	धुरो यड्ढकौ	धुरो यड्ढकौ	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.77.md	affix_licensing_026.tsv
+4.4.89	affix_licensing.propose	संज्ञायां धेनुष्या	संज्ञायां धेनुष्या	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.89.md	affix_licensing_026.tsv
+4.4.91	affix_licensing.propose	नौवयोधर्मविषमूलमूलसीतातुलाभ्यस्तार्यतुल्यप्राप्यवध्यानाम्यसमसमितसम्मितेषु	नौवयोधर्मविषमूलमूलसीतातुलाभ्यस्तार्यतुल्यप्राप्यवद्ध्यानाम्यसमसमित सम्मितेषु	reviewed_variant	consonant gemination	vAsu-summary/pada-4.4/4.4.91.md	affix_licensing_026.tsv
+4.4.94	affix_licensing.propose	उरसोऽण् च	उरसो ऽण्	reviewed_variant	punctuation or word boundary	vAsu-summary/pada-4.4/4.4.94.md	affix_licensing_026.tsv
+4.4.96	affix_licensing.propose	बन्धने चर्षौ	बन्धने चर्षौ	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.96.md	affix_licensing_026.tsv
+4.4.97	affix_licensing.propose	मतजनहलात्‌ करणजल्पकर्षेषु	मतजनहलात् करणजल्पकर्षेषु	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.97.md	affix_licensing_026.tsv
+4.4.109	affix_licensing.propose	सोदराद्यः	सोदराद्य	reviewed_variant	final visarga spelling; shared affix ya	vAsu-summary/pada-4.4/4.4.109.md	affix_licensing_026.tsv
+4.4.110	affix_licensing.propose	भवे छन्दसि	भवे छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.110.md	affix_licensing_026.tsv
+4.4.111	affix_licensing.propose	पाथोनदीभ्यां ड्यण्	पाथोनदीभ्यां ड्यण्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.111.md	affix_licensing_026.tsv
+4.4.112	affix_licensing.propose	वेशन्तहिमवद्भ्यामण्	वेशन्तहिमवद्भ्यामण्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.112.md	affix_licensing_026.tsv
+4.4.113	affix_licensing.propose	स्रोतसो विभाषा ड्यड्ड्यौ	स्रोतसो विभाषा ड्यड्ड्यौ	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.113.md	affix_licensing_026.tsv
+4.4.114	affix_licensing.propose	सगर्भसयूथसनुताद्यन्	सगर्भसयूथसनुताद्यन्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.114.md	affix_licensing_026.tsv
+4.4.120	affix_licensing.propose	दूतस्य भागकर्मणी	दूतस्य भागकर्मणी	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.120.md	affix_licensing_026.tsv
+4.4.121	affix_licensing.propose	रक्षोयातूनां हननी	रक्षोयातूनां हननी	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.121.md	affix_licensing_026.tsv
+4.4.122	affix_licensing.propose	रेवतीजगतीहविष्याभ्यः प्रशस्ये	रेवतीजगतीहविष्याभ्यः प्रशस्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.122.md	affix_licensing_026.tsv
+4.4.123	affix_licensing.propose	असुरस्य स्वम्	असुरस्य स्वम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.123.md	affix_licensing_026.tsv
+4.4.124	affix_licensing.propose	मायायामण्	मायायामण्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.124.md	affix_licensing_026.tsv
+4.4.125	affix_licensing.propose	तद्वानासामुपधानो मन्त्र इतीष्टकासु लुक् च मतोः	तद्वानासामुपधानो मन्त्र इतीष्टकासुलुक् च मतोः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.125.md	affix_licensing_026.tsv
+4.4.126	affix_licensing.propose	अश्विमानण्	अश्विमानण्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.126.md	affix_licensing_026.tsv
+4.4.128	affix_licensing.propose	मत्वर्थे मासतन्वोः	मत्वर्थे मासतन्वोः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.128.md	affix_licensing_026.tsv
+4.4.129	affix_licensing.propose	मधोर्ञ च	मधोर्ञ च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.129.md	affix_licensing_026.tsv
+4.4.130	affix_licensing.propose	ओजसोऽहनि यत्खौ	ओजसो ऽहनि यत्खौ	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.130.md	affix_licensing_026.tsv
+4.4.131	affix_licensing.propose	वेशोयशआदेर्भगाद्यल्	वेशोयशआदेर्भगाद्यल्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.131.md	affix_licensing_026.tsv
+4.4.132	affix_licensing.propose	ख च	ख च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.132.md	affix_licensing_026.tsv
+4.4.134	affix_licensing.propose	अद्भिः संस्कृतम्	अद्भिः संस्कृतम्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.134.md	affix_licensing_026.tsv
+4.4.135	affix_licensing.propose	सहस्रेण संमितौ घः	सहस्रेण संमितौ घः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.135.md	affix_licensing_026.tsv
+4.4.136	affix_licensing.propose	मतौ च	मतौ च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.136.md	affix_licensing_026.tsv
+4.4.137	affix_licensing.propose	सोममर्हति यः	सोममर्हति यः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.137.md	affix_licensing_026.tsv
+4.4.138	affix_licensing.propose	मये च	मये च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.138.md	affix_licensing_026.tsv
+4.4.139	affix_licensing.propose	मधोः	मधोः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.139.md	affix_licensing_026.tsv
+4.4.140	affix_licensing.propose	वसोः समूहे च	वसोः समूहे च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.140.md	affix_licensing_026.tsv
+4.4.141	affix_licensing.propose	नक्षत्राद्घः	नक्षत्राद् घः	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.141.md	affix_licensing_026.tsv
+4.4.142	affix_licensing.propose	सर्वदेवात्‌ तातिल्	सर्वदेवात्तातिल्	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.142.md	affix_licensing_026.tsv
+4.4.144	affix_licensing.propose	भावे च	भावे च	normalized_exact	NFC and layout only	vAsu-summary/pada-4.4/4.4.144.md	affix_licensing_026.tsv
+5.1.3	affix_licensing.propose	कम्बलाच्च संज्ञायाम्	कम्बलाच्च संज्ञायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.3.md	affix_licensing_026.tsv
+5.1.13	affix_licensing.propose	छदिरुपधिबलेः ढञ्	छदिरुपधिबलेर्ढञ्	reviewed_variant	external sandhi (visarga)	vAsu-summary/pada-5.1/5.1.13.md	affix_licensing_026.tsv
+5.1.28	affix_licensing.propose	अध्यर्धपूर्वद्विगोर्लुगसंज्ञायाम्	अध्यर्द्धपूर्वद्विगोर्लुगसंज्ञायाम्	reviewed_variant	consonant gemination	vAsu-summary/pada-5.1/5.1.28.md	affix_licensing_026.tsv
+5.1.29	affix_licensing.propose	विभाषा कार्षापणसहस्राभ्याम्	विभाषा कार्षापणसहस्राभ्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.29.md	affix_licensing_026.tsv
+5.1.30	affix_licensing.propose	द्वित्रिपूर्वान्निष्कात्‌	द्वित्रिपूर्वान्निष्कात्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.30.md	affix_licensing_026.tsv
+5.1.31	affix_licensing.propose	बिस्ताच्च	बिस्ताच्च ॥	reviewed_variant	punctuation or word boundary	vAsu-summary/pada-5.1/5.1.31.md	affix_licensing_026.tsv
+5.1.32	affix_licensing.propose	विंशतिकात्‌ खः	विंशतिकात्खः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.32.md	affix_licensing_026.tsv
+5.1.33	affix_licensing.propose	खार्या ईकन्	खार्या ईकन्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.33.md	affix_licensing_026.tsv
+5.1.35	affix_licensing.propose	शाणाद्वा	शाणाद्वा	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.35.md	affix_licensing_026.tsv
+5.1.36	affix_licensing.propose	द्वित्रिपूर्वादण् च	द्वित्रिपूर्वादण्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.36.md	affix_licensing_026.tsv
+5.1.39	affix_licensing.propose	गोद्व्यचोरसंख्यापरिमाणाश्वादेर्यत्‌	गोद्व्यचोऽसंख्यापरिमाणाश्वादेर्यत्	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-5.1/5.1.39.md	affix_licensing_026.tsv
+5.1.48	affix_licensing.propose	पूरणार्धाट्ठन्	पूरणार्द्धाट्ठन्	reviewed_variant	consonant gemination	vAsu-summary/pada-5.1/5.1.48.md	affix_licensing_026.tsv
+5.1.54	affix_licensing.propose	द्विगोष्ठंश्च	द्विगोष्ठंश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.54.md	affix_licensing_026.tsv
+5.1.55	affix_licensing.propose	कुलिजाल्लुक्खौ च	कुलिजाल्लुक्खौ च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.55.md	affix_licensing_026.tsv
+5.1.61	affix_licensing.propose	सप्तनोऽञ् छन्दसि	सप्तनोञ् छन्दसि	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-5.1/5.1.61.md	affix_licensing_026.tsv
+5.1.72	affix_licensing.propose	पारायणतुरायणचान्द्रायणं वर्तयति	पारायणतुरायणचान्द्रायणं वर्त्तयति ॥	reviewed_variant	consonant gemination and punctuation	vAsu-summary/pada-5.1/5.1.72.md	affix_licensing_026.tsv
+5.1.73	affix_licensing.propose	संशयमापन्नः	संशयमापन्नः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.73.md	affix_licensing_026.tsv
+5.1.77	affix_licensing.propose	उत्तरपथेनाहृतं च	उत्तरपथेनाहृतं च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.77.md	affix_licensing_026.tsv
+5.1.79	affix_licensing.propose	तेन निर्वृत्तम्	तेन निर्वृत्तम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.79.md	affix_licensing_026.tsv
+5.1.82	affix_licensing.propose	द्विगोर्यप्‌	द्विगोर्यप्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.82.md	affix_licensing_026.tsv
+5.1.84	affix_licensing.propose	अवयसि ठंश्च	अवयसि ठंश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.84.md	affix_licensing_026.tsv
+5.1.86	affix_licensing.propose	द्विगोर्वा	द्विगोर्वा	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.86.md	affix_licensing_026.tsv
+5.1.87	affix_licensing.propose	रात्र्यहस्संवत्सराच्च	रात्र्यहस्संवत्सराच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.87.md	affix_licensing_026.tsv
+5.1.88	affix_licensing.propose	वर्षाल्लुक् च	वर्षाल्लुक् च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.88.md	affix_licensing_026.tsv
+5.1.89	affix_licensing.propose	चित्तवति नित्यम्	चित्तवति नित्यम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.89.md	affix_licensing_026.tsv
+5.1.90	affix_licensing.propose	षष्टिकाः षष्टिरात्रेण पच्यन्ते	षष्टिकाः षष्टिरात्रेण पच्यन्ते	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.90.md	affix_licensing_026.tsv
+5.1.91	affix_licensing.propose	वत्सरान्ताच्छश्छन्दसि	वत्सरान्ताच्छश्छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.91.md	affix_licensing_026.tsv
+5.1.92	affix_licensing.propose	सम्परिपूर्वात्‌ ख च	संपरिपूर्वात्ख च	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-5.1/5.1.92.md	affix_licensing_026.tsv
+5.1.93	affix_licensing.propose	तेन परिजय्यलभ्यकार्यसुकरम्	तेन परिजय्यलभ्यकार्यसुकरम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.93.md	affix_licensing_026.tsv
+5.1.94	affix_licensing.propose	तदस्य ब्रह्मचर्यम्	तदस्य ब्रह्मचर्यम् (ठञ्)	reviewed_variant	explicit parenthetical inherited affix in commentary	vAsu-summary/pada-5.1/5.1.94.md	affix_licensing_026.tsv
+5.1.95	affix_licensing.propose	तस्य च दक्षिणा यज्ञाख्येभ्यः	तस्य च दक्षिणा यज्ञाख्येभ्यः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.95.md	affix_licensing_026.tsv
+5.1.97	affix_licensing.propose	व्युष्टादिभ्योऽण्	व्युष्टादिभ्योऽण्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.97.md	affix_licensing_026.tsv
+5.1.98	affix_licensing.propose	तेन यथाकथाचहस्ताभ्यां णयतौ	तेन यथाकथाचहस्ताभ्यां णयतौ	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.98.md	affix_licensing_026.tsv
+5.1.99	affix_licensing.propose	सम्पादिनि	संपादिनि	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-5.1/5.1.99.md	affix_licensing_026.tsv
+5.1.100	affix_licensing.propose	कर्मवेषाद्यत्	कर्मवेषाद्यत्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.100.md	affix_licensing_026.tsv
+5.1.101	affix_licensing.propose	तस्मै प्रभवति संतापादिभ्यः	तस्मै प्रभवति संतापादिभ्यः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.101.md	affix_licensing_026.tsv
+5.1.102	affix_licensing.propose	योगाद्यच्च	योगाद्यच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.102.md	affix_licensing_026.tsv
+5.1.103	affix_licensing.propose	कर्मण उकञ्	कर्मण उकञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.103.md	affix_licensing_026.tsv
+5.1.104	affix_licensing.propose	समयस्तदस्य प्राप्तम्	समयस्तदस्य प्राप्तम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.104.md	affix_licensing_026.tsv
+5.1.105	affix_licensing.propose	ऋतोरण्	ऋतोरण्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.105.md	affix_licensing_026.tsv
+5.1.107	affix_licensing.propose	कालाद्यत्‌	कालाद्यत्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.107.md	affix_licensing_026.tsv
+5.1.108	affix_licensing.propose	प्रकृष्टे ठञ्	प्रकृष्टे ठञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.108.md	affix_licensing_026.tsv
+5.1.109	affix_licensing.propose	प्रयोजनम्	प्रयोजनम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.109.md	affix_licensing_026.tsv
+5.1.110	affix_licensing.propose	विशाखाऽऽषाढादण् मन्थदण्डयोः	विशाखाषाढादण्मन्थदण्डयोः	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-5.1/5.1.110.md	affix_licensing_026.tsv
+5.1.111	affix_licensing.propose	अनुप्रवचनादिभ्यश्छः	अनुप्रवचनादिभ्यश्छः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.111.md	affix_licensing_026.tsv
+5.1.112	affix_licensing.propose	समापनात्‌ सपूर्वपदात्‌	समापनात्सपूर्वपदात्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.112.md	affix_licensing_026.tsv
+5.1.113	affix_licensing.propose	ऐकागारिकट् चौरे	ऐकागारिकट् चौरे	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.113.md	affix_licensing_026.tsv
+5.1.114	affix_licensing.propose	आकालिकडाद्यन्तवचने	आकालिकडाद्यन्तवचने	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.114.md	affix_licensing_026.tsv
+5.1.118	affix_licensing.propose	उपसर्गाच्छन्दसि धात्वर्थे	उपसर्गाच्छन्दसि धात्वर्थे	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.118.md	affix_licensing_026.tsv
+5.1.125	affix_licensing.propose	स्तेनाद्यन्नलोपश्च	स्तेनाद्यन्नलोपश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.125.md	affix_licensing_026.tsv
+5.1.126	affix_licensing.propose	सख्युर्यः	सख्युर्यः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.126.md	affix_licensing_026.tsv
+5.1.127	affix_licensing.propose	कपिज्ञात्योर्ढक्	कपिज्ञात्योर्ढक्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.127.md	affix_licensing_026.tsv
+5.1.128	affix_licensing.propose	पत्यन्तपुरोहितादिभ्यो यक्	पत्यन्तपुरोहितादिभ्योयक्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.128.md	affix_licensing_026.tsv
+5.1.129	affix_licensing.propose	प्राणभृज्जातिवयोवचनोद्गात्रादिभ्योऽञ्	प्राणभृज्जातिवयोवचनोद्गात्रादिभ्योऽञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.129.md	affix_licensing_026.tsv
+5.1.130	affix_licensing.propose	हायनान्तयुवादिभ्योऽण्	हायनान्तयुवादिभ्योण्	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-5.1/5.1.130.md	affix_licensing_026.tsv
+5.1.132	affix_licensing.propose	योपधाद्गुरूपोत्तमाद्वुञ्	योपधाद्गुरूपोत्तमाद्वुञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.132.md	affix_licensing_026.tsv
+5.1.135	affix_licensing.propose	होत्राभ्यश्छः	होत्राभ्यश्छः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.135.md	affix_licensing_026.tsv
+5.1.136	affix_licensing.propose	ब्रह्मणस्त्वः	ब्रह्मणस्त्वः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.1/5.1.136.md	affix_licensing_026.tsv
+5.2.12	affix_licensing.propose	समांसमां विजायते	समांसमां विजायते	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.12.md	affix_licensing_026.tsv
+5.2.13	affix_licensing.propose	अद्यश्वीनाऽवष्टब्धे	अद्यश्वीनावष्टब्धे	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-5.2/5.2.13.md	affix_licensing_026.tsv
+5.2.20	affix_licensing.propose	शालीनकौपीने अधृष्टाकार्ययोः	शालीनकौपीने अधृष्टाकार्ययोः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.20.md	affix_licensing_026.tsv
+5.2.22	affix_licensing.propose	साप्तपदीनं सख्यम्	साप्तपदीनं सख्यम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.22.md	affix_licensing_026.tsv
+5.2.23	affix_licensing.propose	हैयंगवीनं संज्ञायाम्	हैयङ्गवीनं संज्ञायाम्	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-5.2/5.2.23.md	affix_licensing_026.tsv
+5.2.27	affix_licensing.propose	विनञ्भ्यां नानाञौ नसह	विनञ्भ्यां नानाञौ नसह	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.27.md	affix_licensing_026.tsv
+5.2.60	affix_licensing.propose	अध्यायानुवाकयोर्लुक्	अध्यायानुवाकयोर्लुक्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.60.md	affix_licensing_026.tsv
+5.2.66	affix_licensing.propose	स्वाङ्गेभ्यः प्रसिते	स्वाङ्गेभ्यः प्रसिते	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.66.md	affix_licensing_026.tsv
+5.2.71	affix_licensing.propose	ब्राह्मणकोष्णिके संज्ञायाम्	ब्राह्मणकोष्णिके संज्ञायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.71.md	affix_licensing_026.tsv
+5.2.74	affix_licensing.propose	अनुकाभिकाभीकः कमिता	अनुकाभिकाभीकः कमिता	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.74.md	affix_licensing_026.tsv
+5.2.77	affix_licensing.propose	तावतिथं ग्रहणमिति लुग्वा	तावतिथं ग्रहणमिति लुग्वा	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.77.md	affix_licensing_026.tsv
+5.2.78	affix_licensing.propose	स एषां ग्रामणीः	स एषां ग्रामणीः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.78.md	affix_licensing_026.tsv
+5.2.79	affix_licensing.propose	शृङ्खलमस्य बन्धनं करभे	शृङ्खलमस्य बन्धनं करभे	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.79.md	affix_licensing_026.tsv
+5.2.81	affix_licensing.propose	कालप्रयोजनाद्रोगे	कालप्रयोजनाद्रोगे	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.81.md	affix_licensing_026.tsv
+5.2.82	affix_licensing.propose	तदस्मिन्नन्नं प्राये संज्ञायाम्‌	तदस्मिन्नन्नं प्राये संज्ञायाम् ॥	reviewed_variant	punctuation or word boundary	vAsu-summary/pada-5.2/5.2.82.md	affix_licensing_026.tsv
+5.2.83	affix_licensing.propose	कुल्माषादञ्	कुल्माषादञ्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.83.md	affix_licensing_026.tsv
+5.2.84	affix_licensing.propose	श्रोत्रियंश्छन्दोऽधीते	श्रोत्रियंश्छन्दोऽधीते	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.84.md	affix_licensing_026.tsv
+5.2.85	affix_licensing.propose	श्राद्धमनेन भुक्तमिनिठनौ	श्राद्धमनेन भुक्तमिनिठनौ	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.85.md	affix_licensing_026.tsv
+5.2.86	affix_licensing.propose	पूर्वादिनिः	पूर्वादिनिः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.86.md	affix_licensing_026.tsv
+5.2.87	affix_licensing.propose	सपूर्वाच्च	सपूर्वाच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.87.md	affix_licensing_026.tsv
+5.2.88	affix_licensing.propose	इष्टादिभ्यश्च	इष्टादिभ्यश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.88.md	affix_licensing_026.tsv
+5.2.89	affix_licensing.propose	छन्दसि परिपन्थिपरिपरिणौ पर्यवस्थातरि	छन्दसि परिपन्थिपरिपरिणौ पर्यवस्थातरि	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.89.md	affix_licensing_026.tsv
+5.2.90	affix_licensing.propose	अनुपद्यन्वेष्टा	अनुपद्यन्वेष्टा	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.90.md	affix_licensing_026.tsv
+5.2.92	affix_licensing.propose	क्षेत्रियच् परक्षेत्रे चिकित्स्यः	क्षेत्रियच् परक्षेत्रे चिकित्स्यः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.92.md	affix_licensing_026.tsv
+5.2.93	affix_licensing.propose	इन्द्रियमिन्द्रलिंगमिन्द्रदृष्टमिन्द्रसृष्टमिन्द्रजुष्टम्इन्द्रदत्तमिति वा	इन्द्रियमिन्द्रलिङ्गमिन्द्रदृष्टमिन्द्रसृष्टमिन्द्रजुष्टमिन्द्रदत्तमिति वा	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-5.2/5.2.93.md	affix_licensing_026.tsv
+5.2.111	affix_licensing.propose	काण्डाण्डादीरन्नीरचौ	काण्डाण्डादीरन्नीरचौ	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.111.md	affix_licensing_026.tsv
+5.2.113	affix_licensing.propose	दन्तशिखात्‌ संज्ञायाम्	दन्तशिखात्संज्ञायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.113.md	affix_licensing_026.tsv
+5.2.116	affix_licensing.propose	व्रीह्यादिभ्यश्च	व्रीह्यादिभ्यश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.116.md	affix_licensing_026.tsv
+5.2.118	affix_licensing.propose	एकगोपूर्वाट्ठञ् नित्यम्	एकगोपूर्वाट्ठञ् नित्यम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.118.md	affix_licensing_026.tsv
+5.2.119	affix_licensing.propose	शतसहस्रान्ताच्च निष्कात्‌	शतसहस्रान्ताच्च निष्कात्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.119.md	affix_licensing_026.tsv
+5.2.124	affix_licensing.propose	वाचो ग्मिनिः	वाचो ग्मिनिः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.124.md	affix_licensing_026.tsv
+5.2.125	affix_licensing.propose	आलजाटचौ बहुभाषिणि	आलजाटचौ बहुभाषिणि	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.125.md	affix_licensing_026.tsv
+5.2.126	affix_licensing.propose	स्वामिन्नैश्वर्ये	स्वामिन्नैश्वर्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.126.md	affix_licensing_026.tsv
+5.2.127	affix_licensing.propose	अर्शआदिभ्योऽच्	अर्शआदिभ्योऽच्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.127.md	affix_licensing_026.tsv
+5.2.128	affix_licensing.propose	द्वंद्वोपतापगर्ह्यात्‌ प्राणिस्थादिनिः	द्वन्द्वोपतापगर्ह्यात्प्राणिस्थादिनिः	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-5.2/5.2.128.md	affix_licensing_026.tsv
+5.2.129	affix_licensing.propose	वातातिसाराभ्यां कुक् च	वातातिसाराभ्यां कुक् च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.129.md	affix_licensing_026.tsv
+5.2.130	affix_licensing.propose	वयसि पूरणात्‌	वयसि पूरणात्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.130.md	affix_licensing_026.tsv
+5.2.131	affix_licensing.propose	सुखादिभ्यश्च	सुखादिभ्यश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.131.md	affix_licensing_026.tsv
+5.2.132	affix_licensing.propose	धर्मशीलवर्णान्ताच्च	धर्मशीलवर्णान्ताच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.132.md	affix_licensing_026.tsv
+5.2.133	affix_licensing.propose	हस्ताज्जातौ	हस्ताज्जातौ	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.133.md	affix_licensing_026.tsv
+5.2.134	affix_licensing.propose	वर्णाद्ब्रह्मचारिणि	वर्णाद्ब्रह्मचारिणि	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.134.md	affix_licensing_026.tsv
+5.2.135	affix_licensing.propose	पुष्करादिभ्यो देशे	पुष्करादिभ्यो देशे	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.135.md	affix_licensing_026.tsv
+5.2.138	affix_licensing.propose	कंशंभ्यां बभयुस्तितुतयसः	कंशंभ्यां बभयुस्तितुतयसः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.138.md	affix_licensing_026.tsv
+5.2.139	affix_licensing.propose	तुन्दिवलिवटेर्भः	तुन्दिवलिवटेर्भः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.139.md	affix_licensing_026.tsv
+5.2.140	affix_licensing.propose	अहंशुभमोर्युस्	अहंशुभमोर्युस्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.2/5.2.140.md	affix_licensing_026.tsv
+5.3.5	affix_licensing.propose	एतदोऽश्	एतदोश्	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-5.3/5.3.5.md	affix_licensing_026.tsv
+5.3.8	affix_licensing.propose	तसेश्च	तसेश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.8.md	affix_licensing_026.tsv
+5.3.17	affix_licensing.propose	अधुना	अधुना	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.17.md	affix_licensing_026.tsv
+5.3.20	affix_licensing.propose	तयोर्दार्हिलौ च च्छन्दसि	तयोर्दार्हिलौ चच्छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.20.md	affix_licensing_026.tsv
+5.3.21	affix_licensing.propose	अनद्यतने र्हिलन्यतरस्याम्	अनद्यतने र्हिलन्यतरस्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.21.md	affix_licensing_026.tsv
+5.3.26	affix_licensing.propose	था हेतौ च च्छन्दसि	था हेतौ चच्छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.26.md	affix_licensing_026.tsv
+5.3.30	affix_licensing.propose	अञ्चेर्लुक्	अञ्चेर्लुक्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.30.md	affix_licensing_026.tsv
+5.3.31	affix_licensing.propose	उपर्युपरिष्टात्‌	उपर्युपरिष्टात्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.31.md	affix_licensing_026.tsv
+5.3.32	affix_licensing.propose	पश्चात्‌	पश्चात्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.32.md	affix_licensing_026.tsv
+5.3.33	affix_licensing.propose	पश्च पश्चा च च्छन्दसि	पश्च पश्चा चच्छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.33.md	affix_licensing_026.tsv
+5.3.34	affix_licensing.propose	उत्तराधरदक्षिणादातिः	उत्तराधरदक्षिणादातिः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.34.md	affix_licensing_026.tsv
+5.3.36	affix_licensing.propose	दक्षिणादाच्	दक्षिणादाच्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.36.md	affix_licensing_026.tsv
+5.3.37	affix_licensing.propose	आहि च दूरे	आहि च दूरे	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.37.md	affix_licensing_026.tsv
+5.3.38	affix_licensing.propose	उत्तराच्च	उत्तराच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.38.md	affix_licensing_026.tsv
+5.3.39	affix_licensing.propose	पूर्वाधरावराणामसि पुरधवश्चैषाम्‌	पूर्वाधरावराणामसि पुरधवश्चैषाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.39.md	affix_licensing_026.tsv
+5.3.40	affix_licensing.propose	अस्ताति च	अस्ताति च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.40.md	affix_licensing_026.tsv
+5.3.41	affix_licensing.propose	विभाषाऽवरस्य	विभाषाऽवरस्य	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.41.md	affix_licensing_026.tsv
+5.3.43	affix_licensing.propose	अधिकरणविचाले च	अधिकरणविचाले च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.43.md	affix_licensing_026.tsv
+5.3.48	affix_licensing.propose	पूरणाद्भागे तीयादन्	पूरणाद्भागे तीयादन्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.48.md	affix_licensing_026.tsv
+5.3.50	affix_licensing.propose	षष्ठाष्टमाभ्यां ञ च	षष्ठाष्टमाभ्यां ञ च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.50.md	affix_licensing_026.tsv
+5.3.51	affix_licensing.propose	मानपश्वङ्गयोः कन्लुकौ च	मानपश्वङ्गयोः कन्लुकौ च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.51.md	affix_licensing_026.tsv
+5.3.56	affix_licensing.propose	तिङश्च	तिङश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.56.md	affix_licensing_026.tsv
+5.3.59	affix_licensing.propose	तुश्छन्दसि	तुश्छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.59.md	affix_licensing_026.tsv
+5.3.65	affix_licensing.propose	विन्मतोर्लुक्	विन्मतोर्लुक्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.65.md	affix_licensing_026.tsv
+5.3.72	affix_licensing.propose	कस्य च दः	कस्य च दः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.72.md	affix_licensing_026.tsv
+5.3.73	affix_licensing.propose	अज्ञाते	अज्ञाते	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.73.md	affix_licensing_026.tsv
+5.3.74	affix_licensing.propose	कुत्सिते	कुत्सिते	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.74.md	affix_licensing_026.tsv
+5.3.76	affix_licensing.propose	अनुकम्पायाम्	अनुकम्पायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.76.md	affix_licensing_026.tsv
+5.3.77	affix_licensing.propose	नीतौ च तद्युक्तात्‌	नीतौ च तद्युक्तात्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.77.md	affix_licensing_026.tsv
+5.3.78	affix_licensing.propose	बह्वचो मनुष्यनाम्नष्ठज्वा	बह्वचो मनुष्यनाम्नष्ठज्वा	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.78.md	affix_licensing_026.tsv
+5.3.79	affix_licensing.propose	घनिलचौ च	घनिलचौ च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.79.md	affix_licensing_026.tsv
+5.3.80	affix_licensing.propose	प्राचामुपादेरडज्वुचौ च	प्राचामुपादेरडज्वुचौ च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.80.md	affix_licensing_026.tsv
+5.3.85	affix_licensing.propose	अल्पे	अल्पे	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.85.md	affix_licensing_026.tsv
+5.3.97	affix_licensing.propose	संज्ञायां च	संज्ञायां च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.97.md	affix_licensing_026.tsv
+5.3.98	affix_licensing.propose	लुम्मनुष्ये	लुम्मनुष्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.98.md	affix_licensing_026.tsv
+5.3.99	affix_licensing.propose	जीविकाऽर्थे चापण्ये	जीविकार्थे चापण्ये	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-5.3/5.3.99.md	affix_licensing_026.tsv
+5.3.100	affix_licensing.propose	देवपथादिभ्यश्च	देवपथादिभ्यश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.100.md	affix_licensing_026.tsv
+5.3.104	affix_licensing.propose	द्रव्यं च भव्ये	द्रव्यं च भव्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.104.md	affix_licensing_026.tsv
+5.3.106	affix_licensing.propose	समासाच्च तद्विषयात्‌	समासाच्च तद्विषयात्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.106.md	affix_licensing_026.tsv
+5.3.111	affix_licensing.propose	प्रत्नपूर्वविश्वेमात्थाल् छन्दसि	प्रत्नपूर्वविश्वेमात्थाल् छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.111.md	affix_licensing_026.tsv
+5.3.112	affix_licensing.propose	पूगाञ्ञ्योऽग्रामणीपूर्वात्‌	पूगाञ् ञ्योऽग्रामणीपूर्वात्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.112.md	affix_licensing_026.tsv
+5.3.113	affix_licensing.propose	व्रातच्फञोरस्त्रियाम्	व्रातच्फञोरस्त्रियाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.3/5.3.113.md	affix_licensing_026.tsv
+5.4.3	affix_licensing.propose	स्थूलादिभ्यः प्रकारवचने कन्	स्थूलादिभ्यः प्रकारवचने कन्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.3.md	affix_licensing_026.tsv
+5.4.5	affix_licensing.propose	न सामिवचने	न सामिवचने	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.5.md	affix_licensing_026.tsv
+5.4.8	affix_licensing.propose	विभाषा अञ्चेरदिक्स्त्रियाम्	विभाषाञ्चेरदिक्स्त्रियाम्	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-5.4/5.4.8.md	affix_licensing_026.tsv
+5.4.9	affix_licensing.propose	जात्यन्ताच्छ बन्धुनि	जात्यन्ताच्छ बन्धुनि	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.9.md	affix_licensing_026.tsv
+5.4.10	affix_licensing.propose	स्थानान्ताद्विभाषा सस्थानेनेति चेत्‌	स्थानान्ताद्विभाषा सस्थानेनेति चेत्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.10.md	affix_licensing_026.tsv
+5.4.12	affix_licensing.propose	अमु च च्छन्दसि	अमु, च च्छन्दसि	reviewed_variant	punctuation or word boundary	vAsu-summary/pada-5.4/5.4.12.md	affix_licensing_026.tsv
+5.4.15	affix_licensing.propose	अणिनुणः	अणिनुणः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.15.md	affix_licensing_026.tsv
+5.4.20	affix_licensing.propose	विभाषा बहोर्धाऽविप्रकृष्टकाले	विभाषा बहोर्द्धाऽविप्रकृष्टकाले	reviewed_variant	consonant gemination	vAsu-summary/pada-5.4/5.4.20.md	affix_licensing_026.tsv
+5.4.27	affix_licensing.propose	देवात्तल्	देवात्तल्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.27.md	affix_licensing_026.tsv
+5.4.28	affix_licensing.propose	अवेः कः	अवेः, कः	reviewed_variant	punctuation or word boundary	vAsu-summary/pada-5.4/5.4.28.md	affix_licensing_026.tsv
+5.4.29	affix_licensing.propose	यावादिभ्यः कन्	यावादिभ्यः कन्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.29.md	affix_licensing_026.tsv
+5.4.30	affix_licensing.propose	लोहितान्मणौ	लोहितान्मणौ	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.30.md	affix_licensing_026.tsv
+5.4.31	affix_licensing.propose	वर्णे चानित्ये	वर्णे चानित्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.31.md	affix_licensing_026.tsv
+5.4.32	affix_licensing.propose	रक्ते	रक्ते	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.32.md	affix_licensing_026.tsv
+5.4.33	affix_licensing.propose	कालाच्च	कालाच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.33.md	affix_licensing_026.tsv
+5.4.34	affix_licensing.propose	विनयादिभ्यष्ठक्	विनयादिभ्यष्ठक्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.34.md	affix_licensing_026.tsv
+5.4.35	affix_licensing.propose	वाचो व्याहृतार्थायाम्	वाचो व्याहृतार्थायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.35.md	affix_licensing_026.tsv
+5.4.36	affix_licensing.propose	तद्युक्तात्‌ कर्मणोऽण्	तद्युक्तात्कर्मणोऽण्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.36.md	affix_licensing_026.tsv
+5.4.37	affix_licensing.propose	ओषधेरजातौ	ओषधेरजातौ	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.37.md	affix_licensing_026.tsv
+5.4.38	affix_licensing.propose	प्रज्ञादिभ्यश्च	प्रज्ञादिभ्यश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.38.md	affix_licensing_026.tsv
+5.4.40	affix_licensing.propose	सस्नौ प्रशंसायाम्	सस्नौ प्रशंसायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.40.md	affix_licensing_026.tsv
+5.4.42	affix_licensing.propose	बह्वल्पार्थाच्छस् कारकादन्यतरस्याम्	बह्वल्पार्थाच्छस्कारकादन्यतरस्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.42.md	affix_licensing_026.tsv
+5.4.46	affix_licensing.propose	अतिग्रहाव्यथनक्षेपेष्वकर्तरि तृतीयायाः	अतिग्रहाव्यथनक्षेपेष्वकर्त्तरि तृतीयायाः	reviewed_variant	consonant gemination	vAsu-summary/pada-5.4/5.4.46.md	affix_licensing_026.tsv
+5.4.47	affix_licensing.propose	हीयमानपापयोगाच्च	हीयमानपापयोगाच्च	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.47.md	affix_licensing_026.tsv
+5.4.48	affix_licensing.propose	षष्ठ्या व्याश्रये	षष्ठ्या व्याश्रये	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.48.md	affix_licensing_026.tsv
+5.4.49	affix_licensing.propose	रोगाच्चापनयने	रोगाच्चापनयने	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.49.md	affix_licensing_026.tsv
+5.4.53	affix_licensing.propose	अभिविधौ सम्पदा च	अभिविधौ संपदा च	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-5.4/5.4.53.md	affix_licensing_026.tsv
+5.4.54	affix_licensing.propose	तदधीनवचने	तदधीनवचने	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.54.md	affix_licensing_026.tsv
+5.4.69	affix_licensing.propose	न पूजनात्‌	न पूजनात्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.69.md	affix_licensing_026.tsv
+5.4.71	affix_licensing.propose	नञस्तत्पुरुषात्‌	नञस्तत्पुरुषात्	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.71.md	affix_licensing_026.tsv
+5.4.94	affix_licensing.propose	अनोऽश्मायस्सरसाम् जातिसंज्ञयोः	अनोश्मायस्सरसां जातिसंज्ञयोः	reviewed_variant	anusvara and avagraha spelling	vAsu-summary/pada-5.4/5.4.94.md	affix_licensing_026.tsv
+5.4.102	affix_licensing.propose	द्वित्रिभ्यामञ्जलेः	द्वित्रिभ्यामञ्जलेः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.102.md	affix_licensing_026.tsv
+5.4.157	affix_licensing.propose	वन्दिते भ्रातुः	वन्दिते भ्रातुः	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.157.md	affix_licensing_026.tsv
+5.4.158	affix_licensing.propose	ऋतश्छन्दसि	ऋतश्छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.158.md	affix_licensing_026.tsv
+5.4.159	affix_licensing.propose	नाडीतन्त्र्योः स्वाङ्गे	नाडीतन्त्र्योः स्वाङ्गे	normalized_exact	NFC and layout only	vAsu-summary/pada-5.4/5.4.159.md	affix_licensing_026.tsv
+6.2.1	compound_accent.propose	बहुव्रीहौ प्रकृत्या पूर्वपदम्	बहुव्रीहौ प्रकृत्या पूर्वपदम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.1.md	compound_accent_026.tsv
+6.2.2	compound_accent.propose	तत्पुरुषे तुल्यार्थतृतीयासप्तम्युपमानाव्ययद्वितीयाकृत्याः	तत्पुरुषे तुल्यार्थतृतीयासप्तम्युपमानाव्ययद्वितीयाकृत्याः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.2.md	compound_accent_026.tsv
+6.2.3	compound_accent.propose	वर्णः वर्णेष्वनेते	वर्णोवर्णेष्वनेते	reviewed_variant	external sandhi (visarga)	vAsu-summary/pada-6.2/6.2.3.md	compound_accent_026.tsv
+6.2.4	compound_accent.propose	गाधलवणयोः प्रमाणे	गाधलवणयोः प्रमाणे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.4.md	compound_accent_026.tsv
+6.2.5	compound_accent.propose	दायाद्यं दायादे	दायाद्यं दायादे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.5.md	compound_accent_026.tsv
+6.2.6	compound_accent.propose	प्रतिबन्धि चिरकृच्छ्रयोः	प्रतिबन्धि चिरकृच्छ्रयोः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.6.md	compound_accent_026.tsv
+6.2.7	compound_accent.propose	पदेऽपदेशे	पदेऽपदेशे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.7.md	compound_accent_026.tsv
+6.2.8	compound_accent.propose	निवाते वातत्राणे	निवाते वातत्राणे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.8.md	compound_accent_026.tsv
+6.2.9	compound_accent.propose	शारदेअनार्तवे	शारदेऽनार्तवे	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-6.2/6.2.9.md	compound_accent_026.tsv
+6.2.10	compound_accent.propose	अध्वर्युकषाययोर्जातौ	अध्वर्युकषाययोर्जातौ	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.10.md	compound_accent_026.tsv
+6.2.11	compound_accent.propose	सदृशप्रतिरूपयोः सादृश्ये	सदृशप्रतिरूपयोः सादृश्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.11.md	compound_accent_026.tsv
+6.2.12	compound_accent.propose	द्विगौ प्रमाणे	द्विगौ प्रमाणे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.12.md	compound_accent_026.tsv
+6.2.13	compound_accent.propose	गन्तव्यपण्यं वाणिजे	गन्तव्यपण्यं वाणिजे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.13.md	compound_accent_026.tsv
+6.2.14	compound_accent.propose	मात्रोपज्ञोपक्रमच्छाये नपुंसके	मात्रोपज्ञोपक्रमच्छाये नपुंसके	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.14.md	compound_accent_026.tsv
+6.2.15	compound_accent.propose	सुखप्रिययोर्हिते	सुखप्रिययोर्हिते	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.15.md	compound_accent_026.tsv
+6.2.16	compound_accent.propose	प्रीतौ च	प्रीतौ च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.16.md	compound_accent_026.tsv
+6.2.17	compound_accent.propose	स्वं स्वामिनि	स्वं स्वामिनि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.17.md	compound_accent_026.tsv
+6.2.18	compound_accent.propose	पत्यावैश्वर्ये	पत्यावैश्वर्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.18.md	compound_accent_026.tsv
+6.2.19	compound_accent.propose	न भूवाक्चिद्दिधिषु	न भू वाक्चिद्दिधिषु	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.19.md	compound_accent_026.tsv
+6.2.20	compound_accent.propose	वा भुवनम्	वा भुवनम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.20.md	compound_accent_026.tsv
+6.2.21	compound_accent.propose	आशङ्काबाधनेदीयस्सु संभावने	आशङ्काबाधनेदीयस्सु संभावने	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.21.md	compound_accent_026.tsv
+6.2.22	compound_accent.propose	पूर्वे भूतपूर्वे	पूर्वे भूतपूर्वे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.22.md	compound_accent_026.tsv
+6.2.23	compound_accent.propose	सविधसनीडसमर्यादसवेशसदेशेषु सामीप्ये	सविधसनीडसमर्यादसवेशसदेशेषु सामीप्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.23.md	compound_accent_026.tsv
+6.2.24	compound_accent.propose	विस्पष्टादीनि गुणवचनेषु	विस्पष्टादीनि गुणवचनेषु	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.24.md	compound_accent_026.tsv
+6.2.25	compound_accent.propose	श्रज्याऽवमकन्पापवत्सु भावे कर्मधारये	श्रज्यावमकन्पापवत्सु भावे कर्मधारये	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-6.2/6.2.25.md	compound_accent_026.tsv
+6.2.26	compound_accent.propose	कुमारश्च	कुमारश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.26.md	compound_accent_026.tsv
+6.2.29	compound_accent.propose	इगन्तकालकपालभगालशरावेषु द्विगौ	इगन्तकालकपालभगालशरावेषु द्विगौ	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.29.md	compound_accent_026.tsv
+6.2.30	compound_accent.propose	बह्वन्यतरस्याम्	बह्वन्यतरस्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.30.md	compound_accent_026.tsv
+6.2.31	compound_accent.propose	दिष्टिवितस्त्योश्च	दिष्टिवितस्त्योश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.31.md	compound_accent_026.tsv
+6.2.32	compound_accent.propose	सप्तमी सिद्धशुष्कपक्वबन्धेष्वकालात्‌	सप्तमी सिद्धशुष्कपक्वबन्धेष्वकालात्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.32.md	compound_accent_026.tsv
+6.2.33	compound_accent.propose	परिप्रत्युपापा वर्ज्यमानाहोरात्रावयवेषु	परिप्रत्युपापा वर्ज्यमानाहोरात्रावयवेषु	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.33.md	compound_accent_026.tsv
+6.2.34	compound_accent.propose	राजन्यबहुवचनद्वंद्वेऽन्धकवृष्णिषु	राजन्यबहुवचनद्वन्द्वेन्धकवृष्णिषु	reviewed_variant	anusvara and avagraha spelling	vAsu-summary/pada-6.2/6.2.34.md	compound_accent_026.tsv
+6.2.35	compound_accent.propose	संख्या	संख्या	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.35.md	compound_accent_026.tsv
+6.2.36	compound_accent.propose	आचार्योपसर्जनश्चान्तेवासी	आचार्योपसर्जनश्चान्तेवासी	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.36.md	compound_accent_026.tsv
+6.2.37	compound_accent.propose	कार्तकौजपादयश्च	कार्तकौजपादयश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.37.md	compound_accent_026.tsv
+6.2.39	compound_accent.propose	क्षुल्लकश्च वैश्वदेवे	क्षुल्लकश्च वैश्वदेवे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.39.md	compound_accent_026.tsv
+6.2.40	compound_accent.propose	उष्ट्रः सादिवाम्योः	उष्ट्रः सादिवाम्योः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.40.md	compound_accent_026.tsv
+6.2.41	compound_accent.propose	गौः सादसादिसारथिषु	गौः सादसादिसारथिषु	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.41.md	compound_accent_026.tsv
+6.2.43	compound_accent.propose	चतुर्थी तदर्थे	चतुर्थी तदर्थे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.43.md	compound_accent_026.tsv
+6.2.44	compound_accent.propose	अर्थे	अर्थे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.44.md	compound_accent_026.tsv
+6.2.45	compound_accent.propose	क्ते च	क्तेच	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.45.md	compound_accent_026.tsv
+6.2.46	compound_accent.propose	कर्मधारयेऽनिष्ठा	कर्मधारयेऽनिष्ठा	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.46.md	compound_accent_026.tsv
+6.2.47	compound_accent.propose	अहीने द्वितीया	अहीने द्वितीया	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.47.md	compound_accent_026.tsv
+6.2.48	compound_accent.propose	तृतीया कर्मणि	तृतीया कर्मणि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.48.md	compound_accent_026.tsv
+6.2.49	compound_accent.propose	गतिरनन्तरः	गतिरनन्तरः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.49.md	compound_accent_026.tsv
+6.2.50	compound_accent.propose	तादौ च निति कृत्यतौ	तादौ च निति कृत्यतौ	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.50.md	compound_accent_026.tsv
+6.2.51	compound_accent.propose	तवै चान्तश्च युगपत्‌	तवै चान्तश्च युगपत्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.51.md	compound_accent_026.tsv
+6.2.52	compound_accent.propose	अनिगन्तोऽञ्चतौ वप्रत्यये	अनिगन्तोञ्चतौ वप्रत्यये	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-6.2/6.2.52.md	compound_accent_026.tsv
+6.2.53	compound_accent.propose	न्यधी च	न्यधी च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.53.md	compound_accent_026.tsv
+6.2.54	compound_accent.propose	ईषदन्यतरस्याम्	ईषदन्यतरस्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.54.md	compound_accent_026.tsv
+6.2.55	compound_accent.propose	हिरण्यपरिमाणं धने	हिरण्यपरिमाणं धने	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.55.md	compound_accent_026.tsv
+6.2.56	compound_accent.propose	प्रथमोऽचिरोपसम्पत्तौ	प्रथमोऽचिरोपसंपत्तौ	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-6.2/6.2.56.md	compound_accent_026.tsv
+6.2.57	compound_accent.propose	कतरकतमौ कर्मधारये	कतरकतमौ कर्मधारये	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.57.md	compound_accent_026.tsv
+6.2.58	compound_accent.propose	आर्यो ब्राह्मणकुमारयोः	आर्यो ब्राह्मणकुमारयोः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.58.md	compound_accent_026.tsv
+6.2.59	compound_accent.propose	राजा च	राजा च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.59.md	compound_accent_026.tsv
+6.2.60	compound_accent.propose	षष्ठी प्रत्येनसि	षष्ठी प्रत्येनसि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.60.md	compound_accent_026.tsv
+6.2.61	compound_accent.propose	क्ते नित्यार्थे	क्ते नित्यार्थे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.61.md	compound_accent_026.tsv
+6.2.62	compound_accent.propose	ग्रामः शिल्पिनि	ग्रामः शिल्पिनि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.62.md	compound_accent_026.tsv
+6.2.63	compound_accent.propose	राजा च प्रशंसायाम्	राजा च प्रशंसायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.63.md	compound_accent_026.tsv
+6.2.65	compound_accent.propose	सप्तमीहारिणौ धर्म्येऽहरणे	सप्तमीहारिणौ धर्म्येऽहरणे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.65.md	compound_accent_026.tsv
+6.2.66	compound_accent.propose	युक्ते च	युक्ते च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.66.md	compound_accent_026.tsv
+6.2.67	compound_accent.propose	विभाषाऽध्यक्षे	विभाषाऽध्यक्षे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.67.md	compound_accent_026.tsv
+6.2.68	compound_accent.propose	पापं च शिल्पिनि	पापं च शिल्पिनि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.68.md	compound_accent_026.tsv
+6.2.69	compound_accent.propose	गोत्रान्तेवासिमाणवब्राह्मणेषु क्षेपे	गोत्रान्तेवासिमाणवब्राह्मणेषु क्षेपे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.69.md	compound_accent_026.tsv
+6.2.70	compound_accent.propose	अङ्गानि मैरेये	अङ्गानि मैरेये	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.70.md	compound_accent_026.tsv
+6.2.71	compound_accent.propose	भक्ताख्यास्तदर्थेषु	भक्ताख्यास्तदर्थेषु	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.71.md	compound_accent_026.tsv
+6.2.72	compound_accent.propose	गोबिडालसिंहसैन्धवेषूपमाने	गोबिडालसिंहसैन्धवेषूपमाने	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.72.md	compound_accent_026.tsv
+6.2.73	compound_accent.propose	अके जीविकाऽर्थे	अके जीविकार्थे	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-6.2/6.2.73.md	compound_accent_026.tsv
+6.2.74	compound_accent.propose	प्राचां क्रीडायाम्	प्राचां क्रीडायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.74.md	compound_accent_026.tsv
+6.2.75	compound_accent.propose	अणि नियुक्ते	अणि नियुक्ते	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.75.md	compound_accent_026.tsv
+6.2.76	compound_accent.propose	शिल्पिनि चाकृञः	शिल्पिनि चाकृञः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.76.md	compound_accent_026.tsv
+6.2.78	compound_accent.propose	गोतन्तियवं पाले	गोतन्तियवं पाले	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.78.md	compound_accent_026.tsv
+6.2.79	compound_accent.propose	णिनि	णिनि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.79.md	compound_accent_026.tsv
+6.2.80	compound_accent.propose	उपमानं शब्दार्थप्रकृतावेव	उपमानं शब्दार्थप्रकृतावेव	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.80.md	compound_accent_026.tsv
+6.2.82	compound_accent.propose	दीर्घकाशतुषभ्राष्ट्रवटं जे	दीर्घकाशतुषभ्राष्ट्रवटं जे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.82.md	compound_accent_026.tsv
+6.2.83	compound_accent.propose	अन्त्यात्‌ पूर्वं बह्वचः	अन्त्यात्पूर्वं बह्वचः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.83.md	compound_accent_026.tsv
+6.2.84	compound_accent.propose	ग्रामेऽनिवसन्तः	ग्रामेऽनिवसन्तः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.84.md	compound_accent_026.tsv
+6.2.86	compound_accent.propose	छात्र्यादयः शालायाम्	छात्र्यादयः शालायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.86.md	compound_accent_026.tsv
+6.2.87	compound_accent.propose	प्रस्थेऽवृद्धमकर्क्यादीनाम्‌	प्रस्थेऽवृद्धमकर्क्यादीनाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.87.md	compound_accent_026.tsv
+6.2.88	compound_accent.propose	मालाऽऽदीनां च	मालादीनां च	reviewed_variant	avagraha or elision notation	vAsu-summary/pada-6.2/6.2.88.md	compound_accent_026.tsv
+6.2.89	compound_accent.propose	अमहन्नवं नगरेऽनुदीचाम्	अमहन्नवं नगरेऽनुदीचाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.89.md	compound_accent_026.tsv
+6.2.90	compound_accent.propose	अर्मे चावर्णं द्व्यच्त्र्यच्	अर्मे चावर्णं द्व्यच्त्र्यच्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.90.md	compound_accent_026.tsv
+6.2.93	compound_accent.propose	सर्वं गुणकार्त्स्न्ये	सर्वं गुणकार्त्स्न्ये	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.93.md	compound_accent_026.tsv
+6.2.94	compound_accent.propose	संज्ञायां गिरिनिकाययोः	संज्ञायां गिरिनिकाययोः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.94.md	compound_accent_026.tsv
+6.2.95	compound_accent.propose	कुमार्यां वयसि	कुमार्यां वयसि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.95.md	compound_accent_026.tsv
+6.2.96	compound_accent.propose	उदकेऽकेवले	उदकेऽकेवले	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.96.md	compound_accent_026.tsv
+6.2.97	compound_accent.propose	द्विगौ क्रतौ	द्विगौ क्रतौ	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.97.md	compound_accent_026.tsv
+6.2.98	compound_accent.propose	सभायां नपुंसके	सभायां नपुंसके	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.98.md	compound_accent_026.tsv
+6.2.99	compound_accent.propose	पुरे प्राचाम्	पुरे प्राचाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.99.md	compound_accent_026.tsv
+6.2.100	compound_accent.propose	अरिष्टगौडपूर्वे च	अरिष्टगौडपूर्वे च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.100.md	compound_accent_026.tsv
+6.2.101	compound_accent.propose	न हास्तिनफलकमार्देयाः	न हास्तिनफलकमार्देयाः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.101.md	compound_accent_026.tsv
+6.2.102	compound_accent.propose	कुसूलकूपकुम्भशालं बिले	कुसूलकूपकुम्भशालं बिले	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.102.md	compound_accent_026.tsv
+6.2.103	compound_accent.propose	दिक्‌शब्दा ग्रामजनपदाख्यानचानराटेषु	दिक्शब्दा ग्रामजनपदाख्यानचानराटेषु	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.103.md	compound_accent_026.tsv
+6.2.104	compound_accent.propose	आचार्योपसर्जनश्चान्तेवासिनि	आचार्योपसर्जनश्चान्तेवासिनि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.104.md	compound_accent_026.tsv
+6.2.105	compound_accent.propose	उत्तरपदवृद्धौ सर्वं च	उत्तरपदवृद्धौ सर्वं च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.105.md	compound_accent_026.tsv
+6.2.107	compound_accent.propose	उदराश्वेषुषु	उदराश्वेषुषु	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.107.md	compound_accent_026.tsv
+6.2.108	compound_accent.propose	क्षेपे	क्षेपे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.108.md	compound_accent_026.tsv
+6.2.109	compound_accent.propose	नदी बन्धुनि	नदी बन्धुनि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.109.md	compound_accent_026.tsv
+6.2.110	compound_accent.propose	निष्ठोपसर्गपूर्वमन्यतरस्याम्‌	निष्ठोपसर्गपूर्वमन्यतरस्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.110.md	compound_accent_026.tsv
+6.2.112	compound_accent.propose	कर्णो वर्णलक्षणात्‌	कर्णो वर्णलक्षणात्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.112.md	compound_accent_026.tsv
+6.2.113	compound_accent.propose	संज्ञौपम्ययोश्च	संज्ञौपम्ययोश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.113.md	compound_accent_026.tsv
+6.2.114	compound_accent.propose	कण्ठपृष्ठग्रीवाजंघं च	कण्ठपृष्ठग्रीवाजङ्घं च	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-6.2/6.2.114.md	compound_accent_026.tsv
+6.2.115	compound_accent.propose	शृङ्गमवस्थायां च	शृङ्गमवस्थायां च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.115.md	compound_accent_026.tsv
+6.2.116	compound_accent.propose	नञो जरमरमित्रमृताः	नञो जरमरमित्रमृताः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.116.md	compound_accent_026.tsv
+6.2.117	compound_accent.propose	सोर्मनसी अलोमोषसी	सोर्मनसी अलोमोषसी	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.117.md	compound_accent_026.tsv
+6.2.118	compound_accent.propose	क्रत्वादयश्च	क्रत्वादयश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.118.md	compound_accent_026.tsv
+6.2.119	compound_accent.propose	आद्युदात्तं द्व्यच् छन्दसि	आद्युदात्तं द्व्यच्छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.119.md	compound_accent_026.tsv
+6.2.120	compound_accent.propose	वीरवीर्यौ च	वीरवीर्यौच	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.120.md	compound_accent_026.tsv
+6.2.122	compound_accent.propose	कंसमन्थशूर्पपाय्यकाण्डं द्विगौ	कंसमन्थशूर्पपाय्यकाण्डं द्विगौ	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.122.md	compound_accent_026.tsv
+6.2.123	compound_accent.propose	तत्पुरुषे शालायां नपुंसके	तत्पुरुषे शालायां नपुंसके	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.123.md	compound_accent_026.tsv
+6.2.124	compound_accent.propose	कन्था च	कन्था च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.124.md	compound_accent_026.tsv
+6.2.125	compound_accent.propose	आदिश्चिहणादीनाम्	आदिश्चिहणादीनाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.125.md	compound_accent_026.tsv
+6.2.126	compound_accent.propose	चेलखेटकटुककाण्डं गर्हायाम्	चेलखेटकटुककाण्डं गर्हायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.126.md	compound_accent_026.tsv
+6.2.127	compound_accent.propose	चीरमुपमानम्‌	चीरमुपमानम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.127.md	compound_accent_026.tsv
+6.2.128	compound_accent.propose	पललसूपशाकं मिश्रे	पललसूपशाकं मिश्रे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.128.md	compound_accent_026.tsv
+6.2.129	compound_accent.propose	कूलसूदस्थलकर्षाः संज्ञायाम्	कूलसूदस्थलकर्षाः संज्ञायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.129.md	compound_accent_026.tsv
+6.2.130	compound_accent.propose	अकर्मधारये राज्यम्	अकर्मधारये राज्यम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.130.md	compound_accent_026.tsv
+6.2.131	compound_accent.propose	वर्ग्यादयश्च	वर्ग्यादयश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.131.md	compound_accent_026.tsv
+6.2.132	compound_accent.propose	पुत्रः पुंभ्यः	पुत्रः पुम्भ्यः	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-6.2/6.2.132.md	compound_accent_026.tsv
+6.2.133	compound_accent.propose	नाचार्यराजर्त्विक्संयुक्तज्ञात्याख्येभ्यः	नाचार्यराजर्त्विक्संयुक्तज्ञात्याख्येभ्यः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.133.md	compound_accent_026.tsv
+6.2.134	compound_accent.propose	चूर्णादीन्यप्राणिषष्ठ्याः	चूर्णादीन्यप्राणिषष्ठ्याः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.134.md	compound_accent_026.tsv
+6.2.135	compound_accent.propose	षट् च काण्डादीनि	षट् च काण्डादीनि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.135.md	compound_accent_026.tsv
+6.2.136	compound_accent.propose	कुण्डं वनम्	कुण्डं वनम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.136.md	compound_accent_026.tsv
+6.2.137	compound_accent.propose	प्रकृत्या भगालम्	प्रकृत्या भगालम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.137.md	compound_accent_026.tsv
+6.2.138	compound_accent.propose	शितेर्नित्याबह्वज्बहुव्रीहावभसत्‌	शितेर्नित्याबह्वज् बहुव्रीहावभसत्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.138.md	compound_accent_026.tsv
+6.2.139	compound_accent.propose	गतिकारकोपपदात्‌ कृत्‌	गतिकारकोपपदात्कृत्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.139.md	compound_accent_026.tsv
+6.2.140	compound_accent.propose	उभे वनस्पत्यादिषु युगपत्‌	उभे वनस्पत्यादिषु युगपत्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.140.md	compound_accent_026.tsv
+6.2.141	compound_accent.propose	देवताद्वंद्वे च	देवताद्वन्द्वे च	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-6.2/6.2.141.md	compound_accent_026.tsv
+6.2.142	compound_accent.propose	नोत्तरपदेऽनुदात्तादावपृथिवीरुद्रपूषमन्थिषु	नोत्तरपदेऽनुदात्तादावपृथिवीरुद्रपूषमन्थिषु	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.142.md	compound_accent_026.tsv
+6.2.144	compound_accent.propose	थाथघञ्क्ताजबित्रकाणाम्	थाथघञ्क्ताजबित्रकाणाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.144.md	compound_accent_026.tsv
+6.2.145	compound_accent.propose	सूपमानात्‌ क्तः	सूपमानात् क्तः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.145.md	compound_accent_026.tsv
+6.2.146	compound_accent.propose	संज्ञायामनाचितादीनाम्‌	संज्ञायामनाचितादीनाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.146.md	compound_accent_026.tsv
+6.2.147	compound_accent.propose	प्रवृद्धादीनां च	प्रवृद्धादीनां च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.147.md	compound_accent_026.tsv
+6.2.148	compound_accent.propose	कारकाद्दत्तश्रुतयोरेवाशिषि	कारकाद्दत्तश्रुतयोरेवाशिषि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.148.md	compound_accent_026.tsv
+6.2.149	compound_accent.propose	इत्थम्भूतेन कृतमिति च	इत्थंभूतेन कृतमिति च	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-6.2/6.2.149.md	compound_accent_026.tsv
+6.2.150	compound_accent.propose	अनो भावकर्मवचनः	अनो भावकर्मवचनः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.150.md	compound_accent_026.tsv
+6.2.151	compound_accent.propose	मन्क्तिन्व्याख्यानशयनासनस्थानयाजकादिक्रीताः	मन्क्तिन्व्याख्यानशयनासनस्थानयाजकादिक्रीताः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.151.md	compound_accent_026.tsv
+6.2.152	compound_accent.propose	सप्तम्याः पुण्यम्	सप्तम्याः पुण्यम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.152.md	compound_accent_026.tsv
+6.2.153	compound_accent.propose	ऊनार्थकलहं तृतीयायाः	ऊनार्थकलहं तृतीयायाः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.153.md	compound_accent_026.tsv
+6.2.154	compound_accent.propose	मिश्रं चानुपसर्गमसंधौ	मिश्रं चानुपसर्गमसंधौ	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.154.md	compound_accent_026.tsv
+6.2.155	compound_accent.propose	नञो गुणप्रतिषेधे सम्पाद्यर्हहितालमर्थास्तद्धिताः	नञो गुणप्रतिषेधे संपाद्यर्हहितालमर्थास्तद्धिताः	reviewed_variant	nasal spelling or anusvara in sandhi	vAsu-summary/pada-6.2/6.2.155.md	compound_accent_026.tsv
+6.2.156	compound_accent.propose	ययतोश्चातदर्थे	ययतोश्चातदर्थे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.156.md	compound_accent_026.tsv
+6.2.157	compound_accent.propose	अच्कावशक्तौ	अच्कावशक्तौ	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.157.md	compound_accent_026.tsv
+6.2.158	compound_accent.propose	आक्रोशे च	आक्रोशे च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.158.md	compound_accent_026.tsv
+6.2.159	compound_accent.propose	संज्ञायाम्	संज्ञायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.159.md	compound_accent_026.tsv
+6.2.160	compound_accent.propose	कृत्योकेष्णुच्चार्वादयश्च	कृत्योकेष्णुच्चार्वादयश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.160.md	compound_accent_026.tsv
+6.2.161	compound_accent.propose	विभाषा तृन्नन्नतीक्ष्णशुचिषु	विभाषा तृन्नन्नतीक्ष्णशुचिषु	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.161.md	compound_accent_026.tsv
+6.2.163	compound_accent.propose	संख्यायाः स्तनः	संख्यायाः स्तनः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.163.md	compound_accent_026.tsv
+6.2.164	compound_accent.propose	विभाषा छन्दसि	विभाषा छन्दसि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.164.md	compound_accent_026.tsv
+6.2.165	compound_accent.propose	संज्ञायां मित्राजिनयोः	संज्ञायां मित्राजिनयोः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.165.md	compound_accent_026.tsv
+6.2.166	compound_accent.propose	व्यवायिनोऽन्तरम्	व्यवायिनोऽन्तरम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.166.md	compound_accent_026.tsv
+6.2.167	compound_accent.propose	मुखं स्वाङ्गम्	मुखं स्वाङ्गम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.167.md	compound_accent_026.tsv
+6.2.168	compound_accent.propose	नाव्ययदिक्‌शब्दगोमहत्स्थूलमुष्टिपृथुवत्सेभ्यः	नाव्ययदिक्शब्दगोमहत्स्थूलमुष्टिपृथुवत्सेभ्यः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.168.md	compound_accent_026.tsv
+6.2.169	compound_accent.propose	निष्ठोपमानादन्यतरस्याम्	निष्ठोपमानादन्यतरस्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.169.md	compound_accent_026.tsv
+6.2.170	compound_accent.propose	जातिकालसुखादिभ्योऽनाच्छादनात्‌ क्तोऽकृतमितप्रतिपन्नाः	जातिकालसुखादिभ्योऽनाच्छादनात् क्तोऽकृतमितप्रतिपन्नाः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.170.md	compound_accent_026.tsv
+6.2.171	compound_accent.propose	वा जाते	वा जाते	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.171.md	compound_accent_026.tsv
+6.2.172	compound_accent.propose	नञ्सुभ्याम्	नञ्सुभ्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.172.md	compound_accent_026.tsv
+6.2.173	compound_accent.propose	कपि पूर्वम्	कपि पूर्वम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.173.md	compound_accent_026.tsv
+6.2.174	compound_accent.propose	ह्रस्वान्तेऽन्त्यात्‌ पूर्वम्	ह्रस्वान्तेऽन्त्यात्पूर्वम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.174.md	compound_accent_026.tsv
+6.2.175	compound_accent.propose	बहोर्नञ्वदुत्तरपदभूम्नि	बहोर्नञ्वदुत्तरपदभूम्नि	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.175.md	compound_accent_026.tsv
+6.2.176	compound_accent.propose	न गुणादयोऽवयवाः	न गुणादयोऽवयवाः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.176.md	compound_accent_026.tsv
+6.2.177	compound_accent.propose	उपसर्गात्‌ स्वाङ्गं ध्रुवमपर्शु	उपसर्गात् स्वाङ्गं ध्रुवमपर्शु	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.177.md	compound_accent_026.tsv
+6.2.178	compound_accent.propose	वनं समासे	वनं समासे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.178.md	compound_accent_026.tsv
+6.2.179	compound_accent.propose	अन्तः	अन्तः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.179.md	compound_accent_026.tsv
+6.2.180	compound_accent.propose	अन्तश्च	अन्तश्च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.180.md	compound_accent_026.tsv
+6.2.181	compound_accent.propose	न निविभ्याम्	न निविभ्याम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.181.md	compound_accent_026.tsv
+6.2.182	compound_accent.propose	परेरभितोभाविमण्डलम्	परेरभितोभावि मण्डलम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.182.md	compound_accent_026.tsv
+6.2.183	compound_accent.propose	प्रादस्वाङ्गं संज्ञायाम्	प्रादस्वाङ्गं संज्ञायाम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.183.md	compound_accent_026.tsv
+6.2.184	compound_accent.propose	निरुदकादीनि च	निरुदकादीनि च	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.184.md	compound_accent_026.tsv
+6.2.188	compound_accent.propose	अधेरुपरिस्थम्	अधेरुपरिस्थम्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.188.md	compound_accent_026.tsv
+6.2.189	compound_accent.propose	अनोरप्रधानकनीयसी	अनोरप्रधानकनीयसी	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.189.md	compound_accent_026.tsv
+6.2.190	compound_accent.propose	पुरुषश्चान्वादिष्टः	पुरुषश्चान्वादिष्टः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.190.md	compound_accent_026.tsv
+6.2.191	compound_accent.propose	अतेरकृत्पदे	अतेरकृत्पदे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.191.md	compound_accent_026.tsv
+6.2.192	compound_accent.propose	नेरनिधाने	नेरनिधाने	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.192.md	compound_accent_026.tsv
+6.2.193	compound_accent.propose	प्रतेरंश्वादयस्तत्पुरुषे	प्रतेरंश्वादयस्तत्पुरुषे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.193.md	compound_accent_026.tsv
+6.2.194	compound_accent.propose	उपाद् द्व्यजजिनमगौरादयः	उपाद् द्व्यजजिनमगौरादयः	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.194.md	compound_accent_026.tsv
+6.2.195	compound_accent.propose	सोरवक्षेपणे	सोरवक्षेपणे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.195.md	compound_accent_026.tsv
+6.2.196	compound_accent.propose	विभाषोत्पुच्छे	विभाषोत्पुच्छे	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.196.md	compound_accent_026.tsv
+6.2.198	compound_accent.propose	सक्थं चाक्रान्तात्‌	सक्थं चाक्रान्तात्	normalized_exact	NFC and layout only	vAsu-summary/pada-6.2/6.2.198.md	compound_accent_026.tsv

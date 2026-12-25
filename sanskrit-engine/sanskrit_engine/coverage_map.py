@@ -232,3 +232,22 @@ HANDLERS.update({
     "2.3.72": "contextual_rules.specific_cases: bounded explicit-context operation",
     "2.3.73": "contextual_rules.specific_cases: bounded explicit-context operation",
 })
+
+# Version 0.26: bounded native affix prescriptions and accent proposals.
+# These are deliberately separate from end-to-end derivation or reference replay.
+def _register_026():
+    import csv
+    from importlib.resources import files
+    for name, handler in (
+        ("compound_accent_026.tsv", "compound_accent.propose"),
+        ("affix_licensing_026.tsv", "affix_licensing.propose"),
+    ):
+        path = files("sanskrit_engine").joinpath("data", name)
+        with path.open(encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                rid = row["rule_id"]
+                if rid in HANDLERS:
+                    raise ValueError("duplicate native mapping: " + rid)
+                HANDLERS[rid] = handler + ": bounded explicit-context proposal"
+
+_register_026()

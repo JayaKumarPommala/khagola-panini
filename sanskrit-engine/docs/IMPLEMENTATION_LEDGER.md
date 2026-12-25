@@ -1,14 +1,14 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-25, version 0.25.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-25, version 0.26.0. Branch `feature/sanskrit-engine`.
 
 ## Coverage
 
 The pinned catalogue contains 3,983 sūtras across eight adhyāyas and
-32 pādas. Native bounded mappings: 222 (3,761 lack native handlers).
+32 pādas. Native bounded mappings: 791 (3,192 lack native handlers).
 Reference witnesses: 2,088 (877 Python, 834 tagged Rust, 273 current
 Rust, 104 typed PaniniVM). Native/reference overlap: 49. The union is
-**2,261 unique IDs (56.77%)**, leaving **1,722** without either mapping.
+**2,830 unique IDs (71.05%)**, leaving **1,153** without either mapping.
 Full execution and independent textual authentication remain incomplete.
 
 | Checkpoint | Newly mapped distinct IDs | Combined mappings | Pending |
@@ -18,18 +18,15 @@ Full execution and independent textual authentication remain incomplete.
 | 0.23.0 | 834 | 1,757 | 2,226 |
 | 0.24.0 | 273 | 2,030 | 1,953 |
 | 0.25.0 | 231 | 2,261 | 1,722 |
+| 0.26.0 | 569 | 2,830 | 1,153 |
 
-This run adds 127 native bounded handlers/ID mappings and 104 new
-reference witnesses (70 typed compound formations and 34 observable
-derivation-state changes). All 231 were previously unmapped under both
-lanes; no duplicates are counted. The PaniniVM witnesses have normalized
-exact Devanāgarī source alignment and independently repeated execution
-from two JVM runs. The 500-ID target was not met.
-
-The native additions use explicit semantic or morphological facts,
-not a general parser or independently reviewed commentary. See the
-[native extension table](../sanskrit_engine/data/native_extension_025.tsv),
-[PaniniVM reference report](PANINI_VM_REFERENCE.md),
+This run adds 569 previously unmapped bounded native operations:
+390 affix prescriptions and 179 compound-accent proposals.
+499 have normalized exact source agreement and 70 documented variants.
+28 unresolved textual differences were excluded. The 500-ID target is met.
+Each included rule has a positive and a negative execution fixture.
+Reference coverage is unchanged. See [native extension report](NATIVE_ACCENT_AFFIX_026.md),
+[per-rule source evidence](../sanskrit_engine/data/native_extension_026.tsv),
 [per-sūtra ledger](RULE_COVERAGE.tsv) and
 [remaining-rule audit](REMAINING_RULES.tsv).
 
@@ -43,13 +40,14 @@ not a general parser or independently reviewed commentary. See the
 | Rule execution | Partial | Scoped scheduling, conflict detection, optional branches, insertions and deletions. Rule conditions and precedence require explicit curation. |
 | Anuvṛtti and asiddha | Partial | Curated inheritance, versioned precedence, variable-width visibility. General exceptions remain open. |
 | Sandhi | Partial | Five bounded vowel rules, external stop voicing and dental-to-palatal assimilation. Other consonant and visarga contexts remain open. |
+| Affix prescriptions | Partial | 390 explicit-context affix conditions, including selection, prohibition, elision and substitution. No general derivation composition or inference. |
 | Morphology | Partial | Masculine and neuter a-stems, feminine āp-stems, class-1 parasmaipada laṭ for listed roots. Other stems, voices, tenses and derivations remain open. |
 | Lexical analysis | Partial | Inverts supplied supported paradigms and retains ambiguity. Unknown lexemes are not inferred. |
 | Segmentation | Partial | Bounded search over supplied lexicon and supported external junctions. |
 | Kāraka and case | Partial | `karaka.py` maps explicit semantic judgments to roles, handles selected exceptions and causatives, selects ordinary and selected special cases, and realizes inflections. New contextual role, particle, case and genitive-prohibition predicates cover explicitly supplied lexical/semantic conditions. Semantic judgments and exception licensing remain caller-supplied. |
 | Technical designations | Partial | `samjna.py` handles bounded laghu/guru, number, pada, aṅga and prātipadika designations. New metarule operations cover supported instruction cases, sound classes, lopa labels, substitutions and designations. Other contexts remain open. |
 | Syntax | Partial | Caller-supplied role frames and agreement, with case decisions connected to sentence roles. General semantic inference remains open. |
-| Vedic grammar | Partial | Native source-labelled accent annotation only. Optional Rust references can use explicit chāndasa and svara flags; general Vedic execution remains open. |
+| Vedic grammar | Partial | Native source-labelled accent annotation and 179 bounded compound-accent proposals. Optional Rust references can use explicit chāndasa and svara flags; general Vedic execution remains open. |
 | Corpus | Partial | Versioned rules and traces, frozen used versions, SQLite FTS5. External v3.1 compatibility remains unverified. |
 | Textual validation | Partial | Digital transcription pinned. Independent manuscript and commentary review remains open. |
 
@@ -65,7 +63,9 @@ python3 -m sanskrit_engine.catalogue get 1.1.1
 python3 -m sanskrit_engine.catalogue install /tmp/panini.sqlite
 ```
 
-170 local tests passed with all four reference interfaces configured. The new upstream PaniniVM targeted suites comprise 375 and 563 tests, each independently run twice with all tests passing. The bundled witness set also passes the live replay test.
+176 local tests passed with all four reference interfaces configured. The new 569 rows have 1,138 positive/negative execution checks. Native proposal benchmarks are documented in [the extension report](NATIVE_ACCENT_AFFIX_026.md).
+
+At 0.25.0, 170 local tests passed with all four reference interfaces configured. The new upstream PaniniVM targeted suites comprise 375 and 563 tests, each independently run twice with all tests passing. The bundled witness set also passes the live replay test.
 
 At 0.24.0, 151 local tests passed with the three Vidyut reference interfaces configured.
 The newest pinned upstream Rust integration suite passed 3,456 tests,

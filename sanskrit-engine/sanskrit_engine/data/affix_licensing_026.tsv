@@ -1,0 +1,391 @@
+rule_id	source_text	action	guard	positive	negative	vritti_sutra
+4.1.12	अनो बहुव्रीहेः	X:ङीप्	rel=feminine;kind=bahuvrihi;tail=an	s=बहुराजन्;rel=feminine;kind=bahuvrihi	kind=tatpurusa	अनो बहुव्रीहेः
+4.1.16	यञश्च	A:ङीप्	rel=feminine;a=यञ्	s=गार्ग्य;rel=feminine;a=यञ्	a=अण्	यञश्च
+4.1.19	कौरव्यमाण्डूकाभ्यां च	A:ष्फ	rel=feminine;s=कौरव्य,माण्डूक	s=कौरव्य;rel=feminine	s=गार्ग्य	कौरव्यमाण्डूकाभ्यांच
+4.1.23	काण्डान्तात्‌ क्षेत्रे	X:ङीप्	rel=feminine;kind=dvigu;last=काण्ड;tag=taddhita_luk,field;tag=field;tag=taddhita_luk	s=त्रिकाण्ड;rel=feminine;kind=dvigu;last=काण्ड;tag=taddhita_luk,field	tag=taddhita_luk,non_field	काण्डान्तात् क्षेत्रे
+4.1.24	पुरुषात्‌ प्रमाणेऽन्यतरस्याम्	X:ङीप्?	rel=feminine;kind=dvigu;last=पुरुष;tag=taddhita_luk;tag=measure	s=त्रिपुरुष;rel=feminine;kind=dvigu;last=पुरुष;tag=taddhita_luk,measure	tag=taddhita_luk,person	पुरुषात्प्रमाणेऽन्यतरस्याम्
+4.1.25	बहुव्रीहेरूधसो ङीष्।	A:ङीष्	rel=feminine;kind=bahuvrihi;last=ऊधस्	s=पीवरोधस्;rel=feminine;kind=bahuvrihi;last=ऊधस्	last=मुख	बहुव्रीहेरूधसो ङीष्
+4.1.26	संख्याऽव्ययादेर्ङीप्‌	A:ङीप्	rel=feminine;kind=bahuvrihi;last=ऊधस्;tag=first_numeral,first_indeclinable	s=द्व्यूधस्;rel=feminine;kind=bahuvrihi;last=ऊधस्;tag=first_numeral	tag=first_adjective	संख्याव्ययादे र्ङीप्
+4.1.27	दामहायनान्ताच्च	A:ङीप्	rel=feminine;kind=bahuvrihi;last=दामन्,हायन;tag=first_numeral	s=द्विहायन;rel=feminine;kind=bahuvrihi;last=हायन;tag=first_numeral	tag=first_adjective	दामहायनान्ताच्च
+4.1.28	अन उपधालोपिनोन्यतरस्याम्	A:ङीप्?	rel=feminine;kind=bahuvrihi;tail=an;tag=penultimate_a_lopa	s=बहुराजन्;rel=feminine;kind=bahuvrihi;tag=penultimate_a_lopa	tag=penultimate_a_retained	अन उपधालोपिनोऽन्यतरस्याम्
+4.1.29	नित्यं संज्ञाछन्दसोः	A:ङीप्	rel=feminine;kind=bahuvrihi;tail=an;tag=penultimate_a_lopa;reg=vedic|rel=feminine;kind=bahuvrihi;tail=an;tag=penultimate_a_lopa;tag=proper_name	s=बहुराजन्;rel=feminine;kind=bahuvrihi;tag=penultimate_a_lopa;reg=vedic	reg=classical	नित्यम् संज्ञाछन्दसोः
+4.1.31	रात्रेश्चाजसौ	A:ङीप्	rel=feminine;s=रात्रि;reg=vedic;next!=जस्|rel=feminine;s=रात्रि;tag=proper_name;next!=जस्	s=रात्रि;rel=feminine;reg=vedic;next=सुँ	next=जस्	रात्रेश्चाजसौ
+4.1.32	अन्तर्वत्पतिवतोर्नुक्	G:नुक्	rel=feminine;s=अन्तर्वत्,पतिवत्;next=ङीप्	s=अन्तर्वत्;rel=feminine;next=ङीप्	next=टाप्	अन्तर्वत्पतिवतोर्नुक्
+4.1.33	पत्युर्नो यज्ञसंयोगे	R:i>n	s=पति;rel=wife_in_sacrifice;next=ङीप्	s=पति;rel=wife_in_sacrifice;next=ङीप्	rel=ordinary_wife	पत्युर्नोयज्ञसंयोगे
+4.1.34	विभाषा सपूर्वस्य	R:i>n?	last=पति;tag=prefixed_compound;rel=feminine;next=ङीप्	s=गृहपति;last=पति;rel=feminine;tag=prefixed_compound;next=ङीप्	tag=uncompounded	विभाषासपूर्वस्य
+4.1.35	नित्यं सपत्न्य्आदिषु	R:i>n	s=सपति;rel=feminine;next=ङीप्	s=सपति;rel=feminine;next=ङीप्	s=गृहपति	नित्यंसपत्न्यादिषु
+4.1.36	पूतक्रतोरै च	R:u>ai	s=पूतक्रतु;rel=feminine;next=ङीप्	s=पूतक्रतु;rel=feminine;next=ङीप्	s=क्रतु	पूतक्रतोरैच
+4.1.38	मनोरौ वा	R:u>au?	s=मनु;rel=feminine;next=ङीप्	s=मनु;rel=feminine;next=ङीप्	s=गुरु	मनोरौवा
+4.1.40	अन्यतो ङीष्।	A:ङीष्	rel=feminine;tag=color;tag=final_anudatta;tag=non_topadha	s=नील;rel=feminine;tag=color,final_anudatta,non_topadha	tag=color,final_udatta,non_topadha	अन्यतोङीष्
+4.1.43	शोणात्‌ प्राचाम्	A:ङीष्	rel=feminine;s=शोण;tag=eastern_grammar	s=शोण;rel=feminine;tag=eastern_grammar	tag=northern_grammar	शोणात् प्राचाम्
+4.1.44	वोतो गुणवचनात्‌	A:ङीष्?	rel=feminine;end=u;tag=quality	s=लघु;rel=feminine;tag=quality	tag=person	वोतो गुणवचनात्
+4.1.46	नित्यं छन्दसि	A:ङीष्	rel=feminine;reg=vedic;s=बहु	s=बहु;rel=feminine;reg=vedic	reg=classical	नित्यं छन्दसि
+4.1.47	भुवश्च	A:ङीष्	rel=feminine;reg=vedic;s=भू	s=भू;rel=feminine;reg=vedic	reg=classical	भुवश्च
+4.1.48	पुंयोगादाख्यायाम्	A:ङीष्	rel=wife_name_from_husband	s=इन्द्र;rel=wife_name_from_husband	rel=ordinary_feminine	पुंयोगादाख्यायाम्
+4.1.50	क्रीतात्‌ करणपूर्वात्‌	A:ङीष्	rel=feminine;last=क्रीत;tag=first_instrument_of_purchase	s=धनक्रीत;rel=feminine;last=क्रीत;tag=first_instrument_of_purchase	tag=first_agent	क्रीतात्करणपूर्वात्
+4.1.51	क्तादल्पाख्यायाम्	A:ङीष्	rel=feminine_small_quantity;tag=first_instrument;tag=last_kta	s=मुष्टिमित;rel=feminine_small_quantity;tag=first_instrument,last_kta	rel=feminine_large_quantity	क्तादल्पाख्यायाम्
+4.1.52	बहुव्रीहेश्चान्तोदात्तात्‌	A:ङीष्	rel=feminine;kind=bahuvrihi;tag=last_kta;tag=final_udatta	s=देवदत्त;rel=feminine;kind=bahuvrihi;tag=last_kta,final_udatta	tag=last_kta,final_anudatta	बहुव्रीहेश्चान्तोदात्तात्
+4.1.53	अस्वाङ्गपूर्वपदाद्वा	A:ङीष्?	rel=feminine;kind=bahuvrihi;tag=last_kta;tag=final_udatta;tag=first_non_body_part	s=देवदत्त;rel=feminine;kind=bahuvrihi;tag=last_kta,final_udatta,first_non_body_part	tag=last_kta,final_udatta,first_body_part	अस्वाङ्ग पूर्वपदाद्वा
+4.1.54	स्वाङ्गाच्चोपसर्जनादसंयोगोपधात्‌	A:ङीष्?	rel=feminine;tag=last_body_part;tag=upasarjana;tag=non_cluster_penult	s=दीर्घपाद;rel=feminine;tag=last_body_part,upasarjana,non_cluster_penult	tag=last_body_part,upasarjana,cluster_penult	स्वाङ्गाच्चोपसर्जनादसंयोगोपधात्
+4.1.55	नासिकोदरौष्ठजङ्घादन्तकर्णशृङ्गाच्च	A:ङीष्?	rel=feminine;tag=compound;last=नासिका,उदर,ओष्ठ,जङ्घा,दन्त,कर्ण,शृङ्ग	s=दीर्घकर्ण;rel=feminine;last=कर्ण;tag=compound	last=हस्त	नासिकोदरौष्ठजङ्घादन्तकर्णशृंगाच्च
+4.1.57	सहनञ्विद्यमानपूर्वाच्च	X:ङीष्	rel=feminine;tag=last_body_part;tag=upasarjana;first=सह,अ,अन्,विद्यमान	s=सहपाद;rel=feminine;first=सह;tag=last_body_part,upasarjana	first=दीर्घ	सहनञ् विद्यमानपूर्वाच्च
+4.1.58	नखमुखात्‌ संज्ञायाम्	X:ङीष्	rel=feminine;last=नख,मुख;tag=proper_name	s=दीर्घमुख;rel=feminine;last=मुख;tag=proper_name	tag=description	नखमुखात्संज्ञायाम्
+4.1.59	दीर्घजिह्वी च च्छन्दसि	F:दीर्घजिह्वी	rel=feminine;s=दीर्घजिह्वा;reg=vedic	s=दीर्घजिह्वा;rel=feminine;reg=vedic	reg=classical	दीर्घजिह्वी च छन्दसि
+4.1.60	दिक्पूर्वपदान्ङीप्‌	A:ङीप्	rel=feminine;tag=first_direction	s=प्राग्ग्राम;rel=feminine;tag=first_direction	tag=first_numeral	दिक्पूर्वपदान् ङीप्
+4.1.61	वाहः	A:ङीष्	rel=feminine;last=वाह्	s=विश्ववाह्;rel=feminine;last=वाह्	last=पाद	वाहः
+4.1.63	जातेरस्त्रीविषयादयोपधात्‌	A:ङीष्	rel=feminine;tag=species;tag=not_inherently_feminine;pen!=y	s=अज;rel=feminine;tag=species,not_inherently_feminine	tag=species,inherently_feminine	जातेरस्त्री विषयादयोपधात्
+4.1.67	बाह्वन्तात्‌ संज्ञायाम्	A:ऊङ्	rel=feminine;last=बाहु;tag=proper_name	s=दीर्घबाहु;rel=feminine;last=बाहु;tag=proper_name	tag=description	बाह्वन्तात्संज्ञायाम्
+4.1.69	ऊरूत्तरपदादौपम्ये	A:ऊङ्	rel=feminine_comparison;last=ऊरु	s=रम्भोरु;rel=feminine_comparison;last=ऊरु	rel=feminine_description	ऊरूत्तरपदादौपम्ये
+4.1.70	संहितशफलक्षणवामादेश्च	A:ऊङ्	rel=feminine;reg=vedic;first=संहित,शफ,लक्षण,वाम;last=ऊरु	s=वामोरु;rel=feminine;reg=vedic;first=वाम;last=ऊरु	reg=classical	संहितशफलक्षणवामादेश्च
+4.1.72	संज्ञायाम्	A:ऊङ्	rel=feminine;tag=proper_name;s=कद्रु,कमण्डलु	s=कद्रु;rel=feminine;tag=proper_name	tag=description	संज्ञायाम्
+4.1.74	यङश्चाप्‌	A:चाप्	rel=feminine;a=ञ्यङ्,ष्यङ्	s=गार्ग्य;rel=feminine;a=ष्यङ्	a=यञ्	यङश्चाप्
+4.1.77	यूनस्तिः	A:ति	rel=feminine;s=युवन्	s=युवन्;rel=feminine	s=राजन्	यूनस्तिः
+4.1.79	गोत्रावयवात्‌	Q:ष्यङ्	rel=feminine_gotra;tag=nonprincipal_gotra;a=अण्,इञ्	s=गार्गि;rel=feminine_gotra;tag=nonprincipal_gotra;a=इञ्	tag=principal_gotra	गोत्रावयवात्
+4.1.88	द्विगोर्लुगनपत्ये	D:luk	kind=dvigu;tag=pragdivyatiya;rel=non_descendant;tag=dvigu_triggered_affix;a!=none	s=द्विग्राम;rel=non_descendant;kind=dvigu;tag=pragdivyatiya,dvigu_triggered_affix;a=अण्	rel=descendant	द्विगोर्लुगनपत्ये
+4.1.89	गोत्रेऽलुगचि	X:luk	tag=plural_gotra;tag=next_pragdivyatiya_vowel_initial;rel=descendant	s=गार्ग्य;rel=descendant;tag=plural_gotra,next_pragdivyatiya_vowel_initial;a=यञ्;next=अण्	tag=plural_gotra,next_consonant_initial	गोत्रेऽलुगचि
+4.1.90	यूनि लुक्	D:luk	tag=yuvan;tag=next_pragdivyatiya_vowel_initial;a!=none	s=गार्ग्यायण;rel=secondary_derivation;tag=yuvan,next_pragdivyatiya_vowel_initial;a=फक्	tag=gotra,next_pragdivyatiya_vowel_initial	यूनि लुक्
+4.1.91	फक्फिञोरन्यतरस्याम्	D:luk?	tag=yuvan;tag=next_pragdivyatiya_vowel_initial;a=फक्,फिञ्	s=गार्ग्यायण;rel=secondary_derivation;tag=yuvan,next_pragdivyatiya_vowel_initial;a=फक्	a=यञ्	फक्फिञोरन्यतरस्याम्
+4.1.100	हरितादिभ्योऽञः	A:फक्	rel=descendant;s=हरित;a=अञ्	s=हरित;rel=descendant;a=अञ्	a=अण्	हरितादिभ्योऽञः
+4.1.101	यञिञोश्च	A:फक्	rel=descendant;a=यञ्,इञ्	s=गार्ग्य;rel=descendant;a=यञ्	a=अण्	यञिञोश्च
+4.1.108	वतण्डाच्च	A:यञ्	rel=gotra_descendant;s=वातण्ड;tag=angirasa	s=वातण्ड;rel=gotra_descendant;tag=angirasa	tag=other_lineage	वतण्डाच्च
+4.1.114	ऋष्यन्धकवृष्णिकुरुभ्यश्च	A:अण्	rel=descendant;tag=rsi,andhaka,vrsni,kuru	s=भरद्वाज;rel=descendant;tag=rsi	tag=ordinary_person	ऋष्यन्धकवृष्णिकुरुभ्यश्च
+4.1.147	गोत्रस्त्रियाः कुत्सने ण च	A:ण	rel=contemptuous_descendant;g=feminine;tag=gotra	s=गार्गी;rel=contemptuous_descendant;g=feminine;tag=gotra	rel=neutral_descendant	गोत्रस्त्रियाः कुत्सने ण च
+4.1.149	फेश्छ च	A:छ	rel=contemptuous_descendant;tag=sauvira_gotra;a=फिञ्	s=सौवीरि;rel=contemptuous_descendant;tag=sauvira_gotra;a=फिञ्	a=यञ्	फेश्छ च
+4.1.150	फाण्टाहृतिमिमताभ्यां णफिञौ	A:ण	rel=sauvira_descendant;s=फाण्टाहृति	s=फाण्टाहृति;rel=sauvira_descendant	s=गार्गि	फाण्टाहृतिमिमताभ्यां णफिञौ
+4.1.152	सेनान्तलक्षणकारिभ्यश्च	A:ण्य	rel=descendant;last=सेन|rel=descendant;s=लक्षण|rel=descendant;tag=artisan	s=जयसेन;rel=descendant;last=सेन	last=पाल	सेनान्तलक्षणकारिभ्यश्च
+4.1.153	उदीचामिञ्	A:इञ्	rel=descendant;tag=northern_grammar;last=सेन|rel=descendant;tag=northern_grammar;s=लक्षण|rel=descendant;tag=northern_grammar;tag=artisan	s=जयसेन;rel=descendant;last=सेन;tag=northern_grammar	tag=eastern_grammar	उदीचामिञ्
+4.1.155	कौसल्यकार्मार्याभ्यां च	A:फिञ्	rel=descendant;s=कौसल्य,कार्मार्य	s=कौसल्य;rel=descendant	s=गार्ग्य	कौसल्यकार्मार्याभ्यां च
+4.1.177	अतश्च	D:luk	rel=feminine;tag=tadraja;a=अ	s=कुरु;rel=feminine;tag=tadraja;a=अ	a=ण्य	अतश्च
+4.2.3	नक्षत्रेण युक्तः कालः	A:अण्	rel=time_connected_asterism;case=instrumental;tag=nakshatra	s=पुष्य;rel=time_connected_asterism;case=instrumental;tag=nakshatra	case=genitive	नक्षत्रेण युक्तः कालः
+4.2.4	लुबविशेषे	D:lup	rel=time_connected_asterism;tag=unspecified_time;a=अण्	s=पुष्य;rel=time_connected_asterism;tag=unspecified_time;a=अण्	tag=specific_time	लुबविशेषे
+4.2.6	द्वंद्वाच्छः	A:छ	rel=time_connected_asterism;case=instrumental;kind=dvandva;tag=nakshatra_pair	s=पुष्याश्लेषा;rel=time_connected_asterism;case=instrumental;kind=dvandva;tag=nakshatra_pair	kind=tatpurusa	द्वन्द्वाच्छः
+4.2.8	कलेर्ढक्	A:ढक्	rel=saman_seen;case=instrumental;s=कलि	s=कलि;rel=saman_seen;case=instrumental	s=वसिष्ठ	कलेर्ढक्
+4.2.9	वामदेवाड्ड्यड्ड्यौ	A:ड्यत्,A:ड्य	rel=saman_seen;case=instrumental;s=वामदेव	s=वामदेव;rel=saman_seen;case=instrumental	s=वसिष्ठ	वामदेवाड्, ड्यड्, ड्यौ
+4.2.10	परिवृतो रथः	A:अण्	rel=chariot_covered;case=instrumental	s=चर्म;rel=chariot_covered;case=instrumental	case=genitive	परिवृतो, रथः
+4.2.12	द्वैपवैयाघ्रादञ्	A:अञ्	rel=chariot_covered;case=instrumental;s=द्वैप,वैयाघ्र	s=वैयाघ्र;rel=chariot_covered;case=instrumental	s=चर्म	द्वैपवैयाघ्रादञ्
+4.2.13	कौमारापूर्ववचने	F:कौमार	rel=virginity;s=कुमार	s=कुमार;rel=virginity	rel=descendant	कौमारापूर्ववचने
+4.2.14	तत्रोद्धृतममत्रेभ्यः	A:अण्	rel=raised_from_vessel;case=locative;tag=vessel	s=घट;rel=raised_from_vessel;case=locative;tag=vessel	tag=person	तत्रोद्धृतममत्रेभ्यः
+4.2.15	स्थण्डिलाच्छयितरि व्रते	A:अण्	rel=vow_sleeper;case=locative;s=स्थण्डिल	s=स्थण्डिल;rel=vow_sleeper;case=locative	rel=ordinary_sleep	स्थण्डिलाच्छयितरि व्रते
+4.2.21	साऽस्मिन् पौर्णमासीति (संज्ञायाम्)	A:अण्	rel=full_moon_period;tag=full_moon_night;case=nominative	s=माघी;rel=full_moon_period;tag=full_moon_night;case=nominative	case=genitive	सास्मिन्पौर्णमासीतिसंज्ञायाम्
+4.2.22	आग्रहायण्यश्वत्थाट्ठक्	A:ठक्	rel=full_moon_period;s=आग्रहायणी,अश्वत्थ	s=आग्रहायणी;rel=full_moon_period	s=माघी	आग्रहायण्यश्वत्थाट्ठक्
+4.2.23	विभाषा फाल्गुनीश्रवणाकार्त्तिकीचैत्रीभ्यः	A:ढक्?	rel=full_moon_period;s=फाल्गुनी,श्रवणा,कार्त्तिकी,चैत्री	s=चैत्री;rel=full_moon_period	s=माघी	विभाषा फाल्गुनीश्रवणाकार्तिकीचैत्रीभ्यः
+4.2.51	इनित्रकट्यचश्च	A:इनि	rel=collection;s=खल	s=खल;rel=collection	s=वन	इनित्रकट्यचश्च
+4.2.55	सोऽस्यादिरिति च्छन्दसः प्रगाथेषु	A:अण्	rel=pragatha_beginning;tag=metre	s=गायत्री;rel=pragatha_beginning;tag=metre	tag=person	सोस्यादिरितिच्छन्दसः प्रगाथेषु
+4.2.56	संग्रामे प्रयोजनयोद्धृभ्यः	A:अण्	rel=battle;tag=object_of_battle,leading_warrior	s=गो;rel=battle;tag=object_of_battle	tag=weapon	संग्रामे प्रयोजनयोद्धृभ्यः
+4.2.57	तदस्यां प्रहरणमिति क्रीडायाम् णः	A:ण	rel=game_with_weapon;tag=weapon	s=दण्ड;rel=game_with_weapon;tag=weapon	tag=player	तदस्यां प्रहरणमिति क्रीडायां णः
+4.2.58	घञः साऽस्यां क्रियेति ञः	A:ञ	rel=action_occurs_in;a=घञ्;tag=action_noun	s=पाक;rel=action_occurs_in;a=घञ्;tag=action_noun	a=क्त	घञः सास्यां क्रियेति ञः
+4.2.62	अनुब्राह्मणादिनिः	A:इनि	rel=studies_knows;s=अनुब्राह्मण	s=अनुब्राह्मण;rel=studies_knows	rel=announced_by	अनुब्राह्मणादिनिः
+4.2.64	प्रोक्ताल्लुक्	D:luk	rel=studies_knows;tag=work_named_after_announcer;a!=none	s=शाकल;rel=studies_knows;tag=work_named_after_announcer;a=अण्	tag=ordinary_title	प्रोक्ताल्लुक्
+4.2.65	सूत्राच्च कोपधात्‌	D:luk	rel=studies_knows;tag=sutra_title;pen=k;a!=none	s=कालापक;rel=studies_knows;tag=sutra_title;a=अण्	s=वेद	सूत्राच्च कोपधात्
+4.2.72	मतोश्च बह्वजङ्गात्‌	A:अञ्	rel=locality_fourfold;a=मतुप्;tag=base_polysyllabic	s=पर्वतवत्;rel=locality_fourfold;a=मतुप्;tag=base_polysyllabic	tag=base_dissyllabic	मतोश्च बह्वजङ्गात्
+4.2.73	बह्वचः कूपेषु	A:अञ्	rel=locality_fourfold;poly=yes;tag=well	s=पुष्करिणी;rel=locality_fourfold;tag=well	tag=village	बह्वचः कूपेषु
+4.2.74	उदक् च विपाशः	A:अञ्	rel=locality_fourfold;tag=well;tag=north_of_vipasa	s=देव;rel=locality_fourfold;tag=well,north_of_vipasa	tag=well,south_of_vipasa	उदक् च विपाशः
+4.2.79	कोपधाच्च	A:अण्	rel=locality_fourfold;pen=k	s=अश्वक;rel=locality_fourfold	s=अश्व	कोपधाच्च
+4.2.81	जनपदे लुप्‌	D:lup	rel=country_named_for_people;tag=same_number_gender;a!=none	s=पञ्चाल;rel=country_named_for_people;tag=same_number_gender;a=अण्	tag=number_changed	जनपदे लुप्
+4.2.82	वरणादिभ्यश्च	D:lup	rel=locality_fourfold;s=वरण;a!=none	s=वरण;rel=locality_fourfold;a=अण्	s=देव	वरणादिभ्यश्च
+4.2.83	शर्कराया वा	D:lup?	rel=locality_fourfold;s=शर्करा;a!=none	s=शर्करा;rel=locality_fourfold;a=अण्	s=वरण	शर्कराया वा
+4.2.85	नद्यां मतुप्‌	A:मतुप्	rel=locality_fourfold;tag=river	s=उदक;rel=locality_fourfold;tag=river	tag=village	नद्यां मतुप्
+4.2.88	नडशादाड्ड्वलच्	A:ड्वलच्	rel=locality_fourfold;s=नड,शाद	s=नड;rel=locality_fourfold	s=शिखा	नडशादाड् ड्वलच्
+4.2.91	नडादीनां कुक् च	G:कुक्	rel=locality_fourfold;s=नड;next=छ	s=नड;rel=locality_fourfold;next=छ	next=अण्	नडादीनां कुक् च
+4.2.107	दिक्पूर्वपदादसंज्ञायां ञः	A:ञ	rel=residual;tag=first_direction;tag=not_name	s=पूर्वग्राम;rel=residual;tag=first_direction,not_name	tag=first_direction,proper_name	दिक्पूर्वपदादसंज्ञायां ञः
+4.2.108	मद्रेभ्योऽञ्	A:अञ्	rel=residual;tag=first_direction;last=मद्र	s=पूर्वमद्र;rel=residual;tag=first_direction;last=मद्र	last=ग्राम	मद्रेभ्योऽञ्
+4.2.109	उदीच्यग्रामाच्च बह्वचोऽन्तोदात्तात्‌	A:अञ्	rel=residual;tag=northern_village;poly=yes;lasttone=final_udatta	s=अवन्तिपुर;rel=residual;tag=northern_village,final_udatta	tag=northern_village,final_anudatta	उदीच्यग्रामाच्चबह्वचोन्तोदात्तात्
+4.2.110	प्रस्थोत्तरपदपलद्यादिकोपधादण्	A:अण्	rel=residual;last=प्रस्थ|rel=residual;s=पलदी|rel=residual;pen=k	s=कुरुप्रस्थ;rel=residual;last=प्रस्थ	last=ग्राम	प्रस्थोत्तरपदपलद्यादिकोपधादण्
+4.2.111	कण्वादिभ्यो गोत्रे	A:अण्	rel=residual;tag=kanvadi_gotra	s=काण्व;rel=residual;tag=kanvadi_gotra	tag=other_gotra	कण्वादिभ्यो गोत्रे
+4.2.112	इञश्च	A:अण्	rel=residual;tag=gotra;a=इञ्	s=गार्गि;rel=residual;tag=gotra;a=इञ्	a=यञ्	इञश्च
+4.2.113	न द्व्यचः प्राच्यभरतेषु	X:अण्	rel=residual;a=इञ्;n=2;tag=eastern_gotra,bharata_gotra	s=गार्गि;rel=residual;a=इञ्;tag=eastern_gotra	tag=northern_gotra	न द्व्यचः प्राच्यभरतेषु
+4.2.118	विभाषोशीनरेषु	A:ठञ्,A:ञिठ्?	rel=residual;tag=vrddha;tag=vahika_village;tag=usinara	s=औशीनर;rel=residual;tag=vrddha,vahika_village,usinara	tag=vrddha,vahika_village,other_region	विभाषोशीनरेषु
+4.2.119	ओर्देशे ठञ्	A:ठञ्	rel=residual;tag=locality;end=u	s=कुरु;rel=residual;tag=locality	tag=person	ओर्देशे ठञ्
+4.2.120	वृद्धात्‌ प्राचाम्	A:ठञ्	rel=residual;tag=vrddha;tag=eastern_place;end=u	s=भाल्लु;rel=residual;tag=vrddha,eastern_place	tag=vrddha,northern_place	वृद्धात्प्राचाम्
+4.2.121	धन्वयोपधाद्वुञ्	A:वुञ्	rel=residual;tag=vrddha;tag=locality;pen=y|rel=residual;tag=vrddha;tag=desert_place	s=धन्व;rel=residual;tag=vrddha,desert_place	tag=ordinary_locality	धन्वयोपधाद्वुञ्
+4.2.122	प्रस्थपुरवहान्ताच्च	A:वुञ्	rel=residual;tag=vrddha;tag=locality;last=प्रस्थ,पुर,वह	s=कौरवपुर;rel=residual;tag=vrddha,locality;last=पुर	last=ग्राम	प्रस्थपुरवहान्ताच्च
+4.2.123	रोपधेतोः प्राचाम्	A:वुञ्	rel=residual;tag=vrddha;tag=eastern_place;pen=r|rel=residual;tag=vrddha;tag=eastern_place;end=ī	s=काशी;rel=residual;tag=vrddha,eastern_place	tag=vrddha,northern_place	रोपधेतोः प्राचाम्
+4.2.124	जनपदतदवध्योश्च	A:वुञ्	rel=residual;tag=vrddha;tag=inhabited_country,country_boundary	s=पाञ्चाल;rel=residual;tag=vrddha,inhabited_country	tag=vrddha,village	जनपदतदवध्योश्च
+4.2.125	अवृद्धादपि बहुवचनविषयात्‌	A:वुञ्	rel=residual;tag=non_vrddha;tag=plural_only;tag=inhabited_country,country_boundary	s=कुरु;rel=residual;tag=non_vrddha,plural_only,inhabited_country	tag=non_vrddha,singular,inhabited_country	अवृद्धादपि बहुवचनविषयात्
+4.2.134	मनुष्यतत्स्थयोर्वुञ्	A:वुञ्	rel=born_or_residual;s=कच्छ;tag=human,human_related	s=कच्छ;rel=born_or_residual;tag=human	tag=animal	मनुष्यतत्स्थयोर्वुञ्
+4.2.135	अपदातौ साल्वात्‌	A:वुञ्	rel=born_or_residual;s=साल्व;tag=human;tag=not_foot_soldier	s=साल्व;rel=born_or_residual;tag=human,not_foot_soldier	tag=human,foot_soldier	अपदातौ साल्वात्
+4.2.136	गोयवाग्वोश्च	A:वुञ्	rel=born_or_residual;s=साल्व;tag=cow,barley_gruel	s=साल्व;rel=born_or_residual;tag=cow	tag=horse	गोयवाग्वोश्च
+4.2.137	गर्तोत्तरपदाच्छः	A:छ	rel=residual;tag=locality;last=गर्त	s=त्रिगर्त;rel=residual;tag=locality;last=गर्त	last=पुर	गर्त्तोत्तरपदाच्छः
+4.2.139	प्राचां कटादेः	A:छ	rel=residual;tag=eastern_place;first=कट	s=कटग्राम;rel=residual;tag=eastern_place;first=कट	first=देव	प्राचां कटादेः
+4.2.140	राज्ञः क च	R:n>k	s=राजन्;next=छ;rel=residual	s=राजन्;next=छ;rel=residual	next=अण्	राज्ञः क च
+4.2.141	वृद्धादकेकान्तखोपधात्‌	A:छ	rel=residual;tag=vrddha;tag=locality;tail=aka,ika|rel=residual;tag=vrddha;tag=locality;pen=kh	s=कौशिक;rel=residual;tag=vrddha,locality	tag=ordinary_locality	वृद्धादकेकान्तखोपधात्
+4.2.142	कन्थापलदनगरग्रामह्रदोत्तरपदात्‌	A:छ	rel=residual;tag=vrddha;last=कन्था,पलद,नगर,ग्राम,ह्रद	s=कौरवग्राम;rel=residual;tag=vrddha;last=ग्राम	last=पुर	कन्थापलदनगरग्रामह्रदोत्तरपदात्
+4.2.144	विभाषाऽमनुष्ये	A:छ?	rel=residual;s=पर्वत;tag=nonhuman	s=पर्वत;rel=residual;tag=nonhuman	tag=human	विभाषा ऽमनुष्ये
+4.2.145	कृकणपर्णाद्भारद्वाजे	A:छ	rel=residual;s=कृकण,पर्ण;tag=bharadvaja_country	s=पर्ण;rel=residual;tag=bharadvaja_country	tag=other_country	कृकणपर्णाद्भारद्वाजे
+4.3.3	तवकममकावेकवचने	S:तवक	rel=one_individual;s=युष्मद्;next=खञ्,अण्	s=युष्मद्;rel=one_individual;next=अण्	rel=plural_individuals	तवकममकावेकवचने
+4.3.7	ग्रामजनपदैकदेशादञ्ठञौ	A:अञ्,A:ठञ्	rel=residual;last=अर्ध;tag=first_direction;tag=village_part,country_part	s=पूर्वार्ध;rel=residual;last=अर्ध;tag=first_direction,village_part	tag=first_direction,body_part	ग्रामजनपदैकदेशादञ्ठञौ
+4.3.8	मध्यान्मः	A:म	rel=residual;s=मध्य	s=मध्य;rel=residual	s=अन्त	मध्यान्मः
+4.3.9	अ साम्प्रतिके	A:अ	rel=proper_fit;s=मध्य	s=मध्य;rel=proper_fit	rel=location	अ सांप्रतिके
+4.3.10	द्वीपादनुसमुद्रं यञ्	A:यञ्	rel=residual;s=द्वीप;tag=near_sea	s=द्वीप;rel=residual;tag=near_sea	tag=inland	द्वीपादनुसमुद्रं यञ्
+4.3.11	कालाट्ठञ्	A:ठञ्	rel=residual;tag=time	s=मास;rel=residual;tag=time	tag=place	कालाट्ठञ्
+4.3.12	श्राद्धे शरदः	A:ठञ्	rel=residual;s=शरद्;tag=sraddha	s=शरद्;rel=residual;tag=sraddha	tag=heat	श्राद्धे शरदः
+4.3.13	विभाषा रोगातपयोः	A:ठञ्?	rel=residual;s=शरद्;tag=illness,heat	s=शरद्;rel=residual;tag=heat	tag=sraddha	विभाषा रोगातपयोः
+4.3.15	श्वसस्तुट् च	AG:ठञ्>तुट्?	rel=residual;s=श्वस्	s=श्वस्;rel=residual	s=अद्य	श्वसस्तुट् च
+4.3.19	छन्दसि ठञ्	A:ठञ्	rel=residual;s=वर्ष;reg=vedic	s=वर्ष;rel=residual;reg=vedic	reg=classical	छन्दसि ठञ्
+4.3.20	वसन्ताच्च	A:ठञ्	rel=residual;s=वसन्त;reg=vedic	s=वसन्त;rel=residual;reg=vedic	reg=classical	वसन्ताच्च
+4.3.21	हेमन्ताच्च	A:ठञ्	rel=residual;s=हेमन्त;reg=vedic	s=हेमन्त;rel=residual;reg=vedic	reg=classical	हेमन्ताच्च
+4.3.34	श्रविष्ठाफल्गुन्यनुराधास्वातितिष्यपुनर्वसुहस्तविशाखाऽषाढाबहुलाल्लुक्	D:luk	rel=born_in;s=श्रविष्ठा,फल्गुनी,अनुराधा,स्वाति,तिष्य,पुनर्वसु,हस्त,विशाखा,अषाढा;a!=none	s=तिष्य;rel=born_in;a=अण्	rel=stays_in	श्रविष्ठाफल्गुन्यनुराधास्वातितिष्यपुनर्वसुहस्तविशाखाषाढाबहुलाल्लुक्
+4.3.35	स्थानान्तगोशालखरशालाच्च	D:luk	rel=born_in;last=स्थान|rel=born_in;s=गोशाला,खरशाला;a!=none	s=गोशाला;rel=born_in;a=अण्	s=ग्राम	स्थानान्तगोशालखरशालाच्च
+4.3.36	वत्सशालाऽभिजिदश्वयुक्छतभिषजो वा	D:luk?	rel=born_in;s=वत्सशाला,अभिजित्,अश्वयुक्,शतभिषज्;a!=none	s=अभिजित्;rel=born_in;a=अण्	s=तिष्य	वत्सशालाभिजिदश्वयुक्छतभिषजो वा
+4.3.48	कलाप्यश्वत्थयवबुसाद्वुन्	A:वुन्	rel=debt_due;case=locative;s=कलापिन्,अश्वत्थ,यवबुस	s=अश्वत्थ;rel=debt_due;case=locative	case=genitive	कलाप्यश्वत्थयवबुसाद्वुन्
+4.3.49	ग्रीष्मावरसमाद्वुञ्	A:वुञ्	rel=debt_due;s=ग्रीष्म,अवरसमा	s=ग्रीष्म;rel=debt_due	s=वसन्त	ग्रीष्मावरसमाद्वुञ्
+4.3.50	संवत्सराग्रहायणीभ्यां ठञ् च	A:ठञ्,A:वुञ्	rel=debt_due;s=संवत्सर,आग्रहायणी	s=संवत्सर;rel=debt_due	s=मास	संवत्सराग्रहायणीभ्यां ठञ्च
+4.3.55	शरीरावयवाच्च	A:यत्	rel=stays_in;tag=body_part	s=हस्त;rel=stays_in;tag=body_part	tag=place	शरीरावयवाच्च
+4.3.59	अव्ययीभावाच्च	A:ञ्य	rel=stays_in;kind=avyayibhava	s=उपग्राम;rel=stays_in;kind=avyayibhava	kind=tatpurusa	अव्ययीभावाच्च
+4.3.60	अन्तःपूर्वपदाट्ठञ्	A:ठञ्	rel=stays_in;kind=avyayibhava;first=अन्तर्	s=अन्तर्ग्राम;rel=stays_in;kind=avyayibhava;first=अन्तर्	first=उप	अन्तःपूर्वपदाट्ठञ्
+4.3.64	अशब्दे यत्खावन्यतरस्याम्	A:यत्,A:ख?	rel=stays_in;last=वर्ग;tag=non_word	s=देववर्ग;rel=stays_in;last=वर्ग;tag=non_word	tag=letter_group	अशब्दे यत्खावन्यतरस्याम्
+4.3.67	बह्वचोऽन्तोदात्ताट्ठञ्	A:ठञ्	rel=commentary,occurs_in;tag=explainable_work;poly=yes;lasttone=final_udatta	s=व्याकरण;rel=commentary;tag=explainable_work,final_udatta	tag=explainable_work,final_anudatta	बह्वचोन्तोदात्ताट्ठञ्
+4.3.68	क्रतुयज्ञेभ्यश्च	A:ठञ्	rel=commentary,occurs_in;tag=explainable_work;tag=kratu_work,yajna_work	s=अग्निष्टोम;rel=commentary;tag=explainable_work,kratu_work	tag=explainable_work,other_work	क्रतुयज्ञेभ्यश्च
+4.3.69	अध्यायेष्वेवर्षेः	A:ठञ्	rel=commentary,occurs_in;tag=explainable_work;tag=rsi_named_adhyaya	s=वसिष्ठ;rel=commentary;tag=explainable_work,rsi_named_adhyaya	tag=explainable_work,rsi_named_book	अद्ध्यायेष्वेवर्षेः
+4.3.70	पौरोडाशपुरोडाशात् ष्ठन्	A:ष्ठन्	rel=commentary,occurs_in;s=पौरोडाश,पुरोडाश	s=पुरोडाश;rel=commentary	s=वेद	पौरोडाशपुरोडाशात् ष्ठन्
+4.3.71	छन्दसो यदणौ	A:यत्,A:अण्	rel=commentary,occurs_in;s=छन्दस्	s=छन्दस्;rel=commentary	s=वेद	छन्दसो यदणौ
+4.3.72	द्व्यजृद्ब्राह्मणर्क्प्रथमाध्वरपुरश्चरणनामाख्याताट्ठक्	A:ठक्	rel=commentary,occurs_in;tag=explainable_work;n=2|rel=commentary,occurs_in;s=ब्राह्मण,ऋक्,प्रथम,अध्वर,पुरश्चरण	s=ऋक्;rel=commentary	s=सामन्	द्व्यजृद्ब्राह्मणर्क्प्रथमाध्वरपुरश्चरणनामाख्याताट् ठक्
+4.3.75	ठगायस्थानेभ्यः	A:ठक्	rel=comes_from;tag=revenue_source	s=शुल्क;rel=comes_from;tag=revenue_source	tag=person	ठगायस्थानेभ्यः
+4.3.77	विद्यायोनिसंबन्धेभ्यो वुञ्	A:वुञ्	rel=comes_from;tag=learning_relation,blood_relation	s=गुरु;rel=comes_from;tag=learning_relation	tag=unrelated	विद्यायोनिसंबन्धेभ्यो वुञ्
+4.3.78	ऋतष्ठञ्	A:ठञ्	rel=comes_from;tag=learning_relation,blood_relation;end=ṛ	s=पितृ;rel=comes_from;tag=blood_relation	tag=unrelated	ऋतष्ठञ्
+4.3.81	हेतुमनुष्येभ्योऽन्यतरस्यां रूप्यः	A:रूप्य?	rel=originates_from;tag=cause,person_as_cause	s=अग्नि;rel=originates_from;tag=cause	tag=unrelated_place	हेतुमनुष्येभ्योऽन्यतरस्यां रूप्यः
+4.3.82	मयट् च	A:मयट्	rel=originates_from;tag=cause,person_as_cause	s=अग्नि;rel=originates_from;tag=cause	tag=unrelated_place	मयट् च
+4.3.84	विदूराञ्ञ्यः	A:ञ्य	rel=first_manifestation;s=विदूर	s=विदूर;rel=first_manifestation	s=कुरु	विदूराञ्ञ्यः
+4.3.88	शिशुक्रन्दयमसभद्वंद्वेन्द्रजननादिभ्यश्छः	A:छ	rel=book_about;case=accusative;s=शिशुक्रन्द,यमसभा	s=यमसभा;rel=book_about;case=accusative	case=genitive	शिशुक्रन्दयमसभद्वन्द्वेन्द्रजननादिभ्यश्छः
+4.3.91	आयुधजीविभ्यश्छः पर्वते	A:छ	rel=homeland;tag=mountain;tag=arms_livelihood	s=हिमवत्;rel=homeland;tag=mountain,arms_livelihood	tag=mountain,trade_livelihood	आयुधजीविभ्यश्छः पर्वते
+4.3.96	अचित्ताददेशकालाट्ठक्	A:ठक्	rel=devotion;tag=inanimate;tag=not_place_or_time	s=ग्रन्थ;rel=devotion;tag=inanimate,not_place_or_time	tag=inanimate,place	अचित्ताददेशकालाट्ठक्
+4.3.104	कलापिवैशम्पायनान्तेवासिभ्यश्च	A:णिनि	rel=announced_by;tag=kalapi_student,vaisampayana_student	s=कालापि;rel=announced_by;tag=kalapi_student	tag=other_student	कलापिवैशम्पायनान्तेवासिभ्यश्च
+4.3.105	पुराणप्रोक्तेषु ब्राह्मणकल्पेषु	A:णिनि	rel=announced_by;case=instrumental;tag=ancient_sage;tag=brahmana_work,kalpa_work	s=वसिष्ठ;rel=announced_by;case=instrumental;tag=ancient_sage,brahmana_work	tag=modern_author,brahmana_work	पुराणप्रोक्तेषु ब्राह्मणकल्पेषु
+4.3.106	शौनकादिभ्यश्छन्दसि	A:णिनि	rel=announced_by;s=शौनक;tag=chhandas_work	s=शौनक;rel=announced_by;tag=chhandas_work	tag=secular_work	शौनकादिभ्यश्छन्दसि
+4.3.113	तसिश्च	A:तसि	rel=same_direction;case=instrumental	s=ग्राम;rel=same_direction;case=instrumental	case=genitive	तसिश्च
+4.3.114	उरसो यच्च	A:यत्,A:तसि	rel=same_direction;s=उरस्	s=उरस्;rel=same_direction	s=ग्राम	उरसो यच्च
+4.3.122	पत्त्रपूर्वादञ्	A:अञ्	rel=his_possession;last=रथ;tag=first_draught_animal	s=अश्वरथ;rel=his_possession;last=रथ;tag=first_draught_animal	tag=first_place	पत्रपूर्वादञ्
+4.3.125	द्वंद्वाद्वुन् वैरमैथुनिकयोः	A:वुन्	rel=his_possession;kind=dvandva;tag=mutual_enmity,marital_relation	s=काकोलूक;rel=his_possession;kind=dvandva;tag=mutual_enmity	tag=friendship	द्वन्द्वाद्वुन् वैरमैथुनिकयोः
+4.3.127	संघाङ्कलक्षणेष्वञ्यञिञामण्	A:अण्	rel=his_possession;tag=gotra;a=अञ्,यञ्,इञ्;tag=group,mark,sign	s=गार्ग्य;rel=his_possession;tag=gotra,mark;a=यञ्	tag=gotra,house	संघाङ्कलक्षणेष्वञ्यञिञामण्
+4.3.128	शाकलाद्वा	A:अण्?	rel=his_possession;s=शाकल;tag=group,mark,sign,hamlet	s=शाकल;rel=his_possession;tag=group	tag=house	शाकलाद्वा
+4.3.130	न दण्डमाणवान्तेवासिषु	X:वुञ्	rel=his_possession;tag=gotra;tag=beginner_pupil,boarding_pupil	s=गार्ग्य;rel=his_possession;tag=gotra,beginner_pupil	tag=gotra,house	न दण्डमाणवान्तेवासिषु
+4.3.133	आथर्वणिकस्येकलोपश्च	AS:अण्>आथर्वण	rel=his_possession;s=आथर्वणिक	s=आथर्वणिक;rel=his_possession	s=गार्ग्य	आथर्वणिकस्येकलोपश्च
+4.3.140	अनुदात्तादेश्च	A:अञ्	rel=product,part;tag=initial_anudatta	s=दधि;rel=product;tag=initial_anudatta	tag=initial_udatta	अनुदात्तादेश्च
+4.3.143	मयड्वैतयोर्भाषायामभक्ष्याच्छादनयोः	A:मयट्?	rel=product,part;reg=classical;tag=non_food_non_clothing	s=काष्ठ;rel=product;reg=classical;tag=non_food_non_clothing	tag=food	मयड्वैतयोर्भाषायामभक्ष्याच्छादनयोः
+4.3.148	व्रीहेः पुरोडाशे	A:मयट्	rel=product;s=व्रीहि;tag=purodasa	s=व्रीहि;rel=product;tag=purodasa	tag=ordinary_food	व्रीहेः पुरोडाशे
+4.3.149	असंज्ञायां तिलयवाभ्याम्‌	A:मयट्	rel=product,part;s=तिल,यव;tag=not_name	s=तिल;rel=product;tag=not_name	tag=proper_name	असंज्ञायां तिलयवाभ्याम्
+4.3.150	द्व्यचश्छन्दसि	A:मयट्	rel=product,part;reg=vedic;n=2	s=काष्ठ;rel=product;reg=vedic	reg=classical	द्व्यचश्छन्दसि
+4.3.151	नोत्वद्वर्ध्रबिल्वात्‌	X:मयट्	rel=product,part;reg=vedic;n=2;has_u=yes|rel=product,part;reg=vedic;s=वर्ध्र,बिल्व	s=बिल्व;rel=product;reg=vedic	s=काष्ठ	नोत्त्वद्वर्द्ध्रबिल्वात्
+4.3.152	तालादिभ्योऽण्	A:अण्	rel=product,part;s=ताल	s=ताल;rel=product	s=काष्ठ	तालादिभ्योण्
+4.3.153	जातरूपेभ्यः परिमाणे	A:अण्	rel=product,part;tag=gold;tag=measure	s=जातरूप;rel=product;tag=gold,measure	tag=gold,ornament	जातरूपेभ्यः परिमाणे
+4.3.155	ञितश्च तत्प्रत्ययात्‌	A:अञ्	rel=product,part;tag=prev_nit_product_affix	s=औदुम्बर;rel=product;tag=prev_nit_product_affix	tag=prev_kit_product_affix	ञितश्च तत्प्रत्ययात्
+4.3.163	फले लुक्	D:luk	rel=product,part;tag=fruit;a!=none	s=आम्र;rel=product;tag=fruit;a=अण्	tag=wood	फले लुक्
+4.3.166	लुप् च	D:lup?	rel=product,part;tag=fruit;s=जम्बू;a!=none	s=जम्बू;rel=product;tag=fruit;a=अण्	s=आम्र	लुप् च
+4.3.167	हरीतक्यादिभ्यश्च	D:lup	rel=product,part;tag=fruit;s=हरीतकी;a!=none	s=हरीतकी;rel=product;tag=fruit;a=अण्	s=आम्र	हरीतक्यादिभ्यश्च
+4.3.168	कंसीयपरशव्ययोर्यञञौ लुक् च	DG:यञ्>luk	rel=product;s=कंसीय;a=छ	s=कंसीय;rel=product;a=छ	a=अण्	कंसीयपरशव्ययोर्यञञौ लुक् च
+4.4.64	बह्वच्पूर्वपदाट्ठच्	A:ठच्	rel=act_in_study;tag=compound;tag=first_polysyllabic	s=त्रिपुरुषाध्याय;rel=act_in_study;tag=compound,first_polysyllabic	tag=compound,first_dissyllabic	बह्वच्पूर्वपदाट्ठच्
+4.4.71	अध्यायिन्यदेशकालात्‌	A:ठक्	rel=studies_in;case=locative;tag=improper_place,improper_time	s=श्मशान;rel=studies_in;case=locative;tag=improper_place	tag=proper_place	अध्यायिन्यदेशकालात्
+4.4.77	धुरो यड्ढकौ	A:यत्,A:ढक्	rel=bears;case=accusative;s=धुर्	s=धुर्;rel=bears;case=accusative	case=instrumental	धुरो यड्ढकौ
+4.4.89	संज्ञायां धेनुष्या	F:धेनुष्या	rel=proper_name;s=धेनु	s=धेनु;rel=proper_name	rel=ordinary_possession	संज्ञायां धेनुष्या
+4.4.91	नौवयोधर्मविषमूलमूलसीतातुलाभ्यस्तार्यतुल्यप्राप्यवध्यानाम्यसमसमितसम्मितेषु	A:यत्	s=नौ;rel=to_be_crossed|s=वयस्;rel=similar|s=धर्म;rel=attainable|s=विष;rel=to_be_killed|s=मूल;rel=to_be_bent,equivalent|s=सीता;rel=united_with|s=तुला;rel=equally_measured	s=नौ;rel=to_be_crossed	rel=similar	नौवयोधर्मविषमूलमूलसीतातुलाभ्यस्तार्यतुल्यप्राप्यवद्ध्यानाम्यसमसमित सम्मितेषु
+4.4.94	उरसोऽण् च	A:अण्,A:यत्	rel=made_with;case=instrumental;s=उरस्	s=उरस्;rel=made_with;case=instrumental	case=genitive	उरसो ऽण्
+4.4.96	बन्धने चर्षौ	A:यत्	rel=bond;s=हृदय;case=genitive;tag=hymn	s=हृदय;rel=bond;case=genitive;tag=hymn	tag=ordinary_bond	बन्धने चर्षौ
+4.4.97	मतजनहलात्‌ करणजल्पकर्षेषु	A:यत्	case=genitive;s=मत;rel=means|case=genitive;s=जन;rel=gossip|case=genitive;s=हल;rel=drawing	s=हल;rel=drawing;case=genitive	rel=gossip	मतजनहलात् करणजल्पकर्षेषु
+4.4.109	सोदराद्यः	A:य	rel=sleeps_in;case=locative;s=सोदर	s=सोदर;rel=sleeps_in;case=locative	case=genitive	सोदराद्य
+4.4.110	भवे छन्दसि	A:यत्	rel=stays_in;case=locative;reg=vedic	s=ग्राम;rel=stays_in;case=locative;reg=vedic	reg=classical	भवे छन्दसि
+4.4.111	पाथोनदीभ्यां ड्यण्	A:ड्यण्	rel=stays_in;reg=vedic;s=पाथस्,नदी	s=नदी;rel=stays_in;reg=vedic	reg=classical	पाथोनदीभ्यां ड्यण्
+4.4.112	वेशन्तहिमवद्भ्यामण्	A:अण्	rel=stays_in;reg=vedic;s=वेशन्त,हिमवत्	s=हिमवत्;rel=stays_in;reg=vedic	reg=classical	वेशन्तहिमवद्भ्यामण्
+4.4.113	स्रोतसो विभाषा ड्यड्ड्यौ	A:ड्यत्,A:ड्य?	rel=stays_in;reg=vedic;s=स्रोतस्	s=स्रोतस्;rel=stays_in;reg=vedic	reg=classical	स्रोतसो विभाषा ड्यड्ड्यौ
+4.4.114	सगर्भसयूथसनुताद्यन्	A:यन्	rel=stays_in;reg=vedic;s=सगर्भ,सयूथ,सनुत	s=सगर्भ;rel=stays_in;reg=vedic	reg=classical	सगर्भसयूथसनुताद्यन्
+4.4.120	दूतस्य भागकर्मणी	A:यत्	rel=share,duty;case=genitive;reg=vedic;s=दूत	s=दूत;rel=duty;case=genitive;reg=vedic	reg=classical	दूतस्य भागकर्मणी
+4.4.121	रक्षोयातूनां हननी	A:यत्	rel=killer_of;case=genitive;reg=vedic;s=रक्षस्,यातु	s=रक्षस्;rel=killer_of;case=genitive;reg=vedic	reg=classical	रक्षोयातूनां हननी
+4.4.122	रेवतीजगतीहविष्याभ्यः प्रशस्ये	A:यत्	rel=praising;case=genitive;reg=vedic;s=रेवती,जगती,हविष्या	s=रेवती;rel=praising;case=genitive;reg=vedic	reg=classical	रेवतीजगतीहविष्याभ्यः प्रशस्ये
+4.4.123	असुरस्य स्वम्	A:यत्	rel=property;case=genitive;reg=vedic;s=असुर	s=असुर;rel=property;case=genitive;reg=vedic	rel=glamour	असुरस्य स्वम्
+4.4.124	मायायामण्	A:अण्	rel=glamour;case=genitive;reg=vedic;s=असुर	s=असुर;rel=glamour;case=genitive;reg=vedic	rel=property	मायायामण्
+4.4.125	तद्वानासामुपधानो मन्त्र इतीष्टकासु लुक् च मतोः	DG:यत्>luk	rel=brick_from_mantra;tag=mantra_contains_base;reg=vedic;a=मतुप्	s=इन्द्रवत्;rel=brick_from_mantra;tag=mantra_contains_base;reg=vedic;a=मतुप्	a=इनि	तद्वानासामुपधानो मन्त्र इतीष्टकासुलुक् च मतोः
+4.4.126	अश्विमानण्	DG:अण्>luk	rel=brick_from_mantra;reg=vedic;s=अश्विमत्;a=मतुप्	s=अश्विमत्;rel=brick_from_mantra;reg=vedic;a=मतुप्	s=इन्द्रवत्	अश्विमानण्
+4.4.128	मत्वर्थे मासतन्वोः	A:यत्	rel=possession;reg=vedic;case=nominative;tag=month,body	s=बल;rel=possession;reg=vedic;case=nominative;tag=body	tag=chariot	मत्वर्थे मासतन्वोः
+4.4.129	मधोर्ञ च	A:ञ,A:यत्	rel=possession;reg=vedic;s=मधु	s=मधु;rel=possession;reg=vedic	reg=classical	मधोर्ञ च
+4.4.130	ओजसोऽहनि यत्खौ	A:यत्,A:ख	rel=possession;reg=vedic;s=ओजस्;tag=day	s=ओजस्;rel=possession;reg=vedic;tag=day	tag=night	ओजसो ऽहनि यत्खौ
+4.4.131	वेशोयशआदेर्भगाद्यल्	A:यल्	rel=possession;reg=vedic;last=भग;first=वेशस्,यशस्	s=यशोभग;rel=possession;reg=vedic;first=यशस्;last=भग	first=धन	वेशोयशआदेर्भगाद्यल्
+4.4.132	ख च	A:ख	rel=possession;reg=vedic;last=भग;first=वेशस्,यशस्	s=यशोभग;rel=possession;reg=vedic;first=यशस्;last=भग	first=धन	ख च
+4.4.134	अद्भिः संस्कृतम्	A:यत्	rel=sanctified_by;case=instrumental;reg=vedic;s=अप्	s=अप्;rel=sanctified_by;case=instrumental;reg=vedic	reg=classical	अद्भिः संस्कृतम्
+4.4.135	सहस्रेण संमितौ घः	A:घ	rel=equal_to;case=instrumental;reg=vedic;s=सहस्र	s=सहस्र;rel=equal_to;case=instrumental;reg=vedic	reg=classical	सहस्रेण संमितौ घः
+4.4.136	मतौ च	A:घ	rel=possession;reg=vedic;s=सहस्र	s=सहस्र;rel=possession;reg=vedic	reg=classical	मतौ च
+4.4.137	सोममर्हति यः	A:य	rel=deserves;case=accusative;reg=vedic;s=सोम	s=सोम;rel=deserves;case=accusative;reg=vedic	reg=classical	सोममर्हति यः
+4.4.138	मये च	A:य	rel=consisting_of;reg=vedic;s=सोम	s=सोम;rel=consisting_of;reg=vedic	reg=classical	मये च
+4.4.139	मधोः	A:यत्	rel=consisting_of;reg=vedic;s=मधु	s=मधु;rel=consisting_of;reg=vedic	reg=classical	मधोः
+4.4.140	वसोः समूहे च	A:यत्	rel=consisting_of,collection;reg=vedic;s=वसु	s=वसु;rel=collection;reg=vedic	reg=classical	वसोः समूहे च
+4.4.141	नक्षत्राद्घः	A:घ	rel=unchanged_sense;reg=vedic;s=नक्षत्र	s=नक्षत्र;rel=unchanged_sense;reg=vedic	reg=classical	नक्षत्राद् घः
+4.4.142	सर्वदेवात्‌ तातिल्	A:तातिल्	rel=unchanged_sense;reg=vedic;s=सर्व,देव	s=देव;rel=unchanged_sense;reg=vedic	reg=classical	सर्वदेवात्तातिल्
+4.4.144	भावे च	A:तातिल्	rel=condition;case=genitive;reg=vedic;s=शिव,शम्,अरिष्ट	s=शिव;rel=condition;case=genitive;reg=vedic	reg=classical	भावे च
+5.1.3	कम्बलाच्च संज्ञायाम्	A:यत्	rel=prak_kritiya;tag=proper_name;s=कम्बल	s=कम्बल;rel=prak_kritiya;tag=proper_name	tag=description	कम्बलाच्च संज्ञायाम्
+5.1.13	छदिरुपधिबलेः ढञ्	A:ढञ्	rel=primitive_for_product;s=छदिस्,उपधि,बलि	s=बलि;rel=primitive_for_product	s=धान्य	छदिरुपधिबलेर्ढञ्
+5.1.28	अध्यर्धपूर्वद्विगोर्लुगसंज्ञायाम्	D:luk	rel=arhiya;tag=not_name;kind=dvigu;a!=none|rel=arhiya;tag=not_name;first=अध्यर्ध;a!=none	s=द्विनिष्क;rel=arhiya;tag=not_name;kind=dvigu;a=ठञ्	tag=proper_name	अध्यर्द्धपूर्वद्विगोर्लुगसंज्ञायाम्
+5.1.29	विभाषा कार्षापणसहस्राभ्याम्	D:luk?	rel=arhiya;kind=dvigu;last=कार्षापण,सहस्र;a!=none|rel=arhiya;first=अध्यर्ध;last=कार्षापण,सहस्र;a!=none	s=द्विसहस्र;rel=arhiya;kind=dvigu;last=सहस्र;a=ठञ्	last=निष्क	विभाषा कार्षापणसहस्राभ्याम्
+5.1.30	द्वित्रिपूर्वान्निष्कात्‌	D:luk?	rel=arhiya;kind=dvigu;first=द्वि,त्रि;last=निष्क;a!=none	s=द्विनिष्क;rel=arhiya;kind=dvigu;first=द्वि;last=निष्क;a=ठञ्	first=चतुर्	द्वित्रिपूर्वान्निष्कात्
+5.1.31	बिस्ताच्च	D:luk?	rel=arhiya;kind=dvigu;first=द्वि,त्रि;last=बिस्त;a!=none	s=द्विबिस्त;rel=arhiya;kind=dvigu;first=द्वि;last=बिस्त;a=ठञ्	first=चतुर्	बिस्ताच्च ॥
+5.1.32	विंशतिकात्‌ खः	A:ख	rel=arhiya;kind=dvigu;last=विंशतिका|rel=arhiya;first=अध्यर्ध;last=विंशतिका	s=द्विविंशतिका;rel=arhiya;kind=dvigu;last=विंशतिका	last=खारी	विंशतिकात्खः
+5.1.33	खार्या ईकन्	A:ईकन्	rel=arhiya;kind=dvigu;last=खारी|rel=arhiya;first=अध्यर्ध;last=खारी	s=द्विखारी;rel=arhiya;kind=dvigu;last=खारी	last=विंशतिका	खार्या ईकन्
+5.1.35	शाणाद्वा	A:यत्?	rel=arhiya;kind=dvigu;last=शाण|rel=arhiya;first=अध्यर्ध;last=शाण	s=द्विशाण;rel=arhiya;kind=dvigu;last=शाण	last=पण	शाणाद्वा
+5.1.36	द्वित्रिपूर्वादण् च	A:अण्,A:यत्?	rel=arhiya;first=द्वि,त्रि;last=शाण	s=द्विशाण;rel=arhiya;first=द्वि;last=शाण	first=चतुर्	द्वित्रिपूर्वादण्च
+5.1.39	गोद्व्यचोरसंख्यापरिमाणाश्वादेर्यत्‌	A:यत्	rel=connection,portent;s=गो|rel=connection,portent;n=2;tag=non_numeral;tag=non_measure;tag=not_asvadi	s=गो;rel=connection	rel=price	गोद्व्यचोऽसंख्यापरिमाणाश्वादेर्यत्
+5.1.48	पूरणार्धाट्ठन्	A:ठन्	rel=interest,rent,profit,tax,bribe;tag=ordinal|rel=interest,rent,profit,tax,bribe;s=अर्ध	s=अर्ध;rel=interest	rel=price	पूरणार्द्धाट्ठन्
+5.1.54	द्विगोष्ठंश्च	A:ष्ठन्,A:ख?	rel=holds,takes,cooks;kind=dvigu;last=आढक,आचित,पात्र	s=द्विपात्र;rel=holds;kind=dvigu;last=पात्र	kind=dvandva	द्विगोष्ठंश्च
+5.1.55	कुलिजाल्लुक्खौ च	A:ख?	rel=holds,takes,cooks;kind=dvigu;last=कुलिज	s=द्विकुलिज;rel=holds;kind=dvigu;last=कुलिज	last=पात्र	कुलिजाल्लुक्खौ च
+5.1.61	सप्तनोऽञ् छन्दसि	A:अञ्	rel=measure_group;s=सप्तन्;reg=vedic	s=सप्तन्;rel=measure_group;reg=vedic	reg=classical	सप्तनोञ् छन्दसि
+5.1.72	पारायणतुरायणचान्द्रायणं वर्तयति	A:ठन्	rel=performs;case=accusative;s=पारायण,तुरायण,चान्द्रायण	s=पारायण;rel=performs;case=accusative	case=genitive	पारायणतुरायणचान्द्रायणं वर्त्तयति ॥
+5.1.73	संशयमापन्नः	A:ठन्	rel=fallen_into;case=accusative;s=संशय	s=संशय;rel=fallen_into;case=accusative	case=genitive	संशयमापन्नः
+5.1.77	उत्तरपथेनाहृतं च	A:ठञ्	rel=passes_by,conveyed_by;case=instrumental;s=उत्तरपथ	s=उत्तरपथ;rel=passes_by;case=instrumental	case=genitive	उत्तरपथेनाहृतं च
+5.1.79	तेन निर्वृत्तम्	A:ठञ्	rel=accomplished_in_time;case=instrumental;tag=time	s=मास;rel=accomplished_in_time;case=instrumental;tag=time	tag=place	तेन निर्वृत्तम्
+5.1.82	द्विगोर्यप्‌	A:यप्	rel=age;kind=dvigu;last=मास	s=द्विमास;rel=age;kind=dvigu;last=मास	rel=price	द्विगोर्यप्
+5.1.84	अवयसि ठंश्च	A:ठन्	rel=non_age_time;s=षण्मास	s=षण्मास;rel=non_age_time	rel=age	अवयसि ठंश्च
+5.1.86	द्विगोर्वा	A:ख?	rel=duration;kind=dvigu;last=समा	s=द्विसमा;rel=duration;kind=dvigu;last=समा	last=मास	द्विगोर्वा
+5.1.87	रात्र्यहस्संवत्सराच्च	A:ख?	rel=duration;kind=dvigu;last=रात्रि,अहन्,संवत्सर	s=द्विरात्रि;rel=duration;kind=dvigu;last=रात्रि	last=मास	रात्र्यहस्संवत्सराच्च
+5.1.88	वर्षाल्लुक् च	D:luk?	rel=duration;kind=dvigu;last=वर्ष;a=ख,ठञ्	s=द्विवर्ष;rel=duration;kind=dvigu;last=वर्ष;a=ख	last=मास	वर्षाल्लुक् च
+5.1.89	चित्तवति नित्यम्	D:luk	rel=duration;kind=dvigu;last=वर्ष;tag=rational_being;a=ख,ठञ्	s=द्विवर्ष;rel=duration;kind=dvigu;last=वर्ष;tag=rational_being;a=ख	tag=inanimate	चित्तवति नित्यम्
+5.1.90	षष्टिकाः षष्टिरात्रेण पच्यन्ते	F:षष्टिक	rel=ripens_in_sixty_nights;s=षष्टि	s=षष्टि;rel=ripens_in_sixty_nights	rel=ripens_in_six_nights	षष्टिकाः षष्टिरात्रेण पच्यन्ते
+5.1.91	वत्सरान्ताच्छश्छन्दसि	A:छ	rel=duration;reg=vedic;last=वत्सर	s=द्विवत्सर;rel=duration;reg=vedic;last=वत्सर	reg=classical	वत्सरान्ताच्छश्छन्दसि
+5.1.92	सम्परिपूर्वात्‌ ख च	A:ख,A:छ	rel=duration;reg=vedic;last=वत्सर;first=सम्,परि	s=परिवत्सर;rel=duration;reg=vedic;last=वत्सर;first=परि	first=द्वि	संपरिपूर्वात्ख च
+5.1.93	तेन परिजय्यलभ्यकार्यसुकरम्	A:ठञ्	rel=subdued_in_time,obtained_in_time,done_in_time,easily_done_in_time;case=instrumental;tag=time	s=मास;rel=done_in_time;case=instrumental;tag=time	tag=place	तेन परिजय्यलभ्यकार्यसुकरम्
+5.1.94	तदस्य ब्रह्मचर्यम्	A:ठञ्	rel=brahmacarya_duration;tag=time	s=मास;rel=brahmacarya_duration;tag=time	tag=place	तदस्य ब्रह्मचर्यम् (ठञ्)
+5.1.95	तस्य च दक्षिणा यज्ञाख्येभ्यः	A:ठञ्	rel=sacrificial_fee;tag=sacrifice	s=अग्निष्टोम;rel=sacrificial_fee;tag=sacrifice	tag=place	तस्य च दक्षिणा यज्ञाख्येभ्यः
+5.1.97	व्युष्टादिभ्योऽण्	A:अण्	rel=given_in_time,done_in_time;case=locative;s=व्युष्ट	s=व्युष्ट;rel=given_in_time;case=locative	case=genitive	व्युष्टादिभ्योऽण्
+5.1.98	तेन यथाकथाचहस्ताभ्यां णयतौ	A:ण	rel=given_or_done_by;case=instrumental;s=यथाकथाच	s=यथाकथाच;rel=given_or_done_by;case=instrumental	case=genitive	तेन यथाकथाचहस्ताभ्यां णयतौ
+5.1.99	सम्पादिनि	A:ठञ्	rel=fitted_for;case=instrumental	s=धन;rel=fitted_for;case=instrumental	case=genitive	संपादिनि
+5.1.100	कर्मवेषाद्यत्	A:यत्	rel=fitted_for;case=instrumental;s=कर्मन्,वेष	s=वेष;rel=fitted_for;case=instrumental	case=genitive	कर्मवेषाद्यत्
+5.1.101	तस्मै प्रभवति संतापादिभ्यः	A:ठञ्	rel=capable_of_effecting;case=dative;s=संताप	s=संताप;rel=capable_of_effecting;case=dative	case=genitive	तस्मै प्रभवति संतापादिभ्यः
+5.1.102	योगाद्यच्च	A:यत्	rel=capable_of_effecting;s=योग	s=योग;rel=capable_of_effecting	s=कर्मन्	योगाद्यच्च
+5.1.103	कर्मण उकञ्	A:उकञ्	rel=capable_of_effecting;s=कर्मन्	s=कर्मन्;rel=capable_of_effecting	s=योग	कर्मण उकञ्
+5.1.104	समयस्तदस्य प्राप्तम्	A:ठञ्	rel=time_arrived;case=nominative;s=समय	s=समय;rel=time_arrived;case=nominative	case=genitive	समयस्तदस्य प्राप्तम्
+5.1.105	ऋतोरण्	A:अण्	rel=time_arrived;s=ऋतु	s=ऋतु;rel=time_arrived	s=काल	ऋतोरण्
+5.1.107	कालाद्यत्‌	A:यत्	rel=time_arrived;s=काल	s=काल;rel=time_arrived	s=ऋतु	कालाद्यत्
+5.1.108	प्रकृष्टे ठञ्	A:ठञ्	rel=long_standing;case=nominative;s=काल	s=काल;rel=long_standing;case=nominative	rel=time_arrived	प्रकृष्टे ठञ्
+5.1.109	प्रयोजनम्	A:ठञ्	rel=purpose;case=nominative	s=यज्ञ;rel=purpose;case=nominative	case=genitive	प्रयोजनम्
+5.1.110	विशाखाऽऽषाढादण् मन्थदण्डयोः	A:अण्	rel=purpose;s=विशाखा;tag=mantha|rel=purpose;s=आषाढा;tag=danda	s=आषाढा;rel=purpose;tag=danda	tag=mantha	विशाखाषाढादण्मन्थदण्डयोः
+5.1.111	अनुप्रवचनादिभ्यश्छः	A:छ	rel=purpose;s=अनुप्रवचन	s=अनुप्रवचन;rel=purpose	s=यज्ञ	अनुप्रवचनादिभ्यश्छः
+5.1.112	समापनात्‌ सपूर्वपदात्‌	A:छ	rel=purpose;last=समापन;tag=compound	s=वेदसमापन;rel=purpose;last=समापन;tag=compound	tag=simple	समापनात्सपूर्वपदात्
+5.1.113	ऐकागारिकट् चौरे	F:ऐकागारिकट्	rel=thief;s=एकागार	s=एकागार;rel=thief	rel=resident	ऐकागारिकट् चौरे
+5.1.114	आकालिकडाद्यन्तवचने	F:आकालिकड्	rel=instantaneous;s=समानकाल	s=समानकाल;rel=instantaneous	rel=long_standing	आकालिकडाद्यन्तवचने
+5.1.118	उपसर्गाच्छन्दसि धात्वर्थे	A:वति	rel=verbal_meaning;reg=vedic;tag=upasarga	s=प्र;rel=verbal_meaning;reg=vedic;tag=upasarga	reg=classical	उपसर्गाच्छन्दसि धात्वर्थे
+5.1.125	स्तेनाद्यन्नलोपश्च	AP:यत्>n	rel=nature_action;s=स्तेन;case=genitive	s=स्तेन;rel=nature_action;case=genitive	case=dative	स्तेनाद्यन्नलोपश्च
+5.1.126	सख्युर्यः	A:य	rel=nature_action;s=सखि	s=सखि;rel=nature_action	s=कपि	सख्युर्यः
+5.1.127	कपिज्ञात्योर्ढक्	A:ढक्	rel=nature_action;s=कपि,ज्ञाति	s=कपि;rel=nature_action	s=सखि	कपिज्ञात्योर्ढक्
+5.1.128	पत्यन्तपुरोहितादिभ्यो यक्	A:यक्	rel=nature_action;last=पति|rel=nature_action;s=पुरोहित	s=गृहपति;rel=nature_action;last=पति	last=देव	पत्यन्तपुरोहितादिभ्योयक्
+5.1.129	प्राणभृज्जातिवयोवचनोद्गात्रादिभ्योऽञ्	A:अञ्	rel=nature_action;tag=animal_species,age_word|rel=nature_action;s=उद्गातृ	s=गज;rel=nature_action;tag=animal_species	tag=place	प्राणभृज्जातिवयोवचनोद्गात्रादिभ्योऽञ्
+5.1.130	हायनान्तयुवादिभ्योऽण्	A:अण्	rel=nature_action;last=हायन|rel=nature_action;s=युवन्	s=द्विहायन;rel=nature_action;last=हायन	last=मास	हायनान्तयुवादिभ्योण्
+5.1.132	योपधाद्गुरूपोत्तमाद्वुञ्	A:वुञ्	rel=nature_action;poly=yes;pen=y;tag=penultimate_heavy	s=सौभाग्य;rel=nature_action;tag=penultimate_heavy	tag=penultimate_light	योपधाद्गुरूपोत्तमाद्वुञ्
+5.1.135	होत्राभ्यश्छः	A:छ	rel=nature_action;tag=hotra_priest	s=होतृ;rel=nature_action;tag=hotra_priest	tag=ordinary_priest	होत्राभ्यश्छः
+5.1.136	ब्रह्मणस्त्वः	A:त्व	rel=nature_action;s=ब्रह्मन्;tag=hotra_priest	s=ब्रह्मन्;rel=nature_action;tag=hotra_priest	tag=abstract_absolute	ब्रह्मणस्त्वः
+5.2.12	समांसमां विजायते	A:ख	rel=bears_in_womb;s=समांसमाम्	s=समांसमाम्;rel=bears_in_womb	rel=born_in	समांसमां विजायते
+5.2.13	अद्यश्वीनाऽवष्टब्धे	F:अद्यश्वीन	rel=near_delivery;s=अद्यश्व	s=अद्यश्व;rel=near_delivery	rel=born_today	अद्यश्वीनावष्टब्धे
+5.2.20	शालीनकौपीने अधृष्टाकार्ययोः	F:शालीन	rel=modest;s=शाला	s=शाला;rel=modest	rel=shameful_action	शालीनकौपीने अधृष्टाकार्ययोः
+5.2.22	साप्तपदीनं सख्यम्	F:साप्तपदीन	rel=friendship;s=सप्तपद	s=सप्तपद;rel=friendship	rel=distance	साप्तपदीनं सख्यम्
+5.2.23	हैयंगवीनं संज्ञायाम्	F:हैयंगवीन	rel=proper_name;s=ह्योगोदोह	s=ह्योगोदोह;rel=proper_name	rel=description	हैयङ्गवीनं संज्ञायाम्
+5.2.27	विनञ्भ्यां नानाञौ नसह	A:ना	rel=not_together;s=वि	s=वि;rel=not_together	rel=together	विनञ्भ्यां नानाञौ नसह
+5.2.60	अध्यायानुवाकयोर्लुक्	D:luk	rel=possession;tag=adhyaya,anuvaka;a=छ	s=अग्नि;rel=possession;tag=adhyaya;a=छ	tag=sukta	अध्यायानुवाकयोर्लुक्
+5.2.66	स्वाङ्गेभ्यः प्रसिते	A:कन्	rel=takes_care;tag=body_part	s=हस्त;rel=takes_care;tag=body_part	tag=property	स्वाङ्गेभ्यः प्रसिते
+5.2.71	ब्राह्मणकोष्णिके संज्ञायाम्	F:ब्राह्मणक	rel=proper_name;s=ब्राह्मण	s=ब्राह्मण;rel=proper_name	rel=description	ब्राह्मणकोष्णिके संज्ञायाम्
+5.2.74	अनुकाभिकाभीकः कमिता	F:अनुक	rel=fond_of;s=अनु	s=अनु;rel=fond_of	rel=motion	अनुकाभिकाभीकः कमिता
+5.2.77	तावतिथं ग्रहणमिति लुग्वा	A:कन्	rel=acquired_after_n_attempts;tag=ordinal	s=तृतीय;rel=acquired_after_n_attempts;tag=ordinal	tag=cardinal	तावतिथं ग्रहणमिति लुग्वा
+5.2.78	स एषां ग्रामणीः	A:कन्	rel=leader_of;case=nominative	s=ग्राम;rel=leader_of;case=nominative	case=locative	स एषां ग्रामणीः
+5.2.79	शृङ्खलमस्य बन्धनं करभे	A:कन्	rel=fetter_of_young_camel;s=शृङ्खल	s=शृङ्खल;rel=fetter_of_young_camel	rel=fetter_of_horse	शृङ्खलमस्य बन्धनं करभे
+5.2.81	कालप्रयोजनाद्रोगे	A:कन्	rel=disease;tag=time,cause,effect	s=शीत;rel=disease;tag=cause	tag=medicine	कालप्रयोजनाद्रोगे
+5.2.82	तदस्मिन्नन्नं प्राये संज्ञायाम्‌	A:कन्	rel=principal_food;case=nominative;tag=food;tag=proper_name	s=ओदन;rel=principal_food;case=nominative;tag=food,proper_name	tag=food,description	तदस्मिन्नन्नं प्राये संज्ञायाम् ॥
+5.2.83	कुल्माषादञ्	A:अञ्	rel=principal_food;tag=proper_name;s=कुल्माष	s=कुल्माष;rel=principal_food;tag=proper_name	tag=description	कुल्माषादञ्
+5.2.84	श्रोत्रियंश्छन्दोऽधीते	F:श्रोत्रिय	rel=studied_chhandas;s=छन्दस्	s=छन्दस्;rel=studied_chhandas	rel=teaches_chhandas	श्रोत्रियंश्छन्दोऽधीते
+5.2.85	श्राद्धमनेन भुक्तमिनिठनौ	A:इनि,A:ठन्	rel=eaten_by;s=श्राद्ध	s=श्राद्ध;rel=eaten_by	s=भोजन	श्राद्धमनेन भुक्तमिनिठनौ
+5.2.86	पूर्वादिनिः	A:इनि	rel=formerly_done_by;s=पूर्व	s=पूर्व;rel=formerly_done_by	rel=done_today	पूर्वादिनिः
+5.2.87	सपूर्वाच्च	A:इनि	rel=formerly_done_by;last=पूर्व;tag=compound	s=कृतपूर्व;rel=formerly_done_by;last=पूर्व;tag=compound	tag=simple	सपूर्वाच्च
+5.2.88	इष्टादिभ्यश्च	A:इनि	rel=done_by;s=इष्ट	s=इष्ट;rel=done_by	s=कृत	इष्टादिभ्यश्च
+5.2.89	छन्दसि परिपन्थिपरिपरिणौ पर्यवस्थातरि	F:परिपन्थिन्	rel=antagonist;reg=vedic;s=परिपथ	s=परिपथ;rel=antagonist;reg=vedic	reg=classical	छन्दसि परिपन्थिपरिपरिणौ पर्यवस्थातरि
+5.2.90	अनुपद्यन्वेष्टा	F:अनुपदिन्	rel=searcher;s=अनुपद	s=अनुपद;rel=searcher	rel=leader	अनुपद्यन्वेष्टा
+5.2.92	क्षेत्रियच् परक्षेत्रे चिकित्स्यः	F:क्षेत्रिय	rel=curable_in_other_body;s=क्षेत्र	s=क्षेत्र;rel=curable_in_other_body	rel=field	क्षेत्रियच् परक्षेत्रे चिकित्स्यः
+5.2.93	इन्द्रियमिन्द्रलिंगमिन्द्रदृष्टमिन्द्रसृष्टमिन्द्रजुष्टम्इन्द्रदत्तमिति वा	F:इन्द्रिय	rel=indras_sign,seen_by_indra,created_by_indra,liked_by_indra,given_by_indra;s=इन्द्र	s=इन्द्र;rel=indras_sign	rel=descendant	इन्द्रियमिन्द्रलिङ्गमिन्द्रदृष्टमिन्द्रसृष्टमिन्द्रजुष्टमिन्द्रदत्तमिति वा
+5.2.111	काण्डाण्डादीरन्नीरचौ	A:ईरन्	rel=possession;s=काण्ड	s=काण्ड;rel=possession	s=अण्ड	काण्डाण्डादीरन्नीरचौ
+5.2.113	दन्तशिखात्‌ संज्ञायाम्	A:वलच्	rel=possession;tag=proper_name;s=दन्त,शिखा	s=दन्त;rel=possession;tag=proper_name	tag=description	दन्तशिखात्संज्ञायाम्
+5.2.116	व्रीह्यादिभ्यश्च	A:इनि,A:ठन्,A:मतुप्	rel=possession;s=व्रीहि	s=व्रीहि;rel=possession	s=गो	व्रीह्यादिभ्यश्च
+5.2.118	एकगोपूर्वाट्ठञ् नित्यम्	A:ठञ्	rel=possession;first=एक,गो;tag=compound	s=एकधन;rel=possession;first=एक;tag=compound	first=द्वि	एकगोपूर्वाट्ठञ् नित्यम्
+5.2.119	शतसहस्रान्ताच्च निष्कात्‌	A:ठञ्	rel=possession;first=निष्क;last=शत,सहस्र	s=निष्कशत;rel=possession;first=निष्क;last=शत	first=पण	शतसहस्रान्ताच्च निष्कात्
+5.2.124	वाचो ग्मिनिः	A:ग्मिनि	rel=possession;s=वाच्	s=वाच्;rel=possession	s=मनस्	वाचो ग्मिनिः
+5.2.125	आलजाटचौ बहुभाषिणि	A:आलच्,A:आटच्	rel=talkative;s=वाच्	s=वाच्;rel=talkative	rel=ordinary_possession	आलजाटचौ बहुभाषिणि
+5.2.126	स्वामिन्नैश्वर्ये	F:स्वामिन्	rel=lordship;s=स्व	s=स्व;rel=lordship	rel=ordinary_possession	स्वामिन्नैश्वर्ये
+5.2.127	अर्शआदिभ्योऽच्	A:अच्	rel=possession;s=अर्शस्	s=अर्शस्;rel=possession	s=वाच्	अर्शआदिभ्योऽच्
+5.2.128	द्वंद्वोपतापगर्ह्यात्‌ प्राणिस्थादिनिः	A:इनि	rel=possession;tag=in_living_being;kind=dvandva|rel=possession;tag=in_living_being;tag=disease,fault	s=वात;rel=possession;tag=in_living_being,disease	tag=inanimate,disease	द्वन्द्वोपतापगर्ह्यात्प्राणिस्थादिनिः
+5.2.129	वातातिसाराभ्यां कुक् च	G:कुक्	rel=possession;s=वात,अतिसार;next=इनि	s=वात;rel=possession;next=इनि	next=मतुप्	वातातिसाराभ्यां कुक् च
+5.2.130	वयसि पूरणात्‌	A:इनि	rel=age;tag=ordinal	s=तृतीय;rel=age;tag=ordinal	tag=cardinal	वयसि पूरणात्
+5.2.131	सुखादिभ्यश्च	A:इनि	rel=possession;s=सुख	s=सुख;rel=possession	s=वाच्	सुखादिभ्यश्च
+5.2.132	धर्मशीलवर्णान्ताच्च	A:इनि	rel=possession;last=धर्म,शील,वर्ण	s=सत्यशील;rel=possession;last=शील	last=गुण	धर्मशीलवर्णान्ताच्च
+5.2.133	हस्ताज्जातौ	A:इनि	rel=possession;s=हस्त;tag=genus	s=हस्त;rel=possession;tag=genus	tag=individual	हस्ताज्जातौ
+5.2.134	वर्णाद्ब्रह्मचारिणि	A:इनि	rel=possession;s=वर्ण;tag=brahmacarin	s=वर्ण;rel=possession;tag=brahmacarin	tag=householder	वर्णाद्ब्रह्मचारिणि
+5.2.135	पुष्करादिभ्यो देशे	A:इनि	rel=possession;s=पुष्कर;tag=locality	s=पुष्कर;rel=possession;tag=locality	tag=person	पुष्करादिभ्यो देशे
+5.2.138	कंशंभ्यां बभयुस्तितुतयसः	A:ब,A:भ,A:युस्,A:ति,A:तु,A:त,A:यस्	rel=possession;s=कम्,शम्	s=शम्;rel=possession	s=बल	कंशंभ्यां बभयुस्तितुतयसः
+5.2.139	तुन्दिवलिवटेर्भः	A:भ	rel=possession;s=तुन्दि,वलि,वटि	s=तुन्दि;rel=possession	s=बल	तुन्दिवलिवटेर्भः
+5.2.140	अहंशुभमोर्युस्	A:युस्	rel=possession;s=अहम्,शुभम्	s=अहम्;rel=possession	s=बल	अहंशुभमोर्युस्
+5.3.5	एतदोऽश्	S:अश्	rel=pragdisiya;s=एतद्;tag=next_pragdisiya	s=एतद्;rel=pragdisiya;tag=next_pragdisiya;next=तसिल्	tag=next_other	एतदोश्
+5.3.8	तसेश्च	Q:तसिल्	rel=pragdisiya;tag=kim,sarvanama,bahu;a=तस्	s=किम्;rel=pragdisiya;tag=kim;a=तस्	a=था	तसेश्च
+5.3.17	अधुना	F:अधुना	rel=present_time;s=इदम्	s=इदम्;rel=present_time	rel=past_time	अधुना
+5.3.20	तयोर्दार्हिलौ च च्छन्दसि	A:दा	rel=time;reg=vedic;s=इदम्	s=इदम्;rel=time;reg=vedic	reg=classical	तयोर्दार्हिलौ चच्छन्दसि
+5.3.21	अनद्यतने र्हिलन्यतरस्याम्	A:र्हिल्?	rel=non_current_day;case=locative;tag=kim,sarvanama,bahu	s=किम्;rel=non_current_day;case=locative;tag=kim	case=ablative	अनद्यतने र्हिलन्यतरस्याम्
+5.3.26	था हेतौ च च्छन्दसि	A:था	rel=cause;reg=vedic;s=किम्	s=किम्;rel=cause;reg=vedic	reg=classical	था हेतौ चच्छन्दसि
+5.3.30	अञ्चेर्लुक्	D:luk	rel=direction;tag=ends_anc;a=अस्ताति	s=प्राञ्च्;rel=direction;tag=ends_anc;a=अस्ताति	a=तसिल्	अञ्चेर्लुक्
+5.3.31	उपर्युपरिष्टात्‌	F:उपरि,F:उपरिष्टात्	rel=above;s=उपरि	s=उपरि;rel=above	rel=below	उपर्युपरिष्टात्
+5.3.32	पश्चात्‌	F:पश्चात्	rel=behind;s=पश्च	s=पश्च;rel=behind	rel=before	पश्चात्
+5.3.33	पश्च पश्चा च च्छन्दसि	F:पश्च,F:पश्चा	rel=behind;s=पश्च;reg=vedic	s=पश्च;rel=behind;reg=vedic	reg=classical	पश्च पश्चा चच्छन्दसि
+5.3.34	उत्तराधरदक्षिणादातिः	A:आति	rel=direction;s=उत्तर,अधर,दक्षिण	s=उत्तर;rel=direction	s=पूर्व	उत्तराधरदक्षिणादातिः
+5.3.36	दक्षिणादाच्	A:आच्	rel=direction;s=दक्षिण;case!=ablative	s=दक्षिण;rel=direction;case=locative	case=ablative	दक्षिणादाच्
+5.3.37	आहि च दूरे	A:आहि	rel=direction;s=दक्षिण;tag=distant;case!=ablative	s=दक्षिण;rel=direction;tag=distant;case=locative	tag=near	आहि च दूरे
+5.3.38	उत्तराच्च	A:आच्,A:आहि	rel=direction;s=उत्तर;tag=distant;case!=ablative	s=उत्तर;rel=direction;tag=distant;case=locative	tag=near	उत्तराच्च
+5.3.39	पूर्वाधरावराणामसि पुरधवश्चैषाम्‌	AS:असि>पुर्	rel=direction;s=पूर्व	s=पूर्व;rel=direction	s=उत्तर	पूर्वाधरावराणामसि पुरधवश्चैषाम्
+5.3.40	अस्ताति च	S:पुर्	rel=direction;s=पूर्व;next=अस्ताति	s=पूर्व;rel=direction;next=अस्ताति	next=आति	अस्ताति च
+5.3.41	विभाषाऽवरस्य	S:अव्?	rel=direction;s=अवर;next=अस्ताति	s=अवर;rel=direction;next=अस्ताति	next=आति	विभाषाऽवरस्य
+5.3.43	अधिकरणविचाले च	A:धा	rel=changed_distribution;tag=numeral	s=द्वि;rel=changed_distribution;tag=numeral	tag=direction	अधिकरणविचाले च
+5.3.48	पूरणाद्भागे तीयादन्	A:अन्	rel=fraction;tag=ordinal;tail=tīya	s=तृतीय;rel=fraction;tag=ordinal	s=चतुर्थ	पूरणाद्भागे तीयादन्
+5.3.50	षष्ठाष्टमाभ्यां ञ च	A:ञ,A:अन्	rel=fraction;s=षष्ठ,अष्टम;reg=classical	s=षष्ठ;rel=fraction;reg=classical	reg=vedic	षष्ठाष्टमाभ्यां ञ च
+5.3.51	मानपश्वङ्गयोः कन्लुकौ च	A:कन्	rel=fraction_of_measure;s=षष्ठ	s=षष्ठ;rel=fraction_of_measure	rel=fraction_of_animal_part	मानपश्वङ्गयोः कन्लुकौ च
+5.3.56	तिङश्च	A:तमप्	rel=surpassing;tag=finite_verb	s=गच्छति;rel=surpassing;tag=finite_verb	tag=noun	तिङश्च
+5.3.59	तुश्छन्दसि	A:ईयसुन्,A:इष्ठन्	rel=comparative_superlative;reg=vedic;tail=tu	s=कर्तु;rel=comparative_superlative;reg=vedic	reg=classical	तुश्छन्दसि
+5.3.65	विन्मतोर्लुक्	D:luk	rel=comparative_superlative;a=विन्,मत्,विनि,मतुप्;next=ईयसुन्,इष्ठन्	s=धनवत्;rel=comparative_superlative;a=मत्;next=ईयसुन्	next=तरप्	विन्मतोर्लुक्
+5.3.72	कस्य च दः	R:k>d	tag=indeclinable;next=अकच्;end=k;rel=diminutive	s=प्राक्;rel=diminutive;tag=indeclinable;next=अकच्	next=कन्	कस्य च दः
+5.3.73	अज्ञाते	A:क	rel=unknown;tag=non_sarvanama_nominal	s=नर;rel=unknown;tag=non_sarvanama_nominal	rel=known	अज्ञाते
+5.3.74	कुत्सिते	A:क	rel=contempt;tag=non_sarvanama_nominal	s=नर;rel=contempt;tag=non_sarvanama_nominal	rel=praise	कुत्सिते
+5.3.76	अनुकम्पायाम्	A:क	rel=compassion;tag=non_sarvanama_nominal	s=नर;rel=compassion;tag=non_sarvanama_nominal	rel=contempt	अनुकम्पायाम्
+5.3.77	नीतौ च तद्युक्तात्‌	A:क	rel=courteous_compassion;tag=non_sarvanama_nominal	s=नर;rel=courteous_compassion;tag=non_sarvanama_nominal	rel=contempt	नीतौ च तद्युक्तात्
+5.3.78	बह्वचो मनुष्यनाम्नष्ठज्वा	A:ठच्?	rel=compassion,courteous_compassion;tag=human_name;poly=yes	s=देवदत्त;rel=compassion;tag=human_name	s=राम	बह्वचो मनुष्यनाम्नष्ठज्वा
+5.3.79	घनिलचौ च	A:घन्,A:इलच्	rel=compassion,courteous_compassion;tag=human_name;poly=yes	s=देवदत्त;rel=compassion;tag=human_name	s=राम	घनिलचौ च
+5.3.80	प्राचामुपादेरडज्वुचौ च	A:अडच्,A:वुच्	rel=compassion,courteous_compassion;tag=human_name;tag=eastern_grammar;first=उप	s=उपदेवदत्त;rel=compassion;tag=human_name,eastern_grammar;first=उप	tag=human_name,northern_grammar	प्राचामुपादेरडज्वुचौ च
+5.3.85	अल्पे	A:क	rel=small_quantity;tag=non_sarvanama_nominal	s=धन;rel=small_quantity;tag=non_sarvanama_nominal	rel=large_quantity	अल्पे
+5.3.97	संज्ञायां च	A:कन्	rel=image_or_likeness;tag=proper_name	s=देव;rel=image_or_likeness;tag=proper_name	tag=description	संज्ञायां च
+5.3.98	लुम्मनुष्ये	D:lup	rel=image_or_likeness;tag=human;a=कन्	s=देव;rel=image_or_likeness;tag=human;a=कन्	tag=animal	लुम्मनुष्ये
+5.3.99	जीविकाऽर्थे चापण्ये	D:lup	rel=image_or_likeness;tag=livelihood;tag=not_for_sale;a=कन्	s=देव;rel=image_or_likeness;tag=livelihood,not_for_sale;a=कन्	tag=livelihood,for_sale	जीविकार्थे चापण्ये
+5.3.100	देवपथादिभ्यश्च	D:lup	rel=image_or_likeness;s=देवपथ;a=कन्	s=देवपथ;rel=image_or_likeness;a=कन्	s=देव	देवपथादिभ्यश्च
+5.3.104	द्रव्यं च भव्ये	F:द्रव्य	rel=beautiful;s=द्रु	s=द्रु;rel=beautiful	rel=material	द्रव्यं च भव्ये
+5.3.106	समासाच्च तद्विषयात्‌	A:छ	rel=likeness;tag=compound_in_likeness_sense	s=सिंहसदृश;rel=likeness;tag=compound_in_likeness_sense	tag=ordinary_compound	समासाच्च तद्विषयात्
+5.3.111	प्रत्नपूर्वविश्वेमात्थाल् छन्दसि	A:थाल्	rel=likeness;reg=vedic;s=प्रत्न,पूर्व,विश्व,इम,इदम्	s=पूर्व;rel=likeness;reg=vedic	reg=classical	प्रत्नपूर्वविश्वेमात्थाल् छन्दसि
+5.3.112	पूगाञ्ञ्योऽग्रामणीपूर्वात्‌	A:ञ्य	rel=unchanged_sense;tag=horde;tag=not_leader_derived	s=पूग;rel=unchanged_sense;tag=horde,not_leader_derived	tag=horde,leader_derived	पूगाञ् ञ्योऽग्रामणीपूर्वात्
+5.3.113	व्रातच्फञोरस्त्रियाम्	A:ञ्य	rel=unchanged_sense;g=masculine;tag=wild_band|rel=unchanged_sense;g=masculine;a=च्फञ्	s=व्रात;rel=unchanged_sense;g=masculine;tag=wild_band	g=feminine	व्रातच्फञोरस्त्रियाम्
+5.4.3	स्थूलादिभ्यः प्रकारवचने कन्	A:कन्	rel=manner;s=स्थूल	s=स्थूल;rel=manner	s=दीर्घ	स्थूलादिभ्यः प्रकारवचने कन्
+5.4.5	न सामिवचने	X:कन्	rel=manner;tag=participle_kta;tag=first_half	s=सामिकृत;rel=manner;tag=participle_kta,first_half	tag=participle_kta,first_whole	न सामिवचने
+5.4.8	विभाषा अञ्चेरदिक्स्त्रियाम्	A:ख?	rel=unchanged_sense;tag=ends_anc;tag=not_feminine_direction	s=प्राञ्च्;rel=unchanged_sense;tag=ends_anc,not_feminine_direction	tag=ends_anc,feminine_direction	विभाषाञ्चेरदिक्स्त्रियाम्
+5.4.9	जात्यन्ताच्छ बन्धुनि	A:छ	rel=appropriateness;last=जात	s=देशजात;rel=appropriateness;last=जात	last=स्थान	जात्यन्ताच्छ बन्धुनि
+5.4.10	स्थानान्ताद्विभाषा सस्थानेनेति चेत्‌	A:छ?	rel=equal_place;last=स्थान	s=सस्थान;rel=equal_place;last=स्थान	last=जात	स्थानान्ताद्विभाषा सस्थानेनेति चेत्
+5.4.12	अमु च च्छन्दसि	A:अमु	rel=non_material_degree;reg=vedic;tag=comparative_or_superlative;tag=eligible_kim_or_indeclinable_or_verb	s=किम्;rel=non_material_degree;reg=vedic;tag=comparative_or_superlative,eligible_kim_or_indeclinable_or_verb	reg=classical	अमु, च च्छन्दसि
+5.4.15	अणिनुणः	A:अण्	rel=unchanged_sense;a=इनुण्	s=कारिन्;rel=unchanged_sense;a=इनुण्	a=इनि	अणिनुणः
+5.4.20	विभाषा बहोर्धाऽविप्रकृष्टकाले	A:धा?	rel=repeated_action;s=बहु;tag=proximate_time	s=बहु;rel=repeated_action;tag=proximate_time	tag=distant_time	विभाषा बहोर्द्धाऽविप्रकृष्टकाले
+5.4.27	देवात्तल्	A:तल्	rel=unchanged_sense;s=देव	s=देव;rel=unchanged_sense	s=मनुष्य	देवात्तल्
+5.4.28	अवेः कः	A:क	rel=unchanged_sense;s=अवि	s=अवि;rel=unchanged_sense	s=अज	अवेः, कः
+5.4.29	यावादिभ्यः कन्	A:कन्	rel=unchanged_sense;s=याव	s=याव;rel=unchanged_sense	s=अवि	यावादिभ्यः कन्
+5.4.30	लोहितान्मणौ	A:कन्	rel=unchanged_sense;s=लोहित;tag=gem	s=लोहित;rel=unchanged_sense;tag=gem	tag=metal	लोहितान्मणौ
+5.4.31	वर्णे चानित्ये	A:कन्	rel=unchanged_sense;s=लोहित;tag=temporary_color	s=लोहित;rel=unchanged_sense;tag=temporary_color	tag=permanent_color	वर्णे चानित्ये
+5.4.32	रक्ते	A:कन्	rel=unchanged_sense;s=लोहित;tag=dyed_red	s=लोहित;rel=unchanged_sense;tag=dyed_red	tag=natural_red	रक्ते
+5.4.33	कालाच्च	A:कन्	rel=unchanged_sense;s=काल;tag=temporary_color,dyed	s=काल;rel=unchanged_sense;tag=temporary_color	tag=permanent_color	कालाच्च
+5.4.34	विनयादिभ्यष्ठक्	A:ठक्	rel=unchanged_sense;s=विनय	s=विनय;rel=unchanged_sense	s=धन	विनयादिभ्यष्ठक्
+5.4.35	वाचो व्याहृतार्थायाम्	A:ठक्	rel=spoken_message_purport;s=वाच्	s=वाच्;rel=spoken_message_purport	rel=ordinary_speech	वाचो व्याहृतार्थायाम्
+5.4.36	तद्युक्तात्‌ कर्मणोऽण्	A:अण्	rel=commissioned_work;s=कर्मन्	s=कर्मन्;rel=commissioned_work	rel=ordinary_action	तद्युक्तात्कर्मणोऽण्
+5.4.37	ओषधेरजातौ	A:अण्	rel=unchanged_sense;s=ओषधि;tag=non_species	s=ओषधि;rel=unchanged_sense;tag=non_species	tag=species	ओषधेरजातौ
+5.4.38	प्रज्ञादिभ्यश्च	A:अण्	rel=unchanged_sense;s=प्रज्ञ	s=प्रज्ञ;rel=unchanged_sense	s=धन	प्रज्ञादिभ्यश्च
+5.4.40	सस्नौ प्रशंसायाम्	A:स,A:स्न	rel=excellence;s=मृद्	s=मृद्;rel=excellence	rel=ordinary_quality	सस्नौ प्रशंसायाम्
+5.4.42	बह्वल्पार्थाच्छस् कारकादन्यतरस्याम्	A:शस्?	rel=quantity;tag=much,little;tag=karaka	s=बहु;rel=quantity;tag=much,karaka	tag=much,non_karaka	बह्वल्पार्थाच्छस्कारकादन्यतरस्याम्
+5.4.46	अतिग्रहाव्यथनक्षेपेष्वकर्तरि तृतीयायाः	A:तसि	rel=excel,not_yield,blame;case=instrumental;tag=non_agent	s=गुण;rel=excel;case=instrumental;tag=non_agent	tag=agent	अतिग्रहाव्यथनक्षेपेष्वकर्त्तरि तृतीयायाः
+5.4.47	हीयमानपापयोगाच्च	A:तसि?	rel=associated_with_hiya_or_papa;case=instrumental;tag=non_agent	s=धन;rel=associated_with_hiya_or_papa;case=instrumental;tag=non_agent	tag=agent	हीयमानपापयोगाच्च
+5.4.48	षष्ठ्या व्याश्रये	A:तसि?	rel=faction;case=genitive	s=देव;rel=faction;case=genitive	case=locative	षष्ठ्या व्याश्रये
+5.4.49	रोगाच्चापनयने	A:तसि?	rel=healing;case=genitive;tag=disease	s=ज्वर;rel=healing;case=genitive;tag=disease	tag=health	रोगाच्चापनयने
+5.4.53	अभिविधौ सम्पदा च	A:साति	rel=total_transformation;tag=cvi_meaning;root=सम्पद्	s=अग्नि;rel=total_transformation;tag=cvi_meaning;root=सम्पद्	root=गम्	अभिविधौ संपदा च
+5.4.54	तदधीनवचने	A:साति	rel=dependent_on;tag=master;root=कृ,भू,अस्,सम्पद्	s=राजन्;rel=dependent_on;tag=master;root=कृ	root=गम्	तदधीनवचने
+5.4.69	न पूजनात्‌	X:समासान्त	rel=unchanged_sense;tag=compound;tag=first_praise	s=सुपुरुष;rel=unchanged_sense;tag=compound,first_praise	tag=compound,first_reproach	न पूजनात्
+5.4.71	नञस्तत्पुरुषात्‌	X:समासान्त	rel=unchanged_sense;kind=tatpurusa;tag=first_negative;last=राजन्	s=अराजन्;rel=unchanged_sense;kind=tatpurusa;tag=first_negative;last=राजन्	tag=first_praise	नञस्तत्पुरुषात्
+5.4.94	अनोऽश्मायस्सरसाम् जातिसंज्ञयोः	A:टच्	rel=unchanged_sense;kind=tatpurusa;last=अनस्,अश्मन्,अयस्,सरस्;tag=genus,proper_name	s=देवसरस्;rel=unchanged_sense;kind=tatpurusa;last=सरस्;tag=proper_name	tag=description	अनोश्मायस्सरसां जातिसंज्ञयोः
+5.4.102	द्वित्रिभ्यामञ्जलेः	A:टच्	rel=unchanged_sense;kind=dvigu;first=द्वि,त्रि;last=अञ्जलि	s=द्व्यञ्जलि;rel=unchanged_sense;kind=dvigu;first=द्वि;last=अञ्जलि	first=चतुर्	द्वित्रिभ्यामञ्जलेः
+5.4.157	वन्दिते भ्रातुः	X:कप्	rel=praised;kind=bahuvrihi;last=भ्रातृ	s=सुभ्रातृ;rel=praised;kind=bahuvrihi;last=भ्रातृ	rel=reproach	वन्दिते भ्रातुः
+5.4.158	ऋतश्छन्दसि	X:कप्	rel=unchanged_sense;kind=bahuvrihi;reg=vedic;end=ṛ	s=सुपितृ;rel=unchanged_sense;kind=bahuvrihi;reg=vedic	reg=classical	ऋतश्छन्दसि
+5.4.159	नाडीतन्त्र्योः स्वाङ्गे	X:कप्	rel=unchanged_sense;kind=bahuvrihi;last=नाडी,तन्त्री;tag=body_part	s=दीर्घनाडी;rel=unchanged_sense;kind=bahuvrihi;last=नाडी;tag=body_part	tag=instrument	नाडीतन्त्र्योः स्वाङ्गे
