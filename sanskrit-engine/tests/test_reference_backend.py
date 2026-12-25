@@ -10,13 +10,15 @@ from unittest.mock import patch
 from sanskrit_engine.catalogue import coverage, load
 from sanskrit_engine.coverage_map import HANDLERS
 from sanskrit_engine.reference_backend import (
-    ReferenceEngine, Step, Derivation, validate_witnesses, witness_data,
+    ReferenceEngine, Step, Derivation, validate_witnesses, witness_data, source_alignment,
 )
 
-from sanskrit_engine.rust_reference import RUST_ENV, is_rust_request, check_request
+from sanskrit_engine.rust_reference import (RUST_ENV, CURRENT_RUST_ENV, is_rust_request,
+    is_current_rust_request, reference_backend_name, check_request, RustReplay)
 
 HAS_REFERENCE = find_spec("vidyut") is not None
 HAS_RUST = bool(os.environ.get(RUST_ENV)) and HAS_REFERENCE
+HAS_CURRENT = bool(os.environ.get(CURRENT_RUST_ENV)) and HAS_REFERENCE
 
 BHU = dict(kind="tinanta", root="BU", gana="Bhvadi", lakara="Lat",
            prayoga="Kartari", purusha="Prathama", vacana="Eka")
@@ -30,28 +32,29 @@ class ReferenceLedgerTests(unittest.TestCase):
         native = set(HANDLERS)
         reference = set(rules)
         self.assertEqual(len(native), 95)
-        self.assertEqual(len(reference), 1711)
-        self.assertEqual(len(reference - native), 1662)
+        self.assertEqual(len(reference), 1984)
+        self.assertEqual(len(reference - native), 1935)
         self.assertEqual(len(reference & native), 49)
-        self.assertEqual(len(cases), 1174)
+        self.assertEqual(len(cases), 1396)
         self.assertLessEqual(reference, {s.id for s in load()})
         self.assertEqual(set(cases), {row["case_id"] for row in rules.values()})
         changed = {k for k, row in rules.items() if row["event_kind"] == "changed_terms"}
-        self.assertEqual(len(changed - native), 1396)
+        self.assertEqual(len(changed - native), 1614)
         c = coverage()
         self.assertEqual(c["without_mapped_handler"], 3888)
         self.assertEqual(c["reference_rust_rules"], 834)
         self.assertEqual(c["reference_python_rules"], 877)
-        self.assertEqual(c["combined_mapped_rules"], 1757)
-        self.assertEqual(c["without_either_mapping"], 2226)
-        self.assertEqual(sum(ch["combined_mapped"] for ch in c["chapters"].values()), 1757)
-        self.assertEqual(sum(ch["without_either_mapping"] for ch in c["chapters"].values()), 2226)
+        self.assertEqual(c["reference_current_rules"], 273)
+        self.assertEqual(c["combined_mapped_rules"], 2030)
+        self.assertEqual(c["without_either_mapping"], 1953)
+        self.assertEqual(sum(ch["combined_mapped"] for ch in c["chapters"].values()), 2030)
+        self.assertEqual(sum(ch["without_either_mapping"] for ch in c["chapters"].values()), 1953)
 
     def test_snapshot_immutable_to_callers(self):
         cases, rules = witness_data()
         cases.clear()
         rules.clear()
-        self.assertEqual(len(witness_data()[1]), 1711)
+        self.assertEqual(len(witness_data()[1]), 1984)
 
     def test_other_rule_sources_are_not_counted(self):
         d = Derivation("a", (Step("Varttika", "1.1.1", ("a",)),
@@ -137,18 +140,18 @@ class ReferenceEngineTests(unittest.TestCase):
 class RustLedgerTests(unittest.TestCase):
     def test_rust_extension_is_separate_and_append_only(self):
         cases, rules = witness_data()
-        rust = {rid for rid,row in rules.items() if is_rust_request(cases[row["case_id"]])}
+        rust = {rid for rid,row in rules.items() if reference_backend_name(cases[row["case_id"]]) == "rust"}
         self.assertEqual(len(rust), 834)
         self.assertFalse(rust & set(HANDLERS))
         self.assertEqual(sum(rules[rid]["event_kind"] == "changed_terms" for rid in rust), 707)
-        self.assertEqual(sum(is_rust_request(req) for req in cases.values()), 713)
+        self.assertEqual(sum(reference_backend_name(req) == "rust" for req in cases.values()), 713)
         for req in cases.values():
             if is_rust_request(req):
                 check_request(req)
         # Provenance is tied to the selected request, not inferred from a test name.
         path = Path(__file__).parents[1] / "sanskrit_engine/data/reference_witnesses.json"
-        meta = json.loads(path.read_text())["rust_surveys"][-1]
-        self.assertEqual(set(meta["case_tests"]), {key for key,req in cases.items() if is_rust_request(req)})
+        meta = json.loads(path.read_text())["rust_surveys"][0]
+        self.assertEqual(set(meta["case_tests"]), {key for key,req in cases.items() if reference_backend_name(req) == "rust"})
         self.assertEqual(meta["upstream_integration_tests_passed"], 3096)
         self.assertFalse(meta["observed_not_replayed_ids"])
 
@@ -165,10 +168,10 @@ class RustReferenceTests(unittest.TestCase):
         self.engine = ReferenceEngine()
         self.addCleanup(self.engine.close)
 
-    def test_replay_full_union(self):
-        self.assertEqual(validate_witnesses(self.engine), {
-            "rules":1711,"cases":1174,"changed_terms":1436,
-            "unchanged_or_initial_terms":275,
+    def test_replay_original_rust_union(self):
+        self.assertEqual(validate_witnesses(self.engine, backend="rust"), {
+            "rules":834,"cases":713,"changed_terms":707,
+            "unchanged_or_initial_terms":127,
         })
 
     def test_upapada_and_compound_rules_execute(self):
@@ -181,3 +184,51 @@ class RustReferenceTests(unittest.TestCase):
             with ReferenceEngine() as engine:
                 with self.assertRaisesRegex(RuntimeError,"not configured"):
                     engine.derive_for_rule("3.2.1")
+
+
+class CurrentLedgerTests(unittest.TestCase):
+    def test_current_provenance_and_collation(self):
+        cases, rules = witness_data()
+        ids = {rid for rid,row in rules.items() if is_current_rust_request(cases[row["case_id"]])}
+        self.assertEqual(len(ids),273)
+        self.assertEqual(sum(rules[r]["event_kind"]=="changed_terms" for r in ids),218)
+        self.assertFalse(ids & set(HANDLERS))
+        path = Path(__file__).parents[1] / "sanskrit_engine/data/reference_witnesses.json"
+        meta = json.loads(path.read_text())["rust_surveys"][-1]
+        self.assertEqual(meta["upstream_integration_tests_passed"],3456)
+        self.assertEqual(meta["exact_text_new_ids"],228)
+        self.assertEqual(len(meta["reviewed_orthographic_new_ids"]),45)
+        self.assertEqual(set(meta["case_tests"]),{k for k,r in cases.items() if is_current_rust_request(r)})
+        self.assertFalse(meta["replay_failures"])
+        # Explicit lexical pair is accepted; similar unreviewed variants fail closed.
+        self.assertEqual(source_alignment("1.3.13","BAvakarmmaRoH","BAvakarmaRoH"),"reviewed_orthographic_variant")
+        self.assertIsNone(source_alignment("1.3.13","BAvakarmmaRoH","BAvakarmaRaH"))
+        self.assertIsNone(source_alignment("9.9.9","BAvakarmmaRoH","BAvakarmaRoH"))
+        self.assertEqual(source_alignment("1.1.1"," a b ","ab"),"exact")
+
+    def test_missing_current_executable_fails_closed(self):
+        with patch.dict(os.environ,{CURRENT_RUST_ENV:""}):
+            with self.assertRaisesRegex(RuntimeError,"not configured"):
+                RustReplay(current=True)
+
+
+@unittest.skipUnless(HAS_CURRENT,"set KHAGOLA_VIDYUT_CURRENT_REPLAY to verify current Rust witnesses")
+class CurrentReferenceTests(unittest.TestCase):
+    def test_current_replay_all(self):
+        self.assertEqual(validate_witnesses(backend="rust_current"),{
+            "rules":273,"cases":222,"changed_terms":218,"unchanged_or_initial_terms":55,
+        })
+
+    def test_version_isolation(self):
+        cases,rules=witness_data()
+        req=cases[next(r["case_id"] for r in rules.values() if is_current_rust_request(cases[r["case_id"]]))]
+        with RustReplay(current=True) as replay:
+            bad=dict(req,kind=req["kind"].replace("rust_current_","rust_",1))
+            with self.assertRaisesRegex(ValueError,"revision"):
+                replay.derive(bad)
+
+    @unittest.skipUnless(HAS_RUST,"both Rust revisions required")
+    def test_replay_all_three_backends(self):
+        self.assertEqual(validate_witnesses(),{
+            "rules":1984,"cases":1396,"changed_terms":1654,"unchanged_or_initial_terms":330,
+        })

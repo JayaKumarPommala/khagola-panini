@@ -123,17 +123,23 @@ def _argument(p, req):
 class ReferenceEngine:
     """Explicit opt-in to the pinned backend; does not change native dispatch."""
 
-    def __init__(self, rust_executable=None):
+    def __init__(self, rust_executable=None, current_rust_executable=None):
         self._rust_executable = rust_executable
         self._rust = None
+        self._current_rust_executable = current_rust_executable
+        self._rust_current = None
         self._p = _backend()
         self._engine = self._p.Vyakarana(log_steps=True, is_chandasi=False,
                                          use_svaras=False, nlp_mode=False)
 
     def derive(self, request):
-        from .rust_reference import RustReplay, is_rust_request, check_request
+        from .rust_reference import RustReplay, is_rust_request, is_current_rust_request, check_request
         if is_rust_request(request):
             check_request(request)
+            if is_current_rust_request(request):
+                if self._rust_current is None:
+                    self._rust_current = RustReplay(self._current_rust_executable, current=True)
+                return self._rust_current.derive(request)
             if self._rust is None:
                 self._rust = RustReplay(self._rust_executable)
             return self._rust.derive(request)
@@ -146,6 +152,9 @@ class ReferenceEngine:
         if self._rust is not None:
             self._rust.close()
             self._rust = None
+        if self._rust_current is not None:
+            self._rust_current.close()
+            self._rust_current = None
 
     def __enter__(self):
         return self
@@ -169,9 +178,34 @@ class ReferenceEngine:
 
 
 def _normalized(text):
-    # Ignore layout characters only. Spelling and content variants are not
-    # guessed equivalent: mismatches are excluded from mapped coverage.
+    # Ignore layout characters only. Orthographic variants are handled by
+    # the separate explicit per-ID source_alignment gate.
     return re.sub(r"\s+|[\u200c\u200d]", "", unicodedata.normalize("NFC", text))
+
+
+@lru_cache(maxsize=1)
+def _collated_pairs():
+    """Explicit per-ID reviewed orthographic pairs; never fuzzy normalization."""
+    import csv
+    resource = files("sanskrit_engine").joinpath("data/source_collation.tsv")
+    with resource.open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    pairs = {r["rule_id"]:r for r in rows}
+    if len(pairs) != len(rows) or any(
+            not r["reason"] or r["catalogue_slp1"] == r["upstream_slp1"]
+            for r in rows):
+        raise ValueError("invalid reviewed source collation")
+    return pairs
+
+
+def source_alignment(rule_id, catalogue_slp1, upstream_slp1):
+    a, b = _normalized(catalogue_slp1), _normalized(upstream_slp1)
+    if a == b:
+        return "exact"
+    row = _collated_pairs().get(rule_id)
+    if row and (a,b) == (row["catalogue_slp1"],row["upstream_slp1"]):
+        return "reviewed_orthographic_variant"
+    return None
 
 
 @lru_cache(maxsize=1)
@@ -205,23 +239,23 @@ def validate_witnesses(engine=None, *, backend="all"):
     independent philological proof. May raise on a single missing witness.
     """
     from .catalogue import load
-    if backend not in {"all", "python", "rust"}:
+    if backend not in {"all", "python", "rust", "rust_current"}:
         raise ValueError("unknown verification backend")
-    from .rust_reference import is_rust_request
+    from .rust_reference import reference_backend_name
     if engine is None:
         with ReferenceEngine() as local:
             return validate_witnesses(local, backend=backend)
     from vidyut.lipi import Scheme, transliterate
     cases, rules = witness_data()
     cases = {key: req for key, req in cases.items() if backend == "all" or
-             (is_rust_request(req) == (backend == "rust"))}
+             reference_backend_name(req) == backend}
     rules = {rid: row for rid, row in rules.items() if row["case_id"] in cases}
     results = {key: {d.fingerprint: d for d in engine.derive(req)} for key, req in cases.items()}
     text = {s.id: s.text for s in load()}
     counts = {"rules": len(rules), "cases": len(cases), "changed_terms": 0,
               "unchanged_or_initial_terms": 0}
     for rid, row in rules.items():
-        if _normalized(transliterate(text[rid], Scheme.Devanagari, Scheme.Slp1)) != _normalized(row["source_slp1"]):
+        if not source_alignment(rid, transliterate(text[rid], Scheme.Devanagari, Scheme.Slp1), row["source_slp1"]):
             raise ValueError(f"source text mismatch for {rid}")
         d = results[row["case_id"]].get(row["branch_sha256"])
         if d is None or d.text != row["output_slp1"]:
@@ -249,7 +283,7 @@ def main():
     r.add_argument("rule_id")
     r.add_argument("--request", help="override default witness with a JSON request")
     v = sub.add_parser("verify")
-    v.add_argument("--backend", choices=("all", "python", "rust"), default="all")
+    v.add_argument("--backend", choices=("all", "python", "rust", "rust_current"), default="all")
     args = p.parse_args()
     with ReferenceEngine() as engine:
         if args.command == "verify":

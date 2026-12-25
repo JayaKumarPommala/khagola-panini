@@ -17,8 +17,8 @@ from vidyut.lipi import Scheme, transliterate
 
 from sanskrit_engine.catalogue import load
 from sanskrit_engine.coverage_map import HANDLERS
-from sanskrit_engine.reference_backend import Derivation, ReferenceEngine, Step, _normalized
-from sanskrit_engine.rust_reference import is_rust_request, check_request
+from sanskrit_engine.reference_backend import Derivation, ReferenceEngine, Step, _normalized, source_alignment
+from sanskrit_engine.rust_reference import is_rust_request, is_current_rust_request, check_request
 from sanskrit_engine.tripadi import rule_key
 
 SOURCE_SHA = "f2ff798707e8b8ea20dd5cf20a7bbcc4b849f0ab4d726a0a4af890ef87b7e87c"
@@ -53,7 +53,7 @@ def _events(derivations, allowed):
     return events
 
 
-def extend(source, capture, test_log, old_dir, dest):
+def extend(source, capture, test_log, old_dir, dest, *, current=False, probes=()):
     if _hash(source) != SOURCE_SHA:
         raise ValueError("pinned source checksum mismatch")
     log = test_log.read_text(encoding="utf-8")
@@ -75,8 +75,9 @@ def extend(source, capture, test_log, old_dir, dest):
     with source.open(encoding="utf-8", newline="") as f:
         source_text = dict((k,z) for k,z in csv.reader(f, delimiter="\t") if k != "code")
     catalogue = {s.id: s.text for s in load()}
-    same = {k for k,v in catalogue.items() if k in source_text and
-            _normalized(transliterate(v, Scheme.Devanagari, Scheme.Slp1)) == _normalized(source_text[k])}
+    alignment = {k:source_alignment(k,transliterate(v, Scheme.Devanagari, Scheme.Slp1),source_text[k])
+                 for k,v in catalogue.items() if k in source_text}
+    same = {k for k,v in alignment.items() if v == "exact" or (current and v == "reviewed_orthographic_variant")}
     allowed = same - before
     bits = {rid: 1 << i for i,rid in enumerate(sorted(allowed, key=rule_key))}
 
@@ -87,14 +88,28 @@ def extend(source, capture, test_log, old_dir, dest):
     captured = 0
     admitted = 0
     types = Counter()
-    for line in capture.open(encoding="utf-8"):
-        record = json.loads(line)
-        captured += 1
-        if record["test"] not in passing:
-            continue
+
+    def records():
+        for line in capture.open(encoding="utf-8"):
+            yield json.loads(line), False
+        for probe_file in probes:
+            for line in probe_file.open(encoding="utf-8"):
+                row = json.loads(line)
+                row["test"] = probe_file.stem + ":" + row["test"]
+                yield row, True
+    probe_records = 0
+    for record, probe in records():
+        if probe:
+            probe_records += 1
+        else:
+            captured += 1
+            if record["test"] not in passing:
+                continue
+            admitted += 1
         req = record["request"]
         check_request(req)
-        admitted += 1
+        if is_current_rust_request(req) != current:
+            raise ValueError("capture from wrong reference revision")
         types[req["kind"]] += 1
         branches = _derivations(record)
         unmatched.update(s.rule for b in branches for s in b.steps
@@ -129,11 +144,12 @@ def extend(source, capture, test_log, old_dir, dest):
     new_cases = {}
     case_tests = {}
     replay_failures = set()
-    next_id = max((int(k[1:]) for k in cases if k.startswith("X") and k[1:].isdigit()), default=0)
+    prefix = "Y" if current else "X"
+    next_id = max((int(k[1:]) for k in cases if k.startswith(prefix) and k[1:].isdigit()), default=0)
     with ReferenceEngine() as engine:
         for req, test, captured_events in selected:
             next_id += 1
-            case = f"X{next_id:04}"
+            case = f"{prefix}{next_id:04}"
             actual = {b.fingerprint: b for b in engine.derive(req)}
             new_cases[case] = req
             case_tests[case] = test
@@ -156,13 +172,16 @@ def extend(source, capture, test_log, old_dir, dest):
     assert set(new_cases) & set(cases) == set()
     changed = sum(r["event_kind"] == "changed_terms" for r in new_rows.values())
     meta = {
-        "source_tag": "py-0.4.0",
-        "archive_sha256": ARCHIVE_SHA,
+        "source_tag": "b93b06f6e82f3205fa0ab7a3fc648171616a7fe6" if current else "py-0.4.0",
+        "archive_sha256": "111f6883da1e421b5e190e7f458bea7271a6c0fd29898565eb8b4df438641cde" if current else ARCHIVE_SHA,
         "sutrapatha_sha256": SOURCE_SHA,
         "upstream_integration_tests_passed": int(summary[1]),
         "upstream_integration_tests_ignored": int(summary[2]),
         "captured_records": captured,
         "passing_test_records": admitted,
+        "probe_records": probe_records,
+        "exact_text_new_ids": sum(alignment[rid]=="exact" for rid in new_rows),
+        "reviewed_orthographic_new_ids": sorted([rid for rid in new_rows if alignment[rid]=="reviewed_orthographic_variant"],key=rule_key),
         "request_kinds": dict(sorted(types.items())),
         "new_ids_observed": len(seen),
         "new_ids_replayed": len(new_rows),
@@ -198,5 +217,7 @@ if __name__ == "__main__":
     p.add_argument("test_log", type=Path)
     p.add_argument("old_dir", type=Path)
     p.add_argument("destination", type=Path)
+    p.add_argument("--current", action="store_true")
+    p.add_argument("--probes", type=Path, nargs="*", default=[])
     a = p.parse_args()
-    extend(a.source,a.capture,a.test_log,a.old_dir,a.destination)
+    extend(a.source,a.capture,a.test_log,a.old_dir,a.destination,current=a.current,probes=a.probes)

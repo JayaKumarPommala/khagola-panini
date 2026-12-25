@@ -50,6 +50,12 @@ jobs:
           cd "$RUNNER_TEMP/upstream/vidyut-py-0.4.0"
           CARGO_PROFILE_RELEASE_DEBUG=0 cargo +1.85.1 build -p vidyut-prakriya --example khagola_replay --release --locked
           echo "KHAGOLA_VIDYUT_RUST_REPLAY=$PWD/target/release/examples/khagola_replay" >> "$GITHUB_ENV"
+          cd "$GITHUB_WORKSPACE/sanskrit-engine"
+          curl --fail --location https://codeload.github.com/ambuda-org/vidyut/tar.gz/b93b06f6e82f3205fa0ab7a3fc648171616a7fe6 -o "$RUNNER_TEMP/vidyut-current.tar.gz"
+          python tools/prepare_vidyut_current.py "$RUNNER_TEMP/vidyut-current.tar.gz" "$RUNNER_TEMP/upstream"
+          cd "$RUNNER_TEMP/upstream/vidyut-b93b06f6e82f3205fa0ab7a3fc648171616a7fe6"
+          CARGO_PROFILE_RELEASE_DEBUG=0 cargo +1.85.1 build -p vidyut-prakriya --example khagola_replay --release --locked
+          echo "KHAGOLA_VIDYUT_CURRENT_REPLAY=$PWD/target/release/examples/khagola_replay" >> "$GITHUB_ENV"
         working-directory: sanskrit-engine
       - run: python -m unittest discover -s tests -v
         working-directory: sanskrit-engine

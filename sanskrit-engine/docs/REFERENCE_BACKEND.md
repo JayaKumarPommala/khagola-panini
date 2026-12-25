@@ -1,7 +1,7 @@
 # Pāṇini reference execution and witness mapping (0.22.0)
 
 This document records the first, Python-interface mapping milestone.
-For current v0.23.0 coverage and the full Rust replay setup see
+For the earlier v0.23.0 coverage and the tagged Rust replay setup see
 [RUST_REFERENCE_BACKEND.md](RUST_REFERENCE_BACKEND.md). Counts below are historical.
 
 ## Scope and trust boundary
@@ -161,3 +161,5 @@ are separate milestones. The retained traces can serve as regression
 fixtures for that native work, but they do not automatically synthesize
 the missing conditions, anuvṛtti, semantic licensing, optional paths,
 precedence or textual adjudication.
+
+For v0.24.0 and the additional pinned Rust revision see [current reference report](CURRENT_REFERENCE_BACKEND.md).

@@ -70,8 +70,9 @@ def coverage():
     from .coverage_map import HANDLERS
     from .reference_backend import witness_data
     cases, reference = witness_data()
-    from .rust_reference import is_rust_request
-    rust_ids = {rid for rid,row in reference.items() if is_rust_request(cases[row["case_id"]])}
+    from .rust_reference import reference_backend_name
+    rust_ids = {rid for rid,row in reference.items() if reference_backend_name(cases[row["case_id"]]) == "rust"}
+    current_ids = {rid for rid,row in reference.items() if reference_backend_name(cases[row["case_id"]]) == "rust_current"}
     ids = {s.id for s in load()}
     unknown = set(HANDLERS) - ids
     if unknown:
@@ -90,8 +91,9 @@ def coverage():
     return {"catalogue":len(ids),"bounded_handler_rules":len(HANDLERS),
             "without_mapped_handler":len(ids)-len(HANDLERS),
             "reference_witnessed_rules": len(reference),
-            "reference_python_rules":len(reference)-len(rust_ids),
+            "reference_python_rules":len(reference)-len(rust_ids)-len(current_ids),
             "reference_rust_rules":len(rust_ids),
+            "reference_current_rules":len(current_ids),
             "reference_new_rules":len(set(reference)-set(HANDLERS)),
             "reference_term_change_rules":sum(r["event_kind"]=="changed_terms" for r in reference.values()),
             "reference_overlap_native":len(overlap),
@@ -118,18 +120,19 @@ def main():
     elif args.command == "coverage":
         if args.all:
             from .coverage_map import HANDLERS
-            from .reference_backend import witness_data
+            from .reference_backend import witness_data, _collated_pairs
             cases, reference = witness_data()
-            from .rust_reference import is_rust_request
-            print("rule_id\tstatus\thandler\treference_status\treference_witness\treference_event\tcombined_status\treference_backend")
+            from .rust_reference import reference_backend_name
+            print("rule_id\tstatus\thandler\treference_status\treference_witness\treference_event\tcombined_status\treference_backend\treference_source_alignment")
             for s in load():
                 ref = reference.get(s.id, {})
                 native = s.id in HANDLERS
                 combined = "both" if native and ref else "native" if native else "reference" if ref else "unmapped"
-                backend = ("rust" if is_rust_request(cases[ref["case_id"]]) else "python") if ref else ""
+                backend = reference_backend_name(cases[ref["case_id"]]) if ref else ""
+                alignment = ("reviewed_orthographic_variant" if s.id in _collated_pairs() else "exact") if ref else ""
                 print(s.id, "bounded" if native else "unmapped",
                       HANDLERS.get(s.id,""), "witnessed" if ref else "unmapped",
-                      ref.get("case_id",""), ref.get("event_kind",""), combined, backend, sep="\t")
+                      ref.get("case_id",""), ref.get("event_kind",""), combined, backend, alignment, sep="\t")
         else:
             print(json.dumps(coverage(),ensure_ascii=False,indent=2))
     else:

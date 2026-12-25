@@ -183,3 +183,13 @@ Read the [Rust reference setup and evidence](docs/RUST_REFERENCE_BACKEND.md)
 and [remaining-rule audit](docs/REMAINING_RULES.tsv). Full verification uses
 a locally built, pinned Rust replay executable in addition to the optional
 Python reference wheel; no automatic fallback or native-handler claim.
+
+
+## Version 0.24.0 — current Rust reference revision
+
+273 further unique IDs replayed (228 exact-text, 45 explicitly collated
+orthographic variants), giving **2,030 / 3,983 (50.97%)** combined
+coverage. 1,953 remain pending; native bounded coverage stays at 95.
+151 local tests passed. The 500-ID target was not met in this batch.
+The new protocol-2 bridge is opt-in and separate from the tagged Rust
+and Python backends. See [current reference report](docs/CURRENT_REFERENCE_BACKEND.md).
