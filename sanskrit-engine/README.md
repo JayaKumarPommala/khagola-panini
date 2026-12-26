@@ -317,3 +317,7 @@ explicit-context families. All 3,983 catalogue IDs retain native mappings.
 composed arbitrary derivation remains incomplete. See
 [coordinator notes](docs/DERIVATION_COORDINATOR_035.md) and
 [per-rule dispatch ledger](docs/COORDINATOR_COVERAGE.tsv).
+
+## Integration checkpoint 0.36.0
+
+All 3,983 IDs now have a registered dispatch endpoint: 3,680 original row IDs, 14 new state projections and 289 typed specialized queries. These queries preserve native results without treating invocation as rule application. See [Run 6](docs/DERIVATION_COORDINATOR_036.md) and [audit](docs/SPECIALIZED_ADAPTER_AUDIT.tsv). Full automatic derivation remains open.

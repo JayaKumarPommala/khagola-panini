@@ -1,14 +1,14 @@
 rule_id	native_mapping	coordinator_dispatch	family	qualification
-1.1.1	designations.designation: vṛddhi in the supported vowel inventory	specialized_adapter_pending	designations	existing specialized handler; coordinator adapter not yet registered
-1.1.2	designations.designation: guṇa in the supported vowel inventory	specialized_adapter_pending	designations	existing specialized handler; coordinator adapter not yet registered
-1.1.3	metarules.grade_ik: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.4	designations.grade_before: block grade when root deletion before ārdhadhātuka is established	specialized_adapter_pending	designations	existing specialized handler; coordinator adapter not yet registered
-1.1.5	designations.grade_before: block grade before kit, git or ṅit suffixes	specialized_adapter_pending	designations	existing specialized handler; coordinator adapter not yet registered
-1.1.6	designations.grade_before: block grade for dīdhī, vevī and the iṭ augment	specialized_adapter_pending	designations	existing specialized handler; coordinator adapter not yet registered
-1.1.7	metarules.consonant_clusters: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.8	metarules.nasal_designation: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.9	metarules.savarna_pair: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.10	metarules.savarna_pair: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
+1.1.1	designations.designation: vṛddhi in the supported vowel inventory	specialized_typed_query	designations	typed native invocation; not an automatic state edit
+1.1.2	designations.designation: guṇa in the supported vowel inventory	specialized_typed_query	designations	typed native invocation; not an automatic state edit
+1.1.3	metarules.grade_ik: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.4	designations.grade_before: block grade when root deletion before ārdhadhātuka is established	specialized_typed_query	designations	typed native invocation; not an automatic state edit
+1.1.5	designations.grade_before: block grade before kit, git or ṅit suffixes	specialized_typed_query	designations	typed native invocation; not an automatic state edit
+1.1.6	designations.grade_before: block grade for dīdhī, vevī and the iṭ augment	specialized_typed_query	designations	typed native invocation; not an automatic state edit
+1.1.7	metarules.consonant_clusters: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.8	metarules.nasal_designation: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.9	metarules.savarna_pair: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.10	metarules.savarna_pair: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.1.11	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.12	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.13	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -19,7 +19,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 1.1.18	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.19	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.1.20	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-1.1.21	meta_029.single_edges: bounded grammatical instruction	specialized_adapter_pending	meta_029	existing specialized handler; coordinator adapter not yet registered
+1.1.21	meta_029.single_edges: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
 1.1.22	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.23	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.24	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
@@ -42,35 +42,35 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 1.1.41	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.42	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.43	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-1.1.44	metarules.optional_instruction: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.45	metarules.samprasarana: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.46	augments.attach: place ṭit and kit augments	specialized_adapter_pending	augments	existing specialized handler; coordinator adapter not yet registered
-1.1.47	augments.attach: place mit augment after final vowel	specialized_adapter_pending	augments	existing specialized handler; coordinator adapter not yet registered
-1.1.48	metarules.ec_shortening: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.49	metarules.instruction_target: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.50	metarules.closest_substitute: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.51	metarules.grade_ik: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
+1.1.44	metarules.optional_instruction: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.45	metarules.samprasarana: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.46	augments.attach: place ṭit and kit augments	specialized_state_projection	augments	state-owned explicit local projection
+1.1.47	augments.attach: place mit augment after final vowel	specialized_state_projection	augments	state-owned explicit local projection
+1.1.48	metarules.ec_shortening: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.49	metarules.instruction_target: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.50	metarules.closest_substitute: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.51	metarules.grade_ik: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.1.52	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.53	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-1.1.54	metarules.replace_initial: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
+1.1.54	metarules.replace_initial: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.1.55	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-1.1.56	metarules.retained_features: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.57	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_adapter_pending	meta_029	existing specialized handler; coordinator adapter not yet registered
-1.1.58	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_adapter_pending	meta_029	existing specialized handler; coordinator adapter not yet registered
-1.1.59	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_adapter_pending	meta_029	existing specialized handler; coordinator adapter not yet registered
-1.1.60	metarules.lopa: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.61	metarules.lopa: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.62	metarules.affix_effect: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.63	metarules.affix_effect: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.64	positions.ti: final vowel and following phonemes	specialized_adapter_pending	positions	existing specialized handler; coordinator adapter not yet registered
-1.1.65	positions.upadha: penultimate phoneme	specialized_adapter_pending	positions	existing specialized handler; coordinator adapter not yet registered
-1.1.66	metarules.instruction_target: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.67	metarules.instruction_target: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.68	metarules.expression_matches: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.69	metarules.eligible_savarna: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.70	metarules.tapara: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.71	metarules.pratyahara: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.1.72	metarules.ending_target: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
+1.1.56	metarules.retained_features: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.57	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+1.1.58	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+1.1.59	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+1.1.60	metarules.lopa: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.61	metarules.lopa: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.62	metarules.affix_effect: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.63	metarules.affix_effect: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.64	positions.ti: final vowel and following phonemes	specialized_typed_query	positions	typed native invocation; not an automatic state edit
+1.1.65	positions.upadha: penultimate phoneme	specialized_typed_query	positions	typed native invocation; not an automatic state edit
+1.1.66	metarules.instruction_target: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.67	metarules.instruction_target: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.68	metarules.expression_matches: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.69	metarules.eligible_savarna: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.70	metarules.tapara: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.71	metarules.pratyahara: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.72	metarules.ending_target: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.1.73	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.74	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.75	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -100,37 +100,37 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 1.2.24	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.2.25	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.2.26	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-1.2.27	metarules.vowel_quantity: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.2.28	metarules.vowel_quantity: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.2.29	metarules.accent_designation: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.2.30	metarules.accent_designation: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.2.31	metarules.accent_designation: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.2.32	metarules.svarita_initial: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
+1.2.27	metarules.vowel_quantity: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.2.28	metarules.vowel_quantity: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.2.29	metarules.accent_designation: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.2.30	metarules.accent_designation: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.2.31	metarules.accent_designation: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.2.32	metarules.svarita_initial: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.2.33	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.34	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.35	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 1.2.36	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.37	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.38	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-1.2.39	meta_028.accent_run: bounded grammatical instruction	specialized_adapter_pending	meta_028	existing specialized handler; coordinator adapter not yet registered
-1.2.40	meta_028.sannatara: bounded grammatical instruction	specialized_adapter_pending	meta_028	existing specialized handler; coordinator adapter not yet registered
-1.2.41	metarules.aprkta: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
+1.2.39	meta_028.accent_run: bounded grammatical instruction	specialized_typed_query	meta_028	typed native invocation; not an automatic state edit
+1.2.40	meta_028.sannatara: bounded grammatical instruction	specialized_typed_query	meta_028	typed native invocation; not an automatic state edit
+1.2.41	metarules.aprkta: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.2.42	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-1.2.43	metarules.upasarjana: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
+1.2.43	metarules.upasarjana: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.2.44	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
-1.2.45	samjna.pratipadika: meaningful non-root non-affix	specialized_adapter_pending	samjna	existing specialized handler; coordinator adapter not yet registered
-1.2.46	samjna.pratipadika: kṛt, taddhita and compounds	specialized_adapter_pending	samjna	existing specialized handler; coordinator adapter not yet registered
+1.2.45	samjna.pratipadika: meaningful non-root non-affix	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
+1.2.46	samjna.pratipadika: kṛt, taddhita and compounds	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
 1.2.47	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.2.48	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.2.49	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.50	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 1.2.51	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 1.2.52	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
-1.2.53	meta_030.conventional_features: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
-1.2.54	meta_030.conventional_derivation: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
-1.2.55	meta_030.evaluate_yoga_hypothesis: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
-1.2.56	meta_030.conventional_meaning: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
-1.2.57	meta_030.usage_meaning: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
+1.2.53	meta_030.conventional_features: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+1.2.54	meta_030.conventional_derivation: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+1.2.55	meta_030.evaluate_yoga_hypothesis: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+1.2.56	meta_030.conventional_meaning: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+1.2.57	meta_030.usage_meaning: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
 1.2.58	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.59	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.60	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -142,22 +142,22 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 1.2.66	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.67	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.68	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-1.2.69	meta_030.mixed_gender_retention: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
+1.2.69	meta_030.mixed_gender_retention: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
 1.2.70	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.71	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.72	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.73	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 1.3.1	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-1.3.2	it_rules.identify: declared nasalized vowels	specialized_adapter_pending	it_rules	existing specialized handler; coordinator adapter not yet registered
-1.3.3	it_rules.identify: final consonant in a typed instruction	specialized_adapter_pending	it_rules	existing specialized handler; coordinator adapter not yet registered
-1.3.4	it_rules.identify: retain final tusma in vibhakti	specialized_adapter_pending	it_rules	existing specialized handler; coordinator adapter not yet registered
-1.3.5	it_rules.identify: initial ñi, ṭu, ḍu in a typed dhātu	specialized_adapter_pending	it_rules	existing specialized handler; coordinator adapter not yet registered
-1.3.6	it_rules.identify: initial ṣ of a suffix	specialized_adapter_pending	it_rules	existing specialized handler; coordinator adapter not yet registered
-1.3.7	it_rules.identify: initial cuṭū of a suffix with explicit retention	specialized_adapter_pending	it_rules	existing specialized handler; coordinator adapter not yet registered
-1.3.8	it_rules.identify: initial laśaku of a suffix excluding taddhita	specialized_adapter_pending	it_rules	existing specialized handler; coordinator adapter not yet registered
-1.3.9	affixes.strip_markers: deletion of designated it sounds	specialized_adapter_pending	affixes	existing specialized handler; coordinator adapter not yet registered
-1.3.10	metarules.yathasamkhya: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.3.11	meta_028.adhikara_marked: bounded grammatical instruction	specialized_adapter_pending	meta_028	existing specialized handler; coordinator adapter not yet registered
+1.3.2	it_rules.identify: declared nasalized vowels	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.3	it_rules.identify: final consonant in a typed instruction	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.4	it_rules.identify: retain final tusma in vibhakti	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.5	it_rules.identify: initial ñi, ṭu, ḍu in a typed dhātu	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.6	it_rules.identify: initial ṣ of a suffix	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.7	it_rules.identify: initial cuṭū of a suffix with explicit retention	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.8	it_rules.identify: initial laśaku of a suffix excluding taddhita	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.9	affixes.strip_markers: deletion of designated it sounds	specialized_typed_query	affixes	typed native invocation; not an automatic state edit
+1.3.10	metarules.yathasamkhya: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.3.11	meta_028.adhikara_marked: bounded grammatical instruction	specialized_typed_query	meta_028	typed native invocation; not an automatic state edit
 1.3.12	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.3.13	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.3.14	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -240,8 +240,8 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 1.3.91	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.3.92	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.3.93	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-1.4.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
-1.4.2	paribhasha.equal_strength_pair: bounded explicit-context operation	specialized_adapter_pending	paribhasha	existing specialized handler; coordinator adapter not yet registered
+1.4.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
+1.4.2	paribhasha.equal_strength_pair: bounded explicit-context operation	specialized_typed_query	paribhasha	typed native invocation; not an automatic state edit
 1.4.3	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.4	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.5	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
@@ -249,53 +249,53 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 1.4.7	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.8	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.9	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-1.4.10	samjna.weight: short vowel without cluster	specialized_adapter_pending	samjna	existing specialized handler; coordinator adapter not yet registered
-1.4.11	samjna.weight: vowel before cluster	specialized_adapter_pending	samjna	existing specialized handler; coordinator adapter not yet registered
-1.4.12	samjna.weight: long vowel	specialized_adapter_pending	samjna	existing specialized handler; coordinator adapter not yet registered
-1.4.13	samjna.anga: prescribed suffix base	specialized_adapter_pending	samjna	existing specialized handler; coordinator adapter not yet registered
-1.4.14	samjna.pada: final suP or tiṄ	specialized_adapter_pending	samjna	existing specialized handler; coordinator adapter not yet registered
+1.4.10	samjna.weight: short vowel without cluster	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
+1.4.11	samjna.weight: vowel before cluster	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
+1.4.12	samjna.weight: long vowel	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
+1.4.13	samjna.anga: prescribed suffix base	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
+1.4.14	samjna.pada: final suP or tiṄ	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
 1.4.15	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.16	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.17	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.18	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.19	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.20	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
-1.4.21	samjna.number_tag: literal plural	specialized_adapter_pending	samjna	existing specialized handler; coordinator adapter not yet registered
-1.4.22	samjna.number_tag: literal dual or singular	specialized_adapter_pending	samjna	existing specialized handler; coordinator adapter not yet registered
-1.4.23	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
-1.4.24	karaka.designate: stable reference at separation	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.25	karaka.designate: cause of fear	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.26	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.27	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.28	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.29	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.30	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.31	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.32	karaka.designate: intended recipient	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.33	karaka.designate: pleased experiencer	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.34	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.35	karaka.designate: creditor in dhṛ construction	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.36	karaka.designate: desired with spṛh	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.37	karaka.designate: target of anger and related predicates	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.38	karaka.designate: prefixed krudh and druh	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.39	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.40	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.41	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.42	karaka.designate: most effective means	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.43	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.44	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.45	karaka.designate: locus of action	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.46	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.47	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.48	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.49	karaka.designate: most desired object	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.50	karaka.designate: unwanted equally connected object	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.51	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.52	karaka.causative_roles: causee in specified root classes	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.53	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.54	karaka.designate: independent doer	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.55	karaka.causative_roles: instigator	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-1.4.56	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+1.4.21	samjna.number_tag: literal plural	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
+1.4.22	samjna.number_tag: literal dual or singular	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
+1.4.23	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
+1.4.24	karaka.designate: stable reference at separation	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.25	karaka.designate: cause of fear	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.26	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.27	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.28	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.29	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.30	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.31	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.32	karaka.designate: intended recipient	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.33	karaka.designate: pleased experiencer	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.34	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.35	karaka.designate: creditor in dhṛ construction	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.36	karaka.designate: desired with spṛh	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.37	karaka.designate: target of anger and related predicates	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.38	karaka.designate: prefixed krudh and druh	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.39	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.40	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.41	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.42	karaka.designate: most effective means	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.43	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.44	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.45	karaka.designate: locus of action	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.46	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.47	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.48	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.49	karaka.designate: most desired object	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.50	karaka.designate: unwanted equally connected object	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.51	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.52	karaka.causative_roles: causee in specified root classes	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.53	contextual_rules.contextual_roles: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.54	karaka.designate: independent doer	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.55	karaka.causative_roles: instigator	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+1.4.56	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 1.4.57	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.58	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.59	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
@@ -322,45 +322,45 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 1.4.80	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.81	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.4.82	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-1.4.83	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
-1.4.84	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.85	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.86	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.87	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.88	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.89	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.90	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.91	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.92	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.93	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.94	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.95	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.96	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-1.4.97	contextual_rules.particle_designation: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
+1.4.83	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
+1.4.84	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.85	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.86	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.87	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.88	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.89	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.90	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.91	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.92	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.93	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.94	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.95	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.96	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+1.4.97	contextual_rules.particle_designation: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
 1.4.98	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.4.99	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.100	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-1.4.101	metarules.ting_designations: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.4.102	metarules.ting_designations: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.4.103	metarules.sup_designations: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.4.104	metarules.ting_designations: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.4.105	metarules.verb_person: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
+1.4.101	metarules.ting_designations: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.102	metarules.ting_designations: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.103	metarules.sup_designations: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.104	metarules.ting_designations: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.105	metarules.verb_person: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.4.106	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
-1.4.107	metarules.verb_person: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.4.108	metarules.verb_person: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.4.109	metarules.speech_boundary: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
-1.4.110	metarules.speech_boundary: bounded explicit-context operation	specialized_adapter_pending	metarules	existing specialized handler; coordinator adapter not yet registered
+1.4.107	metarules.verb_person: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.108	metarules.verb_person: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.109	metarules.speech_boundary: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.4.110	metarules.speech_boundary: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 2.1.1	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.1.2	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
-2.1.3	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+2.1.3	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 2.1.4	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-2.1.5	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+2.1.5	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 2.1.6	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.1.7	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.1.8	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.1.9	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.1.10	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-2.1.11	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+2.1.11	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 2.1.12	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.1.13	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.1.14	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
@@ -371,7 +371,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 2.1.19	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.1.20	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.1.21	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-2.1.22	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+2.1.22	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 2.1.23	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.1.24	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.1.25	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
@@ -460,79 +460,79 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 2.2.36	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.2.37	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.2.38	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-2.3.1	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
-2.3.2	karaka.select_case: unexpressed object	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.3	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.4	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.5	karaka.special_case: continuous extent	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.6	karaka.special_case: completed result and extent	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.7	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.8	contextual_rules.particle_case: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.9	contextual_rules.particle_case: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.10	contextual_rules.particle_case: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.11	contextual_rules.particle_case: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.12	karaka.select_case: motion destination alternatives	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.13	karaka.select_case: recipient	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.14	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.15	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.16	karaka.governed_case: licensed governors	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.17	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.18	karaka.select_case: agent and instrument	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.19	karaka.special_case: subordinate accompaniment	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.20	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.21	karaka.special_case: characteristic of a state	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.22	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.23	karaka.cause_case: ordinary cause	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.24	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.25	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.26	karaka.cause_case: explicit hetu	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.27	karaka.cause_case: pronoun alternative	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.28	karaka.select_case: source	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.29	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.30	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.31	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.32	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.33	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.34	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.35	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.36	karaka.select_case: locus	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.37	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.38	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.39	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.40	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.41	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.42	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.43	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.44	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.45	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.46	karaka.select_case: licensed stem-only nominative	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.47	karaka.special_case: address	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
+2.3.1	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
+2.3.2	karaka.select_case: unexpressed object	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.3	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.4	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.5	karaka.special_case: continuous extent	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.6	karaka.special_case: completed result and extent	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.7	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.8	contextual_rules.particle_case: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.9	contextual_rules.particle_case: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.10	contextual_rules.particle_case: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.11	contextual_rules.particle_case: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.12	karaka.select_case: motion destination alternatives	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.13	karaka.select_case: recipient	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.14	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.15	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.16	karaka.governed_case: licensed governors	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.17	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.18	karaka.select_case: agent and instrument	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.19	karaka.special_case: subordinate accompaniment	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.20	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.21	karaka.special_case: characteristic of a state	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.22	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.23	karaka.cause_case: ordinary cause	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.24	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.25	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.26	karaka.cause_case: explicit hetu	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.27	karaka.cause_case: pronoun alternative	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.28	karaka.select_case: source	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.29	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.30	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.31	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.32	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.33	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.34	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.35	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.36	karaka.select_case: locus	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.37	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.38	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.39	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.40	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.41	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.42	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.43	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.44	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.45	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.46	karaka.select_case: licensed stem-only nominative	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.47	karaka.special_case: address	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
 2.3.48	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.3.49	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-2.3.50	karaka.special_case: residual relation	specialized_adapter_pending	karaka	existing specialized handler; coordinator adapter not yet registered
-2.3.51	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.52	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.53	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.54	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.55	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.56	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.57	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.58	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.59	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.60	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.61	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.62	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.63	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.64	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.65	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.66	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.67	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.68	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.69	contextual_rules.genitive_prohibition: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.70	contextual_rules.genitive_prohibition: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.71	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.72	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
-2.3.73	contextual_rules.specific_cases: bounded explicit-context operation	specialized_adapter_pending	contextual_rules	existing specialized handler; coordinator adapter not yet registered
+2.3.50	karaka.special_case: residual relation	specialized_typed_query	karaka	typed native invocation; not an automatic state edit
+2.3.51	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.52	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.53	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.54	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.55	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.56	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.57	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.58	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.59	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.60	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.61	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.62	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.63	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.64	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.65	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.66	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.67	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.68	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.69	contextual_rules.genitive_prohibition: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.70	contextual_rules.genitive_prohibition: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.71	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.72	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
+2.3.73	contextual_rules.specific_cases: bounded explicit-context operation	specialized_typed_query	contextual_rules	typed native invocation; not an automatic state edit
 2.4.1	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.4.2	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.4.3	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
@@ -551,7 +551,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 2.4.16	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.4.17	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.4.18	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-2.4.19	meta_030.neuter_domain: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
+2.4.19	meta_030.neuter_domain: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
 2.4.20	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.4.21	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.4.22	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -567,7 +567,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 2.4.32	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 2.4.33	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.4.34	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-2.4.35	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+2.4.35	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 2.4.36	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.4.37	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 2.4.38	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
@@ -619,7 +619,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 2.4.84	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 2.4.85	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 3.1.1	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-3.1.2	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+3.1.2	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 3.1.3	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 3.1.4	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 3.1.5	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
@@ -708,11 +708,11 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 3.1.88	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 3.1.89	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 3.1.90	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
-3.1.91	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+3.1.91	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 3.1.92	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 3.1.93	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 3.1.94	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-3.1.95	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+3.1.95	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 3.1.96	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 3.1.97	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 3.1.98	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
@@ -851,7 +851,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 3.2.81	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 3.2.82	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 3.2.83	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-3.2.84	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+3.2.84	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 3.2.85	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 3.2.86	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 3.2.87	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
@@ -901,7 +901,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 3.2.131	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 3.2.132	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 3.2.133	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
-3.2.134	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+3.2.134	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 3.2.135	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 3.2.136	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 3.2.137	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
@@ -1096,7 +1096,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 3.3.138	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 3.3.139	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 3.3.140	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-3.3.141	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+3.3.141	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 3.3.142	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 3.3.143	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 3.3.144	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -1132,11 +1132,11 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 3.3.174	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 3.3.175	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 3.3.176	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-3.4.1	meta_030.temporal_licence: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
+3.4.1	meta_030.temporal_licence: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
 3.4.2	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 3.4.3	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-3.4.4	meta_030.repeated_root: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
-3.4.5	meta_030.coordinated_root: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
+3.4.4	meta_030.repeated_root: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
+3.4.5	meta_030.coordinated_root: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
 3.4.6	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 3.4.7	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 3.4.8	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -1206,9 +1206,9 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 3.4.72	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 3.4.73	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 3.4.74	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
-3.4.75	meta_030.unadi_role_eligible: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
+3.4.75	meta_030.unadi_role_eligible: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
 3.4.76	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-3.4.77	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+3.4.77	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 3.4.78	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 3.4.79	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 3.4.80	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
@@ -1249,9 +1249,9 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 3.4.115	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 3.4.116	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 3.4.117	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
-4.1.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
-4.1.2	meta_028.sup: bounded grammatical instruction	specialized_adapter_pending	meta_028	existing specialized handler; coordinator adapter not yet registered
-4.1.3	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+4.1.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
+4.1.2	meta_028.sup: bounded grammatical instruction	specialized_typed_query	meta_028	typed native invocation; not an automatic state edit
+4.1.3	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 4.1.4	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.1.5	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.1.6	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
@@ -1262,7 +1262,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 4.1.11	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.1.12	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 4.1.13	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
-4.1.14	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+4.1.14	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 4.1.15	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.1.16	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 4.1.17	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
@@ -1324,14 +1324,14 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 4.1.73	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.1.74	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 4.1.75	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
-4.1.76	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+4.1.76	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 4.1.77	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 4.1.78	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 4.1.79	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 4.1.80	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
 4.1.81	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
-4.1.82	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
-4.1.83	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+4.1.82	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
+4.1.83	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 4.1.84	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.1.85	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.1.86	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
@@ -1492,7 +1492,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 4.2.63	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.2.64	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 4.2.65	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
-4.2.66	meta_030.prokta_subject_use: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
+4.2.66	meta_030.prokta_subject_use: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
 4.2.67	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.2.68	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 4.2.69	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -1518,7 +1518,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 4.2.89	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 4.2.90	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.2.91	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
-4.2.92	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+4.2.92	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 4.2.93	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.2.94	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.2.95	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
@@ -1740,7 +1740,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 4.3.166	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 4.3.167	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 4.3.168	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
-4.4.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+4.4.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 4.4.2	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.4.3	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.4.4	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
@@ -1814,7 +1814,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 4.4.72	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.4.73	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 4.4.74	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
-4.4.75	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+4.4.75	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 4.4.76	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 4.4.77	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 4.4.78	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
@@ -1961,7 +1961,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 5.1.75	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 5.1.76	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 5.1.77	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
-5.1.78	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+5.1.78	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 5.1.79	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 5.1.80	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 5.1.81	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
@@ -2003,7 +2003,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 5.1.117	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 5.1.118	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 5.1.119	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
-5.1.120	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+5.1.120	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 5.1.121	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
 5.1.122	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
 5.1.123	native_032.propose: bounded explicit-context proposal	registered	native_032	explicit-context dispatch only; not end-to-end execution
@@ -2160,8 +2160,8 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 5.2.138	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 5.2.139	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 5.2.140	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
-5.3.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
-5.3.2	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+5.3.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
+5.3.2	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 5.3.3	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 5.3.4	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 5.3.5	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
@@ -2278,7 +2278,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 5.3.116	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 5.3.117	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 5.3.118	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
-5.3.119	meta_030.tadraja: bounded grammatical reasoning	specialized_adapter_pending	meta_030	existing specialized handler; coordinator adapter not yet registered
+5.3.119	meta_030.tadraja: bounded grammatical reasoning	specialized_typed_query	meta_030	typed native invocation; not an automatic state edit
 5.4.1	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 5.4.2	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 5.4.3	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
@@ -2346,7 +2346,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 5.4.65	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 5.4.66	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 5.4.67	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
-5.4.68	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
+5.4.68	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
 5.4.69	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
 5.4.70	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 5.4.71	affix_licensing.propose: bounded explicit-context proposal	registered	affix_licensing	explicit-context dispatch only; not end-to-end execution
@@ -2506,26 +2506,26 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.1.65	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.66	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.67	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
-6.1.68	feminine.inflect_ap: singular nominative	specialized_adapter_pending	feminine	existing specialized handler; coordinator adapter not yet registered
-6.1.69	nominal_derivation.derive: short-a address consonant deletion	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
+6.1.68	feminine.inflect_ap: singular nominative	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+6.1.69	nominal_derivation.derive: short-a address consonant deletion	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
 6.1.70	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 6.1.71	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
-6.1.72	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+6.1.72	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 6.1.73	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.74	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 6.1.75	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.76	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
-6.1.77	sandhi.join_tokens: ik before a different vowel	specialized_adapter_pending	sandhi	existing specialized handler; coordinator adapter not yet registered
-6.1.78	sandhi.join_tokens: internal ec before vowel	specialized_adapter_pending	sandhi	existing specialized handler; coordinator adapter not yet registered
+6.1.77	sandhi.join_tokens: ik before a different vowel	specialized_state_projection	sandhi	state-owned explicit local projection
+6.1.78	sandhi.join_tokens: internal ec before vowel	specialized_state_projection	sandhi	state-owned explicit local projection
 6.1.79	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.80	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.81	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.82	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.83	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
-6.1.84	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
-6.1.85	meta_029.joint_edges: bounded grammatical instruction	specialized_adapter_pending	meta_029	existing specialized handler; coordinator adapter not yet registered
-6.1.86	meta_029.joint_view: bounded grammatical instruction	specialized_adapter_pending	meta_029	existing specialized handler; coordinator adapter not yet registered
-6.1.87	sandhi.join_tokens: a/ā before supported ik	specialized_adapter_pending	sandhi	existing specialized handler; coordinator adapter not yet registered
+6.1.84	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
+6.1.85	meta_029.joint_edges: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+6.1.86	meta_029.joint_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+6.1.87	sandhi.join_tokens: a/ā before supported ik	specialized_state_projection	sandhi	state-owned explicit local projection
 6.1.88	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.89	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.90	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
@@ -2539,13 +2539,13 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.1.98	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 6.1.99	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
 6.1.100	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
-6.1.101	sandhi.join_tokens: supported homogeneous vowels	specialized_adapter_pending	sandhi	existing specialized handler; coordinator adapter not yet registered
-6.1.102	nominal_derivation.derive: selected plural endings	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
-6.1.103	nominal_derivation.derive: masculine śas substitution	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
+6.1.101	sandhi.join_tokens: supported homogeneous vowels	specialized_state_projection	sandhi	state-owned explicit local projection
+6.1.102	nominal_derivation.derive: selected plural endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+6.1.103	nominal_derivation.derive: masculine śas substitution	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
 6.1.104	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.105	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.106	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
-6.1.107	nominal_derivation.derive: a-stem accusative singular	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
+6.1.107	nominal_derivation.derive: a-stem accusative singular	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
 6.1.108	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.109	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.110	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
@@ -2573,7 +2573,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.1.132	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.133	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 6.1.134	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
-6.1.135	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+6.1.135	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 6.1.136	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 6.1.137	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.138	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
@@ -2725,7 +2725,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.2.61	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.62	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.63	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
-6.2.64	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+6.2.64	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 6.2.65	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.66	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.67	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
@@ -2753,7 +2753,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.2.89	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.90	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.91	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
-6.2.92	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+6.2.92	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 6.2.93	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.94	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.95	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
@@ -2772,7 +2772,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.2.108	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.109	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.110	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
-6.2.111	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+6.2.111	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 6.2.112	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.113	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.114	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
@@ -2804,7 +2804,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.2.140	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.141	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.142	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
-6.2.143	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+6.2.143	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 6.2.144	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.145	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.146	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
@@ -2861,7 +2861,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.2.197	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 6.2.198	compound_accent.propose: bounded explicit-context proposal	registered	compound_accent	explicit-context dispatch only; not end-to-end execution
 6.2.199	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
-6.3.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+6.3.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 6.3.2	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.3.3	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.3.4	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
@@ -2974,7 +2974,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.3.111	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.3.112	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.3.113	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
-6.3.114	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+6.3.114	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 6.3.115	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.3.116	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.3.117	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
@@ -3000,14 +3000,14 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.3.137	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.3.138	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.3.139	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
-6.4.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+6.4.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 6.4.2	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
-6.4.3	nominal_derivation.derive: genitive plural lengthening	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
+6.4.3	nominal_derivation.derive: genitive plural lengthening	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
 6.4.4	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.5	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 6.4.6	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.7	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
-6.4.8	neuter.inflect_neuter: plural strong stem	specialized_adapter_pending	neuter	existing specialized handler; coordinator adapter not yet registered
+6.4.8	neuter.inflect_neuter: plural strong stem	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
 6.4.9	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 6.4.10	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.11	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
@@ -3021,7 +3021,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.4.19	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.20	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 6.4.21	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
-6.4.22	meta_028.asiddhavat_visible: bounded grammatical instruction	specialized_adapter_pending	meta_028	existing specialized handler; coordinator adapter not yet registered
+6.4.22	meta_028.asiddhavat_visible: bounded grammatical instruction	specialized_typed_query	meta_028	typed native invocation; not an automatic state edit
 6.4.23	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.24	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.25	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
@@ -3045,7 +3045,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.4.43	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.44	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.45	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
-6.4.46	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+6.4.46	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 6.4.47	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.48	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.49	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
@@ -3128,7 +3128,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.4.126	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 6.4.127	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 6.4.128	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
-6.4.129	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+6.4.129	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 6.4.130	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 6.4.131	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 6.4.132	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3183,22 +3183,22 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 7.1.6	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.7	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.8	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
-7.1.9	nominal_derivation.derive: bhis substitution	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
+7.1.9	nominal_derivation.derive: bhis substitution	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
 7.1.10	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
 7.1.11	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.1.12	nominal_derivation.derive: selected a-stem endings	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
-7.1.13	nominal_derivation.derive: dative singular	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
+7.1.12	nominal_derivation.derive: selected a-stem endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.1.13	nominal_derivation.derive: dative singular	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
 7.1.14	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.15	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.16	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.17	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.1.18	feminine.inflect_ap: dual ī	specialized_adapter_pending	feminine	existing specialized handler; coordinator adapter not yet registered
-7.1.19	neuter.inflect_neuter: dual ī	specialized_adapter_pending	neuter	existing specialized handler; coordinator adapter not yet registered
-7.1.20	neuter.inflect_neuter: plural śi	specialized_adapter_pending	neuter	existing specialized handler; coordinator adapter not yet registered
+7.1.18	feminine.inflect_ap: dual ī	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+7.1.19	neuter.inflect_neuter: dual ī	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
+7.1.20	neuter.inflect_neuter: plural śi	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
 7.1.21	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.22	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.23	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.1.24	neuter.inflect_neuter: a-stem singular	specialized_adapter_pending	neuter	existing specialized handler; coordinator adapter not yet registered
+7.1.24	neuter.inflect_neuter: a-stem singular	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
 7.1.25	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.26	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 7.1.27	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3228,7 +3228,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 7.1.51	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 7.1.52	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.53	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.1.54	nominal_derivation.derive and feminine.inflect_ap: genitive plural	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
+7.1.54	nominal_derivation.derive and feminine.inflect_ap: genitive plural	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
 7.1.55	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.56	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 7.1.57	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
@@ -3246,7 +3246,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 7.1.69	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.70	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.71	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.1.72	neuter.inflect_neuter: num in plural	specialized_adapter_pending	neuter	existing specialized handler; coordinator adapter not yet registered
+7.1.72	neuter.inflect_neuter: num in plural	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
 7.1.73	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.74	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 7.1.75	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3368,7 +3368,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 7.2.88	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.2.89	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.2.90	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.2.91	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+7.2.91	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 7.2.92	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.2.93	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.2.94	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3405,7 +3405,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 7.3.7	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.8	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 7.3.9	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
-7.3.10	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+7.3.10	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 7.3.11	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 7.3.12	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 7.3.13	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
@@ -3496,22 +3496,22 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 7.3.98	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.99	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.100	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.3.101	verbs.conjugate: thematic lengthening in first person	specialized_adapter_pending	verbs	existing specialized handler; coordinator adapter not yet registered
-7.3.102	nominal_derivation.derive: selected yañ endings	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
-7.3.103	nominal_derivation.derive: selected jhal plural endings	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
-7.3.104	nominal_derivation.derive: os	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
-7.3.105	feminine.inflect_ap: instrumental singular and os	specialized_adapter_pending	feminine	existing specialized handler; coordinator adapter not yet registered
-7.3.106	feminine.inflect_ap: address singular	specialized_adapter_pending	feminine	existing specialized handler; coordinator adapter not yet registered
+7.3.101	verbs.conjugate: thematic lengthening in first person	specialized_typed_query	verbs	typed native invocation; not an automatic state edit
+7.3.102	nominal_derivation.derive: selected yañ endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.3.103	nominal_derivation.derive: selected jhal plural endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.3.104	nominal_derivation.derive: os	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.3.105	feminine.inflect_ap: instrumental singular and os	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+7.3.106	feminine.inflect_ap: address singular	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
 7.3.107	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.108	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.109	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.110	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.111	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.112	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.3.113	feminine.inflect_ap: selected ṅit endings	specialized_adapter_pending	feminine	existing specialized handler; coordinator adapter not yet registered
+7.3.113	feminine.inflect_ap: selected ṅit endings	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
 7.3.114	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.115	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.3.116	feminine.inflect_ap: locative singular	specialized_adapter_pending	feminine	existing specialized handler; coordinator adapter not yet registered
+7.3.116	feminine.inflect_ap: locative singular	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
 7.3.117	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.118	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.119	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3613,7 +3613,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 7.4.95	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
 7.4.96	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.4.97	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.1.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+8.1.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 8.1.2	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.1.3	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 8.1.4	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -3628,9 +3628,9 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.1.13	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 8.1.14	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 8.1.15	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
-8.1.16	scope_bindings_029.inherited: explicit source-listed scope	specialized_adapter_pending	scope_bindings_029	existing specialized handler; coordinator adapter not yet registered
-8.1.17	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
-8.1.18	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+8.1.16	scope_bindings_029.inherited: explicit source-listed scope	specialized_typed_query	scope_bindings_029	typed native invocation; not an automatic state edit
+8.1.17	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
+8.1.18	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 8.1.19	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 8.1.20	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.1.21	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
@@ -3687,9 +3687,9 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.1.72	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 8.1.73	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 8.1.74	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
-8.2.1	meta_028.purvatrasiddha_visible: bounded grammatical instruction	specialized_adapter_pending	meta_028	existing specialized handler; coordinator adapter not yet registered
-8.2.2	meta_029.final_n_view: bounded grammatical instruction	specialized_adapter_pending	meta_029	existing specialized handler; coordinator adapter not yet registered
-8.2.3	meta_029.mu_visible: bounded grammatical instruction	specialized_adapter_pending	meta_029	existing specialized handler; coordinator adapter not yet registered
+8.2.1	meta_028.purvatrasiddha_visible: bounded grammatical instruction	specialized_typed_query	meta_028	typed native invocation; not an automatic state edit
+8.2.2	meta_029.final_n_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
+8.2.3	meta_029.mu_visible: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
 8.2.4	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 8.2.5	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 8.2.6	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -3725,7 +3725,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.2.36	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.2.37	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.2.38	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.2.39	stop_sandhi.join_stops: bounded pada-final stops	specialized_adapter_pending	stop_sandhi	existing specialized handler; coordinator adapter not yet registered
+8.2.39	stop_sandhi.join_stops: bounded pada-final stops	specialized_state_projection	stop_sandhi	state-owned explicit local projection
 8.2.40	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.2.41	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.2.42	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3752,7 +3752,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.2.63	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.2.64	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.2.65	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.2.66	tripadi.pause_final_s: final s to ru in supported path	specialized_adapter_pending	tripadi	existing specialized handler; coordinator adapter not yet registered
+8.2.66	tripadi.pause_final_s: final s to ru in supported path	specialized_state_projection	tripadi	state-owned explicit local projection
 8.2.67	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
 8.2.68	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.2.69	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3768,7 +3768,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.2.79	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.2.80	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.2.81	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.2.82	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+8.2.82	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 8.2.83	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 8.2.84	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 8.2.85	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -3809,7 +3809,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.3.12	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 8.3.13	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.3.14	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.3.15	tripadi.pause_final_s: final r to visarga at pause	specialized_adapter_pending	tripadi	existing specialized handler; coordinator adapter not yet registered
+8.3.15	tripadi.pause_final_s: final r to visarga at pause	specialized_state_projection	tripadi	state-owned explicit local projection
 8.3.16	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.3.17	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.3.18	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
@@ -3849,15 +3849,15 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.3.52	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 8.3.53	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 8.3.54	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
-8.3.55	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+8.3.55	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 8.3.56	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.3.57	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+8.3.57	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 8.3.58	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.3.59	nominal_derivation.derive: locative plural retroflexion	specialized_adapter_pending	nominal_derivation	existing specialized handler; coordinator adapter not yet registered
+8.3.59	nominal_derivation.derive: locative plural retroflexion	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
 8.3.60	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.3.61	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.3.62	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.3.63	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_adapter_pending	scope_bindings_028	existing specialized handler; coordinator adapter not yet registered
+8.3.63	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_typed_query	scope_bindings_028	typed native invocation; not an automatic state edit
 8.3.64	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
 8.3.65	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.3.66	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3914,8 +3914,8 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.3.117	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.3.118	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 8.3.119	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
-8.4.1	natva.apply_natva: adjacent trigger	specialized_adapter_pending	natva	existing specialized handler; coordinator adapter not yet registered
-8.4.2	natva.apply_natva: permitted intervening sounds	specialized_adapter_pending	natva	existing specialized handler; coordinator adapter not yet registered
+8.4.1	natva.apply_natva: adjacent trigger	specialized_state_projection	natva	state-owned explicit local projection
+8.4.2	natva.apply_natva: permitted intervening sounds	specialized_state_projection	natva	state-owned explicit local projection
 8.4.3	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 8.4.4	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 8.4.5	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
@@ -3950,10 +3950,10 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.4.34	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.4.35	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.4.36	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.4.37	natva.apply_natva: block final n	specialized_adapter_pending	natva	existing specialized handler; coordinator adapter not yet registered
+8.4.37	natva.apply_natva: block final n	specialized_state_projection	natva	state-owned explicit local projection
 8.4.38	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 8.4.39	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.4.40	stop_sandhi.join_stops: dental before palatal stop	specialized_adapter_pending	stop_sandhi	existing specialized handler; coordinator adapter not yet registered
+8.4.40	stop_sandhi.join_stops: dental before palatal stop	specialized_state_projection	stop_sandhi	state-owned explicit local projection
 8.4.41	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.4.42	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.4.43	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3968,7 +3968,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.4.52	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 8.4.53	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.4.54	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.4.55	stop_sandhi.join_stops: supported stops before khar	specialized_adapter_pending	stop_sandhi	existing specialized handler; coordinator adapter not yet registered
+8.4.55	stop_sandhi.join_stops: supported stops before khar	specialized_state_projection	stop_sandhi	state-owned explicit local projection
 8.4.56	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.4.57	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.4.58	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3980,5 +3980,5 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.4.64	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.4.65	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.4.66	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
-8.4.67	meta_029.svarita_after_udatta: bounded grammatical instruction	specialized_adapter_pending	meta_029	existing specialized handler; coordinator adapter not yet registered
+8.4.67	meta_029.svarita_after_udatta: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
 8.4.68	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution

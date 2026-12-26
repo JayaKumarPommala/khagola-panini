@@ -20,6 +20,8 @@ from .augments import attach
 from .paribhasha import Ground, ScopedPrecedence
 from .tripadi import rule_key, is_tripadi
 from .visibility import EditHistory
+from . import specialized_adapters as sa
+from .specialized_adapters import invoke as invoke_specialized, stage_context as specialized_context
 
 class IntegrationError(ValueError): pass
 class UnresolvedDerivation(IntegrationError): pass
@@ -33,7 +35,7 @@ class Definition:
 
 @lru_cache(maxsize=1)
 def registry():
-    """All row-based proposals, including the prior contextual families."""
+    """Row-based and specialized dispatch definitions."""
     index={}
     for mod in (c27,c28,c29,c30,n31,n32,n33,n34,al,ca):
         new=mod in (n31,n32,n33,n34)
@@ -44,11 +46,17 @@ def registry():
             if row.id in index and index[row.id][0].module!=mod.__name__:
                 raise IntegrationError('overlapping rule families: '+row.id)
             index.setdefault(row.id,[]).append(Definition(mod.__name__,row,matcher,executor))
+    for rid,adapter in sa.adapters().items():
+        if rid in index:raise IntegrationError("overlapping specialized rule: "+rid)
+        index[rid]=[Definition(sa.__name__,adapter,None,sa.project)]
     return MappingProxyType({k:tuple(v) for k,v in index.items()})
 
 def inspect_rule(rule, context):
     if rule not in registry():raise IntegrationError('no row-proposal adapter: '+rule)
     module=registry()[rule][0].module
+    if module==sa.__name__:
+        if not isinstance(context,sa.StageContext):raise TypeError('specialized StageContext required; use specialized_adapters.invoke for query')
+        return sa.project(rule,context)
     expected=al.Context if module==al.__name__ else ca.Compound if module==ca.__name__ else Context
     if not isinstance(context,expected):raise TypeError(expected.__name__+' context required')
     out=[]
@@ -406,7 +414,10 @@ class Coordinator:
                         c=context_for(state,rid)
                         active=state.affix.name if state.affix and not state.affix.elided else ''
                         module=registry()[rid][0].module
-                        if module==al.__name__:
+                        if module==sa.__name__:
+                            valid=isinstance(c,sa.StageContext) and c.state==state
+                            if rid not in sa.STAGE_RULES:raise UnresolvedDerivation('typed query, not state projection: '+rid)
+                        elif module==al.__name__:
                             valid=isinstance(c,al.Context) and (c.stem,c.affix)==(state.stem,active)
                         elif module==ca.__name__:
                             valid=isinstance(c,ca.Compound) and (c.left.stem,c.right.stem,c.suffix)==(state.stem,state.right_text,active)
@@ -415,7 +426,10 @@ class Coordinator:
                             if valid and c.tones!=state.context(evidence=c.evidence).tones:
                                 raise UnresolvedDerivation('stale or mismatched accent context: '+rid)
                         if not valid:raise UnresolvedDerivation('stale or mismatched context: '+rid)
-                        ev=inspect_rule(rid,c)
+                        try:ev=inspect_rule(rid,c)
+                        except ValueError as exc:
+                            if module!=sa.__name__:raise
+                            raise UnresolvedDerivation(str(exc)) from exc
                         if not ev:continue
                         key=(stage.name,rid)
                         if key in choices:
@@ -467,4 +481,6 @@ class Coordinator:
 def coverage():
     idx=registry()
     return {'ids':len(idx),'definitions':sum(map(len,idx.values())),
+            'stage_registered':len(idx)-len(sa.adapters())+len(sa.STAGE_RULES),
+            'specialized_queries_only':len(sa.adapters())-len(sa.STAGE_RULES),
             'families':dict(Counter(v[0].module.rsplit('.',1)[-1] for v in idx.values()))}

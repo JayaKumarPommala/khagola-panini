@@ -24,9 +24,9 @@ def ctx(**kw):return lambda state,r:state.context(evidence='explicit fixture',**
 
 class CoordinatorTests(unittest.TestCase):
     def test_registry_matches_catalogue(self):
-        idx=registry();self.assertEqual(len(idx),3680);self.assertEqual(coverage()['definitions'],3804)
+        idx=registry();self.assertEqual(len(idx),3983);self.assertEqual(coverage()['definitions'],4107)
         self.assertLessEqual(set(idx),set(HANDLERS))
-        self.assertEqual(len(set(HANDLERS)-set(idx)),303)
+        self.assertEqual(len(set(HANDLERS)-set(idx)),0)
         for rid,defs in idx.items():
             self.assertTrue(all(d.rule.id==rid for d in defs))
         with self.assertRaises(TypeError):idx['1.1.1']=()
