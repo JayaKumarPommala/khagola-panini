@@ -32,12 +32,12 @@ def sample(r):
 class Native032Tests(unittest.TestCase):
     def test_exact_next_batch(self):
         rows=n.rules();ids=[r.id for r in rows]
-        old={rid for rid,v in HANDLERS.items() if not v.startswith(('native_032.','native_033.'))}
+        old={rid for rid,v in HANDLERS.items() if not v.startswith(('native_032.','native_033.','native_034.'))}
         pending=sorted((s.id for s in load() if s.id not in old),key=lambda x:tuple(map(int,x.split('.'))))
         self.assertEqual(len(ids),500);self.assertEqual(ids,pending[:500])
         self.assertEqual({r.id:r.text for r in rows},{s.id:s.text for s in load() if s.id in ids})
-        self.assertEqual(coverage()['bounded_handler_rules'],3444)
-        self.assertEqual(coverage()['without_mapped_handler'],539)
+        self.assertEqual(coverage()['bounded_handler_rules'],3983)
+        self.assertEqual(coverage()['without_mapped_handler'],0)
     def test_all_contracts(self):
         for r in n.rules():
             with self.subTest(rule=r.id):

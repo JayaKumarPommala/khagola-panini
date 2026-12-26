@@ -300,3 +300,11 @@ Run 3 adds 500 distinct bounded native proposals and 34 additional guarded branc
 3,444 of 3,983 IDs now have native handlers; 539 remain reference-only.
 See [run 3 notes](docs/NATIVE_REFERENCE_PROMOTION_033.md). Local instruction
 coverage remains distinct from complete context-independent derivations.
+
+## Native promotion 0.34.0
+
+Run 4 adds the final 539 bounded mappings (2,039 promotions in four runs).
+All 3,983 catalogue IDs now have at least one native local proposal or typed
+instruction; zero remain reference-only. Complete derivation scheduling,
+exception handling and independent linguistic verification remain separate.
+See [run 4 notes](docs/NATIVE_REFERENCE_PROMOTION_034.md).

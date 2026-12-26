@@ -23,3 +23,5 @@ from .native_032 import propose as propose_native_032
 __all__ += ["propose_native_032"]
 from .native_033 import propose as propose_native_033
 __all__ += ["propose_native_033"]
+from .native_034 import propose as propose_native_034
+__all__ += ["propose_native_034"]

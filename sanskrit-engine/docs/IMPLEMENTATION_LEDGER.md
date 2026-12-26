@@ -1,8 +1,10 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-26, version 0.33.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-26, version 0.34.0. Branch `feature/sanskrit-engine`.
 
 ## Current native promotion
+
+Run 4 added the last 539 bounded local mappings, 6.4.112–8.4.65. 220 tests discovered, 209 passed, 11 optional-backend skips, zero failures. See [run 4 notes](NATIVE_REFERENCE_PROMOTION_034.md). All 3,983 IDs now have a native mapping; complete derivational execution remains pending.
 
 Run 3 added 500 bounded local proposals, 5.2.33–6.4.111, plus 34 variants. 217 tests discovered, 206 passed, 11 optional-backend skips, zero failures. See [run 3 notes](NATIVE_REFERENCE_PROMOTION_033.md).
 
@@ -13,9 +15,9 @@ Run 1 added 500 bounded local proposal definitions from the frozen research back
 ## Coverage
 
 The pinned catalogue contains 3,983 sūtras across eight adhyāyas and
-32 pādas. Native bounded mappings: 3,444 (539 lack native handlers).
+32 pādas. Native bounded mappings: 3,983 (0 lack native mappings).
 Reference witnesses: 2,088 (877 Python, 834 tagged Rust, 273 current
-Rust, 104 typed PaniniVM). Native/reference overlap: 1,549. The union is
+Rust, 104 typed PaniniVM). Native/reference overlap: 2,088. The union is
 **3,983 unique IDs (100%)**, leaving **zero** without either mapping.
 Full execution and independent textual authentication remain incomplete.
 
