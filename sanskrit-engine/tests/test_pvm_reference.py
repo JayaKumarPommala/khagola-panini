@@ -12,8 +12,8 @@ class PVMReferenceTests(unittest.TestCase):
         w=witness_data()
         catalogue={s.id:s.text for s in load()}
         self.assertEqual(len(w),104)
-        self.assertEqual(len(set(w)&set(HANDLERS)),17)
-        self.assertTrue(all(HANDLERS[r].startswith("native_031.") for r in set(w)&set(HANDLERS)))
+        self.assertEqual(len(set(w)&set(HANDLERS)),29)
+        self.assertTrue(all(HANDLERS[r].startswith(("native_031.","native_032.")) for r in set(w)&set(HANDLERS)))
         self.assertFalse(set(w)&set(vidyut_witnesses()[1]))
         self.assertEqual(coverage()["reference_pvm_rules"],len(w))
         for rid,row in w.items():

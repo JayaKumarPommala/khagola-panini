@@ -286,3 +286,10 @@ and contextual conflict resolution remain open.
 These proposals reuse the saved E3 research, accept explicitly supplied
 context, and do not imply complete derivations. See
 [run 1 implementation notes](docs/NATIVE_REFERENCE_PROMOTION_031.md).
+
+## Native promotion 0.32.0
+
+Run 2 adds 500 distinct bounded native proposals and 90 additional guarded
+branches. 2,944 of 3,983 IDs now have native handlers; 1,039 remain reference-only.
+See [run 2 notes](docs/NATIVE_REFERENCE_PROMOTION_032.md). As previously,
+local proposals are not complete context-independent derivations.

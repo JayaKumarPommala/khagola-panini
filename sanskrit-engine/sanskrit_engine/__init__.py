@@ -19,3 +19,5 @@ __all__ += ["inflect_ap"]
 from .native_031 import propose as propose_native_031
 from .context_proposals import Context as GrammarContext
 __all__ += ["propose_native_031", "GrammarContext"]
+from .native_032 import propose as propose_native_032
+__all__ += ["propose_native_032"]
