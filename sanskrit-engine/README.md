@@ -293,3 +293,10 @@ Run 2 adds 500 distinct bounded native proposals and 90 additional guarded
 branches. 2,944 of 3,983 IDs now have native handlers; 1,039 remain reference-only.
 See [run 2 notes](docs/NATIVE_REFERENCE_PROMOTION_032.md). As previously,
 local proposals are not complete context-independent derivations.
+
+## Native promotion 0.33.0
+
+Run 3 adds 500 distinct bounded native proposals and 34 additional guarded branches.
+3,444 of 3,983 IDs now have native handlers; 539 remain reference-only.
+See [run 3 notes](docs/NATIVE_REFERENCE_PROMOTION_033.md). Local instruction
+coverage remains distinct from complete context-independent derivations.

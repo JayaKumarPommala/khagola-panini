@@ -338,3 +338,11 @@ def _register_032():
     HANDLERS.update(mappings)
 
 _register_032()
+
+# 0.33: next 500 distinct bounded native proposals.
+def _register_033():
+    from .native_033 import rules
+    mappings={r.id:"native_033.propose: bounded explicit-context proposal" for r in rules()}
+    if set(mappings)&HANDLERS.keys():raise ValueError("duplicate prior mapping")
+    HANDLERS.update(mappings)
+_register_033()

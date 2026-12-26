@@ -55,12 +55,12 @@ class Native031Tests(unittest.TestCase):
     def test_first_500_distinct_records_and_catalogue(self):
         rows=n.rules(); ids={r.id for r in rows}
         self.assertEqual(len(rows),500);self.assertEqual(len(ids),500)
-        old={rid for rid,v in HANDLERS.items() if not v.startswith(("native_031.","native_032."))}
+        old={rid for rid,v in HANDLERS.items() if not v.startswith(("native_031.","native_032.","native_033."))}
         ordered=[s.id for s in load() if s.id not in old]
         ordered.sort(key=lambda rid:tuple(map(int,rid.split('.'))))
         self.assertEqual([r.id for r in rows],ordered[:500])
         self.assertEqual({r.id:r.text for r in rows},{s.id:s.text for s in load() if s.id in ids})
-        c=coverage();self.assertEqual(c['bounded_handler_rules'],2944);self.assertEqual(c['without_mapped_handler'],1039);self.assertEqual(c['combined_mapped_rules'],3983)
+        c=coverage();self.assertEqual(c['bounded_handler_rules'],3444);self.assertEqual(c['without_mapped_handler'],539);self.assertEqual(c['combined_mapped_rules'],3983)
 
     def test_all_guards_produce_expected_operation_and_reject_missing_context(self):
         for r in n.rules():

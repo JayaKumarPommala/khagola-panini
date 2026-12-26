@@ -21,3 +21,5 @@ from .context_proposals import Context as GrammarContext
 __all__ += ["propose_native_031", "GrammarContext"]
 from .native_032 import propose as propose_native_032
 __all__ += ["propose_native_032"]
+from .native_033 import propose as propose_native_033
+__all__ += ["propose_native_033"]

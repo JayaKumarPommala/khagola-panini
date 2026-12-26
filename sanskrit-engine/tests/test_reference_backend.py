@@ -31,17 +31,17 @@ class ReferenceLedgerTests(unittest.TestCase):
         cases, rules = witness_data()
         native = set(HANDLERS)
         reference = set(rules)
-        self.assertEqual(len(native), 2944)
+        self.assertEqual(len(native), 3444)
         self.assertEqual(len(reference), 1984)
-        self.assertEqual(len(reference - native), 964)
-        self.assertEqual(len(reference & native), 1020)
+        self.assertEqual(len(reference - native), 529)
+        self.assertEqual(len(reference & native), 1455)
         self.assertEqual(len(cases), 1396)
         self.assertLessEqual(reference, {s.id for s in load()})
         self.assertEqual(set(cases), {row["case_id"] for row in rules.values()})
         changed = {k for k, row in rules.items() if row["event_kind"] == "changed_terms"}
-        self.assertEqual(len(changed - native), 828)
+        self.assertEqual(len(changed - native), 442)
         c = coverage()
-        self.assertEqual(c["without_mapped_handler"], 1039)
+        self.assertEqual(c["without_mapped_handler"], 539)
         self.assertEqual(c["reference_rust_rules"], 834)
         self.assertEqual(c["reference_python_rules"], 877)
         self.assertEqual(c["reference_current_rules"], 273)
@@ -144,8 +144,8 @@ class RustLedgerTests(unittest.TestCase):
         cases, rules = witness_data()
         rust = {rid for rid,row in rules.items() if reference_backend_name(cases[row["case_id"]]) == "rust"}
         self.assertEqual(len(rust), 834)
-        self.assertEqual(len(rust & set(HANDLERS)),544)
-        self.assertTrue(all(HANDLERS[r].startswith(("native_031.","native_032.")) for r in rust & set(HANDLERS)))
+        self.assertEqual(len(rust & set(HANDLERS)),693)
+        self.assertTrue(all(HANDLERS[r].startswith(("native_031.","native_032.","native_033.")) for r in rust & set(HANDLERS)))
         self.assertEqual(sum(rules[rid]["event_kind"] == "changed_terms" for rid in rust), 707)
         self.assertEqual(sum(reference_backend_name(req) == "rust" for req in cases.values()), 713)
         for req in cases.values():
@@ -195,8 +195,8 @@ class CurrentLedgerTests(unittest.TestCase):
         ids = {rid for rid,row in rules.items() if is_current_rust_request(cases[row["case_id"]])}
         self.assertEqual(len(ids),273)
         self.assertEqual(sum(rules[r]["event_kind"]=="changed_terms" for r in ids),218)
-        self.assertEqual(len(ids & set(HANDLERS)),119)
-        self.assertTrue(all(HANDLERS[r].startswith(("native_031.","native_032.")) for r in ids & set(HANDLERS)))
+        self.assertEqual(len(ids & set(HANDLERS)),221)
+        self.assertTrue(all(HANDLERS[r].startswith(("native_031.","native_032.","native_033.")) for r in ids & set(HANDLERS)))
         path = Path(__file__).parents[1] / "sanskrit_engine/data/reference_witnesses.json"
         meta = json.loads(path.read_text())["rust_surveys"][-1]
         self.assertEqual(meta["upstream_integration_tests_passed"],3456)

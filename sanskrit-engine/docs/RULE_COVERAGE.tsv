@@ -2052,54 +2052,54 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 5.2.30	bounded	native_032.propose: bounded explicit-context proposal	witnessed	X0466	changed_terms	both	rust	exact
 5.2.31	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
 5.2.32	bounded	native_032.propose: bounded explicit-context proposal	witnessed	Y0157	changed_terms	both	rust_current	exact
-5.2.33	unmapped		witnessed	X0467	changed_terms	reference	rust	exact
-5.2.34	unmapped		witnessed	X0468	changed_terms	reference	rust	exact
-5.2.35	unmapped		witnessed	R0358	changed_terms	reference	python	exact
-5.2.36	unmapped		witnessed	Y0089	changed_terms	reference	rust_current	reviewed_orthographic_variant
-5.2.37	unmapped		witnessed	R0101	changed_terms	reference	python	exact
-5.2.38	unmapped		witnessed	R0364	changed_terms	reference	python	exact
-5.2.39	unmapped		witnessed	R0106	changed_terms	reference	python	exact
-5.2.40	unmapped		witnessed	Y0016	changed_terms	reference	rust_current	exact
-5.2.41	unmapped		witnessed	R0330	changed_terms	reference	python	exact
-5.2.42	unmapped		witnessed	R0049	changed_terms	reference	python	exact
-5.2.43	unmapped		witnessed	R0340	changed_terms	reference	python	exact
-5.2.44	unmapped		witnessed	Y0158	changed_terms	reference	rust_current	exact
-5.2.45	unmapped		witnessed	Y0090	changed_terms	reference	rust_current	exact
-5.2.46	unmapped		witnessed	Y0091	changed_terms	reference	rust_current	exact
-5.2.47	unmapped		witnessed	R0344	changed_terms	reference	python	exact
-5.2.48	unmapped		witnessed	R0336	changed_terms	reference	python	exact
-5.2.49	unmapped		witnessed	Y0031	changed_terms	reference	rust_current	reviewed_orthographic_variant
+5.2.33	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0467	changed_terms	both	rust	exact
+5.2.34	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0468	changed_terms	both	rust	exact
+5.2.35	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0358	changed_terms	both	python	exact
+5.2.36	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0089	changed_terms	both	rust_current	reviewed_orthographic_variant
+5.2.37	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0101	changed_terms	both	python	exact
+5.2.38	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0364	changed_terms	both	python	exact
+5.2.39	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0106	changed_terms	both	python	exact
+5.2.40	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0016	changed_terms	both	rust_current	exact
+5.2.41	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0330	changed_terms	both	python	exact
+5.2.42	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0049	changed_terms	both	python	exact
+5.2.43	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0340	changed_terms	both	python	exact
+5.2.44	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0158	changed_terms	both	rust_current	exact
+5.2.45	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0090	changed_terms	both	rust_current	exact
+5.2.46	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0091	changed_terms	both	rust_current	exact
+5.2.47	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0344	changed_terms	both	python	exact
+5.2.48	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0336	changed_terms	both	python	exact
+5.2.49	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0031	changed_terms	both	rust_current	reviewed_orthographic_variant
 5.2.50	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-5.2.51	unmapped		witnessed	Y0092	changed_terms	reference	rust_current	exact
-5.2.52	unmapped		witnessed	Y0093	changed_terms	reference	rust_current	exact
-5.2.53	unmapped		witnessed	Y0094	changed_terms	reference	rust_current	exact
-5.2.54	unmapped		witnessed	R0341	changed_terms	reference	python	exact
-5.2.55	unmapped		witnessed	R0343	changed_terms	reference	python	exact
-5.2.56	unmapped		witnessed	Y0095	changed_terms	reference	rust_current	exact
-5.2.57	unmapped		witnessed	Y0096	changed_terms	reference	rust_current	exact
-5.2.58	unmapped		witnessed	Y0097	changed_terms	reference	rust_current	reviewed_orthographic_variant
+5.2.51	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0092	changed_terms	both	rust_current	exact
+5.2.52	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0093	changed_terms	both	rust_current	exact
+5.2.53	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0094	changed_terms	both	rust_current	exact
+5.2.54	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0341	changed_terms	both	python	exact
+5.2.55	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0343	changed_terms	both	python	exact
+5.2.56	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0095	changed_terms	both	rust_current	exact
+5.2.57	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0096	changed_terms	both	rust_current	exact
+5.2.58	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0097	changed_terms	both	rust_current	reviewed_orthographic_variant
 5.2.59	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 5.2.60	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.2.61	unmapped		witnessed	X0472	changed_terms	reference	rust	exact
-5.2.62	unmapped		witnessed	X0473	changed_terms	reference	rust	exact
-5.2.63	unmapped		witnessed	X0474	changed_terms	reference	rust	exact
-5.2.64	unmapped		witnessed	R0385	changed_terms	reference	python	exact
-5.2.65	unmapped		witnessed	R0389	changed_terms	reference	python	exact
+5.2.61	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0472	changed_terms	both	rust	exact
+5.2.62	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0473	changed_terms	both	rust	exact
+5.2.63	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0474	changed_terms	both	rust	exact
+5.2.64	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0385	changed_terms	both	python	exact
+5.2.65	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0389	changed_terms	both	python	exact
 5.2.66	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.2.67	unmapped		witnessed	X0475	changed_terms	reference	rust	exact
-5.2.68	unmapped		witnessed	X0476	changed_terms	reference	rust	exact
-5.2.69	unmapped		witnessed	X0477	changed_terms	reference	rust	exact
-5.2.70	unmapped		witnessed	X0479	changed_terms	reference	rust	exact
+5.2.67	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0475	changed_terms	both	rust	exact
+5.2.68	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0476	changed_terms	both	rust	exact
+5.2.69	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0477	changed_terms	both	rust	exact
+5.2.70	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0479	changed_terms	both	rust	exact
 5.2.71	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.2.72	unmapped		witnessed	X0480	changed_terms	reference	rust	exact
+5.2.72	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0480	changed_terms	both	rust	exact
 5.2.73	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
 5.2.74	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.2.75	unmapped		witnessed	X0481	changed_terms	reference	rust	exact
+5.2.75	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0481	changed_terms	both	rust	exact
 5.2.76	bounded	context_proposals.propose: bounded explicit-context proposal	unmapped			native		
 5.2.77	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.78	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.79	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.2.80	unmapped		witnessed	Y0017	changed_terms	reference	rust_current	exact
+5.2.80	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0017	changed_terms	both	rust_current	exact
 5.2.81	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.82	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.83	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
@@ -2110,39 +2110,39 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 5.2.88	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.89	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.90	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.2.91	unmapped		witnessed	Y0099	changed_terms	reference	rust_current	exact
+5.2.91	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0099	changed_terms	both	rust_current	exact
 5.2.92	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.93	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.2.94	unmapped		witnessed	R0055	changed_terms	reference	python	exact
-5.2.95	unmapped		witnessed	R0378	changed_terms	reference	python	exact
-5.2.96	unmapped		witnessed	R0349	changed_terms	reference	python	exact
-5.2.97	unmapped		witnessed	R0354	changed_terms	reference	python	exact
-5.2.98	unmapped		witnessed	R0366	changed_terms	reference	python	exact
-5.2.99	unmapped		witnessed	X0483	changed_terms	reference	rust	exact
-5.2.100	unmapped		witnessed	R0312	changed_terms	reference	python	exact
+5.2.94	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0055	changed_terms	both	python	exact
+5.2.95	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0378	changed_terms	both	python	exact
+5.2.96	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0349	changed_terms	both	python	exact
+5.2.97	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0354	changed_terms	both	python	exact
+5.2.98	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0366	changed_terms	both	python	exact
+5.2.99	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0483	changed_terms	both	rust	exact
+5.2.100	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0312	changed_terms	both	python	exact
 5.2.101	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-5.2.102	unmapped		witnessed	Y0082	changed_terms	reference	rust_current	exact
-5.2.103	unmapped		witnessed	Y0083	changed_terms	reference	rust_current	exact
-5.2.104	unmapped		witnessed	Y0015	changed_terms	reference	rust_current	exact
-5.2.105	unmapped		witnessed	Y0015	changed_terms	reference	rust_current	exact
-5.2.106	unmapped		witnessed	Y0084	changed_terms	reference	rust_current	exact
-5.2.107	unmapped		witnessed	Y0085	changed_terms	reference	rust_current	exact
-5.2.108	unmapped		witnessed	Y0086	changed_terms	reference	rust_current	exact
-5.2.109	unmapped		witnessed	Y0087	changed_terms	reference	rust_current	exact
-5.2.110	unmapped		witnessed	Y0088	changed_terms	reference	rust_current	exact
+5.2.102	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0082	changed_terms	both	rust_current	exact
+5.2.103	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0083	changed_terms	both	rust_current	exact
+5.2.104	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0015	changed_terms	both	rust_current	exact
+5.2.105	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0015	changed_terms	both	rust_current	exact
+5.2.106	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0084	changed_terms	both	rust_current	exact
+5.2.107	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0085	changed_terms	both	rust_current	exact
+5.2.108	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0086	changed_terms	both	rust_current	exact
+5.2.109	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0087	changed_terms	both	rust_current	exact
+5.2.110	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0088	changed_terms	both	rust_current	exact
 5.2.111	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.2.112	unmapped		witnessed	X0456	changed_terms	reference	rust	exact
+5.2.112	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0456	changed_terms	both	rust	exact
 5.2.113	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.114	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
-5.2.115	unmapped		witnessed	R0297	changed_terms	reference	python	exact
+5.2.115	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0297	changed_terms	both	python	exact
 5.2.116	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.2.117	unmapped		witnessed	R0375	changed_terms	reference	python	exact
+5.2.117	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0375	changed_terms	both	python	exact
 5.2.118	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.119	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.120	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
-5.2.121	unmapped		witnessed	R0321	changed_terms	reference	python	exact
+5.2.121	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0321	changed_terms	both	python	exact
 5.2.122	bounded	context_proposals.propose: bounded explicit-context proposal	unmapped			native		
-5.2.123	unmapped		witnessed	X0097	changed_terms	reference	rust	exact
+5.2.123	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0097	changed_terms	both	rust	exact
 5.2.124	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.125	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.2.126	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
@@ -2162,33 +2162,33 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 5.2.140	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.1	bounded	scope_bindings_028.inherited: explicit commentary-located scope instruction	unmapped			native		
 5.3.2	bounded	scope_bindings_029.inherited: explicit source-listed scope	unmapped			native		
-5.3.3	unmapped		witnessed	R0107	changed_terms	reference	python	exact
-5.3.4	unmapped		witnessed	R0108	changed_terms	reference	python	exact
+5.3.3	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0107	changed_terms	both	python	exact
+5.3.4	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0108	changed_terms	both	python	exact
 5.3.5	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.6	unmapped		witnessed	R0111	changed_terms	reference	python	exact
-5.3.7	unmapped		witnessed	R0107	changed_terms	reference	python	exact
+5.3.6	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0111	changed_terms	both	python	exact
+5.3.7	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0107	changed_terms	both	python	exact
 5.3.8	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.9	unmapped		witnessed	X0493	changed_terms	reference	rust	exact
-5.3.10	unmapped		witnessed	R0332	changed_terms	reference	python	exact
-5.3.11	unmapped		witnessed	R0329	changed_terms	reference	python	exact
-5.3.12	unmapped		witnessed	R0109	changed_terms	reference	python	exact
-5.3.13	unmapped		witnessed	R0110	changed_terms	reference	python	exact
+5.3.9	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0493	changed_terms	both	rust	exact
+5.3.10	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0332	changed_terms	both	python	exact
+5.3.11	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0329	changed_terms	both	python	exact
+5.3.12	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0109	changed_terms	both	python	exact
+5.3.13	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0110	changed_terms	both	python	exact
 5.3.14	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
-5.3.15	unmapped		witnessed	R0111	changed_terms	reference	python	exact
-5.3.16	unmapped		witnessed	R0327	changed_terms	reference	python	exact
+5.3.15	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0111	changed_terms	both	python	exact
+5.3.16	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0327	changed_terms	both	python	exact
 5.3.17	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.18	unmapped		witnessed	R0326	changed_terms	reference	python	exact
-5.3.19	unmapped		witnessed	R0325	changed_terms	reference	python	exact
+5.3.18	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0326	changed_terms	both	python	exact
+5.3.19	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0325	changed_terms	both	python	exact
 5.3.20	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.21	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.22	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-5.3.23	unmapped		witnessed	R0108	changed_terms	reference	python	exact
-5.3.24	unmapped		witnessed	R0331	changed_terms	reference	python	exact
-5.3.25	unmapped		witnessed	R0115	changed_terms	reference	python	exact
+5.3.23	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0108	changed_terms	both	python	exact
+5.3.24	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0331	changed_terms	both	python	exact
+5.3.25	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0115	changed_terms	both	python	exact
 5.3.26	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.27	unmapped		witnessed	R0102	changed_terms	reference	python	exact
-5.3.28	unmapped		witnessed	X0488	changed_terms	reference	rust	exact
-5.3.29	unmapped		witnessed	X0489	changed_terms	reference	rust	exact
+5.3.27	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0102	changed_terms	both	python	exact
+5.3.28	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0488	changed_terms	both	rust	exact
+5.3.29	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0489	changed_terms	both	rust	exact
 5.3.30	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.31	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.32	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
@@ -2201,40 +2201,40 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 5.3.39	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.40	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.41	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.42	unmapped		witnessed	Y0034	changed_terms	reference	rust_current	reviewed_orthographic_variant
+5.3.42	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0034	changed_terms	both	rust_current	reviewed_orthographic_variant
 5.3.43	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.44	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-5.3.45	unmapped		witnessed	R0112	changed_terms	reference	python	exact
-5.3.46	unmapped		witnessed	R0112	changed_terms	reference	python	exact
-5.3.47	unmapped		witnessed	R0305	changed_terms	reference	python	exact
+5.3.45	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0112	changed_terms	both	python	exact
+5.3.46	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0112	changed_terms	both	python	exact
+5.3.47	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0305	changed_terms	both	python	exact
 5.3.48	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.49	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 5.3.50	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.51	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.52	unmapped		witnessed	R0334	changed_terms	reference	python	exact
-5.3.53	unmapped		witnessed	R0298	changed_terms	reference	python	exact
-5.3.54	unmapped		witnessed	R0306	changed_terms	reference	python	exact
-5.3.55	unmapped		witnessed	R0038	changed_terms	reference	python	exact
+5.3.52	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0334	changed_terms	both	python	exact
+5.3.53	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0298	changed_terms	both	python	exact
+5.3.54	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0306	changed_terms	both	python	exact
+5.3.55	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0038	changed_terms	both	python	exact
 5.3.56	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.57	unmapped		witnessed	R0029	changed_terms	reference	python	exact
+5.3.57	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0029	changed_terms	both	python	exact
 5.3.58	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 5.3.59	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.60	unmapped		witnessed	X0045	changed_terms	reference	rust	exact
-5.3.61	unmapped		witnessed	X0045	changed_terms	reference	rust	exact
-5.3.62	unmapped		witnessed	R0029	changed_terms	reference	python	exact
-5.3.63	unmapped		witnessed	X0490	changed_terms	reference	rust	exact
-5.3.64	unmapped		witnessed	R0038	changed_terms	reference	python	exact
+5.3.60	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0045	changed_terms	both	rust	exact
+5.3.61	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0045	changed_terms	both	rust	exact
+5.3.62	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0029	changed_terms	both	python	exact
+5.3.63	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0490	changed_terms	both	rust	exact
+5.3.64	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0038	changed_terms	both	python	exact
 5.3.65	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.66	unmapped		witnessed	R0113	changed_terms	reference	python	exact
-5.3.67	unmapped		witnessed	R0105	changed_terms	reference	python	exact
-5.3.68	unmapped		witnessed	R0303	changed_terms	reference	python	exact
-5.3.69	unmapped		witnessed	Y0102	changed_terms	reference	rust_current	reviewed_orthographic_variant
-5.3.70	unmapped		witnessed	R0104	changed_terms	reference	python	exact
-5.3.71	unmapped		witnessed	R0322	changed_terms	reference	python	exact
+5.3.66	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0113	changed_terms	both	python	exact
+5.3.67	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0105	changed_terms	both	python	exact
+5.3.68	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0303	changed_terms	both	python	exact
+5.3.69	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0102	changed_terms	both	rust_current	reviewed_orthographic_variant
+5.3.70	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0104	changed_terms	both	python	exact
+5.3.71	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0322	changed_terms	both	python	exact
 5.3.72	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.73	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.74	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.75	unmapped		witnessed	R0025	changed_terms	reference	python	exact
+5.3.75	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0025	changed_terms	both	python	exact
 5.3.76	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.77	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.78	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
@@ -2246,65 +2246,65 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 5.3.84	bounded	context_proposals.propose: bounded explicit-context proposal	unmapped			native		
 5.3.85	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.86	bounded	context_proposals.propose: bounded explicit-context proposal	unmapped			native		
-5.3.87	unmapped		witnessed	R0025	changed_terms	reference	python	exact
-5.3.88	unmapped		witnessed	X0491	changed_terms	reference	rust	exact
-5.3.89	unmapped		witnessed	X0492	changed_terms	reference	rust	exact
-5.3.90	unmapped		witnessed	X0494	changed_terms	reference	rust	exact
-5.3.91	unmapped		witnessed	R0145	changed_terms	reference	python	exact
-5.3.92	unmapped		witnessed	R0323	changed_terms	reference	python	exact
-5.3.93	unmapped		witnessed	R0324	changed_terms	reference	python	exact
-5.3.94	unmapped		witnessed	R0337	changed_terms	reference	python	exact
-5.3.95	unmapped		witnessed	R0025	changed_terms	reference	python	exact
-5.3.96	unmapped		witnessed	X0495	changed_terms	reference	rust	exact
+5.3.87	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0025	changed_terms	both	python	exact
+5.3.88	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0491	changed_terms	both	rust	exact
+5.3.89	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0492	changed_terms	both	rust	exact
+5.3.90	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0494	changed_terms	both	rust	exact
+5.3.91	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0145	changed_terms	both	python	exact
+5.3.92	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0323	changed_terms	both	python	exact
+5.3.93	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0324	changed_terms	both	python	exact
+5.3.94	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0337	changed_terms	both	python	exact
+5.3.95	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0025	changed_terms	both	python	exact
+5.3.96	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0495	changed_terms	both	rust	exact
 5.3.97	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.98	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.99	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.100	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.101	unmapped		witnessed	X0044	changed_terms	reference	rust	exact
-5.3.102	unmapped		witnessed	Y0148	changed_terms	reference	rust_current	exact
-5.3.103	unmapped		witnessed	Y0100	changed_terms	reference	rust_current	reviewed_orthographic_variant
+5.3.101	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0044	changed_terms	both	rust	exact
+5.3.102	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0148	changed_terms	both	rust_current	exact
+5.3.103	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0100	changed_terms	both	rust_current	reviewed_orthographic_variant
 5.3.104	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.105	unmapped		witnessed	X0484	changed_terms	reference	rust	exact
+5.3.105	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0484	changed_terms	both	rust	exact
 5.3.106	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.107	unmapped		witnessed	Y0101	changed_terms	reference	rust_current	reviewed_orthographic_variant
-5.3.108	unmapped		witnessed	X0485	changed_terms	reference	rust	exact
-5.3.109	unmapped		witnessed	X0486	changed_terms	reference	rust	exact
-5.3.110	unmapped		witnessed	X0487	changed_terms	reference	rust	exact
+5.3.107	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0101	changed_terms	both	rust_current	reviewed_orthographic_variant
+5.3.108	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0485	changed_terms	both	rust	exact
+5.3.109	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0486	changed_terms	both	rust	exact
+5.3.110	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0487	changed_terms	both	rust	exact
 5.3.111	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.112	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.3.113	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.3.114	unmapped		witnessed	R0103	changed_terms	reference	python	exact
-5.3.115	unmapped		witnessed	Y0159	changed_terms	reference	rust_current	exact
-5.3.116	unmapped		witnessed	Y0161	changed_terms	reference	rust_current	exact
-5.3.117	unmapped		witnessed	Y0160	changed_terms	reference	rust_current	exact
-5.3.118	unmapped		witnessed	Y0147	changed_terms	reference	rust_current	exact
+5.3.114	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0103	changed_terms	both	python	exact
+5.3.115	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0159	changed_terms	both	rust_current	exact
+5.3.116	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0161	changed_terms	both	rust_current	exact
+5.3.117	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0160	changed_terms	both	rust_current	exact
+5.3.118	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0147	changed_terms	both	rust_current	exact
 5.3.119	bounded	meta_030.tadraja: bounded grammatical reasoning	unmapped			native		
 5.4.1	bounded	context_proposals.propose: bounded explicit-context proposal	unmapped			native		
 5.4.2	bounded	context_proposals.propose: bounded explicit-context proposal	unmapped			native		
 5.4.3	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.4	unmapped		witnessed	Y0174	changed_terms	reference	rust_current	exact
+5.4.4	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0174	changed_terms	both	rust_current	exact
 5.4.5	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.6	unmapped		witnessed	Y0105	changed_terms	reference	rust_current	exact
-5.4.7	unmapped		witnessed	X0510	changed_terms	reference	rust	exact
+5.4.6	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0105	changed_terms	both	rust_current	exact
+5.4.7	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0510	changed_terms	both	rust	exact
 5.4.8	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.9	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.10	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.11	bounded	context_proposals.propose: bounded explicit-context proposal	unmapped			native		
 5.4.12	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.13	unmapped		witnessed	Y0175	changed_terms	reference	rust_current	exact
-5.4.14	unmapped		witnessed	Y0007	changed_terms	reference	rust_current	exact
+5.4.13	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0175	changed_terms	both	rust_current	exact
+5.4.14	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0007	changed_terms	both	rust_current	exact
 5.4.15	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.16	unmapped		witnessed	Y0176	changed_terms	reference	rust_current	exact
-5.4.17	unmapped		witnessed	Y0033	changed_terms	reference	rust_current	reviewed_orthographic_variant
-5.4.18	unmapped		witnessed	R0342	changed_terms	reference	python	exact
-5.4.19	unmapped		witnessed	R0339	changed_terms	reference	python	exact
+5.4.16	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0176	changed_terms	both	rust_current	exact
+5.4.17	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0033	changed_terms	both	rust_current	reviewed_orthographic_variant
+5.4.18	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0342	changed_terms	both	python	exact
+5.4.19	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0339	changed_terms	both	python	exact
 5.4.20	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.21	unmapped		witnessed	R0099	changed_terms	reference	python	exact
+5.4.21	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0099	changed_terms	both	python	exact
 5.4.22	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-5.4.23	unmapped		witnessed	X0508	changed_terms	reference	rust	exact
-5.4.24	unmapped		witnessed	Y0177	changed_terms	reference	rust_current	exact
-5.4.25	unmapped		witnessed	X0546	changed_terms	reference	rust	exact
-5.4.26	unmapped		witnessed	X0509	changed_terms	reference	rust	exact
+5.4.23	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0508	changed_terms	both	rust	exact
+5.4.24	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0177	changed_terms	both	rust_current	exact
+5.4.25	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0546	changed_terms	both	rust	exact
+5.4.26	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0509	changed_terms	both	rust	exact
 5.4.27	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.28	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.29	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
@@ -2317,242 +2317,242 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 5.4.36	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.37	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.38	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.39	unmapped		witnessed	Y0154	changed_terms	reference	rust_current	exact
+5.4.39	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0154	changed_terms	both	rust_current	exact
 5.4.40	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.41	unmapped		witnessed	Y0155	changed_terms	reference	rust_current	exact
+5.4.41	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0155	changed_terms	both	rust_current	exact
 5.4.42	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.43	unmapped		witnessed	R0034	changed_terms	reference	python	exact
-5.4.44	unmapped		witnessed	R0301	changed_terms	reference	python	exact
+5.4.43	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0034	changed_terms	both	python	exact
+5.4.44	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0301	changed_terms	both	python	exact
 5.4.45	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 5.4.46	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.47	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.48	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.49	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.50	unmapped		witnessed	R0066	changed_terms	reference	python	exact
-5.4.51	unmapped		witnessed	R0117	changed_terms	reference	python	exact
-5.4.52	unmapped		witnessed	R0067	changed_terms	reference	python	exact
+5.4.50	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0066	changed_terms	both	python	exact
+5.4.51	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0117	changed_terms	both	python	exact
+5.4.52	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0067	changed_terms	both	python	exact
 5.4.53	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.54	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.55	unmapped		witnessed	R0302	changed_terms	reference	python	exact
+5.4.55	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0302	changed_terms	both	python	exact
 5.4.56	bounded	context_proposals.propose: bounded explicit-context proposal	unmapped			native		
-5.4.57	unmapped		witnessed	Y0003	changed_terms	reference	rust_current	exact
-5.4.58	unmapped		witnessed	Y0179	changed_terms	reference	rust_current	exact
-5.4.59	unmapped		witnessed	Y0180	changed_terms	reference	rust_current	exact
-5.4.60	unmapped		witnessed	Y0184	changed_terms	reference	rust_current	exact
-5.4.61	unmapped		witnessed	Y0182	changed_terms	reference	rust_current	exact
-5.4.62	unmapped		witnessed	Y0181	changed_terms	reference	rust_current	exact
-5.4.63	unmapped		witnessed	Y0183	changed_terms	reference	rust_current	exact
-5.4.64	unmapped		witnessed	Y0106	changed_terms	reference	rust_current	exact
-5.4.65	unmapped		witnessed	Y0178	changed_terms	reference	rust_current	exact
-5.4.66	unmapped		witnessed	Y0185	changed_terms	reference	rust_current	exact
-5.4.67	unmapped		witnessed	Y0107	changed_terms	reference	rust_current	exact
+5.4.57	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0003	changed_terms	both	rust_current	exact
+5.4.58	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0179	changed_terms	both	rust_current	exact
+5.4.59	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0180	changed_terms	both	rust_current	exact
+5.4.60	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0184	changed_terms	both	rust_current	exact
+5.4.61	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0182	changed_terms	both	rust_current	exact
+5.4.62	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0181	changed_terms	both	rust_current	exact
+5.4.63	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0183	changed_terms	both	rust_current	exact
+5.4.64	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0106	changed_terms	both	rust_current	exact
+5.4.65	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0178	changed_terms	both	rust_current	exact
+5.4.66	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0185	changed_terms	both	rust_current	exact
+5.4.67	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0107	changed_terms	both	rust_current	exact
 5.4.68	bounded	scope_bindings_029.inherited: explicit source-listed scope	unmapped			native		
 5.4.69	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.70	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
+5.4.70	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
 5.4.71	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.72	unmapped		witnessed	dev.panini.sutra.CanonicalSamasantaSemanticTest#5 4 72 restores optional pathin branch	compound_formed	reference	panini_vm	exact
-5.4.73	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#numerical bahuvrihi selects explicit a suffix	compound_formed	reference	panini_vm	exact
-5.4.74	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
-5.4.75	unmapped		witnessed	Y0108	changed_terms	reference	rust_current	exact
-5.4.76	unmapped		witnessed	Y0038	changed_terms	reference	rust_current	exact
-5.4.77	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#acaturadi prescriptions record suffix and member operations explicitly	compound_formed	reference	panini_vm	exact
-5.4.78	unmapped		witnessed	X0511	changed_terms	reference	rust	exact
-5.4.79	unmapped		witnessed	X0512	changed_terms	reference	rust	exact
-5.4.80	unmapped		witnessed	X0513	changed_terms	reference	rust	exact
-5.4.81	unmapped		witnessed	X0514	changed_terms	reference	rust	exact
-5.4.82	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
-5.4.83	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
-5.4.84	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#altar nipatana requires the specific relative dimension sense	compound_formed	reference	panini_vm	exact
-5.4.85	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
-5.4.86	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#regular samasanta members leave joining sandhi to its own rules	compound_formed	reference	panini_vm	exact
-5.4.87	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#regular samasanta edits retain final member boundaries	compound_formed	reference	panini_vm	exact
-5.4.88	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
+5.4.72	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CanonicalSamasantaSemanticTest#5 4 72 restores optional pathin branch	compound_formed	both	panini_vm	exact
+5.4.73	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#numerical bahuvrihi selects explicit a suffix	compound_formed	both	panini_vm	exact
+5.4.74	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
+5.4.75	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0108	changed_terms	both	rust_current	exact
+5.4.76	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0038	changed_terms	both	rust_current	exact
+5.4.77	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#acaturadi prescriptions record suffix and member operations explicitly	compound_formed	both	panini_vm	exact
+5.4.78	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0511	changed_terms	both	rust	exact
+5.4.79	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0512	changed_terms	both	rust	exact
+5.4.80	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0513	changed_terms	both	rust	exact
+5.4.81	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0514	changed_terms	both	rust	exact
+5.4.82	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
+5.4.83	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
+5.4.84	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#altar nipatana requires the specific relative dimension sense	compound_formed	both	panini_vm	exact
+5.4.85	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
+5.4.86	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#regular samasanta members leave joining sandhi to its own rules	compound_formed	both	panini_vm	exact
+5.4.87	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#regular samasanta edits retain final member boundaries	compound_formed	both	panini_vm	exact
+5.4.88	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
 5.4.89	bounded	context_proposals.propose: bounded explicit-context proposal	unmapped			native		
-5.4.90	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
-5.4.91	unmapped		witnessed	Y0109	changed_terms	reference	rust_current	reviewed_orthographic_variant
-5.4.92	unmapped		witnessed	Y0004	changed_terms	reference	rust_current	exact
-5.4.93	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
+5.4.90	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
+5.4.91	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0109	changed_terms	both	rust_current	reviewed_orthographic_variant
+5.4.92	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0004	changed_terms	both	rust_current	exact
+5.4.93	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
 5.4.94	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.95	unmapped		witnessed	X0516	changed_terms	reference	rust	exact
-5.4.96	unmapped		witnessed	X0517	changed_terms	reference	rust	exact
-5.4.97	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
-5.4.98	unmapped		witnessed	X0066	changed_terms	reference	rust	exact
-5.4.99	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#samasanta lexical alternants use exact final member varnas	compound_formed	reference	panini_vm	exact
-5.4.100	unmapped		witnessed	X0065	changed_terms	reference	rust	exact
-5.4.101	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
+5.4.95	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0516	changed_terms	both	rust	exact
+5.4.96	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0517	changed_terms	both	rust	exact
+5.4.97	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
+5.4.98	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0066	changed_terms	both	rust	exact
+5.4.99	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#samasanta lexical alternants use exact final member varnas	compound_formed	both	panini_vm	exact
+5.4.100	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0065	changed_terms	both	rust	exact
+5.4.101	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
 5.4.102	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.103	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#vedic an and as prescriptions require their exact phonological suffixes	compound_formed	reference	panini_vm	exact
-5.4.104	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#country brahman prescription uses the correct lexical stem	compound_formed	reference	panini_vm	exact
-5.4.105	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
-5.4.106	unmapped		witnessed	Y0039	changed_terms	reference	rust_current	reviewed_orthographic_variant
-5.4.107	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#sarat gana uses lexical membership and explicit varna operations	compound_formed	reference	panini_vm	exact
-5.4.108	unmapped		witnessed	X0017	changed_terms	reference	rust	exact
-5.4.109	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
-5.4.110	unmapped		witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	reference	panini_vm	exact
-5.4.111	unmapped		witnessed	X0496	changed_terms	reference	rust	exact
-5.4.112	unmapped		witnessed	X0497	changed_terms	reference	rust	exact
-5.4.113	unmapped		witnessed	Y0103	changed_terms	reference	rust_current	exact
-5.4.114	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.115	unmapped		witnessed	X0498	changed_terms	reference	rust	exact
-5.4.116	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.117	unmapped		witnessed	X0499	changed_terms	reference	rust	exact
-5.4.118	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.119	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.120	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#prescribed 120 forms retain members and operate on exact varna positions	compound_formed	reference	panini_vm	exact
-5.4.121	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.122	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.123	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.124	unmapped		witnessed	Y0146	changed_terms	reference	rust_current	exact
-5.4.125	unmapped		witnessed	X0500	changed_terms	reference	rust	exact
-5.4.126	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#hunter nipatana requires irma and leaves guna to boundary sandhi	compound_formed	reference	panini_vm	exact
-5.4.127	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.128	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.129	unmapped		witnessed	X0501	changed_terms	reference	rust	exact
-5.4.130	unmapped		witnessed	X0502	changed_terms	reference	rust	exact
-5.4.131	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.132	unmapped		witnessed	X0503	changed_terms	reference	rust	exact
-5.4.133	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.134	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.135	unmapped		witnessed	X0504	changed_terms	reference	rust	exact
-5.4.136	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.137	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.138	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.139	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.140	unmapped		witnessed	X0002	changed_terms	reference	rust	exact
-5.4.141	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.142	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.143	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.144	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.145	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.146	unmapped		witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	reference	panini_vm	exact
-5.4.147	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#trikakut elision preserves the compound members before final devoicing	compound_formed	reference	panini_vm	exact
-5.4.148	unmapped		witnessed	X0505	changed_terms	reference	rust	exact
-5.4.149	unmapped		witnessed	X0506	changed_terms	reference	rust	exact
-5.4.150	unmapped		witnessed	X0507	changed_terms	reference	rust	exact
-5.4.151	unmapped		witnessed	Y0001	changed_terms	reference	rust_current	exact
-5.4.152	unmapped		witnessed	Y0104	changed_terms	reference	rust_current	exact
-5.4.153	unmapped		witnessed	Y0013	changed_terms	reference	rust_current	exact
-5.4.154	unmapped		witnessed	Y0004	changed_terms	reference	rust_current	exact
-5.4.155	unmapped		witnessed	Y0025	unchanged_or_initial_terms	reference	rust_current	exact
-5.4.156	unmapped		witnessed	Y0222	unchanged_or_initial_terms	reference	rust_current	exact
+5.4.103	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#vedic an and as prescriptions require their exact phonological suffixes	compound_formed	both	panini_vm	exact
+5.4.104	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#country brahman prescription uses the correct lexical stem	compound_formed	both	panini_vm	exact
+5.4.105	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
+5.4.106	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0039	changed_terms	both	rust_current	reviewed_orthographic_variant
+5.4.107	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#sarat gana uses lexical membership and explicit varna operations	compound_formed	both	panini_vm	exact
+5.4.108	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0017	changed_terms	both	rust	exact
+5.4.109	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
+5.4.110	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta69To112EvidenceTest#every canonical rule from 5 4 69 through 112 has executable evidence	compound_formed	both	panini_vm	exact
+5.4.111	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0496	changed_terms	both	rust	exact
+5.4.112	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0497	changed_terms	both	rust	exact
+5.4.113	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0103	changed_terms	both	rust_current	exact
+5.4.114	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.115	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0498	changed_terms	both	rust	exact
+5.4.116	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.117	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0499	changed_terms	both	rust	exact
+5.4.118	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.119	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.120	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#prescribed 120 forms retain members and operate on exact varna positions	compound_formed	both	panini_vm	exact
+5.4.121	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.122	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.123	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.124	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0146	changed_terms	both	rust_current	exact
+5.4.125	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0500	changed_terms	both	rust	exact
+5.4.126	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#hunter nipatana requires irma and leaves guna to boundary sandhi	compound_formed	both	panini_vm	exact
+5.4.127	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.128	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.129	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0501	changed_terms	both	rust	exact
+5.4.130	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0502	changed_terms	both	rust	exact
+5.4.131	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.132	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0503	changed_terms	both	rust	exact
+5.4.133	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.134	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.135	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0504	changed_terms	both	rust	exact
+5.4.136	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.137	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.138	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.139	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.140	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0002	changed_terms	both	rust	exact
+5.4.141	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.142	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.143	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.144	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.145	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.146	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.Samasanta114To160EvidenceTest#every formative rule from 5 4 114 through 160 has licensed evidence	compound_formed	both	panini_vm	exact
+5.4.147	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#trikakut elision preserves the compound members before final devoicing	compound_formed	both	panini_vm	exact
+5.4.148	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0505	changed_terms	both	rust	exact
+5.4.149	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0506	changed_terms	both	rust	exact
+5.4.150	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0507	changed_terms	both	rust	exact
+5.4.151	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0001	changed_terms	both	rust_current	exact
+5.4.152	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0104	changed_terms	both	rust_current	exact
+5.4.153	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0013	changed_terms	both	rust_current	exact
+5.4.154	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0004	changed_terms	both	rust_current	exact
+5.4.155	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0025	unchanged_or_initial_terms	both	rust_current	exact
+5.4.156	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0222	unchanged_or_initial_terms	both	rust_current	exact
 5.4.157	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.158	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
 5.4.159	bounded	affix_licensing.propose: bounded explicit-context proposal	unmapped			native		
-5.4.160	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#nispravani nipatana preserves both independently addressable members	compound_formed	reference	panini_vm	exact
+5.4.160	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#nispravani nipatana preserves both independently addressable members	compound_formed	both	panini_vm	exact
 6.1.1	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.2	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.3	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.4	unmapped		witnessed	R0001	unchanged_or_initial_terms	reference	python	exact
-6.1.5	unmapped		witnessed	R0001	unchanged_or_initial_terms	reference	python	exact
-6.1.6	unmapped		witnessed	R0054	unchanged_or_initial_terms	reference	python	exact
+6.1.4	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0001	unchanged_or_initial_terms	both	python	exact
+6.1.5	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0001	unchanged_or_initial_terms	both	python	exact
+6.1.6	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0054	unchanged_or_initial_terms	both	python	exact
 6.1.7	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.8	unmapped		witnessed	R0002	changed_terms	reference	python	exact
-6.1.9	unmapped		witnessed	R0002	changed_terms	reference	python	exact
-6.1.10	unmapped		witnessed	R0005	changed_terms	reference	python	exact
-6.1.11	unmapped		witnessed	R0001	changed_terms	reference	python	exact
-6.1.12	unmapped		witnessed	Y0028	changed_terms	reference	rust_current	exact
+6.1.8	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0002	changed_terms	both	python	exact
+6.1.9	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0002	changed_terms	both	python	exact
+6.1.10	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0005	changed_terms	both	python	exact
+6.1.11	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0001	changed_terms	both	python	exact
+6.1.12	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0028	changed_terms	both	rust_current	exact
 6.1.13	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.14	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.15	unmapped		witnessed	R0022	changed_terms	reference	python	exact
-6.1.16	unmapped		witnessed	R0007	changed_terms	reference	python	exact
-6.1.17	unmapped		witnessed	R0020	changed_terms	reference	python	exact
-6.1.18	unmapped		witnessed	X0524	changed_terms	reference	rust	exact
-6.1.19	unmapped		witnessed	X0525	changed_terms	reference	rust	exact
-6.1.20	unmapped		witnessed	X0685	unchanged_or_initial_terms	reference	rust	exact
-6.1.21	unmapped		witnessed	X0528	changed_terms	reference	rust	exact
-6.1.22	unmapped		witnessed	R0238	changed_terms	reference	python	exact
-6.1.23	unmapped		witnessed	X0052	changed_terms	reference	rust	exact
+6.1.15	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0022	changed_terms	both	python	exact
+6.1.16	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0007	changed_terms	both	python	exact
+6.1.17	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0020	changed_terms	both	python	exact
+6.1.18	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0524	changed_terms	both	rust	exact
+6.1.19	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0525	changed_terms	both	rust	exact
+6.1.20	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0685	unchanged_or_initial_terms	both	rust	exact
+6.1.21	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0528	changed_terms	both	rust	exact
+6.1.22	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0238	changed_terms	both	python	exact
+6.1.23	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0052	changed_terms	both	rust	exact
 6.1.24	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.25	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.26	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.27	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.28	unmapped		witnessed	R0063	changed_terms	reference	python	exact
-6.1.29	unmapped		witnessed	R0081	changed_terms	reference	python	exact
-6.1.30	unmapped		witnessed	R0206	changed_terms	reference	python	exact
-6.1.31	unmapped		witnessed	X0531	changed_terms	reference	rust	exact
-6.1.32	unmapped		witnessed	R0030	changed_terms	reference	python	exact
-6.1.33	unmapped		witnessed	R0205	changed_terms	reference	python	exact
+6.1.28	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0063	changed_terms	both	python	exact
+6.1.29	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0081	changed_terms	both	python	exact
+6.1.30	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0206	changed_terms	both	python	exact
+6.1.31	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0531	changed_terms	both	rust	exact
+6.1.32	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0030	changed_terms	both	python	exact
+6.1.33	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0205	changed_terms	both	python	exact
 6.1.34	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.35	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.36	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
 6.1.37	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.38	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.39	unmapped		witnessed	R0020	changed_terms	reference	python	exact
-6.1.40	unmapped		witnessed	R0020	unchanged_or_initial_terms	reference	python	exact
-6.1.41	unmapped		witnessed	X0686	unchanged_or_initial_terms	reference	rust	exact
-6.1.42	unmapped		witnessed	X0687	unchanged_or_initial_terms	reference	rust	exact
-6.1.43	unmapped		witnessed	X0688	unchanged_or_initial_terms	reference	rust	exact
-6.1.44	unmapped		witnessed	X0021	changed_terms	reference	rust	exact
-6.1.45	unmapped		witnessed	R0006	changed_terms	reference	python	exact
-6.1.46	unmapped		witnessed	R0434	unchanged_or_initial_terms	reference	python	exact
-6.1.47	unmapped		witnessed	R0265	changed_terms	reference	python	exact
-6.1.48	unmapped		witnessed	X0001	changed_terms	reference	rust	exact
-6.1.49	unmapped		witnessed	X0534	changed_terms	reference	rust	exact
-6.1.50	unmapped		witnessed	R0094	changed_terms	reference	python	exact
-6.1.51	unmapped		witnessed	R0097	changed_terms	reference	python	exact
+6.1.39	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0020	changed_terms	both	python	exact
+6.1.40	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0020	unchanged_or_initial_terms	both	python	exact
+6.1.41	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0686	unchanged_or_initial_terms	both	rust	exact
+6.1.42	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0687	unchanged_or_initial_terms	both	rust	exact
+6.1.43	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0688	unchanged_or_initial_terms	both	rust	exact
+6.1.44	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0021	changed_terms	both	rust	exact
+6.1.45	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0006	changed_terms	both	python	exact
+6.1.46	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0434	unchanged_or_initial_terms	both	python	exact
+6.1.47	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0265	changed_terms	both	python	exact
+6.1.48	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0001	changed_terms	both	rust	exact
+6.1.49	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0534	changed_terms	both	rust	exact
+6.1.50	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0094	changed_terms	both	python	exact
+6.1.51	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0097	changed_terms	both	python	exact
 6.1.52	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.53	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.54	unmapped		witnessed	R0001	changed_terms	reference	python	exact
-6.1.55	unmapped		witnessed	X0535	changed_terms	reference	rust	exact
-6.1.56	unmapped		witnessed	X0018	changed_terms	reference	rust	exact
-6.1.57	unmapped		witnessed	X0089	changed_terms	reference	rust	exact
-6.1.58	unmapped		witnessed	R0015	changed_terms	reference	python	exact
-6.1.59	unmapped		witnessed	R0215	changed_terms	reference	python	exact
+6.1.54	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0001	changed_terms	both	python	exact
+6.1.55	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0535	changed_terms	both	rust	exact
+6.1.56	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0018	changed_terms	both	rust	exact
+6.1.57	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0089	changed_terms	both	rust	exact
+6.1.58	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0015	changed_terms	both	python	exact
+6.1.59	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0215	changed_terms	both	python	exact
 6.1.60	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.61	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.62	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.63	unmapped		witnessed	R0386	changed_terms	reference	python	exact
-6.1.64	unmapped		witnessed	R0002	changed_terms	reference	python	exact
-6.1.65	unmapped		witnessed	R0005	changed_terms	reference	python	exact
-6.1.66	unmapped		witnessed	R0003	changed_terms	reference	python	exact
-6.1.67	unmapped		witnessed	R0017	changed_terms	reference	python	exact
+6.1.63	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0386	changed_terms	both	python	exact
+6.1.64	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0002	changed_terms	both	python	exact
+6.1.65	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0005	changed_terms	both	python	exact
+6.1.66	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0003	changed_terms	both	python	exact
+6.1.67	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0017	changed_terms	both	python	exact
 6.1.68	bounded	feminine.inflect_ap: singular nominative	witnessed	R0012	changed_terms	both	python	exact
 6.1.69	bounded	nominal_derivation.derive: short-a address consonant deletion	witnessed	R0035	changed_terms	both	python	exact
 6.1.70	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.71	unmapped		witnessed	R0027	changed_terms	reference	python	exact
+6.1.71	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0027	changed_terms	both	python	exact
 6.1.72	bounded	scope_bindings_028.inherited: explicit commentary-located scope instruction	unmapped			native		
-6.1.73	unmapped		witnessed	R0009	changed_terms	reference	python	exact
+6.1.73	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0009	changed_terms	both	python	exact
 6.1.74	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.75	unmapped		witnessed	R0009	changed_terms	reference	python	exact
+6.1.75	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0009	changed_terms	both	python	exact
 6.1.76	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.77	bounded	sandhi.join_tokens: ik before a different vowel	witnessed	R0001	changed_terms	both	python	exact
 6.1.78	bounded	sandhi.join_tokens: internal ec before vowel	witnessed	R0001	changed_terms	both	python	exact
-6.1.79	unmapped		witnessed	R0024	changed_terms	reference	python	exact
-6.1.80	unmapped		witnessed	R0047	changed_terms	reference	python	exact
-6.1.81	unmapped		witnessed	dev.panini.derivation.YatVantadeshaTest#kshi and ji take ay only in the shakya sense (6_1_81)	state_change	reference	panini_vm	exact
-6.1.82	unmapped		witnessed	dev.panini.derivation.YatVantadeshaTest#kri takes ay only when set out for purchase (6_1_82)	state_change	reference	panini_vm	exact
+6.1.79	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0024	changed_terms	both	python	exact
+6.1.80	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0047	changed_terms	both	python	exact
+6.1.81	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.derivation.YatVantadeshaTest#kshi and ji take ay only in the shakya sense (6_1_81)	state_change	both	panini_vm	exact
+6.1.82	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.derivation.YatVantadeshaTest#kri takes ay only when set out for purchase (6_1_82)	state_change	both	panini_vm	exact
 6.1.83	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.84	bounded	scope_bindings_028.inherited: explicit commentary-located scope instruction	unmapped			native		
 6.1.85	bounded	meta_029.joint_edges: bounded grammatical instruction	unmapped			native		
 6.1.86	bounded	meta_029.joint_view: bounded grammatical instruction	unmapped			native		
 6.1.87	bounded	sandhi.join_tokens: a/ā before supported ik	witnessed	R0011	changed_terms	both	python	exact
-6.1.88	unmapped		witnessed	R0008	changed_terms	reference	python	exact
-6.1.89	unmapped		witnessed	R0037	changed_terms	reference	python	exact
-6.1.90	unmapped		witnessed	R0004	changed_terms	reference	python	exact
-6.1.91	unmapped		witnessed	X0536	changed_terms	reference	rust	exact
+6.1.88	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0008	changed_terms	both	python	exact
+6.1.89	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0037	changed_terms	both	python	exact
+6.1.90	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0004	changed_terms	both	python	exact
+6.1.91	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0536	changed_terms	both	rust	exact
 6.1.92	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-6.1.93	unmapped		witnessed	R0128	changed_terms	reference	python	exact
-6.1.94	unmapped		witnessed	X0537	changed_terms	reference	rust	exact
+6.1.93	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0128	changed_terms	both	python	exact
+6.1.94	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0537	changed_terms	both	rust	exact
 6.1.95	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.96	unmapped		witnessed	R0003	changed_terms	reference	python	exact
-6.1.97	unmapped		witnessed	R0006	changed_terms	reference	python	exact
+6.1.96	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0003	changed_terms	both	python	exact
+6.1.97	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0006	changed_terms	both	python	exact
 6.1.98	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.99	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
-6.1.100	unmapped		witnessed	Y0003	changed_terms	reference	rust_current	exact
+6.1.100	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0003	changed_terms	both	rust_current	exact
 6.1.101	bounded	sandhi.join_tokens: supported homogeneous vowels	witnessed	R0001	changed_terms	both	python	exact
 6.1.102	bounded	nominal_derivation.derive: selected plural endings	witnessed	R0040	changed_terms	both	python	exact
 6.1.103	bounded	nominal_derivation.derive: masculine śas substitution	witnessed	R0040	changed_terms	both	python	exact
-6.1.104	unmapped		witnessed	R0056	unchanged_or_initial_terms	reference	python	exact
-6.1.105	unmapped		witnessed	R0018	unchanged_or_initial_terms	reference	python	exact
+6.1.104	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0056	unchanged_or_initial_terms	both	python	exact
+6.1.105	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0018	unchanged_or_initial_terms	both	python	exact
 6.1.106	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.107	bounded	nominal_derivation.derive: a-stem accusative singular	witnessed	R0035	changed_terms	both	python	exact
-6.1.108	unmapped		witnessed	R0007	changed_terms	reference	python	exact
-6.1.109	unmapped		witnessed	Y0206	unchanged_or_initial_terms	reference	rust_current	exact
-6.1.110	unmapped		witnessed	R0033	changed_terms	reference	python	exact
-6.1.111	unmapped		witnessed	R0057	changed_terms	reference	python	exact
-6.1.112	unmapped		witnessed	R0155	changed_terms	reference	python	exact
-6.1.113	unmapped		witnessed	X0034	changed_terms	reference	rust	exact
-6.1.114	unmapped		witnessed	R0105	changed_terms	reference	python	exact
+6.1.108	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0007	changed_terms	both	python	exact
+6.1.109	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0206	unchanged_or_initial_terms	both	rust_current	exact
+6.1.110	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0033	changed_terms	both	python	exact
+6.1.111	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0057	changed_terms	both	python	exact
+6.1.112	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0155	changed_terms	both	python	exact
+6.1.113	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0034	changed_terms	both	rust	exact
+6.1.114	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0105	changed_terms	both	python	exact
 6.1.115	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.116	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.117	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
@@ -2560,26 +2560,26 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.1.119	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.120	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.121	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.122	unmapped		witnessed	Y0029	unchanged_or_initial_terms	reference	rust_current	exact
-6.1.123	unmapped		witnessed	Y0029	changed_terms	reference	rust_current	exact
+6.1.122	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0029	unchanged_or_initial_terms	both	rust_current	exact
+6.1.123	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0029	changed_terms	both	rust_current	exact
 6.1.124	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.125	unmapped		witnessed	X0621	unchanged_or_initial_terms	reference	rust	exact
+6.1.125	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0621	unchanged_or_initial_terms	both	rust	exact
 6.1.126	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.127	unmapped		witnessed	dev.panini.derivation.KrdantaEngineTest#the inner upasarga derives with the root and each outer one joins as a prefix	state_change	reference	panini_vm	exact
-6.1.128	unmapped		witnessed	dev.panini.ashtadhyayi.SandhiPhonologicalTransformationTest#ad guna joins implicit a with initial vocalic r	state_change	reference	panini_vm	exact
+6.1.127	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.derivation.KrdantaEngineTest#the inner upasarga derives with the root and each outer one joins as a prefix	state_change	both	panini_vm	exact
+6.1.128	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.ashtadhyayi.SandhiPhonologicalTransformationTest#ad guna joins implicit a with initial vocalic r	state_change	both	panini_vm	exact
 6.1.129	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.130	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.131	unmapped		witnessed	R0114	changed_terms	reference	python	exact
-6.1.132	unmapped		witnessed	dev.panini.derivation.PronounSuLopaVarnaTest#su deletion requires a forward derived pronoun and preserves identity and exact trace	state_change	reference	panini_vm	exact
+6.1.131	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0114	changed_terms	both	python	exact
+6.1.132	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.derivation.PronounSuLopaVarnaTest#su deletion requires a forward derived pronoun and preserves identity and exact trace	state_change	both	panini_vm	exact
 6.1.133	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.134	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.135	bounded	scope_bindings_028.inherited: explicit commentary-located scope instruction	unmapped			native		
 6.1.136	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-6.1.137	unmapped		witnessed	X0047	changed_terms	reference	rust	exact
+6.1.137	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0047	changed_terms	both	rust	exact
 6.1.138	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.139	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.140	unmapped		witnessed	X0518	changed_terms	reference	rust	exact
-6.1.141	unmapped		witnessed	X0519	changed_terms	reference	rust	exact
+6.1.140	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0518	changed_terms	both	rust	exact
+6.1.141	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0519	changed_terms	both	rust	exact
 6.1.142	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.143	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.144	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
@@ -2594,18 +2594,18 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.1.153	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.154	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
 6.1.155	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
-6.1.156	unmapped		witnessed	X0520	changed_terms	reference	rust	exact
-6.1.157	unmapped		witnessed	X0615	changed_terms	reference	rust	exact
-6.1.158	unmapped		witnessed	X0061	changed_terms	reference	rust	exact
-6.1.159	unmapped		witnessed	X0004	changed_terms	reference	rust	exact
+6.1.156	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0520	changed_terms	both	rust	exact
+6.1.157	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0615	changed_terms	both	rust	exact
+6.1.158	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0061	changed_terms	both	rust	exact
+6.1.159	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0004	changed_terms	both	rust	exact
 6.1.160	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.161	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.162	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.163	unmapped		witnessed	X0004	changed_terms	reference	rust	exact
-6.1.164	unmapped		witnessed	X0048	changed_terms	reference	rust	exact
-6.1.165	unmapped		witnessed	X0521	changed_terms	reference	rust	exact
-6.1.166	unmapped		witnessed	X0010	changed_terms	reference	rust	exact
-6.1.167	unmapped		witnessed	X0682	unchanged_or_initial_terms	reference	rust	exact
+6.1.163	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0004	changed_terms	both	rust	exact
+6.1.164	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0048	changed_terms	both	rust	exact
+6.1.165	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0521	changed_terms	both	rust	exact
+6.1.166	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0010	changed_terms	both	rust	exact
+6.1.167	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0682	unchanged_or_initial_terms	both	rust	exact
 6.1.168	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.169	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.170	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
@@ -2617,27 +2617,27 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.1.176	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.177	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.178	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.179	unmapped		witnessed	X0523	changed_terms	reference	rust	exact
-6.1.180	unmapped		witnessed	X0683	unchanged_or_initial_terms	reference	rust	exact
+6.1.179	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0523	changed_terms	both	rust	exact
+6.1.180	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0683	unchanged_or_initial_terms	both	rust	exact
 6.1.181	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
 6.1.182	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-6.1.183	unmapped		witnessed	X0684	unchanged_or_initial_terms	reference	rust	exact
-6.1.184	unmapped		witnessed	X0049	changed_terms	reference	rust	exact
+6.1.183	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0684	unchanged_or_initial_terms	both	rust	exact
+6.1.184	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0049	changed_terms	both	rust	exact
 6.1.185	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.186	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.1.187	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.188	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.189	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.190	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.191	unmapped		witnessed	X0527	changed_terms	reference	rust	exact
+6.1.191	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0527	changed_terms	both	rust	exact
 6.1.192	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.193	unmapped		witnessed	X0050	changed_terms	reference	rust	exact
+6.1.193	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0050	changed_terms	both	rust	exact
 6.1.194	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.195	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.196	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
-6.1.197	unmapped		witnessed	X0049	changed_terms	reference	rust	exact
+6.1.197	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0049	changed_terms	both	rust	exact
 6.1.198	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.199	unmapped		witnessed	X0005	changed_terms	reference	rust	exact
+6.1.199	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0005	changed_terms	both	rust	exact
 6.1.200	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.201	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.202	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
@@ -2650,12 +2650,12 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.1.209	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.210	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.211	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.212	unmapped		witnessed	X0020	unchanged_or_initial_terms	reference	rust	exact
+6.1.212	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0020	unchanged_or_initial_terms	both	rust	exact
 6.1.213	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.214	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.215	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.216	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.1.217	unmapped		witnessed	X0530	changed_terms	reference	rust	exact
+6.1.217	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0530	changed_terms	both	rust	exact
 6.1.218	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.219	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.1.220	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
@@ -2688,7 +2688,7 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.2.24	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
 6.2.25	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
 6.2.26	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
-6.2.27	unmapped		witnessed	X0541	changed_terms	reference	rust	exact
+6.2.27	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0541	changed_terms	both	rust	exact
 6.2.28	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.2.29	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
 6.2.30	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
@@ -2846,9 +2846,9 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.2.182	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
 6.2.183	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
 6.2.184	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
-6.2.185	unmapped		witnessed	X0538	changed_terms	reference	rust	exact
-6.2.186	unmapped		witnessed	X0539	changed_terms	reference	rust	exact
-6.2.187	unmapped		witnessed	X0540	changed_terms	reference	rust	exact
+6.2.185	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0538	changed_terms	both	rust	exact
+6.2.186	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0539	changed_terms	both	rust	exact
+6.2.187	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0540	changed_terms	both	rust	exact
 6.2.188	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
 6.2.189	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
 6.2.190	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
@@ -2862,37 +2862,37 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.2.198	bounded	compound_accent.propose: bounded explicit-context proposal	unmapped			native		
 6.2.199	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.1	bounded	scope_bindings_028.inherited: explicit commentary-located scope instruction	unmapped			native		
-6.3.2	unmapped		witnessed	X0067	unchanged_or_initial_terms	reference	rust	exact
-6.3.3	unmapped		witnessed	X0068	unchanged_or_initial_terms	reference	rust	exact
-6.3.4	unmapped		witnessed	Y0192	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.5	unmapped		witnessed	Y0216	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.6	unmapped		witnessed	Y0031	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.7	unmapped		witnessed	X0623	unchanged_or_initial_terms	reference	rust	exact
-6.3.8	unmapped		witnessed	X0692	unchanged_or_initial_terms	reference	rust	exact
-6.3.9	unmapped		witnessed	Y0193	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.10	unmapped		witnessed	Y0207	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.11	unmapped		witnessed	X0622	unchanged_or_initial_terms	reference	rust	exact
-6.3.12	unmapped		witnessed	Y0208	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.13	unmapped		witnessed	Y0209	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.14	unmapped		witnessed	Y0210	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.15	unmapped		witnessed	X0689	unchanged_or_initial_terms	reference	rust	exact
-6.3.16	unmapped		witnessed	X0690	unchanged_or_initial_terms	reference	rust	exact
-6.3.17	unmapped		witnessed	Y0030	unchanged_or_initial_terms	reference	rust_current	exact
+6.3.2	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0067	unchanged_or_initial_terms	both	rust	exact
+6.3.3	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0068	unchanged_or_initial_terms	both	rust	exact
+6.3.4	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0192	unchanged_or_initial_terms	both	rust_current	exact
+6.3.5	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0216	unchanged_or_initial_terms	both	rust_current	exact
+6.3.6	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0031	unchanged_or_initial_terms	both	rust_current	exact
+6.3.7	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0623	unchanged_or_initial_terms	both	rust	exact
+6.3.8	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0692	unchanged_or_initial_terms	both	rust	exact
+6.3.9	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0193	unchanged_or_initial_terms	both	rust_current	exact
+6.3.10	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0207	unchanged_or_initial_terms	both	rust_current	exact
+6.3.11	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0622	unchanged_or_initial_terms	both	rust	exact
+6.3.12	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0208	unchanged_or_initial_terms	both	rust_current	exact
+6.3.13	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0209	unchanged_or_initial_terms	both	rust_current	exact
+6.3.14	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0210	unchanged_or_initial_terms	both	rust_current	exact
+6.3.15	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0689	unchanged_or_initial_terms	both	rust	exact
+6.3.16	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0690	unchanged_or_initial_terms	both	rust	exact
+6.3.17	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0030	unchanged_or_initial_terms	both	rust_current	exact
 6.3.18	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.19	unmapped		witnessed	Y0211	unchanged_or_initial_terms	reference	rust_current	exact
+6.3.19	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0211	unchanged_or_initial_terms	both	rust_current	exact
 6.3.20	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.21	unmapped		witnessed	Y0212	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.22	unmapped		witnessed	Y0213	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.23	unmapped		witnessed	Y0214	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.24	unmapped		witnessed	Y0006	unchanged_or_initial_terms	reference	rust_current	exact
-6.3.25	unmapped		witnessed	Y0113	changed_terms	reference	rust_current	reviewed_orthographic_variant
-6.3.26	unmapped		witnessed	Y0002	changed_terms	reference	rust_current	reviewed_orthographic_variant
-6.3.27	unmapped		witnessed	Y0019	changed_terms	reference	rust_current	exact
-6.3.28	unmapped		witnessed	Y0002	changed_terms	reference	rust_current	exact
-6.3.29	unmapped		witnessed	Y0114	changed_terms	reference	rust_current	exact
-6.3.30	unmapped		witnessed	Y0115	changed_terms	reference	rust_current	exact
-6.3.31	unmapped		witnessed	Y0116	changed_terms	reference	rust_current	exact
-6.3.32	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#dvandva substitutions retain independently addressable members	compound_formed	reference	panini_vm	exact
+6.3.21	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0212	unchanged_or_initial_terms	both	rust_current	exact
+6.3.22	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0213	unchanged_or_initial_terms	both	rust_current	exact
+6.3.23	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0214	unchanged_or_initial_terms	both	rust_current	exact
+6.3.24	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0006	unchanged_or_initial_terms	both	rust_current	exact
+6.3.25	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0113	changed_terms	both	rust_current	reviewed_orthographic_variant
+6.3.26	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0002	changed_terms	both	rust_current	reviewed_orthographic_variant
+6.3.27	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0019	changed_terms	both	rust_current	exact
+6.3.28	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0002	changed_terms	both	rust_current	exact
+6.3.29	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0114	changed_terms	both	rust_current	exact
+6.3.30	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0115	changed_terms	both	rust_current	exact
+6.3.31	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0116	changed_terms	both	rust_current	exact
+6.3.32	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#dvandva substitutions retain independently addressable members	compound_formed	both	panini_vm	exact
 6.3.33	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.34	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.3.35	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
@@ -2903,89 +2903,89 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.3.40	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.41	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.42	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-6.3.43	unmapped		witnessed	R0144	changed_terms	reference	python	exact
-6.3.44	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#feminine shortening observes phonological syllable count and residual nadi domain	compound_formed	reference	panini_vm	exact
-6.3.45	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#feminine shortening observes phonological syllable count and residual nadi domain	compound_formed	reference	panini_vm	exact
-6.3.46	unmapped		witnessed	R0319	changed_terms	reference	python	exact
-6.3.47	unmapped		witnessed	Y0117	changed_terms	reference	rust_current	exact
+6.3.43	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0144	changed_terms	both	python	exact
+6.3.44	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#feminine shortening observes phonological syllable count and residual nadi domain	compound_formed	both	panini_vm	exact
+6.3.45	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#feminine shortening observes phonological syllable count and residual nadi domain	compound_formed	both	panini_vm	exact
+6.3.46	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0319	changed_terms	both	python	exact
+6.3.47	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0117	changed_terms	both	rust_current	exact
 6.3.48	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.49	unmapped		witnessed	dev.panini.derivation.CompoundNumeralVarnaTest#optional numeral substitution retains both branches without reapplying	state_change	reference	panini_vm	exact
-6.3.50	unmapped		witnessed	X0043	changed_terms	reference	rust	exact
+6.3.49	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.derivation.CompoundNumeralVarnaTest#optional numeral substitution retains both branches without reapplying	state_change	both	panini_vm	exact
+6.3.50	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0043	changed_terms	both	rust	exact
 6.3.51	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.52	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#6 3 50 to 60 lexical substitutions do not overmatch	compound_formed	reference	panini_vm	exact
-6.3.53	unmapped		witnessed	R0121	changed_terms	reference	python	exact
+6.3.52	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#6 3 50 to 60 lexical substitutions do not overmatch	compound_formed	both	panini_vm	exact
+6.3.53	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0121	changed_terms	both	python	exact
 6.3.54	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.55	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.56	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.57	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.58	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#6 3 50 to 60 lexical substitutions do not overmatch	compound_formed	reference	panini_vm	exact
+6.3.58	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#6 3 50 to 60 lexical substitutions do not overmatch	compound_formed	both	panini_vm	exact
 6.3.59	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.60	unmapped		witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#6 3 50 to 60 lexical substitutions do not overmatch	compound_formed	reference	panini_vm	exact
-6.3.61	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#shortening treats independent and dependent vowels equally	compound_formed	reference	panini_vm	exact
+6.3.60	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.SamasaPada3SemanticTransformationTest#6 3 50 to 60 lexical substitutions do not overmatch	compound_formed	both	panini_vm	exact
+6.3.61	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#shortening treats independent and dependent vowels equally	compound_formed	both	panini_vm	exact
 6.3.62	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.3.63	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.64	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.65	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.66	unmapped		witnessed	X0012	changed_terms	reference	rust	exact
-6.3.67	unmapped		witnessed	X0012	changed_terms	reference	rust	exact
-6.3.68	unmapped		witnessed	Y0187	changed_terms	reference	rust_current	exact
-6.3.69	unmapped		witnessed	X0013	changed_terms	reference	rust	exact
+6.3.66	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0012	changed_terms	both	rust	exact
+6.3.67	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0012	changed_terms	both	rust	exact
+6.3.68	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0187	changed_terms	both	rust_current	exact
+6.3.69	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0013	changed_terms	both	rust	exact
 6.3.70	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.71	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.72	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.73	unmapped		witnessed	X0022	changed_terms	reference	rust	exact
-6.3.74	unmapped		witnessed	X0022	changed_terms	reference	rust	exact
+6.3.73	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0022	changed_terms	both	rust	exact
+6.3.74	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0022	changed_terms	both	rust	exact
 6.3.75	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.76	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.3.77	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.78	unmapped		witnessed	Y0118	changed_terms	reference	rust_current	exact
+6.3.78	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0118	changed_terms	both	rust_current	exact
 6.3.79	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.80	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.81	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.82	unmapped		witnessed	Y0026	changed_terms	reference	rust_current	exact
+6.3.82	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0026	changed_terms	both	rust_current	exact
 6.3.83	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.84	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.85	unmapped		witnessed	X0547	changed_terms	reference	rust	exact
+6.3.85	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0547	changed_terms	both	rust	exact
 6.3.86	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.87	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.88	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.89	unmapped		witnessed	X0548	changed_terms	reference	rust	exact
-6.3.90	unmapped		witnessed	R0328	changed_terms	reference	python	exact
-6.3.91	unmapped		witnessed	R0106	changed_terms	reference	python	exact
+6.3.89	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0548	changed_terms	both	rust	exact
+6.3.90	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0328	changed_terms	both	python	exact
+6.3.91	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0106	changed_terms	both	python	exact
 6.3.92	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-6.3.93	unmapped		witnessed	Y0119	changed_terms	reference	rust_current	exact
-6.3.94	unmapped		witnessed	Y0020	changed_terms	reference	rust_current	exact
+6.3.93	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0119	changed_terms	both	rust_current	exact
+6.3.94	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0020	changed_terms	both	rust_current	exact
 6.3.95	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.96	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.97	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.98	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.99	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.100	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.101	unmapped		witnessed	X0542	changed_terms	reference	rust	exact
-6.3.102	unmapped		witnessed	X0543	changed_terms	reference	rust	exact
+6.3.101	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0542	changed_terms	both	rust	exact
+6.3.102	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0543	changed_terms	both	rust	exact
 6.3.103	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.104	unmapped		witnessed	X0544	changed_terms	reference	rust	exact
+6.3.104	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0544	changed_terms	both	rust	exact
 6.3.105	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.106	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.107	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.3.108	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.109	unmapped		witnessed	X0620	changed_terms	reference	rust	exact
+6.3.109	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0620	changed_terms	both	rust	exact
 6.3.110	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.111	unmapped		witnessed	R0004	changed_terms	reference	python	exact
-6.3.112	unmapped		witnessed	R0065	changed_terms	reference	python	exact
+6.3.111	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0004	changed_terms	both	python	exact
+6.3.112	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0065	changed_terms	both	python	exact
 6.3.113	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
 6.3.114	bounded	scope_bindings_028.inherited: explicit commentary-located scope instruction	unmapped			native		
-6.3.115	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#ownership mark lengthening preserves inherent a and excludes consonant finals	compound_formed	reference	panini_vm	exact
-6.3.116	unmapped		witnessed	Y0111	changed_terms	reference	rust_current	exact
+6.3.115	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#ownership mark lengthening preserves inherent a and excludes consonant finals	compound_formed	both	panini_vm	exact
+6.3.116	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0111	changed_terms	both	rust_current	exact
 6.3.117	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.118	unmapped		witnessed	R0307	changed_terms	reference	python	exact
+6.3.118	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0307	changed_terms	both	python	exact
 6.3.119	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.120	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.121	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#ik lengthening treats every short and long vowel as a phonological token	compound_formed	reference	panini_vm	exact
-6.3.122	unmapped		witnessed	X0038	changed_terms	reference	rust	exact
-6.3.123	unmapped		witnessed	X0545	changed_terms	reference	rust	exact
-6.3.124	unmapped		witnessed	X0054	changed_terms	reference	rust	exact
-6.3.125	unmapped		witnessed	Y0112	changed_terms	reference	rust_current	exact
+6.3.121	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#ik lengthening treats every short and long vowel as a phonological token	compound_formed	both	panini_vm	exact
+6.3.122	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0038	changed_terms	both	rust	exact
+6.3.123	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0545	changed_terms	both	rust	exact
+6.3.124	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0054	changed_terms	both	rust	exact
+6.3.125	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0112	changed_terms	both	rust_current	exact
 6.3.126	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.127	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.128	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
@@ -2997,120 +2997,120 @@ rule_id	status	handler	reference_status	reference_witness	reference_event	combin
 6.3.134	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.3.135	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.3.136	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.3.137	unmapped		witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#combat vowel changes preserve preceding consonants and both member identities	compound_formed	reference	panini_vm	exact
-6.3.138	unmapped		witnessed	X0020	changed_terms	reference	rust	exact
+6.3.137	bounded	native_033.propose: bounded explicit-context proposal	witnessed	dev.panini.sutra.CompoundVarnaBoundaryTest#combat vowel changes preserve preceding consonants and both member identities	compound_formed	both	panini_vm	exact
+6.3.138	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0020	changed_terms	both	rust	exact
 6.3.139	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.4.1	bounded	scope_bindings_028.inherited: explicit commentary-located scope instruction	unmapped			native		
-6.4.2	unmapped		witnessed	R0030	changed_terms	reference	python	exact
+6.4.2	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0030	changed_terms	both	python	exact
 6.4.3	bounded	nominal_derivation.derive: genitive plural lengthening	witnessed	R0042	changed_terms	both	python	exact
-6.4.4	unmapped		witnessed	X0696	unchanged_or_initial_terms	reference	rust	exact
+6.4.4	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0696	unchanged_or_initial_terms	both	rust	exact
 6.4.5	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-6.4.6	unmapped		witnessed	X0563	changed_terms	reference	rust	exact
-6.4.7	unmapped		witnessed	R0073	changed_terms	reference	python	exact
+6.4.6	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0563	changed_terms	both	rust	exact
+6.4.7	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0073	changed_terms	both	python	exact
 6.4.8	bounded	neuter.inflect_neuter: plural strong stem	witnessed	R0013	changed_terms	both	python	exact
 6.4.9	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.4.10	unmapped		witnessed	R0174	changed_terms	reference	python	exact
-6.4.11	unmapped		witnessed	R0075	changed_terms	reference	python	exact
-6.4.12	unmapped		witnessed	R0172	changed_terms	reference	python	exact
-6.4.13	unmapped		witnessed	X0019	changed_terms	reference	rust	exact
-6.4.14	unmapped		witnessed	R0157	changed_terms	reference	python	exact
-6.4.15	unmapped		witnessed	R0017	changed_terms	reference	python	exact
-6.4.16	unmapped		witnessed	R0403	changed_terms	reference	python	exact
-6.4.17	unmapped		witnessed	R0411	changed_terms	reference	python	exact
-6.4.18	unmapped		witnessed	R0126	changed_terms	reference	python	exact
-6.4.19	unmapped		witnessed	R0037	changed_terms	reference	python	exact
+6.4.10	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0174	changed_terms	both	python	exact
+6.4.11	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0075	changed_terms	both	python	exact
+6.4.12	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0172	changed_terms	both	python	exact
+6.4.13	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0019	changed_terms	both	rust	exact
+6.4.14	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0157	changed_terms	both	python	exact
+6.4.15	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0017	changed_terms	both	python	exact
+6.4.16	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0403	changed_terms	both	python	exact
+6.4.17	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0411	changed_terms	both	python	exact
+6.4.18	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0126	changed_terms	both	python	exact
+6.4.19	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0037	changed_terms	both	python	exact
 6.4.20	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-6.4.21	unmapped		witnessed	R0051	changed_terms	reference	python	exact
+6.4.21	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0051	changed_terms	both	python	exact
 6.4.22	bounded	meta_028.asiddhavat_visible: bounded grammatical instruction	unmapped			native		
-6.4.23	unmapped		witnessed	R0012	changed_terms	reference	python	exact
-6.4.24	unmapped		witnessed	R0014	changed_terms	reference	python	exact
+6.4.23	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0012	changed_terms	both	python	exact
+6.4.24	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0014	changed_terms	both	python	exact
 6.4.25	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.4.26	unmapped		witnessed	R0180	changed_terms	reference	python	exact
-6.4.27	unmapped		witnessed	R0261	changed_terms	reference	python	exact
-6.4.28	unmapped		witnessed	R0259	changed_terms	reference	python	exact
+6.4.26	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0180	changed_terms	both	python	exact
+6.4.27	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0261	changed_terms	both	python	exact
+6.4.28	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0259	changed_terms	both	python	exact
 6.4.29	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
-6.4.30	unmapped		witnessed	R0014	unchanged_or_initial_terms	reference	python	exact
-6.4.31	unmapped		witnessed	R0450	unchanged_or_initial_terms	reference	python	exact
-6.4.32	unmapped		witnessed	R0250	changed_terms	reference	python	exact
-6.4.33	unmapped		witnessed	X0024	changed_terms	reference	rust	exact
-6.4.34	unmapped		witnessed	R0088	changed_terms	reference	python	exact
-6.4.35	unmapped		witnessed	X0556	changed_terms	reference	rust	exact
-6.4.36	unmapped		witnessed	X0557	changed_terms	reference	rust	exact
-6.4.37	unmapped		witnessed	R0039	changed_terms	reference	python	exact
-6.4.38	unmapped		witnessed	X0099	changed_terms	reference	rust	exact
-6.4.39	unmapped		witnessed	X0069	unchanged_or_initial_terms	reference	rust	exact
-6.4.40	unmapped		witnessed	R0268	changed_terms	reference	python	exact
-6.4.41	unmapped		witnessed	Y0010	changed_terms	reference	rust_current	exact
-6.4.42	unmapped		witnessed	R0062	changed_terms	reference	python	exact
-6.4.43	unmapped		witnessed	R0233	changed_terms	reference	python	exact
-6.4.44	unmapped		witnessed	X0559	changed_terms	reference	rust	exact
+6.4.30	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0014	unchanged_or_initial_terms	both	python	exact
+6.4.31	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0450	unchanged_or_initial_terms	both	python	exact
+6.4.32	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0250	changed_terms	both	python	exact
+6.4.33	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0024	changed_terms	both	rust	exact
+6.4.34	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0088	changed_terms	both	python	exact
+6.4.35	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0556	changed_terms	both	rust	exact
+6.4.36	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0557	changed_terms	both	rust	exact
+6.4.37	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0039	changed_terms	both	python	exact
+6.4.38	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0099	changed_terms	both	rust	exact
+6.4.39	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0069	unchanged_or_initial_terms	both	rust	exact
+6.4.40	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0268	changed_terms	both	python	exact
+6.4.41	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0010	changed_terms	both	rust_current	exact
+6.4.42	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0062	changed_terms	both	python	exact
+6.4.43	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0233	changed_terms	both	python	exact
+6.4.44	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0559	changed_terms	both	rust	exact
 6.4.45	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
 6.4.46	bounded	scope_bindings_028.inherited: explicit commentary-located scope instruction	unmapped			native		
-6.4.47	unmapped		witnessed	R0007	changed_terms	reference	python	exact
-6.4.48	unmapped		witnessed	R0002	changed_terms	reference	python	exact
-6.4.49	unmapped		witnessed	R0002	changed_terms	reference	python	exact
-6.4.50	unmapped		witnessed	X0070	changed_terms	reference	rust	exact
-6.4.51	unmapped		witnessed	R0001	changed_terms	reference	python	exact
-6.4.52	unmapped		witnessed	R0014	changed_terms	reference	python	exact
+6.4.47	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0007	changed_terms	both	python	exact
+6.4.48	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0002	changed_terms	both	python	exact
+6.4.49	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0002	changed_terms	both	python	exact
+6.4.50	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0070	changed_terms	both	rust	exact
+6.4.51	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0001	changed_terms	both	python	exact
+6.4.52	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0014	changed_terms	both	python	exact
 6.4.53	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.4.54	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.4.55	unmapped		witnessed	R0087	changed_terms	reference	python	exact
-6.4.56	unmapped		witnessed	X0562	changed_terms	reference	rust	exact
+6.4.55	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0087	changed_terms	both	python	exact
+6.4.56	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0562	changed_terms	both	rust	exact
 6.4.57	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.4.58	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.4.59	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.4.60	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.4.61	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.4.62	unmapped		witnessed	X0001	changed_terms	reference	rust	exact
-6.4.63	unmapped		witnessed	R0209	changed_terms	reference	python	exact
-6.4.64	unmapped		witnessed	R0006	changed_terms	reference	python	exact
-6.4.65	unmapped		witnessed	R0097	changed_terms	reference	python	exact
-6.4.66	unmapped		witnessed	R0060	changed_terms	reference	python	exact
-6.4.67	unmapped		witnessed	R0234	changed_terms	reference	python	exact
-6.4.68	unmapped		witnessed	R0092	changed_terms	reference	python	exact
-6.4.69	unmapped		witnessed	X0021	unchanged_or_initial_terms	reference	rust	exact
-6.4.70	unmapped		witnessed	X0564	changed_terms	reference	rust	exact
-6.4.71	unmapped		witnessed	R0001	changed_terms	reference	python	exact
-6.4.72	unmapped		witnessed	R0004	changed_terms	reference	python	exact
+6.4.62	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0001	changed_terms	both	rust	exact
+6.4.63	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0209	changed_terms	both	python	exact
+6.4.64	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0006	changed_terms	both	python	exact
+6.4.65	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0097	changed_terms	both	python	exact
+6.4.66	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0060	changed_terms	both	python	exact
+6.4.67	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0234	changed_terms	both	python	exact
+6.4.68	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0092	changed_terms	both	python	exact
+6.4.69	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0021	unchanged_or_initial_terms	both	rust	exact
+6.4.70	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0564	changed_terms	both	rust	exact
+6.4.71	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0001	changed_terms	both	python	exact
+6.4.72	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0004	changed_terms	both	python	exact
 6.4.73	bounded	context_proposals_030.propose: bounded explicit-context proposal	unmapped			native		
-6.4.74	unmapped		witnessed	X0697	unchanged_or_initial_terms	reference	rust	exact
+6.4.74	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0697	unchanged_or_initial_terms	both	rust	exact
 6.4.75	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
 6.4.76	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.4.77	unmapped		witnessed	R0016	changed_terms	reference	python	exact
-6.4.78	unmapped		witnessed	R0043	changed_terms	reference	python	exact
-6.4.79	unmapped		witnessed	R0058	changed_terms	reference	python	exact
-6.4.80	unmapped		witnessed	R0168	changed_terms	reference	python	exact
-6.4.81	unmapped		witnessed	R0084	changed_terms	reference	python	exact
-6.4.82	unmapped		witnessed	R0081	changed_terms	reference	python	exact
-6.4.83	unmapped		witnessed	Y0124	changed_terms	reference	rust_current	exact
-6.4.84	unmapped		witnessed	X0565	changed_terms	reference	rust	exact
-6.4.85	unmapped		witnessed	X0624	unchanged_or_initial_terms	reference	rust	exact
+6.4.77	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0016	changed_terms	both	python	exact
+6.4.78	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0043	changed_terms	both	python	exact
+6.4.79	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0058	changed_terms	both	python	exact
+6.4.80	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0168	changed_terms	both	python	exact
+6.4.81	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0084	changed_terms	both	python	exact
+6.4.82	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0081	changed_terms	both	python	exact
+6.4.83	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0124	changed_terms	both	rust_current	exact
+6.4.84	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0565	changed_terms	both	rust	exact
+6.4.85	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0624	unchanged_or_initial_terms	both	rust	exact
 6.4.86	bounded	context_proposals_029.propose: bounded explicit-context proposal	unmapped			native		
-6.4.87	unmapped		witnessed	R0077	changed_terms	reference	python	exact
-6.4.88	unmapped		witnessed	R0002	changed_terms	reference	python	exact
-6.4.89	unmapped		witnessed	R0004	changed_terms	reference	python	exact
-6.4.90	unmapped		witnessed	X0071	changed_terms	reference	rust	exact
-6.4.91	unmapped		witnessed	X0071	unchanged_or_initial_terms	reference	rust	exact
-6.4.92	unmapped		witnessed	R0001	changed_terms	reference	python	exact
-6.4.93	unmapped		witnessed	X0055	changed_terms	reference	rust	exact
-6.4.94	unmapped		witnessed	X0013	changed_terms	reference	rust	exact
+6.4.87	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0077	changed_terms	both	python	exact
+6.4.88	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0002	changed_terms	both	python	exact
+6.4.89	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0004	changed_terms	both	python	exact
+6.4.90	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0071	changed_terms	both	rust	exact
+6.4.91	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0071	unchanged_or_initial_terms	both	rust	exact
+6.4.92	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0001	changed_terms	both	python	exact
+6.4.93	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0055	changed_terms	both	rust	exact
+6.4.94	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0013	changed_terms	both	rust	exact
 6.4.95	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.4.96	unmapped		witnessed	Y0125	changed_terms	reference	rust_current	exact
-6.4.97	unmapped		witnessed	R0270	changed_terms	reference	python	exact
-6.4.98	unmapped		witnessed	R0083	changed_terms	reference	python	exact
+6.4.96	bounded	native_033.propose: bounded explicit-context proposal	witnessed	Y0125	changed_terms	both	rust_current	exact
+6.4.97	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0270	changed_terms	both	python	exact
+6.4.98	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0083	changed_terms	both	python	exact
 6.4.99	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.4.100	unmapped		witnessed	R0189	changed_terms	reference	python	exact
-6.4.101	unmapped		witnessed	X0011	changed_terms	reference	rust	exact
+6.4.100	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0189	changed_terms	both	python	exact
+6.4.101	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0011	changed_terms	both	rust	exact
 6.4.102	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
 6.4.103	bounded	context_proposals_028.propose: bounded explicit-context proposal	unmapped			native		
-6.4.104	unmapped		witnessed	R0061	changed_terms	reference	python	exact
-6.4.105	unmapped		witnessed	X0027	changed_terms	reference	rust	exact
-6.4.106	unmapped		witnessed	X0011	changed_terms	reference	rust	exact
-6.4.107	unmapped		witnessed	X0550	changed_terms	reference	rust	exact
-6.4.108	unmapped		witnessed	X0551	changed_terms	reference	rust	exact
-6.4.109	unmapped		witnessed	R0021	changed_terms	reference	python	exact
-6.4.110	unmapped		witnessed	R0021	changed_terms	reference	python	exact
-6.4.111	unmapped		witnessed	R0090	changed_terms	reference	python	exact
+6.4.104	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0061	changed_terms	both	python	exact
+6.4.105	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0027	changed_terms	both	rust	exact
+6.4.106	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0011	changed_terms	both	rust	exact
+6.4.107	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0550	changed_terms	both	rust	exact
+6.4.108	bounded	native_033.propose: bounded explicit-context proposal	witnessed	X0551	changed_terms	both	rust	exact
+6.4.109	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0021	changed_terms	both	python	exact
+6.4.110	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0021	changed_terms	both	python	exact
+6.4.111	bounded	native_033.propose: bounded explicit-context proposal	witnessed	R0090	changed_terms	both	python	exact
 6.4.112	unmapped		witnessed	R0003	changed_terms	reference	python	exact
 6.4.113	unmapped		witnessed	R0003	changed_terms	reference	python	exact
 6.4.114	unmapped		witnessed	R0185	changed_terms	reference	python	exact
