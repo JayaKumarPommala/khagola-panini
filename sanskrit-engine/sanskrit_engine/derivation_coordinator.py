@@ -1,0 +1,470 @@
+"""Conservative orchestration of the existing explicit-context native rules.
+
+No reference backend is consulted. A plan supplies stage scopes and evidence;
+unresolved branches, constraints, and unsupported operands stop atomically.
+The default Tripadi pass sees earlier Tripadi writes, not later ones.
+"""
+from dataclasses import dataclass, replace
+from functools import lru_cache
+from collections import Counter
+from types import MappingProxyType
+from . import (context_proposals as c27, context_proposals_028 as c28,
+               context_proposals_029 as c29, context_proposals_030 as c30,
+               native_031 as n31, native_032 as n32, native_033 as n33,
+               native_034 as n34, affix_licensing as al, compound_accent as ca)
+from .context_proposals import Context, Event, matches as old_matches
+from .native_031 import matches as new_matches
+from .phonology import ALL, VOWELS, parse, render
+from .it_rules import Upadesa, delete_markers
+from .augments import attach
+from .paribhasha import Ground, ScopedPrecedence
+from .tripadi import rule_key, is_tripadi
+from .visibility import EditHistory
+
+class IntegrationError(ValueError): pass
+class UnresolvedDerivation(IntegrationError): pass
+
+@dataclass(frozen=True)
+class Definition:
+    module: str
+    rule: object
+    matcher: object
+    executor: object
+
+@lru_cache(maxsize=1)
+def registry():
+    """All row-based proposals, including the prior contextual families."""
+    index={}
+    for mod in (c27,c28,c29,c30,n31,n32,n33,n34,al,ca):
+        new=mod in (n31,n32,n33,n34)
+        matcher=mod.matches if mod in (al,ca) else new_matches if new else old_matches
+        executor=mod._apply_action if mod is ca else mod.execute if new else mod._execute
+        rows=mod.rules()+ (mod.variants() if hasattr(mod,'variants') else ())
+        for row in rows:
+            if row.id in index and index[row.id][0].module!=mod.__name__:
+                raise IntegrationError('overlapping rule families: '+row.id)
+            index.setdefault(row.id,[]).append(Definition(mod.__name__,row,matcher,executor))
+    return MappingProxyType({k:tuple(v) for k,v in index.items()})
+
+def inspect_rule(rule, context):
+    if rule not in registry():raise IntegrationError('no row-proposal adapter: '+rule)
+    module=registry()[rule][0].module
+    expected=al.Context if module==al.__name__ else ca.Compound if module==ca.__name__ else Context
+    if not isinstance(context,expected):raise TypeError(expected.__name__+' context required')
+    out=[]
+    for definition in registry()[rule]:
+        if definition.matcher(definition.rule,context):
+            events=definition.executor(definition.rule,context)
+            if module==al.__name__:events=tuple(_affix_event(x,context) for x in events)
+            if module==ca.__name__:events=tuple(_accent_event(x,context) for x in events)
+            # Legacy JUNC records encode the joined surface as rewrite_segments;
+            # their target is explicit in the original operation, not guessed.
+            if definition.rule.action.startswith('JUNC:') and ',' not in definition.rule.action:
+                events=tuple(replace(e,action='boundary_rewrite',members=(context.stem,context.right))
+                             if e.action=='rewrite_segments' else e for e in events)
+            if definition.rule.action=='Z:preserve_boundary':
+                events=tuple(replace(e,action='retain_junction') for e in events)
+            out.extend(events)
+    return tuple(dict.fromkeys(out))
+
+def _affix_event(p,c):
+    names={'select':'select','substitute_affix':'replace_affix','elide':'elide_affix',
+           'fixed':'fixed_form','substitute_stem':'substitute_stem','replace_final':'rewrite_segments',
+           'select_and_delete_penultimate':'select_and_substitute','select_and_substitute':'select_and_substitute',
+           'block':'block','defer':'retain','elide_and_select':'elide_and_select',
+           'augment':'augment_owned_instruction','select_and_augment':'select_and_augment_instruction'}
+    kind=names[p.action]
+    value=p.augment if p.augment else p.elision if p.elision else p.affix
+    return Event(p.rule,kind,value,p.stem,affix=p.affix,optional=p.optional,evidence=p.evidence,
+                 target=c.affix if p.action in {'substitute_affix','elide','elide_and_select'} else c.next_affix if p.augment else '')
+
+def _accent_event(p,c):
+    if p.blocks:
+        return Event(p.rule,'block',','.join(p.blocks),c.left.stem,members=(c.left.stem,c.right.stem),evidence=p.evidence)
+    if p.accents is None:
+        return Event(p.rule,'retain','compound_accent_alternative',c.left.stem,optional=p.optional,evidence=p.evidence)
+    n=len(c.left.vowels)
+    names={'udātta':'udatta','svarita':'svarita','independent-svarita':'independent_svarita'}
+    tones=tuple((i+(n if side=='R' else 0),names[t]) for side,i,t in p.accents)
+    return Event(p.rule,'compound_accent','member_vowel_coordinates',c.left.stem,members=(c.left.stem,c.right.stem),
+                 tones=tones,optional=p.optional,evidence=p.evidence)
+
+@dataclass(frozen=True)
+class AffixSlot:
+    name: str
+    sounds: tuple[str,...] | None = None
+    elided: bool = False
+    def __post_init__(self):
+        if not self.name:raise IntegrationError('affix identity required')
+        if self.sounds is not None and any(x not in ALL for x in self.sounds):
+            raise IntegrationError('unknown affix phoneme')
+        if self.elided and self.sounds!=():raise IntegrationError('elided affix must have empty realization')
+
+@dataclass(frozen=True)
+class State:
+    base: tuple[str,...]
+    right: tuple[str,...]=()
+    affix: AffixSlot | None=None
+    facts: frozenset[str]=frozenset()
+    tones: tuple[tuple[int,str],...]=()
+    moras: tuple[tuple[int,int],...]=()
+    right_tones: tuple[tuple[int,str],...]=()
+    def __post_init__(self):
+        if not self.base or not set(self.base+self.right)<=ALL:
+            raise IntegrationError('base and right must contain ordinary phonemes')
+        if not isinstance(self.facts,frozenset):raise IntegrationError('immutable facts required')
+        nv=sum(x in VOWELS for x in self.base)
+        for data,size in ((self.tones,nv),(self.moras,nv),(self.right_tones,sum(x in VOWELS for x in self.right))):
+            if len({i for i,_ in data})!=len(data) or any(not 0<=i<size for i,_ in data):
+                raise IntegrationError('invalid vowel coordinates')
+    @classmethod
+    def from_text(cls, stem, *, right='', affix=None, **kwargs):
+        return cls(parse(stem,'devanagari'),parse(right,'devanagari') if right else (),affix,**kwargs)
+    @property
+    def stem(self):return render(self.base,'devanagari')
+    @property
+    def right_text(self):return render(self.right,'devanagari') if self.right else ''
+    @property
+    def surface(self):
+        # A pending instructional affix is deliberately not printable.
+        if self.affix and self.affix.sounds is None:return None
+        return render(self.base+(self.affix.sounds if self.affix else ())+self.right,'devanagari')
+    def context(self, *, evidence, **facts):
+        reserved={'stem','a','right','tones'}&facts.keys()
+        if reserved:raise IntegrationError('state owns '+','.join(sorted(reserved)))
+        tags=frozenset(facts.pop('tag',()))|self.facts
+        nv=sum(x in VOWELS for x in self.base)
+        tones=dict(self.tones)
+        return Context(self.stem,a=self.affix.name if self.affix and not self.affix.elided else '',
+                       right=self.right_text,tones=tuple(tones[i] for i in range(nv)) if len(tones)==nv else None,
+                       evidence=evidence,tag=tags,**facts)
+
+    def licensing_context(self, *, relation, evidence, **facts):
+        if {'stem','affix'}&facts.keys():raise IntegrationError('state owns stem and affix')
+        tags=frozenset(facts.pop('tags',()))|self.facts
+        return al.Context(self.stem,relation,affix=self.affix.name if self.affix and not self.affix.elided else '',
+                          tags=tags,evidence=evidence,**facts)
+
+@dataclass(frozen=True)
+class Instruction:
+    form: Upadesa
+    evidence: str
+    def __post_init__(self):
+        if not self.evidence.strip():raise IntegrationError('instruction evidence required')
+
+class InstructionBook:
+    def __init__(self, forms=()):
+        pairs=tuple(forms)
+        if len({k for k,_ in pairs})!=len(pairs):raise IntegrationError('duplicate instruction')
+        self.forms=MappingProxyType(dict(pairs))
+    def get(self,name,kind):
+        item=self.forms.get(name)
+        if item is None or item.form.kind!=kind:
+            raise UnresolvedDerivation('instruction not licensed: '+name+' ('+kind+')')
+        return item
+    def materialize(self,state):
+        if not state.affix or state.affix.sounds is not None:return state
+        form=self.get(state.affix.name,'pratyaya').form
+        return replace(state,affix=replace(state.affix,sounds=delete_markers(form)))
+
+# Only existing analysed technical augments; no generic marker stripping by spelling.
+DEFAULT_BOOK=InstructionBook((
+    ('इट्',Instruction(Upadesa(('i','ṭ'),'agama'),'7.2.35 / 1.1.46')),
+    ('ईट्',Instruction(Upadesa(('ī','ṭ'),'agama'),'7.3.93 / 1.1.46')),
+    ('नुट्',Instruction(Upadesa(('n','u','ṭ'),'agama',nasalized=(1,)),'existing affixes.nuṭ / 1.1.46')),
+    ('नुम्',Instruction(Upadesa(('n','u','m'),'agama',nasalized=(1,)),'existing affixes.num / 1.1.47')),
+    ('सुट्',Instruction(Upadesa(('s','u','ṭ'),'agama',nasalized=(1,)),'7.1.52 / 1.1.46')),
+))
+
+@dataclass(frozen=True)
+class BlockBinding:
+    rule: str
+    value: str
+    targets: tuple[str,...]
+    evidence: str
+
+@dataclass(frozen=True)
+class FactBinding:
+    rule: str
+    action: str
+    value: str
+    tag: str
+    evidence: str
+
+@dataclass(frozen=True)
+class Stage:
+    name: str
+    rules: tuple[str,...]
+    evidence: str
+    required: bool=False
+    materialize_before: bool=False
+    def __post_init__(self):
+        if not self.name or not self.evidence.strip() or not self.rules or len(set(self.rules))!=len(self.rules):
+            raise IntegrationError('distinct rules, stage name and evidence required')
+        if any(r not in registry() for r in self.rules):
+            raise IntegrationError('stage contains non-row handler; use an explicit adapter')
+        if len({is_tripadi(r) for r in self.rules})!=1:raise IntegrationError('mixed visibility domains')
+
+@dataclass(frozen=True)
+class Step:
+    stage: str
+    rule: str
+    before: State
+    after: State
+    events: tuple[Event,...]
+    defeated: tuple[str,...]=()
+    evidence: str=''
+    grounds: tuple[Ground,...]=()
+
+@dataclass(frozen=True)
+class Result:
+    initial: State
+    state: State
+    trace: tuple[Step,...]
+    pending: str | None=None
+    pre_tripadi: State | None=None
+    @property
+    def completed(self):return self.pending is None
+    def visible_at(self,rule):
+        if self.pre_tripadi is None:return self.state
+        snapshot=self.pre_tripadi
+        if not is_tripadi(rule):return snapshot
+        for step in self.trace:
+            if is_tripadi(step.rule) and rule_key(step.rule)<rule_key(rule):snapshot=step.after
+        return snapshot
+
+def _merge_annotations(old,new):
+    result=dict(old);result.update(new);return tuple(sorted(result.items()))
+
+def _affix_target(s,e):
+    if s.affix is None or s.affix.elided:
+        raise UnresolvedDerivation('affix target absent: '+e.rule)
+    if e.target and e.action in {'replace_affix','elide_affix','augment_affix'} and e.target!=s.affix.name:
+        raise UnresolvedDerivation('stale affix target: '+e.rule)
+
+def _structural(s,e):
+    """Interpret only validated target-owned structural instructions."""
+    if e.action=='structural_instruction' and e.target=='affix_jh':
+        _affix_target(s,e)
+        a=s.affix.sounds
+        if a is None or a.count('jh')!=1:raise UnresolvedDerivation('unique realized jh needed')
+        repl={'jh_to_anta':('a','n','t','a'),'jh_to_a':('a',),'jh_to_at':('a','t')}.get(e.value)
+        if repl is None:raise UnresolvedDerivation('unbound jh operation')
+        i=a.index('jh');return replace(s,affix=replace(s.affix,sounds=a[:i]+repl+a[i+1:]))
+    if e.action=='constraint' and e.value in {'nishtha_t_to_n','nishtha_t_to_k','nishtha_t_to_v','nishtha_t_to_m'}:
+        _affix_target(s,e)
+        a=s.affix.sounds
+        if not a or a[0]!='t':raise UnresolvedDerivation('qualified initial nishtha t needed')
+        return replace(s,affix=replace(s.affix,sounds=(e.value[-1],)+a[1:]))
+    if e.action=='constraint' and e.value=='lengthen_it':
+        # Do not guess the location of an it augment in the realized affix.
+        raise UnresolvedDerivation('iṭ ownership coordinate required')
+    raise UnresolvedDerivation('uninterpreted '+e.action+': '+e.value)
+
+def _apply(s,e,book):
+    action=e.action
+    if action in {'rewrite_segments','substitute_stem','fixed_form','truncate_after_vowel',
+                  'reduplication','insert_before_ti','insert_base_augment','insert_boundary_augment',
+                  'boundary_rewrite','select_and_substitute'}:
+        # Empty rewrites cannot be projected to Context; keep them pending.
+        p=e.segments if e.segments else parse(e.stem,'devanagari') if e.stem else ()
+        if not p or not set(p)<=ALL:raise UnresolvedDerivation('unrealized or empty base')
+        if action=='boundary_rewrite':
+            if e.members!=(s.stem,s.right_text) or not s.right or (s.affix and not s.affix.elided):
+                raise UnresolvedDerivation('boundary operands not adjacent')
+            return replace(s,base=p,right=(),tones=(),moras=(),right_tones=())
+        if action=='insert_boundary_augment' and e.target=='following_initial':
+            if not s.right or p[:len(s.base)]!=s.base or (s.affix and not s.affix.elided):
+                raise UnresolvedDerivation('following initial target not adjacent')
+            return replace(s,right=p[len(s.base):]+s.right,right_tones=())
+        if action=='select_and_substitute':
+            if s.affix and not s.affix.elided:raise UnresolvedDerivation('affix slot already occupied')
+            return replace(s,base=p,affix=AffixSlot(e.affix),tones=e.tones,moras=e.moras)
+        return replace(s,base=p,tones=e.tones,moras=e.moras)
+    if action=='select':
+        if s.affix and not s.affix.elided and s.affix.name!=e.affix:
+            raise UnresolvedDerivation('affix slot already occupied')
+        return s if s.affix and not s.affix.elided and s.affix.name==e.affix else replace(s,affix=AffixSlot(e.affix))
+    if action=='elide_and_select':
+        if not s.affix or s.affix.elided or e.target!=s.affix.name:raise UnresolvedDerivation('old affix absent')
+        return replace(s,affix=AffixSlot(e.affix))
+    if action=='compound_accent':
+        if e.members!=(s.stem,s.right_text) or not s.right:raise UnresolvedDerivation('compound members changed')
+        n=sum(x in VOWELS for x in s.base)
+        return replace(s,tones=tuple((i,t) for i,t in e.tones if i<n),
+                       right_tones=tuple((i-n,t) for i,t in e.tones if i>=n))
+    if action=='replace_affix':
+        _affix_target(s,e);return replace(s,affix=AffixSlot(e.affix))
+    if action=='elide_affix':
+        _affix_target(s,e);return replace(s,affix=AffixSlot(s.affix.name,(),True))
+    if action in {'augment_base','augment_affix'}:
+        item=book.get(e.affix,'agama')
+        if action=='augment_affix':
+            _affix_target(s,e)
+            if s.affix.sounds is None:raise UnresolvedDerivation('materialize affix before augment')
+            a=attach(s.affix.sounds,item.form,license_rule=e.rule)
+            return replace(s,affix=replace(s.affix,sounds=a.output))
+        a=attach(s.base,item.form,license_rule=e.rule)
+        return replace(s,base=a.output,tones=(),moras=())
+    if action in {'designate','set_feature','select_voice'}:
+        # Do not convert arbitrary designations into guard facts without an explicit binding.
+        return s
+    if action in {'accent','pluta','set_mora','mora_view'}:
+        if e.stem!=s.stem:raise UnresolvedDerivation('accent operand changed')
+        return replace(s,tones=_merge_annotations(s.tones,e.tones),moras=_merge_annotations(s.moras,e.moras))
+    if action in {'retain','retain_junction'}:return s
+    if action in {'constraint','structural_instruction'}:return _structural(s,e)
+    raise UnresolvedDerivation('uninterpreted '+action+': '+e.value)
+
+def _bundle(s,events,book,fact_bindings):
+    # All events are proposals made against the same input. Apply disjoint
+    # state deltas atomically; never overwrite a different same-channel delta.
+    changes={}
+    facts=set()
+    for e in events:
+        changed=_apply(s,e,book)
+        binding=fact_bindings.get((e.rule,e.action,e.value))
+        if binding is not None:facts.add(binding.tag)
+        for field in ('base','right','affix','facts','tones','moras','right_tones'):
+            val=getattr(changed,field)
+            if val!=getattr(s,field):
+                if field in changes and changes[field]!=val:
+                    raise UnresolvedDerivation('overlapping event effects: '+field)
+                changes[field]=val
+    if 'base' in changes:
+        # An accent proposal against the previous stem cannot travel across
+        # a simultaneous segment edit without independently bound coordinates.
+        if any(e.action in {'accent','pluta','set_mora','mora_view'} for e in events):
+            raise UnresolvedDerivation('additional accent coordinate binding required')
+    if not {'base','right','affix'}&changes.keys():facts.update(s.facts)
+    changes['facts']=frozenset(facts)
+    return replace(s,**changes)
+
+class Coordinator:
+    def __init__(self,stages,*,grounds=(),blocks=(),fact_bindings=(),book=DEFAULT_BOOK,scopes=None,scope_keys=()):
+        self.stages=tuple(stages);self.book=book;
+        if len({s.name for s in self.stages})!=len(self.stages):raise IntegrationError("duplicate stage name")
+        self.scopes=scopes;self.scope_keys=dict(scope_keys)
+        self.grounds=tuple(grounds);self.precedence=ScopedPrecedence(self.grounds)
+        blocks=tuple(blocks);fact_bindings=tuple(fact_bindings)
+        self.blocks={(b.rule,b.value):b for b in blocks}
+        if len({(b.rule,b.value) for b in blocks})!=len(blocks):raise IntegrationError('duplicate block evidence')
+        planned={r for s in self.stages for r in s.rules}
+        self.fact_bindings={(b.rule,b.action,b.value):b for b in fact_bindings}
+        if len(self.fact_bindings)!=len(fact_bindings):raise IntegrationError('duplicate fact binding')
+        for b in fact_bindings:
+            if b.rule not in planned or b.action not in {'designate','set_feature','select_voice'} or not b.tag or not b.evidence.strip():
+                raise IntegrationError('invalid fact binding')
+        for b in self.blocks.values():
+            if not b.evidence.strip() or not b.targets or b.rule not in planned or not set(b.targets)<=planned or b.rule in b.targets:
+                raise IntegrationError('invalid block evidence')
+        for g in self.grounds:
+            if not g.explanation.strip() or not g.source.strip() or not any({g.winner,g.loser}<=set(stage.rules) for stage in self.stages):
+                raise IntegrationError('invalid precedence ground')
+        if self.scope_keys and scopes is None:raise IntegrationError('scope registry required')
+        for k,v in self.scope_keys.items():
+            if k not in planned:raise IntegrationError('unknown scoped rule')
+            scopes.resolve(v)
+        previous=None
+        for stage in self.stages:
+            trip=is_tripadi(stage.rules[0])
+            if trip:
+                if stage.materialize_before:raise IntegrationError('materialize before Tripadi')
+                if len(stage.rules)!=1:raise IntegrationError('Tripadi stages must be one rule pass')
+                rk=rule_key(stage.rules[0])
+                if previous is not None and rk<=previous:raise IntegrationError('Tripadi passes must be strictly ascending')
+                previous=rk
+            elif previous is not None:raise IntegrationError('pre-Tripadi stage after Tripadi')
+
+    def run(self,state,context_for,*,choices=None,scope_facts=None,max_steps=256):
+        """context_for(state, rule) supplies current facts; choice keys (stage,rule).
+        Choice tuple selects an explicitly correlated subset of proposal indices.
+        Empty tuple skips an entirely optional candidate. No automatic default.
+        """
+        if max_steps<1:raise IntegrationError('positive step limit required')
+        initial=state;trace=[];pre=None;history=None
+        choices={} if choices is None else choices
+        try:
+            for stage in self.stages:
+                trip=is_tripadi(stage.rules[0])
+                if stage.materialize_before:
+                    realized=self.book.materialize(state)
+                    if realized!=state:
+                        if len(trace)>=max_steps:raise UnresolvedDerivation('step limit reached')
+                        item=self.book.get(state.affix.name,'pratyaya')
+                        event=Event('1.3.9','affix_materialize',state.affix.name,state.stem,affix=state.affix.name,evidence=item.evidence)
+                        trace.append(Step(stage.name,'1.3.9',state,realized,(event,),evidence=item.evidence));state=realized
+                if trip and pre is None:
+                    pre=state;history=EditHistory(state.base)
+                todo=set(stage.rules);applied=False
+                while todo:
+                    candidates={}
+                    for rid in sorted(todo,key=rule_key):
+                        if rid in self.scope_keys:
+                            if scope_facts is None:raise UnresolvedDerivation('scope evidence required: '+rid)
+                            if not self.scopes.matches(self.scope_keys[rid],scope_facts(state,rid)):continue
+                        c=context_for(state,rid)
+                        active=state.affix.name if state.affix and not state.affix.elided else ''
+                        module=registry()[rid][0].module
+                        if module==al.__name__:
+                            valid=isinstance(c,al.Context) and (c.stem,c.affix)==(state.stem,active)
+                        elif module==ca.__name__:
+                            valid=isinstance(c,ca.Compound) and (c.left.stem,c.right.stem,c.suffix)==(state.stem,state.right_text,active)
+                        else:
+                            valid=isinstance(c,Context) and (c.stem,c.right,c.a)==(state.stem,state.right_text,active)
+                            if valid and c.tones!=state.context(evidence=c.evidence).tones:
+                                raise UnresolvedDerivation('stale or mismatched accent context: '+rid)
+                        if not valid:raise UnresolvedDerivation('stale or mismatched context: '+rid)
+                        ev=inspect_rule(rid,c)
+                        if not ev:continue
+                        key=(stage.name,rid)
+                        if key in choices:
+                            idx=choices[key]
+                            if not idx and not all(e.optional for e in ev):raise UnresolvedDerivation('mandatory candidate cannot be skipped: '+rid)
+                            if len(set(idx))!=len(idx) or any(type(i)!=int or not 0<=i<len(ev) for i in idx):raise UnresolvedDerivation('invalid choice: '+rid)
+                            ev=tuple(ev[i] for i in idx)
+                        elif len(ev)>1 or any(e.optional for e in ev):
+                            raise UnresolvedDerivation('explicit alternative/composite choice required: '+rid)
+                        if ev:candidates[rid]=ev
+                    if not candidates:break
+                    if len(trace)>=max_steps:raise UnresolvedDerivation('step limit reached')
+                    # A prohibition is meaningful only with an explicit local target map.
+                    block_ids=[rid for rid,es in candidates.items() if any(e.action=='block' for e in es)]
+                    if block_ids:
+                        rid=block_ids[0];es=candidates[rid]
+                        if any(e.action!='block' for e in es):raise UnresolvedDerivation('mixed block bundle')
+                        defeated=set()
+                        for e in es:
+                            b=self.blocks.get((rid,e.value))
+                            if b is None:raise UnresolvedDerivation('unbound prohibition: '+rid+' '+e.value)
+                            if not set(b.targets)<=set(stage.rules):raise UnresolvedDerivation('block target outside stage')
+                            defeated.update(b.targets)
+                        trace.append(Step(stage.name,rid,state,state,es,tuple(sorted(defeated,key=rule_key)),stage.evidence))
+                        todo.difference_update(defeated|{rid});applied=True;continue
+                    if len(candidates)>1:
+                        winners=[rid for rid in candidates if all(other==rid or (rid,other) in self.precedence.policy.overrides for other in candidates)]
+                        if len(winners)!=1:raise UnresolvedDerivation('unresolved simultaneous rules: '+','.join(candidates))
+                        rid=winners[0];defeated=tuple(other for other in candidates if other!=rid)
+                    else:rid=next(iter(candidates));defeated=()
+                    es=candidates[rid];after=_bundle(state,es,self.book,self.fact_bindings)
+                    if trip and after.base!=state.base:
+                        visible=tuple(t.sound for t in history.view(rid).tokens)
+                        if visible!=state.base:raise UnresolvedDerivation('inconsistent Tripadi view')
+                        # Compute actual changed half-open span, preserving unchanged anchors.
+                        a=0
+                        while a<min(len(state.base),len(after.base)) and state.base[a]==after.base[a]:a+=1
+                        b=0
+                        while b<min(len(state.base)-a,len(after.base)-a) and state.base[len(state.base)-1-b]==after.base[len(after.base)-1-b]:b+=1
+                        history.edit(rid,a,len(state.base)-b,after.base[a:len(after.base)-b])
+                    used=tuple(g for other in defeated for g in self.precedence._path(rid,other))
+                    trace.append(Step(stage.name,rid,state,after,es,defeated,stage.evidence,used))
+                    state=after;todo.difference_update(set(defeated)|{rid});applied=True
+                if stage.required and not applied:raise UnresolvedDerivation('required stage produced no accepted event: '+stage.name)
+        except UnresolvedDerivation as exc:
+            return Result(initial,state,tuple(trace),str(exc),pre)
+        return Result(initial,state,tuple(trace),None,pre)
+
+def coverage():
+    idx=registry()
+    return {'ids':len(idx),'definitions':sum(map(len,idx.values())),
+            'families':dict(Counter(v[0].module.rsplit('.',1)[-1] for v in idx.values()))}

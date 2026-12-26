@@ -308,3 +308,12 @@ All 3,983 catalogue IDs now have at least one native local proposal or typed
 instruction; zero remain reference-only. Complete derivation scheduling,
 exception handling and independent linguistic verification remain separate.
 See [run 4 notes](docs/NATIVE_REFERENCE_PROMOTION_034.md).
+
+## Integration checkpoint 0.35.0
+
+A conservative `Coordinator` now dispatches 3,680 distinct IDs from ten
+explicit-context families. All 3,983 catalogue IDs retain native mappings.
+303 specialized handlers still need coordinator adapters; automatically
+composed arbitrary derivation remains incomplete. See
+[coordinator notes](docs/DERIVATION_COORDINATOR_035.md) and
+[per-rule dispatch ledger](docs/COORDINATOR_COVERAGE.tsv).

@@ -1,6 +1,10 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-26, version 0.34.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-26, version 0.35.0. Branch `feature/sanskrit-engine`.
+
+## Current integration checkpoint
+
+Run 5 / 0.35.0: 3,680 of 3,983 existing mapped IDs registered with the stage coordinator, 3,804 guarded definitions; 303 specialized adapters pending. All 3,680 dispatch contracts tested. 236 tests discovered, 225 passed, 11 optional skips. See [coordinator notes](DERIVATION_COORDINATOR_035.md) and [exact integration ledger](COORDINATOR_COVERAGE.tsv). Dispatch coverage is not end-to-end derivation coverage.
 
 ## Current native promotion
 
