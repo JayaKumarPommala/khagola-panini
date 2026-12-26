@@ -278,3 +278,11 @@ explicit contexts and are bounded; alternative readings are documented
 but not silently substituted into the pinned catalogue. General
 derivations, exception coverage, independent textual authentication
 and contextual conflict resolution remain open.
+
+## Native promotion 0.31.0
+
+500 previously reference-only rules have independent bounded local proposals in
+`native_031`. Native coverage is now 2,444/3,983; 1,539 remain reference-only.
+These proposals reuse the saved E3 research, accept explicitly supplied
+context, and do not imply complete derivations. See
+[run 1 implementation notes](docs/NATIVE_REFERENCE_PROMOTION_031.md).

@@ -320,3 +320,12 @@ def _register_030():
     HANDLERS.update(mappings)
 
 _register_030()
+
+# 0.31: first 500 reference-only IDs, bounded local proposals, not reference replay.
+def _register_031():
+    from .native_031 import rules
+    mappings={r.id:"native_031.propose: bounded explicit-context proposal" for r in rules()}
+    if set(mappings)&HANDLERS.keys():raise ValueError("duplicate prior mapping")
+    HANDLERS.update(mappings)
+
+_register_031()
