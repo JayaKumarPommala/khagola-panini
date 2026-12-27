@@ -45,3 +45,25 @@ from .history_041 import StateHistory, execute_state_reader
 from .selection_041 import discover as discover_rules, select_candidate
 __all__ += ["CompoundRequest", "KrtRequest", "TaddhitaRequest", "LakaraRequest", "AccentRequest",
             "plan_lakara", "StateHistory", "execute_state_reader", "discover_rules", "select_candidate"]
+
+# v0.42: source-identified finite derivation and full-inventory compiler.
+from .grammar_042 import (RootRef, LexicalTinanta, BasicStem, NominalMember,
+                          Primary, Secondary, Samasa, compile_request, FullReferenceEngine)
+from .inventory_042 import root_inventory, grammar_inventory
+from .lexical_native_042 import derive_lexical
+from .autonomous_042 import AutonomousSession, Phase as AutonomousPhase, Qualification, realize_pending_affix
+from .advanced_041 import derive as _derive_041
+def derive_prakriya(request):
+    if isinstance(request,LexicalTinanta):return derive_lexical(request)
+    from .nominal_extra_042 import derive_extra
+    if ((isinstance(request,KrtRequest) and request.relation=='purpose') or
+        (isinstance(request,TaddhitaRequest) and request.relation=='possession') or
+        (isinstance(request,CompoundRequest) and request.kind=='tatpurusa' and request.case in ('instrumental','dative','ablative','locative'))):
+        return derive_extra(request)
+    return _derive_041(request)
+__all__ += ["RootRef","LexicalTinanta","BasicStem","NominalMember","Primary","Secondary","Samasa",
+            "compile_request","FullReferenceEngine","root_inventory","grammar_inventory","derive_lexical",
+            "AutonomousSession","AutonomousPhase","Qualification","realize_pending_affix"]
+
+from .vedic_042 import VedicSequence, derive_vedic
+__all__ += ["VedicSequence","derive_vedic"]

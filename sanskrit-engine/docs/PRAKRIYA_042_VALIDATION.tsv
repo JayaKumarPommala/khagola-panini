@@ -1,0 +1,19 @@
+domain	check	cases	result	evidence
+roots	primary root IDs	2229	registered	pinned source byte identity
+roots	supplemental root IDs	969	registered	pinned source byte identity
+roots	explicit gaps	30	excluded	pinned source
+samasa	type request compilation	10	compiled	enum inventory
+krt	base suffix compilation	123	compiled	enum inventory
+unadi	separate suffix compilation	312	compiled	enum inventory
+taddhita	suffix request compilation	181	compiled	enum inventory
+finite	primary cells	1324026	compiled	typed Cartesian request matrix
+finite	supplemental cells	575586	compiled	typed Cartesian request matrix
+finite	native Kartari cells attempted	3762	744 complete; 3018 unsupported	19 identity-bound paths; not an independent surface oracle
+finite	native surface fixtures	79	match	local expected forms
+nominal	new qualified surface fixtures	12	match	local expected forms
+reference	nested protocol equality	3	match	stored request objects
+reference	nominal surface overlap	4	match	stored source witnesses; subset of 12 nominal
+reference	live full-inventory execution	0	unavailable	no configured Rust backend
+autonomous	persistent history commits	4	match	3.2.123; 3.4.78; 1.3.3; 1.3.9; intermediate state
+vedic	samhita/pause accent and history	2	match	explicit lexical tone vectors
+regression	unittest methods	301	290 passed; 11 skipped; 0 failed	12 new methods

@@ -371,3 +371,22 @@ API. All ten lakāras have representative tested forms; full realization
 over every root/person/number/pada is not claimed. Missing context and
 unresolved alternatives remain explicit. See [Run 11](docs/DERIVATION_COORDINATOR_041.md)
 and [validation matrix](docs/PRAKRIYA_041_VALIDATION.tsv).
+
+### Run 12 · 0.42.0 — source-identity request inventory and native extensions
+
+```python
+from sanskrit_engine import RootRef, LexicalTinanta, Primary, compile_request, derive_prakriya
+q = LexicalTinanta(RootRef("01.1130"), "Lat", "Prathama", "Eka", "Atmanepada")
+assert derive_prakriya(q).output == "labhate"
+request = compile_request(Primary(RootRef("01.0001"), "tumun"))
+```
+
+The typed compiler covers 3,198 pinned root identities and the pinned
+suffix/compound/lakāra inventories. Root IDs preserve homonyms and gaṇa.
+The complete finite request audit covers 1,899,612 cells; 744 native cells
+completed. Compiling a request is not linguistic realization.
+The optional FullReferenceEngine is explicitly invoked and requires the
+pinned live Rust executable. Native execution never silently falls back.
+See [Run 12](docs/DERIVATION_COORDINATOR_042.md),
+[validation](docs/PRAKRIYA_042_VALIDATION.tsv) and
+[per-root coverage](docs/DHATUPATHA_042_COVERAGE.tsv).
