@@ -1,0 +1,244 @@
+{
+  "cells": 1899612,
+  "complete": 6784,
+  "source": {
+    "primary-aligned": 2225,
+    "primary-conflict": 4,
+    "supplemental-unmatched": 969
+  },
+  "distinct_roots": 121,
+  "lakara": {
+    "Lat": {
+      "complete": 1290,
+      "roots": 121,
+      "prayoga": {
+        "Kartari": 1188,
+        "Karmani": 99,
+        "Bhave": 3
+      }
+    },
+    "Lit": {
+      "complete": 136,
+      "roots": 14,
+      "prayoga": {
+        "Kartari": 136,
+        "Karmani": 0,
+        "Bhave": 0
+      }
+    },
+    "Lut": {
+      "complete": 567,
+      "roots": 45,
+      "prayoga": {
+        "Kartari": 567,
+        "Karmani": 0,
+        "Bhave": 0
+      }
+    },
+    "Lrt": {
+      "complete": 576,
+      "roots": 46,
+      "prayoga": {
+        "Kartari": 576,
+        "Karmani": 0,
+        "Bhave": 0
+      }
+    },
+    "Let": {
+      "complete": 1,
+      "roots": 1,
+      "prayoga": {
+        "Kartari": 1,
+        "Karmani": 0,
+        "Bhave": 0
+      }
+    },
+    "Lot": {
+      "complete": 1119,
+      "roots": 96,
+      "prayoga": {
+        "Kartari": 1017,
+        "Karmani": 99,
+        "Bhave": 3
+      }
+    },
+    "Lan": {
+      "complete": 1286,
+      "roots": 117,
+      "prayoga": {
+        "Kartari": 1184,
+        "Karmani": 99,
+        "Bhave": 3
+      }
+    },
+    "VidhiLin": {
+      "complete": 1119,
+      "roots": 96,
+      "prayoga": {
+        "Kartari": 1017,
+        "Karmani": 99,
+        "Bhave": 3
+      }
+    },
+    "AshirLin": {
+      "complete": 1,
+      "roots": 1,
+      "prayoga": {
+        "Kartari": 1,
+        "Karmani": 0,
+        "Bhave": 0
+      }
+    },
+    "Lun": {
+      "complete": 113,
+      "roots": 14,
+      "prayoga": {
+        "Kartari": 113,
+        "Karmani": 0,
+        "Bhave": 0
+      }
+    },
+    "Lrn": {
+      "complete": 576,
+      "roots": 46,
+      "prayoga": {
+        "Kartari": 576,
+        "Karmani": 0,
+        "Bhave": 0
+      }
+    }
+  },
+  "gana": {
+    "Adadi": {
+      "Lat": 30,
+      "Lit": 18,
+      "Lut": 9,
+      "Lrt": 9,
+      "Let": 0,
+      "Lot": 9,
+      "Lan": 29,
+      "VidhiLin": 9,
+      "AshirLin": 0,
+      "Lun": 9,
+      "Lrn": 9
+    },
+    "Bhvadi": {
+      "Lat": 615,
+      "Lit": 18,
+      "Lut": 333,
+      "Lrt": 333,
+      "Let": 0,
+      "Lot": 615,
+      "Lan": 615,
+      "VidhiLin": 615,
+      "AshirLin": 1,
+      "Lun": 36,
+      "Lrn": 333
+    },
+    "Curadi": {
+      "Lat": 99,
+      "Lit": 18,
+      "Lut": 90,
+      "Lrt": 90,
+      "Let": 0,
+      "Lot": 99,
+      "Lan": 99,
+      "VidhiLin": 99,
+      "AshirLin": 0,
+      "Lun": 9,
+      "Lrn": 90
+    },
+    "Divadi": {
+      "Lat": 171,
+      "Lit": 1,
+      "Lut": 27,
+      "Lrt": 27,
+      "Let": 0,
+      "Lot": 171,
+      "Lan": 171,
+      "VidhiLin": 171,
+      "AshirLin": 0,
+      "Lun": 9,
+      "Lrn": 27
+    },
+    "Juhotyadi": {
+      "Lat": 39,
+      "Lit": 18,
+      "Lut": 18,
+      "Lrt": 18,
+      "Let": 0,
+      "Lot": 9,
+      "Lan": 37,
+      "VidhiLin": 9,
+      "AshirLin": 0,
+      "Lun": 9,
+      "Lrn": 18
+    },
+    "Kryadi": {
+      "Lat": 23,
+      "Lit": 6,
+      "Lut": 18,
+      "Lrt": 18,
+      "Let": 0,
+      "Lot": 0,
+      "Lan": 23,
+      "VidhiLin": 0,
+      "AshirLin": 0,
+      "Lun": 9,
+      "Lrn": 18
+    },
+    "Rudhadi": {
+      "Lat": 39,
+      "Lit": 1,
+      "Lut": 18,
+      "Lrt": 18,
+      "Let": 0,
+      "Lot": 0,
+      "Lan": 38,
+      "VidhiLin": 0,
+      "AshirLin": 0,
+      "Lun": 2,
+      "Lrn": 18
+    },
+    "Svadi": {
+      "Lat": 21,
+      "Lit": 18,
+      "Lut": 18,
+      "Lrt": 18,
+      "Let": 0,
+      "Lot": 0,
+      "Lan": 21,
+      "VidhiLin": 0,
+      "AshirLin": 0,
+      "Lun": 10,
+      "Lrn": 18
+    },
+    "Tanadi": {
+      "Lat": 46,
+      "Lit": 36,
+      "Lut": 18,
+      "Lrt": 18,
+      "Let": 0,
+      "Lot": 9,
+      "Lan": 46,
+      "VidhiLin": 9,
+      "AshirLin": 0,
+      "Lun": 18,
+      "Lrn": 18
+    },
+    "Tudadi": {
+      "Lat": 207,
+      "Lit": 2,
+      "Lut": 18,
+      "Lrt": 27,
+      "Let": 1,
+      "Lot": 207,
+      "Lan": 207,
+      "VidhiLin": 207,
+      "AshirLin": 0,
+      "Lun": 2,
+      "Lrn": 27
+    }
+  },
+  "seconds": 40.82
+}

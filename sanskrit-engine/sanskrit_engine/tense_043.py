@@ -16,6 +16,8 @@ from .history_041 import StateHistory
 from .history_040 import Reader
 from .context_proposals import Context
 
+from .lexical_044 import qualify_lexeme, reviewed_themes, REVIEWED_FUTURES
+
 P='Parasmaipada'; A='Atmanepada'; U=(P,A)
 # Each regular thematic profile stores a base BEFORE thematic a, not words.
 # The root, source ID, admitted pada and stem are independently reviewed.
@@ -33,6 +35,7 @@ THEMES={
  '06.0160':('viś','viś',(P,)), '10.0001':('cur','coray',U),
  '01.1049':('nī','nay',U), '01.0642':('ji','jay',(P,)),
 }
+THEMES.update(reviewed_themes())
 # Non-thematic stem functions are class-specific and use shared tiṅ endings.
 ATHEMATIC={
  '02.0060':('as','as',(P,)), '02.0002':('han','han',(P,)), '03.0001':('hu','hu',(P,)),
@@ -41,6 +44,35 @@ ATHEMATIC={
  '08.0001':('tan','tan',U), '08.0010':('kṛ','kṛ',U),
  '09.0001':('krī','krī',U),
 }
+# Explicit irregular strong/weak junction evidence. Only third singular is
+# qualified for these profiles; other cells require independent allomorphs.
+ISOLATED_ATHEMATIC={
+ '02.0001':('ad','at','ti',None,None),
+ '02.0044':('yā','yā','ti','yā','t'),
+ '02.0046':('bhā','bhā','ti','bhā','t'),
+ '03.0006':('bhṛ','bibhar','ti',None,None),
+ '03.0009':('hā','jahā','ti',None,None),
+ '03.0011':('dhā','dadhā','ti','dadhā','t'),
+ '05.0005':('ci','cino','ti','cino','t'),
+ '05.0016':('āp','āpno','ti','āpno','t'),
+ '05.0017':('śak','śakno','ti','śakno','t'),
+ '07.0002':('bhid','bhinat','ti','bhinat',''),
+ '07.0003':('chid','chinat','ti','chinat',''),
+ '07.0015':('piṣ','pinaṣ','ṭi',None,None),
+ '08.0009':('man','manu','te','manu','ta'),
+ '09.0014':('pū','punā','ti','punā','t'),
+ '09.0016':('lū','lunā','ti','lunā','t'),
+ '09.0043':('jñā','jānā','ti','jānā','t'),
+ '09.0044':('bandh','badhnā','ti','badhnā','t'),
+ '09.0071':('grah','gṛhṇā','ti','gṛhṇā','t'),
+}
+# Restrict each athematic profile to the reviewed pada.
+for _code,(_label,*_) in ISOLATED_ATHEMATIC.items():
+    _pada=A if _code=='08.0009' else P
+    _e=qualify_lexeme(_code)
+    if _e.canonical_root!=_label or _pada not in _e.source_padas:
+        raise ValueError('athematic source identity mismatch: '+_code)
+    ATHEMATIC[_code]=(_label,_label,(_pada,))
 # Simple future base + iṭ + s/ṣ + y; periphrastic oblique agent-base
 # ending in t/dh/ṭ etc. iṭ for each environment is independent.
 @dataclass(frozen=True)
@@ -81,6 +113,8 @@ FUTURE={
  '04.0073':Future('maṃ',False,'s','mant',False,(A,)),
  '06.0078':Future('e',False,'ṣ','eṣit',True,(P,),'eṣṭ'), # eṣyati; eṣitā (different affix context)
 }
+for _code,(_base,_it,_s,_agent,_agent_it) in REVIEWED_FUTURES.items():
+    FUTURE[_code]=Future(_base,_it,_s,_agent,_agent_it,THEMES[_code][2])
 # Explicitly attested/lexically qualified perfect allomorphs. Ending arrays
 # represent shared morphology; exceptions retain stem selection, not surfaces.
 PERFECT={
@@ -122,6 +156,7 @@ class RootQualification:
     simple_future_it: str
     periphrastic_future_it: str
     status: str
+    evidence: object=None
 
 def qualify_root(code):
     e=root(code);u=e.upadesa
@@ -132,7 +167,7 @@ def qualify_root(code):
     f=FUTURE.get(code)
     def it(x):return 'seṭ' if x is True else 'aniṭ' if x is False else 'unknown'
     return RootQualification(code,e.gana,u,accents,nasal,padas,it(f.it if f else None),'veṭ' if f and f.agent_alternative else it(f.agent_it if f else None),
-                             'qualified' if padas else 'unqualified')
+                             'qualified' if padas else 'unqualified',qualify_lexeme(code))
 
 @dataclass(frozen=True)
 class TemporalContext:
@@ -324,7 +359,18 @@ def derive_tense(q,decision=None,*,it_variant=None):
     try:compile_request(q)
     except (ValueError,TypeError,KeyError) as e:return pending(str(e))
     code=q.root.code;label=LABELS.get(code)
-    if not label:return pending('native lexical profile not implemented for '+code)
+    # The existing independently documented Vedic joṣiṣat witness (X0003)
+    # is an active exception to the classical lexical middle pada of juṣ.
+    # Admit only the exact cell and no guessed register/accent alternatives.
+    if (code=='06.0008' and q.lakara=='Let' and q.chandasi and
+        q.pada==P and q.prayoga=='Kartari' and q.person=='Prathama' and q.number=='Eka' and
+        not (q.root.prefixes or q.root.sanadi or q.root.gatis or q.root.artha or q.svaras or q.skip_at_agama or q.let_stem)):
+        from .advanced_041 import derive as prior
+        return prior(LakaraRequest('juṣ','leṭ','prathama','singular','X0003: attested Vedic active exception; identity 06.0008',pada='parasmaipada',register='vedic'))
+
+    if not label:
+        evidence=qualify_lexeme(code)
+        return pending('native lexical profile not implemented for '+code+'; '+evidence.source_kind)
     if q.root.prefixes or q.root.sanadi or q.root.gatis or q.root.artha or root(code).prescribed_prefixes or q.chandasi or q.svaras or q.skip_at_agama or q.let_stem:
         return legacy(q)
     if q.pada is None:
@@ -384,7 +430,13 @@ def derive_tense(q,decision=None,*,it_variant=None):
         elif code in THEMES:
             _,stem,_=THEMES[code];rule=GANA_RULE[int(code[:2])];end=(ACT if pada==P else MID)[la][i]
         else:
-            stem,end=athematic(label,la,pada,i);rule=GANA_RULE[int(code[:2])]
+            if code in ISOLATED_ATHEMATIC:
+                if i!=0:raise Unsupported('strong/weak allomorph not independently qualified for this cell')
+                _,present,pe,past_stem,pa=ISOLATED_ATHEMATIC[code]
+                stem,end=(past_stem,pa) if past else (present,pe)
+                if stem is None:raise Unsupported('past allomorph not independently qualified')
+            else:stem,end=athematic(label,la,pada,i)
+            rule=GANA_RULE[int(code[:2])]
         # Lexically qualified stem and affix operations, not claims that every
         # individual phonological subrule was automatically selected.
         s=h.surface();_commit(h,r,rule,replace(s,base=parse(stem)),'qualified-stem')
@@ -454,10 +506,24 @@ def plan_tense(request):
     elif la=='Lun':stages.append(('aorist-subtype',('3.1.43','3.1.44','3.1.45','3.1.48','3.1.55','2.4.77')))
     else:missing.append('additional mood stem not qualified by this planner')
     if la in ('Lan','Lun','Lrn'):stages.append(('augment',('6.4.71','6.4.72','6.1.90')))
-    if qual.status=='unqualified':missing.append('lexical stem/pada profile absent')
+    if qual.status=='unqualified':
+        missing.append('lexical stem/pada profile absent')
+        missing.extend(qual.evidence.blockers)
+    if e.code in ISOLATED_ATHEMATIC and la in ('Lat','Lan'):
+        profile=ISOLATED_ATHEMATIC[e.code]
+        if q.person!='Prathama' or q.number!='Eka' or (la=='Lan' and profile[3] is None):
+            missing.append('strong/weak allomorph not independently qualified for this cell')
+    if e.code in ATHEMATIC and la in ('Lot','VidhiLin'):
+        missing.append('athematic mood allomorph not qualified')
+
     if q.prayoga=='Kartari' and la=='Lit' and e.code not in {*PERFECT,*PERFECT_ISOLATED,'03.0010','10.0001'}:missing.append('perfect allomorph not qualified')
     if q.prayoga=='Kartari' and la=='Lun' and e.code not in AORIST_CODES:missing.append('aorist subtype not qualified')
-    if q.prayoga=='Kartari' and q.pada is not None and q.pada not in qual.native_padas:missing.append('requested pada not qualified')
+    vedic=(e.code=='06.0008' and la=='Let' and q.chandasi and q.pada==P and q.person=='Prathama' and q.number=='Eka'
+           and q.prayoga=='Kartari' and not(q.svaras or q.skip_at_agama or q.let_stem or q.root.prefixes or q.root.sanadi or q.root.gatis or q.root.artha))
+    if vedic:
+        missing=[m for m in missing if m!='additional mood stem not qualified by this planner']
+        stages.append(('attested-vedic-exception',('3.1.34','7.2.35','3.4.94','3.4.97')))
+    if q.prayoga=='Kartari' and q.pada is not None and q.pada not in qual.native_padas and not vedic:missing.append('requested pada not qualified')
     if q.pada is None and q.prayoga=='Kartari' and len(qual.native_padas)!=1:missing.append('pada selection unresolved')
     if q.root.prefixes or q.root.sanadi or e.prescribed_prefixes:missing.append('prefixed/derived morphology not qualified')
     stages.append(('ending-and-surface',('3.4.78','8.2.66','8.3.15')))

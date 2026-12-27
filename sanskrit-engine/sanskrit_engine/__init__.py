@@ -76,3 +76,6 @@ __all__ += ["TemporalContext","TemporalRequest","select_tense","qualify_root","d
 derive_lexical = derive_tense
 from .tense_043 import TensePlan, plan_tense
 __all__ += ["TensePlan","plan_tense"]
+
+from .lexical_044 import LexemeEvidence, qualify_lexeme
+__all__ += ["LexemeEvidence","qualify_lexeme"]

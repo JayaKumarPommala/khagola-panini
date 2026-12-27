@@ -409,3 +409,24 @@ native engine has no automatic reference fallback. See
 [Run 13](docs/DERIVATION_COORDINATOR_043.md),
 [validation](docs/TENSE_043_VALIDATION.tsv) and
 [per-root audit](docs/TENSE_043_ROOT_COVERAGE.tsv).
+
+### Run 14 · 0.44.0 — lexical evidence and exceptions
+
+```python
+from sanskrit_engine import qualify_lexeme, qualify_root, RootRef, LexicalTinanta, derive_prakriya
+e = qualify_lexeme("01.1046")
+assert e.general_settva == "aniṭ"       # source-wide lexical label
+assert qualify_root("01.1046").simple_future_it == "seṭ"  # affix-specific
+q = LexicalTinanta(RootRef("01.1046"), "Lrt", "Prathama", "Eka", "Parasmaipada")
+assert derive_prakriya(q).output == "hariṣyati"
+```
+
+All 3,198 identities have a source-position lexical assessment, including
+explicit conflicts and supplemental cases. 2,225 primary identities have
+aligned lexical metadata. Native forms are generated from qualified stems
+and endings, not complete-word tables or external reference fallback.
+121 identities have at least one native finite output; full lexical
+exception handling and native realization remain incomplete.
+
+See [Run 14](docs/DERIVATION_COORDINATOR_044.md), [source credit](docs/THIRD_PARTY_ASHTADHYAYI.md),
+[per-root ledger](docs/LEXICAL_044_ROOT_COVERAGE.tsv) and [audit](docs/LEXICAL_044_AUDIT.json).
