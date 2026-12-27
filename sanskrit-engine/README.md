@@ -354,3 +354,20 @@ reader views. Unsupported or ambiguous requests return no invented output.
 The automatic scheduler covers the existing regular paradigms and junctions,
 not all 3,983 sūtras. See [Run 10](docs/DERIVATION_COORDINATOR_040.md) and
 [validation matrix](docs/PRAKRIYA_040_VALIDATION.tsv).
+
+### Run 11 · 0.41.0 — expanded automatic formation
+
+```python
+from sanskrit_engine import derive_prakriya, KrtRequest, TaddhitaRequest, LakaraRequest
+
+assert derive_prakriya(KrtRequest("kṛ", "agent", "declared agent sense", "tṛc")).output == "kartṛ"
+assert derive_prakriya(TaddhitaRequest("nara", "descendant", "qualified descendant")).output == "nāri"
+assert derive_prakriya(LakaraRequest("bhū", "lṛṭ", "prathama", "singular", "future")).output == "bhaviṣyati"
+```
+
+The new typed compound, kṛt, taddhita, lakāra and accent paths, catalogue-wide
+discovery, and atomic multi-channel state history extend the earlier native
+API. All ten lakāras have representative tested forms; full realization
+over every root/person/number/pada is not claimed. Missing context and
+unresolved alternatives remain explicit. See [Run 11](docs/DERIVATION_COORDINATOR_041.md)
+and [validation matrix](docs/PRAKRIYA_041_VALIDATION.tsv).

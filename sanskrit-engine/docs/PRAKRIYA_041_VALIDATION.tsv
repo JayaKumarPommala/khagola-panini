@@ -1,0 +1,13 @@
+domain	check	cases	result	evidence
+compound	qualified two-member formation	6	6 match	4 nominal stems; 2 avyayibhava surface forms; local expected fixtures
+krt	qualified root+suffix	6	6 match	local expected fixtures
+taddhita	abstract/descendant	4	4 match	local expected fixtures
+lakara	automatic finite realization	59	59 match	54 bhū matrix cells; 4 isolated bhū cells; 1 Vedic juṣ cell
+irregular	7.3.78 present third singular	5	5 match	local expected fixtures
+accent	explicit vowel tone sequence	3	3 match	bounded 8.4.66–67, including school exception
+lakara	license selection	11	11 licensed	10 traditional lakāras; two liṅ senses
+reference	pinned external surface comparisons	6	6 match	overlap with form cases above; stored results, not live replay
+negative	unsupported/ambiguous inputs	12	12 rejected	or ambiguous; no fabricated form
+selection	catalogue accounting	3983	3983 accounted	1 matched, 1 nonmatch, 3981 unassessed in the explicit two-context fixture
+history	transaction and reader tests	5	5 pass	atomic channel rollback, compound accent, affix, base, coordinate/order checks
+regression	unittest methods	289	278 passed; 11 optional skips	zero failures

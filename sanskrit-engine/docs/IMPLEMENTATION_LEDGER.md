@@ -1,8 +1,10 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-26, version 0.40.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-26, version 0.41.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+Run 11 / 0.41.0: expanded automatic compound, kṛt, taddhita, irregular-root, finite lakāra and explicit accent paths; catalogue-wide candidate discovery and atomic four-channel StateHistory. All ten lakāras have a tested representative realization (liṅ has two sense paths); 80 form checks, 3 accent checks, 11 licenses, 12 negative checks, 6 overlapping stored-reference surface comparisons. 289 tests discovered, 278 passed, 11 optional skips, zero failures. Full unrestricted grammar execution remains open. See [Run 11](DERIVATION_COORDINATOR_041.md) and [validation matrix](PRAKRIYA_041_VALIDATION.tsv).
 
 Run 10 / 0.40.0: automatic typed prakriyā construction, contextual proposal selection, rule-relative historical edits and end-to-end validation for bounded nominal, present-active verb, participant-case and junction paths. 1,223 matrix requests: 1,045 completed and 178 correctly unsupported; 78 source fixture cells (77 exact plus one documented orthographic difference); no mismatches. Full suite: 274 tests discovered, 263 passed, 11 optional skips, zero failures. The 3,983-ID integration inventory is unchanged; full autonomous selection and historical validation for all sūtras are not established. See [Run 10](DERIVATION_COORDINATOR_040.md) and [validation matrix](PRAKRIYA_040_VALIDATION.tsv).
 

@@ -37,3 +37,11 @@ from .prakriya_040 import (derive as derive_prakriya, NominalRequest, VerbReques
 from .history_040 import RuleHistory, Reader, execute_reader
 __all__ += ["derive_prakriya", "NominalRequest", "VerbRequest", "JunctionRequest",
             "ParticipantRequest", "Derivation", "GeneratedPlan", "RuleHistory", "Reader", "execute_reader"]
+
+# The expanded entry point retains backwards compatibility with v0.40 requests.
+from .advanced_041 import (derive as derive_prakriya, CompoundRequest, KrtRequest,
+                          TaddhitaRequest, LakaraRequest, AccentRequest, plan_lakara)
+from .history_041 import StateHistory, execute_state_reader
+from .selection_041 import discover as discover_rules, select_candidate
+__all__ += ["CompoundRequest", "KrtRequest", "TaddhitaRequest", "LakaraRequest", "AccentRequest",
+            "plan_lakara", "StateHistory", "execute_state_reader", "discover_rules", "select_candidate"]
