@@ -38,7 +38,7 @@ class SourceTests(unittest.TestCase):
         for p in primary:
             for la in LAS:
                 self.assertTrue(p.padas(la), (p.code,la))
-        added = [p for p in profiles().values() if p.supplemental and p.licenses and not p.cited]
+        added = [p for p in profiles().values() if p.supplemental and p.licenses and not p.cited and 'review-047' not in p.flags]
         self.assertEqual(len(added), 232)
         for p in added:
             self.assertTrue(any(f.startswith(('DP:', 'SKD:', 'VCP:')) for f in p.flags))

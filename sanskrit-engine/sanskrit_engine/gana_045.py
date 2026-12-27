@@ -381,7 +381,7 @@ def lakara_license(base,la,pada,past_context):
     event=license_lakara(request,r,s)
     return event.rule,event.affix
 
-def derive_gana(q,profile,selection,decision=None):
+def derive_gana(q,profile,selection,decision=None,*,citation=None):
     from .lexical_native_042 import PE,NU
     from .derivation_coordinator import State,AffixSlot
     from .prakriya_040 import Runner
@@ -393,8 +393,9 @@ def derive_gana(q,profile,selection,decision=None):
     pada=P if v=='p' else A
     op,end=pattern.split(ops,i)
     part=stem(profile.base,profile.gana,op)
-    sources=' '.join(f for f in profile.flags if f.startswith(('DP:', 'VCP:', 'SKD:', 'middle-set')))
-    if q.chandasi and la=='Lat':sources='RV1.173.6d RV6.13.3b'
+    sources=' '.join(f for f in profile.flags if f.startswith(('DP:', 'VCP:', 'SKD:', 'MDP:', 'KV:', 'middle-set')))
+    if citation:sources=citation
+    elif q.chandasi and la=='Lat':sources='RV1.173.6d RV6.13.3b'
     evidence=f'{profile.code} {profile.source} {sources} {pattern.name} stem operation {op}'
     r=Runner('gana-lakara',evidence)
     rid,lakara=lakara_license(profile.base,la,pada,bool(decision and decision.rule=='3.3.140'))
@@ -421,6 +422,14 @@ def derive_gana(q,profile,selection,decision=None):
         condition='1.3.61' if profile.code=='06.0139' else '1.3.60'
         transition('conditional-pada',condition,state.base,state.affix)
     transition('ting','3.4.78',state.base,AffixSlot(tin))
+    if la in PRESENT or (la=='Let' and pattern.name.startswith('Lat ')):
+        if 'KV:31082' in profile.flags or profile.code=='05.2003':
+            rule='3.1.82'
+        elif profile.code in ('01.0677','05.2027'):
+            rule='3.1.80'
+    if la=='Let' and profile.code=='06.0008' and part=='joziz':
+        transition('sip','3.1.34',sounds('joz'),state.affix)
+        rule='7.2.35'
     transition('gana-stem' if la in PRESENT else 'tense-stem',rule,sounds(part),state.affix)
     if la=='Let':
         # The mode vowel is represented in the combined ending below.

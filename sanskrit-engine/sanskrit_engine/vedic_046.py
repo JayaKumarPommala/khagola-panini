@@ -45,7 +45,7 @@ def endings(profile, v, system, long, i):
     options = (ACTIVE if v == 'p' else MIDDLE)[i].split()
     if long:
         options = ['A'+e[1:] if e.startswith('a') else e for e in options]
-    if i == 6 and v == 'p' and system == 'Lat':
+    if i == 6 and v == 'p' and system == 'Lat' and (v,'Lot') in profile.licenses:
         pat, ops = profile.licenses[v,'Lot']
         if pat.endings[6].endswith('Ri'):
             options[0] = 'ARi'

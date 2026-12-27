@@ -478,3 +478,24 @@ enables modeled subjunctives on primary IDs. Check step evidence for
 explains the [supplemental decisions](docs/SUPPLEMENT_046.tsv),
 [per-ID results](docs/GANA_046_ROOT_COVERAGE.tsv) and
 [validation totals](docs/GANA_046_AUDIT.json).
+
+### Run 17 · 0.47.0 · Verse-specific accent and supplemental paradigms
+
+The native API reaches 2,890 of 3,198 inventory IDs including verse
+selection. Of the 411 positions reviewed, 103 gained output and 308
+remain without a native reading. See the [review queue](docs/SUPPLEMENT_047.tsv)
+and [source report](docs/DERIVATION_COORDINATOR_047.md).
+
+```python
+from sanskrit_engine import LexicalTinanta, RootRef, derive_at_verse
+
+q = LexicalTinanta(RootRef("02.2018"), "Lat", "Prathama", "Eka",
+                   "Parasmaipada", chandasi=True, svaras=True)
+assert derive_at_verse(q, "1.173.6").output == "भर्ति॑"
+assert derive_at_verse(q, "6.13.3").output == "भ॒र्ति॒"
+```
+
+Use `vedic_readings(q)` for the available stanzas and token IDs.
+`let_variants` models optional Leṭ endings for a specified system and
+voice. Its results carry modeled provenance. Vedic accent coverage
+remains limited to selected verses and explicit modeling contexts.

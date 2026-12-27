@@ -168,6 +168,10 @@ def extend_profiles(data):
                 raise ValueError(row)
 
 
+    from .families_047 import extend
+    extend(data, install)
+
+
 def dictionary_rows(profile, voice, part):
     """License bounded paradigms from a reviewed Sanskrit dictionary stem."""
     import re

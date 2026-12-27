@@ -82,3 +82,8 @@ __all__ += ["LexemeEvidence","qualify_lexeme"]
 
 from .gana_045 import GanaProfile, gana_profile
 __all__ += ["GanaProfile","gana_profile"]
+
+from .rigveda_047 import derive_at_verse, vedic_readings
+__all__ += ['derive_at_verse', 'vedic_readings']
+from .rigveda_047 import LetBase, let_variants
+__all__ += ['LetBase', 'let_variants']

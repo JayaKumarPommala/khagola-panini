@@ -1,8 +1,14 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-27, version 0.46.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-27, version 0.47.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+Run 17 / 0.47.0 reviewed all [411 supplemental IDs](SUPPLEMENT_047.tsv). **103 gained native output**. 62 gained a complete kartari row in each of the ten classical categories, seven have partial classical rows and 34 have Vedic readings only. Native coverage is 2,890 of 3,198 IDs with verse selection. The 308 without output comprise 304 unresolved entries, three non-root glosses and one excluded Bhvādi reading. [Source decisions and limitations](DERIVATION_COORDINATOR_047.md).
+
+The [native audit](GANA_047_AUDIT.json) counted 430,014 completions and 1,469,598 unsupported or inadmissible requests in the [default matrix](GANA_047_ROOT_COVERAGE.tsv). 2,472 IDs have a complete nine-cell kartari row in all ten classical categories by default. Explicit iṭ selection adds one. Comparable cells had zero unexpected differences. The source tree and isolated wheel produced identical reports. Each ran 343 tests with 332 passes and 11 optional skips.
+
+The Ṛgveda index checks 9,110 accented tokens against two padapāṭha transcriptions, including 632 Leṭ occurrences. The explicit Leṭ model accepts a supplied principal part. Automatic stem and accent inference, unrestricted Vedic syntax and complete coverage of the remaining paradigms are open.
 
 Run 16 / 0.46.0 reviewed the 644 remaining supplemental IDs against Sanskrit sources. **233 gained native output**. There are 182 with all ten classical categories, 50 with partial classical rows and one Vedic-only Laṭ reading. **411 still have no output**. Of those, 407 lack sufficient evidence and four have a non-root gloss or a non-Pāṇinian reading. Native coverage including the Vedic-only ID is 2,787 of 3,198. All 2,229 primary IDs now execute nine kartari cells per classical category in at least one eligible pada, including the explicit Luṭ choice for iṣ. Three middle paradigms are inferred. Leṭ has 87 default selections and 95 explicit source-backed choices with overlap. The optional present-stem model produced 25,254 cells across all primary IDs. Unrestricted Vedic and supplemental coverage remains open.
 

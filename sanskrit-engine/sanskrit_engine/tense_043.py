@@ -375,6 +375,13 @@ def derive_tense(q,decision=None,*,it_variant=None):
     if code=='06.0078' and q.lakara=='Lut' and q.prayoga=='Kartari' and it_variant is None:
         return pending('veṭ: specify iṭ or no-iṭ periphrastic variant')
     match=resolve(q,profile)
+    if q.chandasi and not match and it_variant is None:
+        from .rigveda_047 import choose, realize
+        choice=choose(q)
+        if choice:
+            return realize(q,choice)
+        if q.svaras:
+            return pending('no unique accented reading, specify a verse with derive_at_verse')
     # Retain the previous hand-reviewed paths where established, including
     # the āsa perfect, historical replay and explicit iṭ alternative.
     if code in KNOWN and (not match or (q.prayoga=='Kartari' and q.lakara!='Lot')
@@ -561,6 +568,15 @@ def plan_tense(request):
     if q.root.prefixes or q.root.sanadi or e.prescribed_prefixes:missing.append('prefixed/derived morphology not qualified')
     profile=gana_profile(e.code)
     selection=resolve(q,profile)
+    if q.chandasi and not selection:
+        from .rigveda_047 import choose
+        choice=choose(q)
+        if choice:
+            selection=choice[1]
+            if q.svaras:
+                stages.append(('vedic-accent',('6.1.158',)))
+        elif q.svaras:
+            missing.append('no unique accented reading')
     if selection:
         voice,pattern,_=selection
         missing=[]

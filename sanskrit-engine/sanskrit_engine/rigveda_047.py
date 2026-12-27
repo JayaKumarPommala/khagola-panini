@@ -1,0 +1,253 @@
+"""Finite Vedic readings. Select a stem and an ending before applying padapāṭha signs."""
+import csv
+from collections import defaultdict
+from dataclasses import dataclass, replace
+from functools import lru_cache
+from importlib.resources import files
+from types import MappingProxyType
+from .gana_045 import (P, A, PATTERNS, Pattern, PRESENT, gana_profile, stem, sounds,
+                       resolve, derive_gana)
+from .grammar_042 import LexicalTinanta, compile_request
+from .lexical_native_042 import PE, NU, pending
+from .vedic_046 import principal, endings
+from .phonology import VOWELS, render
+
+# Vedic stem proposals. These are NEVER sufficient by themselves to issue
+# a form. The offline join checks lemma, inflection and two padapāṭhas.
+THEMES = {
+    '01.2008':('Bay','a'), '01.2013':('Say','a'),
+    '01.2025':('mar','pa'), '01.2245':('proT','pa'), '01.2259':('cod','a'),
+    '01.2268':('kzod','pa'), '01.2282':('tand','a'), '01.2292':('sAD','pa'),
+    '01.2294':('seD','p'), '01.2295':('sparD','a'), '01.2317':('sap','pa'),
+    '01.2351':('daB','p'), '01.2359':('reB','p'),
+    '01.2430':('toS','a'), '01.2438':('arz','p'), '01.2450':('myakz','p'),
+    '01.2490':('raMh','a'), '04.2005':('rIy','pa'), '04.2035':('tany','p'),
+    '04.2062':('dfhy','a'), '06.2002':('yuv','pa'),
+    '06.2017':('majj','p'), '06.2035':('Kud','p'), '06.2043':('kfp','a'),
+    '06.2061':('inv','p'), '06.2068':('ucC','p'),
+}
+NASALS = {'05.2006':('un','p','Nuv'),
+          '05.2030':('pruzR','pa','Nuuv'), '09.2012':('jun','p','Na'),
+          '09.2024':('SraTn','a','Na')}
+# Strong 3sg and 2sg junctions and the reduplicated present of vac.
+ROOTS = {'02.2005':('kze','ti zi'), '02.2032':('tak','ti -'),
+         '02.2043':('dAz','wi -'), '02.2049':('re','Qi -'),
+         '03.2016':('vivak','ti - mi'), '03.2019':('mamat','- si'),
+         '03.2022':('vavak','- zi')}
+EXTRA = {('06.0008','Lun'):'joziz', ('03.0010','Lun'):'d',
+         ('03.0011','Lun'):'D', ('01.1031','Lun'):'yaMs',
+         ('04.0073','Lun'):'man', ('01.0869','Lit'):'papraT',
+         ('03.0005','Lun'):'parz', ('02.0038','Lat'):'stav',
+         ('05.0020','Lat'):'aSnav', ('08.0008','Lat'):'vanav',
+         ('08.0010','Lat'):'kfRav'}
+
+
+def present(code, v, la, i):
+    if code in THEMES:
+        part, voices = THEMES[code]
+        if v in voices:
+            return PATTERNS[la,v,'T'], ('!'+part,)
+    elif code in NASALS:
+        part, voices, family = NASALS[code]
+        if v in voices and la != 'VidhiLin':
+            return PATTERNS[la,v,family], ('!'+part,)
+    elif code in ROOTS and v == 'p' and la == 'Lat' and i in (0,3,6):
+        part, pair = ROOTS[code]
+        end = (pair.split()+['-'])[i//3]
+        if end != '-':
+            return Pattern('Vedic junction',(end,)*9,'000000000'), ('!'+part,)
+
+
+def let_pattern(p, v, system, i, part, long, choice, label):
+    ends = tuple(endings(p,v,system,long,j)[choice if j == i else 0] for j in range(9))
+    return Pattern(system+' '+label, ends, '000000000'), ('!'+part,)
+
+
+def candidates(q, system):
+    """Yield named derivation choices. Never match a surface string at runtime."""
+    p = gana_profile(q.root.code)
+    v = 'p' if q.pada == P else 'a'
+    i = PE.index(q.person)*3 + NU.index(q.number)
+    if q.lakara != 'Let':
+        match = resolve(replace(q, chandasi=p.code=='02.2018', svaras=False),p)
+        if match:
+            yield 'ordinary', match
+        if q.lakara in PRESENT:
+            result = present(p.code,v,q.lakara,i)
+            if result:
+                yield 'vedic', (v,*result)
+        return
+    bases = {}
+    regular = principal(p,v,system)
+    if regular:
+        bases['shared'] = regular
+    if system == 'Lat':
+        result = present(p.code,v,'Lat',0)
+        if result and result[0].name == 'T':
+            bases['theme'] = (result[1][0][1:],True)
+        elif p.code in NASALS and v in NASALS[p.code][1]:
+            base, _, family = NASALS[p.code]
+            bases['nasal'] = (base if family=='Na' else base+'av',family=='Na')
+    if (p.code,system) in EXTRA:
+        bases['special'] = (EXTRA[p.code,system],p.code in ('03.0010','03.0011'))
+    for key,(base,long) in bases.items():
+        for choice,_ in enumerate(endings(p,v,system,long,i)):
+            yield key+str(choice), (v,*let_pattern(p,v,system,i,base,long,choice,'RV'))
+
+
+@dataclass(frozen=True, order=True)
+class Reading:
+    verse: str
+    system: str
+    branch: str
+    marks: str
+    token: str
+
+
+@lru_cache(maxsize=1)
+def index():
+    groups = defaultdict(list)
+    with files('sanskrit_engine').joinpath('data','rigveda_047.tsv').open(encoding='utf8') as stream:
+        for c,v,la,i,system,key,marks,verse,token in csv.reader(stream,delimiter='\t'):
+            groups[c,v,la,int(i)].append(Reading(verse,system,key,marks,token))
+    return MappingProxyType({k:tuple(sorted(rows)) for k,rows in groups.items()})
+
+
+def vedic_readings(q):
+    if not isinstance(q,LexicalTinanta):
+        return ()
+    try:
+        compile_request(q)
+    except (TypeError,ValueError,KeyError):
+        return ()
+    if (not q.chandasi or q.prayoga!='Kartari' or q.pada not in (P,A) or
+            q.skip_at_agama or q.root.prefixes or q.root.sanadi or q.root.gatis or q.root.artha):
+        return ()
+    i = PE.index(q.person)*3+NU.index(q.number)
+    rows = index().get((q.root.code,'p' if q.pada==P else 'a',q.lakara,i),())
+    return tuple(r for r in rows if not q.let_stem or q.let_stem==r.system)
+
+
+def choose(q, verse=None, token=None):
+    rows = vedic_readings(q)
+    if verse is not None:
+        rows = [r for r in rows if r.verse==verse]
+    if token is not None:
+        rows = [r for r in rows if r.token==token]
+    if len({(r.system,r.branch,r.marks if q.svaras else '') for r in rows}) != 1:
+        return None
+    row = rows[0]
+    return row,dict(candidates(q,row.system))[row.branch]
+
+
+def accented(d, marks, source, rule='6.1.158'):
+    from .history_041 import image, Patch
+    from .history_040 import Reader
+    from .derivation_coordinator import State
+    from .prakriya_040 import AppliedStep
+    from .phonology import parse
+    names = {'U':'udatta','S':'svarita','N':'pracaya','L':'anudatta'}
+    signs = {'U':'','S':'॑','N':'','L':'॒'}
+    seq = parse(d.output)
+    positions = [i for i,x in enumerate(seq) if x in VOWELS]
+    if len(positions)!=len(marks):
+        raise ValueError('accent and vowel counts differ')
+    text = render(seq,'devanagari')
+    for i,m in reversed(tuple(zip(positions,marks))):
+        j = len(render(seq[:i+1],'devanagari'))
+        text = text[:j]+signs[m]+text[j:]
+    state = State(seq)
+    toned = replace(state,tones=tuple(enumerate(names[m] for m in marks)))
+    before,after = image(state,'base'),image(toned,'base')
+    patch = Patch(Reader(rule,source),(('base',before),),(('base',before,after),))
+    phase = 'vedic-accent'
+    step = AppliedStep(phase,rule,(),toned.tones,(rule,),source)
+    plan = replace(d.plan,phases=d.plan.phases+((phase,(rule,)),))
+    return replace(d,plan=plan,output=text,steps=d.steps+(step,),history=d.history+(patch,))
+
+
+def realize(q, choice):
+    row,selection = choice
+    source = 'RV '+row.verse+' DCS '+row.token
+    d = derive_gana(q,gana_profile(q.root.code),selection,citation=source)
+    if q.svaras:
+        return accented(d,row.marks,source)
+    return d
+
+
+def derive_at_verse(q, verse, *, token=None):
+    """Choose an attested morpheme path and padapāṭha accent by RV stanza."""
+    if not isinstance(verse,str) or not verse:
+        return pending('Ṛgveda stanza required')
+    choice = choose(q,verse,token)
+    if not choice:
+        return pending('no unique reading at this stanza and token')
+    return realize(q,choice)
+
+
+@dataclass(frozen=True)
+class LetBase:
+    """Explicit SLP1 prevocalic part, mode-vowel length and source for modeling."""
+    part: str
+    long: bool
+    evidence: str
+
+
+def let_variants(q, *, base=None, accent=None, context=None):
+    """Model Leṭ choices, without asserting a passage, even for a supplied base.
+
+    Accent is a zero-based vowel ordinal in the finished word. The caller
+    must distinguish a plain non-tiṅ predecessor from exception contexts.
+    """
+    from .inventory_042 import SLP
+    if not isinstance(q,LexicalTinanta):
+        raise ValueError('finite request required')
+    compile_request(q)
+    if (q.lakara!='Let' or not q.let_stem or not q.chandasi or q.prayoga!='Kartari'
+            or q.pada not in (P,A) or q.skip_at_agama or q.root.prefixes or q.root.sanadi
+            or q.root.gatis or q.root.artha):
+        raise ValueError('specify a bare Vedic Leṭ request with voice and stem system')
+    p = gana_profile(q.root.code)
+    v = 'p' if q.pada==P else 'a'
+    system = q.let_stem
+    i = PE.index(q.person)*3+NU.index(q.number)
+    if base is None:
+        result = principal(p,v,system)
+        if not result:
+            return ()
+        part,long = result
+        evidence = 'shared principal part'
+    else:
+        if (not isinstance(base,LetBase) or not isinstance(base.part,str)
+                or not SLP.fullmatch(base.part) or type(base.long) is not bool
+                or not isinstance(base.evidence,str) or not base.evidence.strip()):
+            raise ValueError('sourced SLP1 principal part required')
+        part,long,evidence = base.part,base.long,base.evidence
+    if q.svaras:
+        if context not in ('pada-initial','after-nonting','after-ting','protected-8.1.30'):
+            raise ValueError('supply accent environment')
+        if context=='after-nonting':
+            if accent is not None:
+                raise ValueError('unexceptional postnominal finite verb is deaccented')
+        elif type(accent) is not int or accent<0:
+            raise ValueError('supply lexical udātta ordinal')
+    elif accent is not None or context is not None:
+        raise ValueError('set svaras for an accent request')
+    variants = {}
+    for choice,end in enumerate(endings(p,v,system,long,i)):
+        if end in variants:
+            continue
+        pattern,ops = let_pattern(p,v,system,i,part,long,choice,'modeled')
+        source = 'modeled '+system+' '+evidence
+        d = derive_gana(q,p,(v,pattern,ops),citation=source)
+        if q.svaras:
+            n = sum(x in VOWELS for x in sounds(part+end))
+            if context=='after-nonting':
+                d = accented(d,'L'*n,source,'8.1.28')
+            else:
+                if accent>=n:
+                    raise ValueError('accent exceeds vowel count')
+                marks = 'L'*accent+'U'+('S'+'N'*(n-accent-2) if accent+1<n else '')
+                d = accented(d,marks,source+' '+context,'8.4.66' if 'S' in marks else '6.1.158')
+        variants[end] = d
+    return tuple(variants.values())
