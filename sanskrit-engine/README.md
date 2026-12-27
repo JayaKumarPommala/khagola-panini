@@ -329,3 +329,7 @@ All 3,983 IDs now have a registered dispatch endpoint: 3,680 original row IDs, 1
 ### Run 8 · 0.38.0
 
 44 additional bounded local stages. 3,881 stage IDs, 53 scope owners, 49 typed queries remain. See [Run 8](docs/DERIVATION_COORDINATOR_038.md). This is not automatic prakriyā or independently authenticated full grammar coverage.
+
+### Run 9 · 0.39.0
+
+All 3,983 catalogue IDs now have a bounded native execution role: 3,881 state stages, 53 scope guards, and 49 typed reader-bound instruction operators. No query-only integration IDs remain. Use `InstructionPlan` with the coordinator to bind source-qualified instruction decisions to a downstream stage. See [Run 9](docs/DERIVATION_COORDINATOR_039.md) and [49-ID closure ledger](docs/RUN039_INSTRUCTION_OPERATORS.tsv). Automatic plan construction, general historical edit rebasing, and full linguistic validation are not claimed.

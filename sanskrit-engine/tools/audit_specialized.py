@@ -13,6 +13,8 @@ from collections import defaultdict
 from importlib import import_module
 from pathlib import Path
 from sanskrit_engine.specialized_adapters import adapters,invoke,STAGE_RULES,ScopeResult
+from sanskrit_engine.instruction_plan_039 import RULES as INSTRUCTION_RULES
+from sanskrit_engine.native_scope_plan import owners
 
 def main():
     paths={m for a in adapters().values() for m in a.methods}
@@ -56,7 +58,7 @@ def main():
                     if got.result!=expected:continue
                     count+=1
                     best='native_rule_cited' if got.rule_reported or best=='native_rule_cited' else 'native_result_equal'
-            rows.append((rid,method,'state_projection' if rid in STAGE_RULES else 'typed_query',best,count))
+            rows.append((rid,method,'state_projection' if rid in STAGE_RULES else 'reader_bound_instruction_operator' if rid in INSTRUCTION_RULES else 'scope_guard' if rid in owners() else 'typed_query',best,count))
     out=Path(sys.argv[1] if len(sys.argv)>1 else 'docs/SPECIALIZED_ADAPTER_AUDIT.tsv')
     with out.open('w',newline='') as f:
         w=csv.writer(f,delimiter='\t',lineterminator='\n');w.writerow(('rule_id','method','integration_mode','replay_status','matching_replays'));w.writerows(rows)

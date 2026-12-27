@@ -28,3 +28,6 @@ __all__ += ["propose_native_034"]
 
 from .derivation_coordinator import Coordinator, State as DerivationState, Stage as DerivationStage
 __all__ += ["Coordinator", "DerivationState", "DerivationStage"]
+
+from .instruction_plan_039 import InstructionPlan, Use as InstructionUse, Ref as InstructionRef, use as instruction_use
+__all__ += ["InstructionPlan", "InstructionUse", "InstructionRef", "instruction_use"]

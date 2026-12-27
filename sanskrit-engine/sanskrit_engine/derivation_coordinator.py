@@ -24,6 +24,8 @@ from . import specialized_adapters as sa
 from . import semantic_stages as sem
 from .native_scope_plan import NativeScopePlan, owners as native_scope_owners
 from .rule_scope import ScopeError
+from . import instruction_plan_039 as ip
+from .instruction_plan_039 import InstructionPlan, RULES as INSTRUCTION_RULES
 from .specialized_adapters import invoke as invoke_specialized, stage_context as specialized_context
 
 class IntegrationError(ValueError): pass
@@ -51,12 +53,13 @@ def registry():
             index.setdefault(row.id,[]).append(Definition(mod.__name__,row,matcher,executor))
     for rid,adapter in sa.adapters().items():
         if rid in index:raise IntegrationError("overlapping specialized rule: "+rid)
-        index[rid]=[Definition(sa.__name__,adapter,None,sa.project)]
+        index[rid]=[Definition(ip.__name__,adapter,None,ip.evaluate) if rid in INSTRUCTION_RULES else Definition(sa.__name__,adapter,None,sa.project)]
     return MappingProxyType({k:tuple(v) for k,v in index.items()})
 
 def inspect_rule(rule, context):
     if rule not in registry():raise IntegrationError('no row-proposal adapter: '+rule)
     module=registry()[rule][0].module
+    if module==ip.__name__:raise IntegrationError('reader-bound metarule; use InstructionPlan')
     if module==sa.__name__:
         if not isinstance(context,sa.StageContext):raise TypeError('specialized StageContext required; use specialized_adapters.invoke for query')
         return sa.project(rule,context)
@@ -223,6 +226,7 @@ class Stage:
             raise IntegrationError('distinct rules, stage name and evidence required')
         if any(r not in registry() for r in self.rules):
             raise IntegrationError('stage contains non-row handler; use an explicit adapter')
+        if set(self.rules)&INSTRUCTION_RULES:raise IntegrationError('reader-bound metarule belongs in InstructionPlan')
         if len({is_tripadi(r) for r in self.rules})!=1:raise IntegrationError('mixed visibility domains')
 
 @dataclass(frozen=True)
@@ -236,6 +240,7 @@ class Step:
     evidence: str=''
     grounds: tuple[Ground,...]=()
     scope_sources: tuple[str,...]=()
+    instruction_receipts: tuple=()
 
 @dataclass(frozen=True)
 class Result:
@@ -244,6 +249,7 @@ class Result:
     trace: tuple[Step,...]
     pending: str | None=None
     pre_tripadi: State | None=None
+    instruction_trace: tuple=()
     @property
     def completed(self):return self.pending is None
     def visible_at(self,rule):
@@ -389,7 +395,7 @@ def _bundle(s,events,book,fact_bindings):
     return replace(s,**changes)
 
 class Coordinator:
-    def __init__(self,stages,*,grounds=(),blocks=(),fact_bindings=(),book=DEFAULT_BOOK,scopes=None,scope_keys=(),native_scopes=None):
+    def __init__(self,stages,*,grounds=(),blocks=(),fact_bindings=(),book=DEFAULT_BOOK,scopes=None,scope_keys=(),native_scopes=None,instruction_plan=None):
         self.stages=tuple(stages);self.book=book;
         if len({s.name for s in self.stages})!=len(self.stages):raise IntegrationError("duplicate stage name")
         self.scopes=scopes;self.scope_keys=dict(scope_keys)
@@ -400,6 +406,18 @@ class Coordinator:
         self.blocks={(b.rule,b.value):b for b in blocks}
         if len({(b.rule,b.value) for b in blocks})!=len(blocks):raise IntegrationError('duplicate block evidence')
         planned={r for s in self.stages for r in s.rules}
+        if instruction_plan is not None and not isinstance(instruction_plan,InstructionPlan):
+            raise IntegrationError('typed instruction plan required')
+        self.instruction_plan=instruction_plan
+        self.planned=frozenset(planned)
+        if instruction_plan:
+            for use in instruction_plan.uses:
+                if use.reader not in planned:raise IntegrationError('instruction reader not in plan')
+                if use.effect=='precedence':
+                    other=dict(use.facts).get('other')
+                    if not any({use.reader,other}<=set(stage.rules) for stage in self.stages):
+                        raise IntegrationError('precedence pair must occupy same stage')
+
         self.fact_bindings={(b.rule,b.action,b.value):b for b in fact_bindings}
         if len(self.fact_bindings)!=len(fact_bindings):raise IntegrationError('duplicate fact binding')
         for b in fact_bindings:
@@ -429,13 +447,13 @@ class Coordinator:
     def _scope_sources(self,rid):
         return tuple(dict.fromkeys(b.source for b in self.native_scopes.bindings(rid))) if self.native_scopes else ()
 
-    def run(self,state,context_for,*,choices=None,scope_facts=None,max_steps=256):
+    def run(self,state,context_for,*,choices=None,scope_facts=None,max_steps=256,instruction_context_for=None):
         """context_for(state, rule) supplies current facts; choice keys (stage,rule).
         Choice tuple selects an explicitly correlated subset of proposal indices.
         Empty tuple skips an entirely optional candidate. No automatic default.
         """
         if max_steps<1:raise IntegrationError('positive step limit required')
-        initial=state;trace=[];pre=None;history=None
+        initial=state;trace=[];instruction_trace=[];pre=None;history=None
         choices={} if choices is None else choices
         try:
             for stage in self.stages:
@@ -451,7 +469,7 @@ class Coordinator:
                     pre=state;history=EditHistory(state.base)
                 todo=set(stage.rules);applied=False
                 while todo:
-                    candidates={}
+                    candidates={};evaluations={}
                     for rid in sorted(todo,key=rule_key):
                         if rid in self.scope_keys:
                             if scope_facts is None:raise UnresolvedDerivation('scope evidence required: '+rid)
@@ -461,7 +479,14 @@ class Coordinator:
                             try:
                                 if not self.native_scopes.matches(rid,scope_facts(state,rid)):continue
                             except ScopeError as exc:raise UnresolvedDerivation(str(exc)) from exc
-                        c=context_for(state,rid)
+                        evaluation=None
+                        if self.instruction_plan and self.instruction_plan.for_reader(rid):
+                            try:evaluation=self.instruction_plan.evaluate(state,rid,tuple(trace),self.planned)
+                            except (KeyError,ValueError,TypeError) as exc:raise UnresolvedDerivation('instruction '+rid+': '+str(exc)) from exc
+                            instruction_trace.extend(evaluation.receipts)
+                            if not evaluation.passed:continue
+                            evaluations[rid]=evaluation
+                        c=instruction_context_for(state,rid,evaluation.values) if evaluation is not None and instruction_context_for else context_for(state,rid)
                         active=state.affix.name if state.affix and not state.affix.elided else ''
                         module=registry()[rid][0].module
                         if module==sa.__name__:
@@ -481,6 +506,8 @@ class Coordinator:
                             if module!=sa.__name__:raise
                             raise UnresolvedDerivation(str(exc)) from exc
                         if not ev:continue
+                        if evaluation is not None and evaluation.optional:
+                            ev=tuple(replace(e,optional=True) for e in ev)
                         key=(stage.name,rid)
                         if rid=='1.1.7' and module==sa.__name__:
                             if key in choices and tuple(choices[key])!=tuple(range(len(ev))):raise UnresolvedDerivation('cluster spans are cumulative')
@@ -507,10 +534,16 @@ class Coordinator:
                             if b is None:raise UnresolvedDerivation('unbound prohibition: '+rid+' '+e.value)
                             if not set(b.targets)<=set(stage.rules):raise UnresolvedDerivation('block target outside stage')
                             defeated.update(b.targets)
-                        trace.append(Step(stage.name,rid,state,state,es,tuple(sorted(defeated,key=rule_key)),stage.evidence,scope_sources=self._scope_sources(rid)))
+                        trace.append(Step(stage.name,rid,state,state,es,tuple(sorted(defeated,key=rule_key)),stage.evidence,scope_sources=self._scope_sources(rid),instruction_receipts=evaluations[rid].receipts if rid in evaluations else ()))
                         todo.difference_update(defeated|{rid});applied=True;continue
+                    # Dynamic vipratiṣedha grounds participate only when both
+                    # qualified candidates are simultaneously present.
+                    dynamic=tuple(dict.fromkeys(g for ev in evaluations.values() for g in ev.grounds
+                                                if g.winner in candidates and g.loser in candidates))
+                    try:precedence=ScopedPrecedence(self.grounds+dynamic) if dynamic else self.precedence
+                    except ValueError as exc:raise UnresolvedDerivation('conflicting precedence instructions') from exc
                     if len(candidates)>1:
-                        winners=[rid for rid in candidates if all(other==rid or (rid,other) in self.precedence.policy.overrides for other in candidates)]
+                        winners=[rid for rid in candidates if all(other==rid or (rid,other) in precedence.policy.overrides for other in candidates)]
                         if len(winners)!=1:raise UnresolvedDerivation('unresolved simultaneous rules: '+','.join(candidates))
                         rid=winners[0];defeated=tuple(other for other in candidates if other!=rid)
                     else:rid=next(iter(candidates));defeated=()
@@ -524,18 +557,25 @@ class Coordinator:
                         b=0
                         while b<min(len(state.base)-a,len(after.base)-a) and state.base[len(state.base)-1-b]==after.base[len(after.base)-1-b]:b+=1
                         history.edit(rid,a,len(state.base)-b,after.base[a:len(after.base)-b])
-                    used=tuple(g for other in defeated for g in self.precedence._path(rid,other))
-                    trace.append(Step(stage.name,rid,state,after,es,defeated,stage.evidence,used,self._scope_sources(rid)))
+                    used=tuple(g for other in defeated for g in precedence._path(rid,other))
+                    trace.append(Step(stage.name,rid,state,after,es,defeated,stage.evidence,used,self._scope_sources(rid),evaluations[rid].receipts if rid in evaluations else ()))
                     state=after;todo.difference_update(set(defeated)|{rid});applied=True
                 if stage.required and not applied:raise UnresolvedDerivation('required stage produced no accepted event: '+stage.name)
         except UnresolvedDerivation as exc:
-            return Result(initial,state,tuple(trace),str(exc),pre)
-        return Result(initial,state,tuple(trace),None,pre)
+            return Result(initial,state,tuple(trace),str(exc),pre,tuple(instruction_trace))
+        return Result(initial,state,tuple(trace),None,pre,tuple(instruction_trace))
 
 def coverage():
     idx=registry()
+    scopes=native_scope_owners()
+    special=set(sa.adapters())
+    categories=(sa.STAGE_RULES,scopes,INSTRUCTION_RULES)
+    if not set().union(*categories)<=special or sum(map(len,categories))!=len(set().union(*categories)):
+        raise IntegrationError('overlapping or unknown specialized execution category')
+    pending=special-set().union(*categories)
     return {'ids':len(idx),'definitions':sum(map(len,idx.values())),
             'stage_registered':len(idx)-len(sa.adapters())+len(sa.STAGE_RULES),
             'native_scope_owners':len(native_scope_owners()),
-            'specialized_queries_only':len(sa.adapters())-len(sa.STAGE_RULES)-len(native_scope_owners()),
+            'instruction_operators':len(INSTRUCTION_RULES),
+            'specialized_queries_only':len(pending),
             'families':dict(Counter(v[0].module.rsplit('.',1)[-1] for v in idx.values()))}

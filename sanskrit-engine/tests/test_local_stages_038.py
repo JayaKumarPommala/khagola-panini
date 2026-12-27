@@ -128,4 +128,4 @@ class LocalStages(unittest.TestCase):
             self.assertEqual(r.state.affix.deleted,(mode,('a','m')))
     def test_count(self):
         self.assertEqual(len(RULES),44)
-        self.assertEqual(coverage()['specialized_queries_only'],49)
+        self.assertEqual(coverage()['instruction_operators'],49)

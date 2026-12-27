@@ -1,8 +1,10 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-26, version 0.38.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-26, version 0.39.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+Run 9 / 0.39.0: all 49 outstanding IDs now have reader-bound instruction operators. 3,881 state-stage IDs, 53 scope owners, 49 instruction operators, 0 query-only IDs; total 3,983. 261 tests, 250 passed, 11 optional skips. [Run 9](DERIVATION_COORDINATOR_039.md), [49-ID closure ledger](RUN039_INSTRUCTION_OPERATORS.tsv), [zero-item integration backlog](RUN039_PENDING.tsv). This closes the explicit-context integration inventory only, not autonomous or independently authenticated full grammar execution.
 
 Run 8 / 0.38.0: 44 more bounded local state adapters, 3,881 stage IDs, 53 scope owners, 49 query-only IDs. 253 tests discovered, 242 passed, 11 optional skips. See [Run 8](DERIVATION_COORDINATOR_038.md) and [exact pending IDs](RUN038_PENDING.tsv).
 
