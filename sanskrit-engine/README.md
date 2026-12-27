@@ -333,3 +333,24 @@ All 3,983 IDs now have a registered dispatch endpoint: 3,680 original row IDs, 1
 ### Run 9 · 0.39.0
 
 All 3,983 catalogue IDs now have a bounded native execution role: 3,881 state stages, 53 scope guards, and 49 typed reader-bound instruction operators. No query-only integration IDs remain. Use `InstructionPlan` with the coordinator to bind source-qualified instruction decisions to a downstream stage. See [Run 9](docs/DERIVATION_COORDINATOR_039.md) and [49-ID closure ledger](docs/RUN039_INSTRUCTION_OPERATORS.tsv). Automatic plan construction, general historical edit rebasing, and full linguistic validation are not claimed.
+
+### Run 10 · 0.40.0 — automatic prakriyā
+
+Construct a derivation from grammatical features rather than a supplied rule plan:
+
+```python
+from sanskrit_engine import derive_prakriya, NominalRequest, VerbRequest, JunctionRequest
+d = derive_prakriya(NominalRequest("rāma", "masculine_a", "instrumental", "singular"))
+assert d.output == "rāmeṇa"
+assert derive_prakriya(VerbRequest("bhū", "prathama", "plural")).output == "bhavanti"
+assert derive_prakriya(JunctionRequest("tat", "ca", "external")).output == "tacca"
+for step in d.steps:
+    print(step.phase, step.rule, step.before, step.after)
+```
+
+`ParticipantRequest` extends this entry point to evidence-qualified kāraka
+and case alternatives. `RuleHistory` exposes stable-token historical
+reader views. Unsupported or ambiguous requests return no invented output.
+The automatic scheduler covers the existing regular paradigms and junctions,
+not all 3,983 sūtras. See [Run 10](docs/DERIVATION_COORDINATOR_040.md) and
+[validation matrix](docs/PRAKRIYA_040_VALIDATION.tsv).

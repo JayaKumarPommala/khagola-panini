@@ -277,6 +277,11 @@ def _structural(s,e):
         if a is None or a.count('jh')!=1:raise UnresolvedDerivation('unique realized jh needed')
         repl={'jh_to_anta':('a','n','t','a'),'jh_to_a':('a',),'jh_to_at':('a','t')}.get(e.value)
         if repl is None:raise UnresolvedDerivation('unbound jh operation')
+        # For the already source-bounded present-active jhi inventory the
+        # realized substitute is ant; the teaching anta form is not an extra
+        # surface vowel. Other jh contexts retain their bounded technical form.
+        if e.rule=='7.1.3' and e.value=='jh_to_anta' and s.affix.name=='झि' and a==('jh','i'):
+            repl=('a','n','t')
         i=a.index('jh');return replace(s,affix=replace(s.affix,sounds=a[:i]+repl+a[i+1:]))
     if e.action=='constraint' and e.value in {'nishtha_t_to_n','nishtha_t_to_k','nishtha_t_to_v','nishtha_t_to_m'}:
         _affix_target(s,e)

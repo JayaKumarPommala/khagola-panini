@@ -19,7 +19,8 @@ AFFIXES = {
     **{x: Affix(x,"tiṅ") for x in ("ta","ātām","thās","āthām","dhvam","iḍ","vahi","mahiṅ")},
     "jha": Affix("jha","tiṅ",preserve_initial=True),
     "su": Affix("su","suP",nasalized=(1,)),
-    **{x: Affix(x,"suP") for x in ("au","jas","am","auṭ","śas","ṭā","bhyām","bhis","ṅe","bhyas","ṅasi","ṅas","os","ām","ṅi","sup")},
+    **{x: Affix(x,"suP") for x in ("au","jas","am","auṭ","śas","ṭā","bhyām","bhis","ṅe","bhyas","ṅas","os","ām","ṅi","sup")},
+    "ṅasi": Affix("ṅasi","suP",nasalized=(3,)),
     "nuṭ": Affix("nuṭ","augment",nasalized=(1,)),
     "num": Affix("num","augment",nasalized=(1,)),
 }

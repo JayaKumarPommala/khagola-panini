@@ -7,7 +7,7 @@ from dataclasses import replace
 from .context_proposals import Event
 from .phonology import parse, render
 from .it_rules import Upadesa, identify
-from .affixes import instruction
+from .affixes import instruction,strip_markers
 from .nominal_derivation import SUP, NUMBERS
 from .augments import attach
 
@@ -105,7 +105,7 @@ def project(rule,c,invoke):
         name=render(parse(s.affix.name,'devanagari'))
         from .affixes import AFFIXES
         known=AFFIXES.get(name)
-        if known is None or known.kind!=kind:raise ValueError('affix class not established by inventory')
+        if known is None or known.kind!=("tiṅ" if kind=="tiṄ" else kind):raise ValueError('affix class not established by inventory')
         got=invoke(rule,final_affix=kind,affix_present=not s.right,source_evidence=c.evidence).result
         return emit('record_pada','pada',target=s.affix.name) if got else ()
     plain()
@@ -138,7 +138,7 @@ def project(rule,c,invoke):
     if rule=='7.1.20' and neut and final=='a' and strong and number=='plural':return sub(('jas','śas'),'i')
     if rule=='7.1.24' and neut and final=='a' and case=='nominative' and number=='singular':return sub(('su',),'am')
     if ending is None:return ()
-    if rule=='6.1.68' and fem and final=='ā' and case=='nominative' and number=='singular' and ending==('s',):return change(sounds=())
+    if rule=='6.1.68' and fem and final=='ā' and case in ('nominative','vocative') and number=='singular' and ending==('s',):return change(sounds=())
     if rule=='6.1.69' and not fem and final=='a' and case=='vocative' and number=='singular' and ending==('s',):return change(sounds=())
     if rule=='6.1.102' and not fem and not neut and final=='a' and strong and number=='plural' and ending==('a','s'):
         return change(b[:-1]+('ā',),('s',))
@@ -156,7 +156,7 @@ def project(rule,c,invoke):
     if rule=='7.3.104' and not fem and final=='a' and ending==parse('os'):return change(b[:-1]+('e',))
     if rule=='7.3.105' and fem and final=='ā' and (name=='ṭā' and ending==('ā',) or name=='os' and ending==parse('os')):return change(b[:-1]+('e',))
     if rule=='7.3.106' and fem and final=='ā' and case=='vocative' and number=='singular':return change(b[:-1]+('e',))
-    if rule=='7.3.113' and fem and final=='ā' and name in ('ṅe','ṅasi','ṅas','ṅi') and ending==parse(name)[1:]:
+    if rule=='7.3.113' and fem and final=='ā' and name in ('ṅe','ṅasi','ṅas','ṅi') and ending==strip_markers(name):
         return change(sounds=('y','ā')+ending)
     if rule=='7.3.116' and fem and final=='ā' and name=='ṅi' and ending==('y','ā','i'):
         return change(sounds=('y','ā','ā','m'))

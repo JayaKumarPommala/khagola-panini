@@ -1,8 +1,10 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-26, version 0.39.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-26, version 0.40.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+Run 10 / 0.40.0: automatic typed prakriyā construction, contextual proposal selection, rule-relative historical edits and end-to-end validation for bounded nominal, present-active verb, participant-case and junction paths. 1,223 matrix requests: 1,045 completed and 178 correctly unsupported; 78 source fixture cells (77 exact plus one documented orthographic difference); no mismatches. Full suite: 274 tests discovered, 263 passed, 11 optional skips, zero failures. The 3,983-ID integration inventory is unchanged; full autonomous selection and historical validation for all sūtras are not established. See [Run 10](DERIVATION_COORDINATOR_040.md) and [validation matrix](PRAKRIYA_040_VALIDATION.tsv).
 
 Run 9 / 0.39.0: all 49 outstanding IDs now have reader-bound instruction operators. 3,881 state-stage IDs, 53 scope owners, 49 instruction operators, 0 query-only IDs; total 3,983. 261 tests, 250 passed, 11 optional skips. [Run 9](DERIVATION_COORDINATOR_039.md), [49-ID closure ledger](RUN039_INSTRUCTION_OPERATORS.tsv), [zero-item integration backlog](RUN039_PENDING.tsv). This closes the explicit-context integration inventory only, not autonomous or independently authenticated full grammar execution.
 

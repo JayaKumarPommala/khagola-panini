@@ -31,3 +31,9 @@ __all__ += ["Coordinator", "DerivationState", "DerivationStage"]
 
 from .instruction_plan_039 import InstructionPlan, Use as InstructionUse, Ref as InstructionRef, use as instruction_use
 __all__ += ["InstructionPlan", "InstructionUse", "InstructionRef", "instruction_use"]
+
+from .prakriya_040 import (derive as derive_prakriya, NominalRequest, VerbRequest,
+                           JunctionRequest, ParticipantRequest, Derivation, GeneratedPlan)
+from .history_040 import RuleHistory, Reader, execute_reader
+__all__ += ["derive_prakriya", "NominalRequest", "VerbRequest", "JunctionRequest",
+            "ParticipantRequest", "Derivation", "GeneratedPlan", "RuleHistory", "Reader", "execute_reader"]

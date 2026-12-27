@@ -1,0 +1,8 @@
+domain	evidence	cases	complete	unsupported	notes
+nominal	NSU PDF fixture p.123	24	24	0	23 exact; one citation-form m versus anusvara explicitly checked
+verb	NSU PDF fixtures pp.150,151,153,160,161,182	54	54	0	54 exact
+nominal	legacy differential	216	216	0	7 masculine a stems; phala; lata; 8 cases x 3 numbers
+verb	legacy differential	63	63	0	7 roots x 3 persons x 3 numbers
+vowel junction	legacy differential	338	240	98	13 x 13 x 2 boundary types
+stop junction	legacy differential	528	448	80	16 finals x 33 initial sounds; approved external boundaries
+total	matrix cells	1223	1045	178	zero mismatches; counts are requests, not unique rules or words

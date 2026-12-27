@@ -116,7 +116,7 @@ class CoordinatorTests(unittest.TestCase):
     def test_realized_jh_structure(self):
         s=State.from_text('भव',affix=AffixSlot('झि',('jh','i')))
         r=Coordinator((stage('7.1.3'),)).run(s,ctx(tag={'jh_affix'}))
-        self.assertTrue(r.completed,r.pending);self.assertEqual(r.state.affix.sounds,('a','n','t','a','i'))
+        self.assertTrue(r.completed,r.pending);self.assertEqual(r.state.affix.sounds,('a','n','t','i'))
 
     def test_guna_then_boundary(self):
         s=State.from_text('भू',right='अत्र')

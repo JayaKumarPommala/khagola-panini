@@ -90,8 +90,7 @@ def project(rule,c,invoke,method):
         if q.number and number!=q.number:raise ValueError('number contradicts committed designation')
         if q.nominal and not nominal:raise ValueError('nominal status contradicts committed designation')
         if kw:raise ValueError('unexpected suP context')
-        if q.case=='vocative':raise ValueError('vocative mapping remains outside seven-case suP adapter')
-        result=call(q.case,number,nominal_base=nominal)
+        result=call('nominative' if q.case=='vocative' else q.case,number,nominal_base=nominal)
         return (event('select',affix=result),) if result else ()
     raise ValueError('unsupported semantic method')
 

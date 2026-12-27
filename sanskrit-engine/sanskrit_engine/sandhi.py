@@ -39,6 +39,35 @@ class Result:
     def as_dict(self):
         return asdict(self)
 
+def vowel_candidates(a,b,*,boundary):
+    """Enumerate all licensed candidates in the supported vowel junction."""
+    a,b=tuple(a),tuple(b)
+    if boundary not in ("unspecified","internal","external"):raise ValueError("invalid boundary")
+    if not a or not b or not set(a+b)<=ALL:raise ValueError("invalid operands")
+    x,y=a[-1],b[0]
+    if x not in VOWELS or y not in VOWELS or "ḷ" in (x,y):return ()
+    # In this bounded junction domain, homogeneous coalescence overrides
+    # the broader ik-to-yaṇ proposal. Other conflicts remain unresolved.
+    proposals = []
+    pos = len(a) - 1
+    def propose(rule, replacement):
+        proposals.append(Proposal(rule, pos, pos + 2, replacement))
+    if x in LONG and y in LONG and LONG[x] == LONG[y]:
+        propose("6.1.101", (LONG[x],))
+    if x in ("a","ā") and y in GUNA:
+        propose("6.1.87", GUNA[y])
+    if x in ("a","ā") and y in VRDDHI:
+        propose("6.1.88", (VRDDHI[y],))
+    context = {"context": "samhita", "following": "ac"}
+    if x in IK_YAN and VOWEL_SCOPE.matches("6.1.77", context):
+        propose("6.1.77", (IK_YAN[x], y))
+    if (boundary == "internal" and x in ("e","o","ai","au")
+            and VOWEL_SCOPE.matches("6.1.78", context)):
+        glide = {"e":("a","y"),"o":("a","v"),
+                 "ai":("ā","y"),"au":("ā","v")}[x]
+        propose("6.1.78", glide + (y,))
+    return tuple(proposals)
+
 def join(left: str, right: str, *, script: str = "iast",
          protected: bool = False, boundary: str = "unspecified",
          samhita: bool = True) -> Result:
@@ -74,26 +103,7 @@ def join_tokens(a, b, *, left=None, right=None, script="iast",
         return Result("unsupported", left, right, None, (), "Only vowel boundaries are supported.")
     if x == "ḷ" or y == "ḷ":
         return Result("unsupported", left, right, None, (), "ḷ junctions require additional rules and are outside scope.")
-    # In this bounded junction domain, homogeneous coalescence overrides
-    # the broader ik-to-yaṇ proposal. Other conflicts remain unresolved.
-    proposals = []
-    pos = len(a) - 1
-    def propose(rule, replacement):
-        proposals.append(Proposal(rule, pos, pos + 2, replacement))
-    if x in LONG and y in LONG and LONG[x] == LONG[y]:
-        propose("6.1.101", (LONG[x],))
-    if x in ("a","ā") and y in GUNA:
-        propose("6.1.87", GUNA[y])
-    if x in ("a","ā") and y in VRDDHI:
-        propose("6.1.88", (VRDDHI[y],))
-    context = {"context": "samhita", "following": "ac"}
-    if x in IK_YAN and VOWEL_SCOPE.matches("6.1.77", context):
-        propose("6.1.77", (IK_YAN[x], y))
-    if (boundary == "internal" and x in ("e","o","ai","au")
-            and VOWEL_SCOPE.matches("6.1.78", context)):
-        glide = {"e":("a","y"),"o":("a","v"),
-                 "ai":("ā","y"),"au":("ā","v")}[x]
-        propose("6.1.78", glide + (y,))
+    proposals=vowel_candidates(a,b,boundary=boundary)
     winner, decisions = VOWEL_PRECEDENCE.resolve(proposals, len(a)+len(b))
     if winner is None:
         return Result("unsupported", left, right, None, (),
