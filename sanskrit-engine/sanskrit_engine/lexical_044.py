@@ -105,7 +105,7 @@ def qualify_lexeme(code):
         except ValueError as exc:
             source_kind='primary-conflict';block.append(str(exc))
     else:
-        block.append('no stable-ID external lexical attestation for supplemental identity')
+        block.append('no ashtadhyayi.com ID; separate MW evidence available via gana_profile')
     if padas and candidate and padas!=candidate:block.append('marker-based pada candidate differs from lexical source')
     if e.antargana:block.append('antargaṇa-specific conditions: '+e.antargana)
     if e.prescribed_prefixes:block.append('prescribed prefix requires contextual realization')

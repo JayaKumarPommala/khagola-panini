@@ -430,3 +430,23 @@ exception handling and native realization remain incomplete.
 
 See [Run 14](docs/DERIVATION_COORDINATOR_044.md), [source credit](docs/THIRD_PARTY_ASHTADHYAYI.md),
 [per-root ledger](docs/LEXICAL_044_ROOT_COVERAGE.tsv) and [audit](docs/LEXICAL_044_AUDIT.json).
+
+### Run 15 · 0.45.0 — reusable Gaṇa paths
+
+```python
+from sanskrit_engine import RootRef, LexicalTinanta, derive_prakriya, gana_profile
+q = LexicalTinanta(RootRef("01.0004"), "Lat", "Prathama", "Eka", "Atmanepada")
+assert derive_prakriya(q).output == "gādhate"
+assert gana_profile("01.0004").source == "primary"
+```
+
+Native finite output now covers 2,554 of 3,198 identities. All 2,229
+primary identities have an output in each classical lakāra category
+across eligible prayogas. 325 supplemental identities have restricted
+citation-backed cells, and 644 remain open. Vedic Leṭ remains limited to
+one attested cell. The offline build uses ashtadhyayi.com and Vidyut
+development data. Runtime derivation uses shared rules and principal parts.
+
+See [Run 15 and provenance](docs/DERIVATION_COORDINATOR_045.md),
+[per-root ledger](docs/GANA_045_ROOT_COVERAGE.tsv) and
+[execution audit](docs/GANA_045_AUDIT.json).

@@ -54,7 +54,7 @@ class TestLexical044(unittest.TestCase):
         self.assertEqual(qualify_lexeme('01.0002').general_settva,'seṭ')
         self.assertEqual(qualify_lexeme('01.0002').marker_deleted,'edh')
         self.assertEqual(qualify_lexeme('01.0002').pada_candidate,(A,))
-        self.assertEqual(qualify_root('01.0004').simple_future_it,'unknown')
+        self.assertEqual(qualify_root('01.0004').simple_future_it,'seṭ')
     def check(self,c,la,p,w,person='Prathama',number='Eka'):
         d=derive_prakriya(LexicalTinanta(RootRef(c),la,person,number,p))
         self.assertEqual((d.status,d.output),('complete',w),d.reason)
@@ -98,9 +98,9 @@ class TestLexical044(unittest.TestCase):
         self.assertIsNone(derive_prakriya(replace(q,pada=A)).output)
     def test_fail_closed(self):
         for code,la,person,number,pada in (
-            ('01.0648','Lat','Prathama','Eka',P),('01.2000','Lat','Prathama','Eka',P),
-            ('07.0002','Lat','Uttama','Bahu',P),('01.0696','Lat','Prathama','Eka',P),
-            ('01.0643','Lit','Prathama','Eka',P)):
+            ('01.0648','Lat','Prathama','Eka',A),('01.2000','Lat','Prathama','Eka',P),
+            ('01.0004','Lat','Uttama','Bahu',P),('01.0696','Lat','Prathama','Eka',P),
+            ('01.0643','Lit','Prathama','Eka',A)):
             q=LexicalTinanta(RootRef(code),la,person,number,pada)
             self.assertIsNone(derive_prakriya(q).output)
             self.assertEqual(plan_tense(q).status,'pending')

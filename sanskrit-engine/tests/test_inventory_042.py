@@ -100,7 +100,7 @@ class NativeTests(unittest.TestCase):
                                    ('06.0078','Parasmaipada','icchati'),('06.0092','Parasmaipada','likhati'),
                                    ('01.1074','Parasmaipada','pibati')]:
             self.form(LexicalTinanta(RootRef(code),'Lat','Prathama','Eka',pada),expected)
-        self.assertEqual(derive_prakriya(LexicalTinanta(RootRef('02.0051'),'Lat','Prathama','Eka','Parasmaipada')).status,'unsupported')
+        self.assertEqual(derive_prakriya(LexicalTinanta(RootRef('02.0051'),'Lat','Prathama','Eka','Parasmaipada')).output,'pāti')
         self.assertEqual(derive_prakriya(LexicalTinanta(RootRef('01.1130'),'Lat','Prathama','Eka','Parasmaipada')).status,'unsupported')
 
     def test_added_nominal_formations(self):

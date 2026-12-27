@@ -1,0 +1,130 @@
+{
+  "requests": 1899612,
+  "completed": 398229,
+  "unsupported": 1501383,
+  "roots": 2554,
+  "without_output": 644,
+  "roots_with_each_classical_category": 2229,
+  "by_origin": {
+    "previous": 121,
+    "aligned-backlog": 2104,
+    "variant": 4,
+    "supplement": 325
+  },
+  "by_lakara": {
+    "Lat": {
+      "roots": 2550,
+      "Kartari": 25510,
+      "Karmani": 14157,
+      "Bhave": 653
+    },
+    "Lit": {
+      "roots": 2230,
+      "Kartari": 25129,
+      "Karmani": 14157,
+      "Bhave": 652
+    },
+    "Lut": {
+      "roots": 2232,
+      "Kartari": 25212,
+      "Karmani": 14157,
+      "Bhave": 652
+    },
+    "Lrt": {
+      "roots": 2232,
+      "Kartari": 25221,
+      "Karmani": 14157,
+      "Bhave": 652
+    },
+    "Let": {
+      "roots": 1,
+      "Kartari": 1,
+      "Karmani": 0,
+      "Bhave": 0
+    },
+    "Lot": {
+      "roots": 2229,
+      "Kartari": 23904,
+      "Karmani": 14157,
+      "Bhave": 653
+    },
+    "Lan": {
+      "roots": 2229,
+      "Kartari": 24651,
+      "Karmani": 14103,
+      "Bhave": 652
+    },
+    "VidhiLin": {
+      "roots": 2229,
+      "Kartari": 25173,
+      "Karmani": 14157,
+      "Bhave": 653
+    },
+    "AshirLin": {
+      "roots": 2230,
+      "Kartari": 25228,
+      "Karmani": 14157,
+      "Bhave": 652
+    },
+    "Lun": {
+      "roots": 2236,
+      "Kartari": 25216,
+      "Karmani": 13896,
+      "Bhave": 640
+    },
+    "Lrn": {
+      "roots": 2229,
+      "Kartari": 25218,
+      "Karmani": 14157,
+      "Bhave": 652
+    }
+  },
+  "by_gana": {
+    "Adadi": {
+      "roots": 78,
+      "completed": 11633
+    },
+    "Bhvadi": {
+      "roots": 1340,
+      "completed": 180689
+    },
+    "Curadi": {
+      "roots": 583,
+      "completed": 122255
+    },
+    "Divadi": {
+      "roots": 178,
+      "completed": 23485
+    },
+    "Juhotyadi": {
+      "roots": 26,
+      "completed": 4085
+    },
+    "Kryadi": {
+      "roots": 78,
+      "completed": 12918
+    },
+    "Rudhadi": {
+      "roots": 25,
+      "completed": 4800
+    },
+    "Svadi": {
+      "roots": 43,
+      "completed": 7488
+    },
+    "Tanadi": {
+      "roots": 10,
+      "completed": 2502
+    },
+    "Tudadi": {
+      "roots": 193,
+      "completed": 28374
+    }
+  },
+  "comparisons": {
+    "match": 397876,
+    "reviewed-as-perfect": 9,
+    "citation": 343
+  },
+  "differences": []
+}

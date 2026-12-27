@@ -102,7 +102,7 @@ class TestTense043(unittest.TestCase):
         from dataclasses import replace
         self.assertEqual(derive_prakriya(replace(q,it_variant=True)).output,'eṣitā')
         self.assertEqual(derive_prakriya(replace(q,it_variant=False)).output,'eṣṭā')
-        self.assertEqual(qualify_root('01.0004').simple_future_it,'unknown')
+        self.assertEqual(qualify_root('01.0004').simple_future_it,'seṭ')
     def test_prayoga_and_pada(self):
         for code,w in [('08.0010','kriyate'),('03.0010','dīyate'),('01.0381','paṭhyate'),('01.1151','pacyate')]:
             self.check(code,'Lat',A,w,prayoga='Karmani')
@@ -113,7 +113,7 @@ class TestTense043(unittest.TestCase):
         q=LexicalTinanta(RootRef('08.0010'),'Lat','Prathama','Eka',None)
         self.assertIsNone(derive_prakriya(q).output)
         q=LexicalTinanta(RootRef('01.0004'),'Lat','Prathama','Eka',A)
-        self.assertIsNone(derive_prakriya(q).output)
+        self.assertEqual(derive_prakriya(q).output,'gādhate')
     def test_persistent_history(self):
         d=self.check('02.0060','Lan',P,'āsīt')
         s=State(parse('as'))

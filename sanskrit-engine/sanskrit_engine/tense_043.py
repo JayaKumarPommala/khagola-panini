@@ -16,6 +16,7 @@ from .history_041 import StateHistory
 from .history_040 import Reader
 from .context_proposals import Context
 
+from .gana_045 import GanaProfile, gana_profile, resolve, derive_gana, selected_rule
 from .lexical_044 import qualify_lexeme, reviewed_themes, REVIEWED_FUTURES
 
 P='Parasmaipada'; A='Atmanepada'; U=(P,A)
@@ -57,7 +58,7 @@ ISOLATED_ATHEMATIC={
  '05.0016':('āp','āpno','ti','āpno','t'),
  '05.0017':('śak','śakno','ti','śakno','t'),
  '07.0002':('bhid','bhinat','ti','bhinat',''),
- '07.0003':('chid','chinat','ti','chinat',''),
+ '07.0003':('chid','chinat','ti','cchinat',''),
  '07.0015':('piṣ','pinaṣ','ṭi',None,None),
  '08.0009':('man','manu','te','manu','ta'),
  '09.0014':('pū','punā','ti','punā','t'),
@@ -111,7 +112,7 @@ FUTURE={
  '06.0001':Future('tot',False,'s','tott',False,U),
  '07.0007':Future('yok',False,'ṣ','yokt',False,U),
  '04.0073':Future('maṃ',False,'s','mant',False,(A,)),
- '06.0078':Future('e',False,'ṣ','eṣit',True,(P,),'eṣṭ'), # eṣyati; eṣitā (different affix context)
+ '06.0078':Future('eṣ',True,'ṣ','eṣit',True,(P,),'eṣṭ'),
 }
 for _code,(_base,_it,_s,_agent,_agent_it) in REVIEWED_FUTURES.items():
     FUTURE[_code]=Future(_base,_it,_s,_agent,_agent_it,THEMES[_code][2])
@@ -157,6 +158,7 @@ class RootQualification:
     periphrastic_future_it: str
     status: str
     evidence: object=None
+    profile: GanaProfile|None=None
 
 def qualify_root(code):
     e=root(code);u=e.upadesa
@@ -164,10 +166,15 @@ def qualify_root(code):
     nasal=tuple(i for i,c in enumerate(u) if c=='~')
     p=THEMES.get(code) or ATHEMATIC.get(code)
     padas=p[2] if p else (A,) if code in MIDDLE else (P,) if code in LABELS else ()
+    profile=gana_profile(code)
+    padas=tuple(dict.fromkeys(padas+profile.padas()))
     f=FUTURE.get(code)
+    def inferred(la):
+        values={pat.name=='it' for (v,l),(pat,_) in profile.licenses.items() if v!='k' and l==la}
+        return values.pop() if len(values)==1 else None
     def it(x):return 'seṭ' if x is True else 'aniṭ' if x is False else 'unknown'
-    return RootQualification(code,e.gana,u,accents,nasal,padas,it(f.it if f else None),'veṭ' if f and f.agent_alternative else it(f.agent_it if f else None),
-                             'qualified' if padas else 'unqualified',qualify_lexeme(code))
+    return RootQualification(code,e.gana,u,accents,nasal,padas,it(f.it if f else inferred("Lrt")),'veṭ' if f and f.agent_alternative else it(f.agent_it if f else inferred("Lut")),
+                             'qualified' if padas else 'passive-only' if profile.licenses else 'unqualified',qualify_lexeme(code),profile)
 
 @dataclass(frozen=True)
 class TemporalContext:
@@ -357,6 +364,31 @@ def _commit(h,r,rule,new,phase):
 def derive_tense(q,decision=None,*,it_variant=None):
     if not isinstance(q,LexicalTinanta):return pending('typed finite request required')
     try:compile_request(q)
+    except (ValueError,TypeError,KeyError) as exc:return pending(str(exc))
+    code=q.root.code
+    profile=gana_profile(code)
+    if it_variant is not None and (type(it_variant) is not bool or q.lakara!='Lut' or
+        code not in FUTURE or not FUTURE[code].agent_alternative):
+        return pending('iṭ variant not qualified for this affix context')
+    if q.pada is None and q.prayoga=='Kartari' and profile.declared=='pa':
+        return pending('pada selection requires an explicit semantic choice')
+    if code=='06.0078' and q.lakara=='Lut' and q.prayoga=='Kartari' and it_variant is None:
+        return pending('veṭ: specify iṭ or no-iṭ periphrastic variant')
+    match=resolve(q,profile)
+    # Retain the previous hand-reviewed paths where established, including
+    # the āsa perfect, historical replay and explicit iṭ alternative.
+    if code in KNOWN and (not match or (q.prayoga=='Kartari' and q.lakara!='Lot')
+                         or (q.prayoga!='Kartari' and code in PASSIVE and q.lakara in ACT)):
+        old=_reviewed_tense(q,decision,it_variant=it_variant)
+        if old.completed or not match:return old
+    if match:
+        return derive_gana(q,profile,match,decision)
+    if profile.supplemental:return pending('supplemental cell lacks an unambiguous class witness')
+    return pending('no qualified gaṇa operation for this context')
+
+def _reviewed_tense(q,decision=None,*,it_variant=None):
+    if not isinstance(q,LexicalTinanta):return pending('typed finite request required')
+    try:compile_request(q)
     except (ValueError,TypeError,KeyError) as e:return pending(str(e))
     code=q.root.code;label=LABELS.get(code)
     # The existing independently documented Vedic joṣiṣat witness (X0003)
@@ -379,7 +411,9 @@ def derive_tense(q,decision=None,*,it_variant=None):
         q=replace(q,pada=allowed[0])
     i=PE.index(q.person)*3+NU.index(q.number);la=q.lakara;pada=q.pada
     if it_variant is not None and (type(it_variant) is not bool or la!='Lut' or code not in FUTURE or not FUTURE[code].agent_alternative):return pending('iṭ variant not qualified for this affix context')
-    if q.prayoga=='Kartari' and pada not in qualify_root(code).native_padas:return pending('native pada not qualified for identity')
+    reviewed=THEMES.get(code) or ATHEMATIC.get(code)
+    licensed=reviewed[2] if reviewed else (A,) if code in MIDDLE else (P,)
+    if q.prayoga=='Kartari' and pada not in licensed:return pending('reviewed pada not qualified for identity')
     # Older paths remain authoritative outside the added patterns.
     added=(q.prayoga!='Kartari' or la in ('Lrt','Lrn','Lut') and code in FUTURE or la=='Lit' and (code in PERFECT or code in PERFECT_ISOLATED or code in ('03.0010','10.0001'))
            or la=='Lun' and code in AORIST_CODES or la in ACT and code in THEMES
@@ -461,7 +495,6 @@ def derive_temporal(q):
     if d.status!='selected':return pending(d.reason)
     try:req=LexicalTinanta(q.root,d.lakara,q.person,q.number,q.pada,q.prayoga)
     except (TypeError,ValueError) as exc:return pending(str(exc))
-    if d.rule=='3.3.140' and q.root.code not in FUTURE:return pending('past conditional realization not qualified')
     return derive_tense(req,d,it_variant=q.it_variant)
 
 @dataclass(frozen=True)
@@ -526,5 +559,17 @@ def plan_tense(request):
     if q.prayoga=='Kartari' and q.pada is not None and q.pada not in qual.native_padas and not vedic:missing.append('requested pada not qualified')
     if q.pada is None and q.prayoga=='Kartari' and len(qual.native_padas)!=1:missing.append('pada selection unresolved')
     if q.root.prefixes or q.root.sanadi or e.prescribed_prefixes:missing.append('prefixed/derived morphology not qualified')
+    profile=gana_profile(e.code)
+    selection=resolve(q,profile)
+    if selection:
+        voice,pattern,_=selection
+        missing=[]
+        if q.lakara=='Lut' and q.prayoga=='Kartari' and e.code=='06.0078' and (not isinstance(request,TemporalRequest) or request.it_variant is None):
+            missing.append('explicit veṭ branch needed')
+        stages.append(('licensed-family',(selected_rule(profile.gana,la,voice,pattern.name),)))
+    elif e.code not in KNOWN:missing.append('no qualified gaṇa operation for this cell')
+    if isinstance(request,TemporalRequest) and request.it_variant is not None and (
+            type(request.it_variant) is not bool or la!='Lut' or e.code!='06.0078'):
+        missing.append('iṭ variant not qualified for this affix context')
     stages.append(('ending-and-surface',('3.4.78','8.2.66','8.3.15')))
     return TensePlan('pending' if missing else 'planned',q,e.gana,tuple(stages),tuple(missing))

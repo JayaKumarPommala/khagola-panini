@@ -1,8 +1,10 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-26, version 0.44.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-26, version 0.45.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+Run 15 / 0.45.0 added reusable paths across all ten Gaṇas. Native coverage grew from 121 to 2,554 identities. All 2,104 source-aligned backlog IDs and four variant readings now execute. The supplemental join covers 969 IDs, with 325 producing cited cells and 644 still blocked (103 without citations, 68 without usable whole tokens, 473 needing interpretation). All 2,229 primary IDs have at least one output per classical category across eligible prayogas. Leṭ remains limited to one cell. The 1,899,612-request audit returned 398,229 completions and 1,501,383 unsupported or inadmissible requests. 397,876 primary matches, 343 supplemental matches, nine documented √as alternatives, one separate Vedic witness. Regression comparison uses the same primary data as the offline compiler. 326 tests ran, 315 passed, 11 optional skips, no failures. Full linguistic coverage remains open. [Run 15](DERIVATION_COORDINATOR_045.md), [per-root ledger](GANA_045_ROOT_COVERAGE.tsv), [audit](GANA_045_AUDIT.json).
 
 Run 14 / 0.44.0: identity-specific lexical assessment for all 3,198 roots; 2,225 primary lexical alignments, four primary phonemic conflicts, 969 supplemental identities without matched source IDs. Added 70 native root identities (51 → 121), including restricted athematic exceptions, affix-specific futures and typed Vedic Leṭ. All 1,899,612 native finite cells attempted, 6,784 outputs, 1,892,828 not complete (including inadmissible requests); all 11 lakāra enum values have at least one output. 315 tests, 304 passed, 11 optional skips, no failures. 3,077 roots still lack a native output and existing profiles are partial; full exception closure not achieved. [Run 14](DERIVATION_COORDINATOR_044.md), [source credit](THIRD_PARTY_ASHTADHYAYI.md), [per-root ledger](LEXICAL_044_ROOT_COVERAGE.tsv), [audit](LEXICAL_044_AUDIT.json).
 

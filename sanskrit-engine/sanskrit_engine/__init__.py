@@ -79,3 +79,6 @@ __all__ += ["TensePlan","plan_tense"]
 
 from .lexical_044 import LexemeEvidence, qualify_lexeme
 __all__ += ["LexemeEvidence","qualify_lexeme"]
+
+from .gana_045 import GanaProfile, gana_profile
+__all__ += ["GanaProfile","gana_profile"]
