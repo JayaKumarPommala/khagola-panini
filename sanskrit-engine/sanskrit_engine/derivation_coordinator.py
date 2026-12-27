@@ -105,11 +105,13 @@ class AffixSlot:
     name: str
     sounds: tuple[str,...] | None = None
     elided: bool = False
+    deleted: tuple[str,tuple[str,...]]|None=None
     def __post_init__(self):
         if not self.name:raise IntegrationError('affix identity required')
         if self.sounds is not None and any(x not in ALL for x in self.sounds):
             raise IntegrationError('unknown affix phoneme')
         if self.elided and self.sounds!=():raise IntegrationError('elided affix must have empty realization')
+        if self.deleted is not None and (not self.elided or self.deleted[0] not in ('ordinary','luk','ślu','lup') or not self.deleted[1] or not set(self.deleted[1])<=ALL):raise IntegrationError('invalid deleted affix provenance')
 
 @dataclass(frozen=True)
 class State:
@@ -122,6 +124,9 @@ class State:
     right_tones: tuple[tuple[int,str],...]=()
     syntax: sem.Syntax=sem.Syntax()
     spans: tuple[tuple[str,int,int,str],...]=()
+    pada_designated: bool=False
+    phoneme_relations: tuple[tuple[str,int,int,str],...]=()
+    instruction_decisions: tuple[tuple[str,str,int,bool],...]=()
     def __post_init__(self):
         if not self.base or not set(self.base+self.right)<=ALL:
             raise IntegrationError('base and right must contain ordinary phonemes')
@@ -279,6 +284,10 @@ def _structural(s,e):
 
 def _apply(s,e,book):
     action=e.action
+    if action in {'record_instruction_decisions','rewrite_right_local','local_inflection','record_phoneme_relation','delete_owned_affix','record_pada'}:
+        from .local_stages_038 import apply
+        try:return apply(s,e)
+        except ValueError as exc:raise UnresolvedDerivation(str(exc)) from exc
     if action=='record_span':
         a,b=map(int,e.target.split(':'))
         if e.stem!=s.stem or not 0<=a<b<=len(s.base):raise UnresolvedDerivation('stale span')
@@ -351,7 +360,7 @@ def _bundle(s,events,book,fact_bindings):
         changed=_apply(s,e,book)
         binding=fact_bindings.get((e.rule,e.action,e.value))
         if binding is not None:facts.add(binding.tag)
-        for field in ('base','right','affix','facts','tones','moras','right_tones','syntax','spans'):
+        for field in ('base','right','affix','facts','tones','moras','right_tones','syntax','spans','instruction_decisions','phoneme_relations','pada_designated'):
             val=getattr(changed,field)
             if val!=getattr(s,field):
                 if field=='spans' and field in changes:
@@ -359,6 +368,10 @@ def _bundle(s,events,book,fact_bindings):
                 if field in changes and changes[field]!=val:
                     raise UnresolvedDerivation('overlapping event effects: '+field)
                 changes[field]=val
+    if {'base','affix','right'}&changes.keys():
+        changes['pada_designated']=False
+    if {'base','affix'}&changes.keys():
+        changes['instruction_decisions']=tuple(x for x in s.instruction_decisions if not (x[1]=='base' and 'base' in changes or x[1]=='affix' and 'affix' in changes))
     if 'base' in changes:
         # An accent proposal against the previous stem cannot travel across
         # a simultaneous segment edit without independently bound coordinates.
@@ -368,6 +381,7 @@ def _bundle(s,events,book,fact_bindings):
     if 'base' in changes:
         if changes.get('spans'):raise UnresolvedDerivation('span cannot cross simultaneous base edit')
         changes['spans']=()
+        changes['phoneme_relations']=()
     if {'base','right'}&changes.keys():
         if 'syntax' in changes:raise UnresolvedDerivation('semantic binding cannot cross simultaneous constituent edit')
         changes['syntax']=sem.Syntax()

@@ -99,8 +99,9 @@ ORIGINAL_STAGE_RULES=frozenset(('1.1.46','1.1.47','6.1.77','6.1.78','6.1.87','6.
 
 from . import semantic_stages as semantic
 from . import coordinate_stages as coordinate
+from . import local_stages_038 as local
 SEMANTIC_STAGE_RULES=frozenset(r for r,a in adapters().items() if len(a.methods)==1 and a.methods[0] in semantic.METHODS)
-STAGE_RULES=ORIGINAL_STAGE_RULES|SEMANTIC_STAGE_RULES|coordinate.RULES
+STAGE_RULES=ORIGINAL_STAGE_RULES|SEMANTIC_STAGE_RULES|coordinate.RULES|local.RULES
 
 @dataclass(frozen=True)
 class StageContext:
@@ -124,6 +125,7 @@ def project(rule,c):
         return Event(rule,action,value,s.stem,segments=segments,
                      members=(s.stem,s.right_text) if action=='boundary_rewrite' else (),
                      evidence=c.evidence)
+    if rule in local.RULES:return local.project(rule,c,invoke)
     if rule in coordinate.RULES:return coordinate.project(rule,c,invoke)
     if rule in SEMANTIC_STAGE_RULES:
         return semantic.project(rule,c,invoke,adapters()[rule].methods[0])

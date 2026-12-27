@@ -1,8 +1,10 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-26, version 0.35.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-26, version 0.38.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+Run 8 / 0.38.0: 44 more bounded local state adapters, 3,881 stage IDs, 53 scope owners, 49 query-only IDs. 253 tests discovered, 242 passed, 11 optional skips. See [Run 8](DERIVATION_COORDINATOR_038.md) and [exact pending IDs](RUN038_PENDING.tsv).
 
 Run 7 / 0.37.0: 143 additional specialized state adapters (121 participant/nominal decisions, 22 coordinate operations) and 53 source-bound plan scope guards. 3,837 stage adapters, 53 scope owners and 93 typed queries. 246 tests discovered, 235 passed, 11 optional skips. See [Run 7](DERIVATION_COORDINATOR_037.md).
 

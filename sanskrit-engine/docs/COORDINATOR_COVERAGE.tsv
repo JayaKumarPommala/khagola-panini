@@ -2,13 +2,13 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 1.1.1	designations.designation: vṛddhi in the supported vowel inventory	specialized_coordinate_stage	designations	state-owned phoneme, span, accent/mora or affix coordinate
 1.1.2	designations.designation: guṇa in the supported vowel inventory	specialized_coordinate_stage	designations	state-owned phoneme, span, accent/mora or affix coordinate
 1.1.3	metarules.grade_ik: bounded explicit-context operation	specialized_coordinate_stage	metarules	state-owned phoneme, span, accent/mora or affix coordinate
-1.1.4	designations.grade_before: block grade when root deletion before ārdhadhātuka is established	specialized_typed_query	designations	typed native invocation; not an automatic state edit
-1.1.5	designations.grade_before: block grade before kit, git or ṅit suffixes	specialized_typed_query	designations	typed native invocation; not an automatic state edit
-1.1.6	designations.grade_before: block grade for dīdhī, vevī and the iṭ augment	specialized_typed_query	designations	typed native invocation; not an automatic state edit
+1.1.4	designations.grade_before: block grade when root deletion before ārdhadhātuka is established	specialized_local_stage	designations	bounded state-owned operation under explicit context; see run 8
+1.1.5	designations.grade_before: block grade before kit, git or ṅit suffixes	specialized_local_stage	designations	bounded state-owned operation under explicit context; see run 8
+1.1.6	designations.grade_before: block grade for dīdhī, vevī and the iṭ augment	specialized_local_stage	designations	bounded state-owned operation under explicit context; see run 8
 1.1.7	metarules.consonant_clusters: bounded explicit-context operation	specialized_coordinate_stage	metarules	state-owned phoneme, span, accent/mora or affix coordinate
 1.1.8	metarules.nasal_designation: bounded explicit-context operation	specialized_coordinate_stage	metarules	state-owned phoneme, span, accent/mora or affix coordinate
-1.1.9	metarules.savarna_pair: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
-1.1.10	metarules.savarna_pair: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.9	metarules.savarna_pair: bounded explicit-context operation	specialized_local_stage	metarules	bounded state-owned operation under explicit context; see run 8
+1.1.10	metarules.savarna_pair: bounded explicit-context operation	specialized_local_stage	metarules	bounded state-owned operation under explicit context; see run 8
 1.1.11	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.12	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.13	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
@@ -48,18 +48,18 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 1.1.47	augments.attach: place mit augment after final vowel	specialized_state_projection	augments	state-owned explicit local projection
 1.1.48	metarules.ec_shortening: bounded explicit-context operation	specialized_coordinate_stage	metarules	state-owned phoneme, span, accent/mora or affix coordinate
 1.1.49	metarules.instruction_target: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
-1.1.50	metarules.closest_substitute: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
-1.1.51	metarules.grade_ik: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.50	metarules.closest_substitute: bounded explicit-context operation	specialized_local_stage	metarules	bounded state-owned operation under explicit context; see run 8
+1.1.51	metarules.grade_ik: bounded explicit-context operation	specialized_local_stage	metarules	bounded state-owned operation under explicit context; see run 8
 1.1.52	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.53	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-1.1.54	metarules.replace_initial: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.54	metarules.replace_initial: bounded explicit-context operation	specialized_local_stage	metarules	bounded state-owned operation under explicit context; see run 8
 1.1.55	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.1.56	metarules.retained_features: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.1.57	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
 1.1.58	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
 1.1.59	meta_029.previous_vowel_view: bounded grammatical instruction	specialized_typed_query	meta_029	typed native invocation; not an automatic state edit
-1.1.60	metarules.lopa: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
-1.1.61	metarules.lopa: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
+1.1.60	metarules.lopa: bounded explicit-context operation	specialized_local_stage	metarules	bounded state-owned operation under explicit context; see run 8
+1.1.61	metarules.lopa: bounded explicit-context operation	specialized_local_stage	metarules	bounded state-owned operation under explicit context; see run 8
 1.1.62	metarules.affix_effect: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.1.63	metarules.affix_effect: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.1.64	positions.ti: final vowel and following phonemes	specialized_coordinate_stage	positions	state-owned phoneme, span, accent/mora or affix coordinate
@@ -148,13 +148,13 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 1.2.72	context_proposals.propose: bounded explicit-context proposal	registered	context_proposals	explicit-context dispatch only; not end-to-end execution
 1.2.73	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 1.3.1	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
-1.3.2	it_rules.identify: declared nasalized vowels	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
-1.3.3	it_rules.identify: final consonant in a typed instruction	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
-1.3.4	it_rules.identify: retain final tusma in vibhakti	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
-1.3.5	it_rules.identify: initial ñi, ṭu, ḍu in a typed dhātu	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
-1.3.6	it_rules.identify: initial ṣ of a suffix	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
-1.3.7	it_rules.identify: initial cuṭū of a suffix with explicit retention	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
-1.3.8	it_rules.identify: initial laśaku of a suffix excluding taddhita	specialized_typed_query	it_rules	typed native invocation; not an automatic state edit
+1.3.2	it_rules.identify: declared nasalized vowels	specialized_local_stage	it_rules	bounded state-owned operation under explicit context; see run 8
+1.3.3	it_rules.identify: final consonant in a typed instruction	specialized_local_stage	it_rules	bounded state-owned operation under explicit context; see run 8
+1.3.4	it_rules.identify: retain final tusma in vibhakti	specialized_local_stage	it_rules	bounded state-owned operation under explicit context; see run 8
+1.3.5	it_rules.identify: initial ñi, ṭu, ḍu in a typed dhātu	specialized_local_stage	it_rules	bounded state-owned operation under explicit context; see run 8
+1.3.6	it_rules.identify: initial ṣ of a suffix	specialized_local_stage	it_rules	bounded state-owned operation under explicit context; see run 8
+1.3.7	it_rules.identify: initial cuṭū of a suffix with explicit retention	specialized_local_stage	it_rules	bounded state-owned operation under explicit context; see run 8
+1.3.8	it_rules.identify: initial laśaku of a suffix excluding taddhita	specialized_local_stage	it_rules	bounded state-owned operation under explicit context; see run 8
 1.3.9	affixes.strip_markers: deletion of designated it sounds	specialized_coordinate_stage	affixes	state-owned phoneme, span, accent/mora or affix coordinate
 1.3.10	metarules.yathasamkhya: bounded explicit-context operation	specialized_typed_query	metarules	typed native invocation; not an automatic state edit
 1.3.11	meta_028.adhikara_marked: bounded grammatical instruction	specialized_typed_query	meta_028	typed native invocation; not an automatic state edit
@@ -252,8 +252,8 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 1.4.10	samjna.weight: short vowel without cluster	specialized_coordinate_stage	samjna	state-owned phoneme, span, accent/mora or affix coordinate
 1.4.11	samjna.weight: vowel before cluster	specialized_coordinate_stage	samjna	state-owned phoneme, span, accent/mora or affix coordinate
 1.4.12	samjna.weight: long vowel	specialized_coordinate_stage	samjna	state-owned phoneme, span, accent/mora or affix coordinate
-1.4.13	samjna.anga: prescribed suffix base	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
-1.4.14	samjna.pada: final suP or tiṄ	specialized_typed_query	samjna	typed native invocation; not an automatic state edit
+1.4.13	samjna.anga: prescribed suffix base	specialized_local_stage	samjna	bounded state-owned operation under explicit context; see run 8
+1.4.14	samjna.pada: final suP or tiṄ	specialized_local_stage	samjna	bounded state-owned operation under explicit context; see run 8
 1.4.15	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.16	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
 1.4.17	native_031.propose: bounded explicit-context proposal	registered	native_031	explicit-context dispatch only; not end-to-end execution
@@ -2506,8 +2506,8 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.1.65	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.66	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.67	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
-6.1.68	feminine.inflect_ap: singular nominative	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
-6.1.69	nominal_derivation.derive: short-a address consonant deletion	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+6.1.68	feminine.inflect_ap: singular nominative	specialized_local_stage	feminine	bounded state-owned operation under explicit context; see run 8
+6.1.69	nominal_derivation.derive: short-a address consonant deletion	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
 6.1.70	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 6.1.71	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.72	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_scope_guard	scope_bindings_028	selected declared scope owner; native range or member plan guard
@@ -2540,12 +2540,12 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.1.99	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
 6.1.100	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.101	sandhi.join_tokens: supported homogeneous vowels	specialized_state_projection	sandhi	state-owned explicit local projection
-6.1.102	nominal_derivation.derive: selected plural endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
-6.1.103	nominal_derivation.derive: masculine śas substitution	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+6.1.102	nominal_derivation.derive: selected plural endings	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
+6.1.103	nominal_derivation.derive: masculine śas substitution	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
 6.1.104	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.105	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.106	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
-6.1.107	nominal_derivation.derive: a-stem accusative singular	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+6.1.107	nominal_derivation.derive: a-stem accusative singular	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
 6.1.108	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.109	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.1.110	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
@@ -3002,12 +3002,12 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 6.3.139	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 6.4.1	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_scope_guard	scope_bindings_028	selected declared scope owner; native range or member plan guard
 6.4.2	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
-6.4.3	nominal_derivation.derive: genitive plural lengthening	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+6.4.3	nominal_derivation.derive: genitive plural lengthening	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
 6.4.4	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.5	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 6.4.6	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.7	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
-6.4.8	neuter.inflect_neuter: plural strong stem	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
+6.4.8	neuter.inflect_neuter: plural strong stem	specialized_local_stage	neuter	bounded state-owned operation under explicit context; see run 8
 6.4.9	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 6.4.10	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
 6.4.11	native_033.propose: bounded explicit-context proposal	registered	native_033	explicit-context dispatch only; not end-to-end execution
@@ -3183,22 +3183,22 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 7.1.6	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.7	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.8	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
-7.1.9	nominal_derivation.derive: bhis substitution	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.1.9	nominal_derivation.derive: bhis substitution	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
 7.1.10	context_proposals_030.propose: bounded explicit-context proposal	registered	context_proposals_030	explicit-context dispatch only; not end-to-end execution
 7.1.11	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.1.12	nominal_derivation.derive: selected a-stem endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
-7.1.13	nominal_derivation.derive: dative singular	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.1.12	nominal_derivation.derive: selected a-stem endings	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
+7.1.13	nominal_derivation.derive: dative singular	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
 7.1.14	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.15	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.16	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.17	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.1.18	feminine.inflect_ap: dual ī	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
-7.1.19	neuter.inflect_neuter: dual ī	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
-7.1.20	neuter.inflect_neuter: plural śi	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
+7.1.18	feminine.inflect_ap: dual ī	specialized_local_stage	feminine	bounded state-owned operation under explicit context; see run 8
+7.1.19	neuter.inflect_neuter: dual ī	specialized_local_stage	neuter	bounded state-owned operation under explicit context; see run 8
+7.1.20	neuter.inflect_neuter: plural śi	specialized_local_stage	neuter	bounded state-owned operation under explicit context; see run 8
 7.1.21	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.22	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.23	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.1.24	neuter.inflect_neuter: a-stem singular	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
+7.1.24	neuter.inflect_neuter: a-stem singular	specialized_local_stage	neuter	bounded state-owned operation under explicit context; see run 8
 7.1.25	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.26	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 7.1.27	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3228,7 +3228,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 7.1.51	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 7.1.52	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.53	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.1.54	nominal_derivation.derive and feminine.inflect_ap: genitive plural	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+7.1.54	nominal_derivation.derive and feminine.inflect_ap: genitive plural	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
 7.1.55	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.56	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
 7.1.57	context_proposals_028.propose: bounded explicit-context proposal	registered	context_proposals_028	explicit-context dispatch only; not end-to-end execution
@@ -3246,7 +3246,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 7.1.69	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.70	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.71	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.1.72	neuter.inflect_neuter: num in plural	specialized_typed_query	neuter	typed native invocation; not an automatic state edit
+7.1.72	neuter.inflect_neuter: num in plural	specialized_local_stage	neuter	bounded state-owned operation under explicit context; see run 8
 7.1.73	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.1.74	context_proposals_029.propose: bounded explicit-context proposal	registered	context_proposals_029	explicit-context dispatch only; not end-to-end execution
 7.1.75	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3496,22 +3496,22 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 7.3.98	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.99	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.100	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.3.101	verbs.conjugate: thematic lengthening in first person	specialized_typed_query	verbs	typed native invocation; not an automatic state edit
-7.3.102	nominal_derivation.derive: selected yañ endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
-7.3.103	nominal_derivation.derive: selected jhal plural endings	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
-7.3.104	nominal_derivation.derive: os	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
-7.3.105	feminine.inflect_ap: instrumental singular and os	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
-7.3.106	feminine.inflect_ap: address singular	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+7.3.101	verbs.conjugate: thematic lengthening in first person	specialized_local_stage	verbs	bounded state-owned operation under explicit context; see run 8
+7.3.102	nominal_derivation.derive: selected yañ endings	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
+7.3.103	nominal_derivation.derive: selected jhal plural endings	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
+7.3.104	nominal_derivation.derive: os	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
+7.3.105	feminine.inflect_ap: instrumental singular and os	specialized_local_stage	feminine	bounded state-owned operation under explicit context; see run 8
+7.3.106	feminine.inflect_ap: address singular	specialized_local_stage	feminine	bounded state-owned operation under explicit context; see run 8
 7.3.107	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.108	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.109	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.110	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.111	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.112	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.3.113	feminine.inflect_ap: selected ṅit endings	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+7.3.113	feminine.inflect_ap: selected ṅit endings	specialized_local_stage	feminine	bounded state-owned operation under explicit context; see run 8
 7.3.114	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.115	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-7.3.116	feminine.inflect_ap: locative singular	specialized_typed_query	feminine	typed native invocation; not an automatic state edit
+7.3.116	feminine.inflect_ap: locative singular	specialized_local_stage	feminine	bounded state-owned operation under explicit context; see run 8
 7.3.117	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.118	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 7.3.119	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
@@ -3853,7 +3853,7 @@ rule_id	native_mapping	coordinator_dispatch	family	qualification
 8.3.56	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.3.57	scope_bindings_028.inherited: explicit commentary-located scope instruction	specialized_scope_guard	scope_bindings_028	selected declared scope owner; native range or member plan guard
 8.3.58	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
-8.3.59	nominal_derivation.derive: locative plural retroflexion	specialized_typed_query	nominal_derivation	typed native invocation; not an automatic state edit
+8.3.59	nominal_derivation.derive: locative plural retroflexion	specialized_local_stage	nominal_derivation	bounded state-owned operation under explicit context; see run 8
 8.3.60	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.3.61	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution
 8.3.62	native_034.propose: bounded explicit-context proposal	registered	native_034	explicit-context dispatch only; not end-to-end execution

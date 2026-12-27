@@ -325,3 +325,7 @@ All 3,983 IDs now have a registered dispatch endpoint: 3,680 original row IDs, 1
 ## Integration checkpoint 0.37.0
 
 143 additional specialized stage adapters and 53 source-bound scope plan guards are integrated. 3,837 IDs have stage adapters; 53 scope owners operate as plan guards; 93 typed query-only IDs remain. See [Run 7](docs/DERIVATION_COORDINATOR_037.md) for limitations and tests.
+
+### Run 8 · 0.38.0
+
+44 additional bounded local stages. 3,881 stage IDs, 53 scope owners, 49 typed queries remain. See [Run 8](docs/DERIVATION_COORDINATOR_038.md). This is not automatic prakriyā or independently authenticated full grammar coverage.
