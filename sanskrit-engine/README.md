@@ -390,3 +390,22 @@ pinned live Rust executable. Native execution never silently falls back.
 See [Run 12](docs/DERIVATION_COORDINATOR_042.md),
 [validation](docs/PRAKRIYA_042_VALIDATION.tsv) and
 [per-root coverage](docs/DHATUPATHA_042_COVERAGE.tsv).
+
+### Run 13 · 0.43.0 — Kāla–Lakāra
+
+```python
+from sanskrit_engine import TemporalContext, TemporalRequest, RootRef, derive_prakriya, plan_tense
+q = TemporalRequest(RootRef("08.0010"), TemporalContext("future", outside_today=False),
+                    "Prathama", "Eka", "Parasmaipada")
+assert derive_prakriya(q).output == "kariṣyati"
+assert plan_tense(q).gana == "Tanadi"
+```
+
+All ten gaṇas have source-qualified native examples in the six primary tense
+categories. The exhaustive request audit executed 1,208,844 core/conditional
+cells and returned 2,640 native forms across 51 root identities. Remaining
+unknown lexical facts and unsupported combinations are not guessed. The
+native engine has no automatic reference fallback. See
+[Run 13](docs/DERIVATION_COORDINATOR_043.md),
+[validation](docs/TENSE_043_VALIDATION.tsv) and
+[per-root audit](docs/TENSE_043_ROOT_COVERAGE.tsv).

@@ -54,7 +54,8 @@ from .lexical_native_042 import derive_lexical
 from .autonomous_042 import AutonomousSession, Phase as AutonomousPhase, Qualification, realize_pending_affix
 from .advanced_041 import derive as _derive_041
 def derive_prakriya(request):
-    if isinstance(request,LexicalTinanta):return derive_lexical(request)
+    if isinstance(request,TemporalRequest):return derive_temporal(request)
+    if isinstance(request,LexicalTinanta):return derive_tense(request)
     from .nominal_extra_042 import derive_extra
     if ((isinstance(request,KrtRequest) and request.relation=='purpose') or
         (isinstance(request,TaddhitaRequest) and request.relation=='possession') or
@@ -67,3 +68,11 @@ __all__ += ["RootRef","LexicalTinanta","BasicStem","NominalMember","Primary","Se
 
 from .vedic_042 import VedicSequence, derive_vedic
 __all__ += ["VedicSequence","derive_vedic"]
+
+from .tense_043 import TemporalContext, TemporalRequest, select_tense, qualify_root, derive_tense, derive_temporal
+__all__ += ["TemporalContext","TemporalRequest","select_tense","qualify_root","derive_tense","derive_temporal"]
+
+# Public identity-bound entry point now uses the expanded native tense pipeline.
+derive_lexical = derive_tense
+from .tense_043 import TensePlan, plan_tense
+__all__ += ["TensePlan","plan_tense"]

@@ -1,8 +1,10 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-26, version 0.42.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-26, version 0.43.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+Run 13 / 0.43.0: native Kāla–Lakāra subsystem, all six primary tenses represented across all ten gaṇas, 51 native root identities (previously 19), full root/tense matrix 1,208,844 cells attempted, 2,640 outputs, 1,206,204 not complete (including inadmissible cells). Six-tense Kartari outputs 374 → 2,094. Corrected āṭ/vṛddhi, added affix-specific seṭ/aniṭ/veṭ, qualified middle/passive/impersonal patterns, conditional selection, and persistent four-channel history for new paths. 309 tests, 298 passed, 11 optional skips, zero failures. 3,147 roots still have no native output; no full linguistic coverage claim. [Run 13](DERIVATION_COORDINATOR_043.md), [validation](TENSE_043_VALIDATION.tsv), [per-root audit](TENSE_043_ROOT_COVERAGE.tsv).
 
 Run 12 / 0.42.0: full pinned request inventory (3,198 root identities; 30 excluded gaps; 123 base kṛt, 312 uṇādi, 181 taddhita, 10 samāsa, 11 lakāra enum values). All 1,899,612 finite request cells compiled; 19 native root identities attempted 3,762 Kartari cells, of which 744 completed and 3,018 were unsupported. Expanded qualified nominal, middle and thematic paths, phase-qualified automatic selection with persistent history, and explicit multiword Vedic accent. 301 tests discovered, 290 passed, 11 optional skips, zero failures. No live external reference run; full native realization and unrestricted grammar execution remain open. [Run 12](DERIVATION_COORDINATOR_042.md), [validation](PRAKRIYA_042_VALIDATION.tsv), [per-root coverage](DHATUPATHA_042_COVERAGE.tsv).
 

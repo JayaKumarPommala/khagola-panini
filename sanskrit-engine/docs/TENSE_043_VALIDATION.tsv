@@ -1,0 +1,12 @@
+domain	check	cases	result	evidence
+ten_ganas	six primary tenses per representative	60	pass	Whitney IX-XII; root and traditional Sanskrit paradigms
+athematic,perfect,aorist,periphrastic	30 full nine-cell rows	270	pass	Whitney IX-XII; LSK and dhaturupavali references
+augment	iṣ imperfect	9	pass	6.4.72 plus actual registered 6.1.90 boundary operation
+augment	edh imperfect and conditional	2	pass	vowel-initial vṛddhi
+semantic	temporal intention to selected lakara	8	pass	3.2.110/111/115/123; 3.3.13/15/139/140
+it	affix-specific set/anit/vet and optional branch	2	pass	iṣ periphrastic eṣitā/eṣṭā; kṛ simple/periphrastic difference
+prayoga	cartari/karmani/bhave qualifications	6	pass	4 passive and 2 impersonal positive cases
+history	replay four channels to final vowel-initial output	1	pass	persistent history; 6.4.72/6.1.90
+root_inventory	root qualifications and structural present plans	3198	pass	source identity and ten gana candidates; missing profiles remain pending
+execution	full Cartesian matrix	1208844	2640 outputs; 1206204 not complete	378 cells per root; includes inadmissible requests; no reference fallback
+regression	unittest methods	309	298 pass; 11 skip; 0 fail	8 new tests; optional live reference backend unavailable

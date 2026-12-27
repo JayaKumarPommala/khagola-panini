@@ -72,8 +72,7 @@ def derive_lexical(q):
         out=s.base+parse(ending)
         r.note('bounded-thematic-ending','3.4.79' if q.pada=='Atmanepada' and q.lakara=='Lat' else '3.4.78',(s.base,ti[0].affix),(out,))
         if q.lakara=='Lan':
-            aug=('ā',) if s.base[0] in ('e','i','u','ṛ') else ('a',)
-            new=r.vowel(aug,out,'past-augment')
-            r.note('past-augment-pattern','6.4.72' if aug==('ā',) else '6.4.71',(out,),(new,));out=new
+            from .tense_043 import augment
+            out=augment(r,out)
         return r.result('complete',render(out))
     except (ValueError,KeyError,TypeError) as exc:return r.result('unsupported',reason=str(exc))
