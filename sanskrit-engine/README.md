@@ -321,3 +321,7 @@ composed arbitrary derivation remains incomplete. See
 ## Integration checkpoint 0.36.0
 
 All 3,983 IDs now have a registered dispatch endpoint: 3,680 original row IDs, 14 new state projections and 289 typed specialized queries. These queries preserve native results without treating invocation as rule application. See [Run 6](docs/DERIVATION_COORDINATOR_036.md) and [audit](docs/SPECIALIZED_ADAPTER_AUDIT.tsv). Full automatic derivation remains open.
+
+## Integration checkpoint 0.37.0
+
+143 additional specialized stage adapters and 53 source-bound scope plan guards are integrated. 3,837 IDs have stage adapters; 53 scope owners operate as plan guards; 93 typed query-only IDs remain. See [Run 7](docs/DERIVATION_COORDINATOR_037.md) for limitations and tests.

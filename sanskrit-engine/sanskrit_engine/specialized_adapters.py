@@ -93,9 +93,14 @@ def invoke(rule, *args, source_evidence, method=None, **kwargs):
     return Invocation(rule,method,source_evidence,result,ids)
 
 # Only these operations have a fully defined state coordinate projection.
-STAGE_RULES=frozenset(('1.1.46','1.1.47','6.1.77','6.1.78','6.1.87','6.1.101',
+ORIGINAL_STAGE_RULES=frozenset(('1.1.46','1.1.47','6.1.77','6.1.78','6.1.87','6.1.101',
                        '8.2.39','8.2.66','8.3.15','8.4.1','8.4.2','8.4.37',
                        '8.4.40','8.4.55'))
+
+from . import semantic_stages as semantic
+from . import coordinate_stages as coordinate
+SEMANTIC_STAGE_RULES=frozenset(r for r,a in adapters().items() if len(a.methods)==1 and a.methods[0] in semantic.METHODS)
+STAGE_RULES=ORIGINAL_STAGE_RULES|SEMANTIC_STAGE_RULES|coordinate.RULES
 
 @dataclass(frozen=True)
 class StageContext:
@@ -119,6 +124,9 @@ def project(rule,c):
         return Event(rule,action,value,s.stem,segments=segments,
                      members=(s.stem,s.right_text) if action=='boundary_rewrite' else (),
                      evidence=c.evidence)
+    if rule in coordinate.RULES:return coordinate.project(rule,c,invoke)
+    if rule in SEMANTIC_STAGE_RULES:
+        return semantic.project(rule,c,invoke,adapters()[rule].methods[0])
     if rule not in STAGE_RULES:
         raise ValueError('specialized query requires its typed invoke API: '+rule)
     if s.tones or s.moras or s.right_tones:

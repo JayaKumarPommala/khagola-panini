@@ -21,6 +21,9 @@ from .paribhasha import Ground, ScopedPrecedence
 from .tripadi import rule_key, is_tripadi
 from .visibility import EditHistory
 from . import specialized_adapters as sa
+from . import semantic_stages as sem
+from .native_scope_plan import NativeScopePlan, owners as native_scope_owners
+from .rule_scope import ScopeError
 from .specialized_adapters import invoke as invoke_specialized, stage_context as specialized_context
 
 class IntegrationError(ValueError): pass
@@ -117,9 +120,13 @@ class State:
     tones: tuple[tuple[int,str],...]=()
     moras: tuple[tuple[int,int],...]=()
     right_tones: tuple[tuple[int,str],...]=()
+    syntax: sem.Syntax=sem.Syntax()
+    spans: tuple[tuple[str,int,int,str],...]=()
     def __post_init__(self):
         if not self.base or not set(self.base+self.right)<=ALL:
             raise IntegrationError('base and right must contain ordinary phonemes')
+        if not isinstance(self.spans,tuple) or any(not 0<=a<b<=len(self.base) for _,a,b,_ in self.spans):raise IntegrationError('invalid base spans')
+        if not isinstance(self.syntax,sem.Syntax):raise IntegrationError('typed syntax required')
         if not isinstance(self.facts,frozenset):raise IntegrationError('immutable facts required')
         nv=sum(x in VOWELS for x in self.base)
         for data,size in ((self.tones,nv),(self.moras,nv),(self.right_tones,sum(x in VOWELS for x in self.right))):
@@ -223,6 +230,7 @@ class Step:
     defeated: tuple[str,...]=()
     evidence: str=''
     grounds: tuple[Ground,...]=()
+    scope_sources: tuple[str,...]=()
 
 @dataclass(frozen=True)
 class Result:
@@ -271,6 +279,16 @@ def _structural(s,e):
 
 def _apply(s,e,book):
     action=e.action
+    if action=='record_span':
+        a,b=map(int,e.target.split(':'))
+        if e.stem!=s.stem or not 0<=a<b<=len(s.base):raise UnresolvedDerivation('stale span')
+        return replace(s,spans=tuple(dict.fromkeys(s.spans+((e.rule,a,b,e.value),))))
+    if action=='materialize_known_affix':
+        if s.affix is None or s.affix.name!=e.target or s.affix.sounds is not None or s.affix.elided:raise UnresolvedDerivation('stale instructional affix')
+        return replace(s,affix=replace(s.affix,sounds=e.segments))
+    if action in sem.ACTIONS:
+        try:return sem.apply(s,e)
+        except ValueError as exc:raise UnresolvedDerivation(str(exc)) from exc
     if action in {'rewrite_segments','substitute_stem','fixed_form','truncate_after_vowel',
                   'reduplication','insert_before_ti','insert_base_augment','insert_boundary_augment',
                   'boundary_rewrite','select_and_substitute'}:
@@ -280,15 +298,15 @@ def _apply(s,e,book):
         if action=='boundary_rewrite':
             if e.members!=(s.stem,s.right_text) or not s.right or (s.affix and not s.affix.elided):
                 raise UnresolvedDerivation('boundary operands not adjacent')
-            return replace(s,base=p,right=(),tones=(),moras=(),right_tones=())
+            return replace(s,base=p,spans=(),right=(),tones=(),moras=(),right_tones=())
         if action=='insert_boundary_augment' and e.target=='following_initial':
             if not s.right or p[:len(s.base)]!=s.base or (s.affix and not s.affix.elided):
                 raise UnresolvedDerivation('following initial target not adjacent')
             return replace(s,right=p[len(s.base):]+s.right,right_tones=())
         if action=='select_and_substitute':
             if s.affix and not s.affix.elided:raise UnresolvedDerivation('affix slot already occupied')
-            return replace(s,base=p,affix=AffixSlot(e.affix),tones=e.tones,moras=e.moras)
-        return replace(s,base=p,tones=e.tones,moras=e.moras)
+            return replace(s,base=p,spans=(),affix=AffixSlot(e.affix),tones=e.tones,moras=e.moras)
+        return replace(s,base=p,spans=(),tones=e.tones,moras=e.moras)
     if action=='select':
         if s.affix and not s.affix.elided and s.affix.name!=e.affix:
             raise UnresolvedDerivation('affix slot already occupied')
@@ -313,7 +331,7 @@ def _apply(s,e,book):
             a=attach(s.affix.sounds,item.form,license_rule=e.rule)
             return replace(s,affix=replace(s.affix,sounds=a.output))
         a=attach(s.base,item.form,license_rule=e.rule)
-        return replace(s,base=a.output,tones=(),moras=())
+        return replace(s,base=a.output,spans=(),tones=(),moras=())
     if action in {'designate','set_feature','select_voice'}:
         # Do not convert arbitrary designations into guard facts without an explicit binding.
         return s
@@ -333,9 +351,11 @@ def _bundle(s,events,book,fact_bindings):
         changed=_apply(s,e,book)
         binding=fact_bindings.get((e.rule,e.action,e.value))
         if binding is not None:facts.add(binding.tag)
-        for field in ('base','right','affix','facts','tones','moras','right_tones'):
+        for field in ('base','right','affix','facts','tones','moras','right_tones','syntax','spans'):
             val=getattr(changed,field)
             if val!=getattr(s,field):
+                if field=='spans' and field in changes:
+                    changes[field]=tuple(dict.fromkeys(changes[field]+val));continue
                 if field in changes and changes[field]!=val:
                     raise UnresolvedDerivation('overlapping event effects: '+field)
                 changes[field]=val
@@ -345,14 +365,22 @@ def _bundle(s,events,book,fact_bindings):
         if any(e.action in {'accent','pluta','set_mora','mora_view'} for e in events):
             raise UnresolvedDerivation('additional accent coordinate binding required')
     if not {'base','right','affix'}&changes.keys():facts.update(s.facts)
+    if 'base' in changes:
+        if changes.get('spans'):raise UnresolvedDerivation('span cannot cross simultaneous base edit')
+        changes['spans']=()
+    if {'base','right'}&changes.keys():
+        if 'syntax' in changes:raise UnresolvedDerivation('semantic binding cannot cross simultaneous constituent edit')
+        changes['syntax']=sem.Syntax()
     changes['facts']=frozenset(facts)
     return replace(s,**changes)
 
 class Coordinator:
-    def __init__(self,stages,*,grounds=(),blocks=(),fact_bindings=(),book=DEFAULT_BOOK,scopes=None,scope_keys=()):
+    def __init__(self,stages,*,grounds=(),blocks=(),fact_bindings=(),book=DEFAULT_BOOK,scopes=None,scope_keys=(),native_scopes=None):
         self.stages=tuple(stages);self.book=book;
         if len({s.name for s in self.stages})!=len(self.stages):raise IntegrationError("duplicate stage name")
         self.scopes=scopes;self.scope_keys=dict(scope_keys)
+        if native_scopes is not None and not isinstance(native_scopes,NativeScopePlan):raise IntegrationError("typed native scope plan required")
+        self.native_scopes=native_scopes
         self.grounds=tuple(grounds);self.precedence=ScopedPrecedence(self.grounds)
         blocks=tuple(blocks);fact_bindings=tuple(fact_bindings)
         self.blocks={(b.rule,b.value):b for b in blocks}
@@ -384,6 +412,9 @@ class Coordinator:
                 previous=rk
             elif previous is not None:raise IntegrationError('pre-Tripadi stage after Tripadi')
 
+    def _scope_sources(self,rid):
+        return tuple(dict.fromkeys(b.source for b in self.native_scopes.bindings(rid))) if self.native_scopes else ()
+
     def run(self,state,context_for,*,choices=None,scope_facts=None,max_steps=256):
         """context_for(state, rule) supplies current facts; choice keys (stage,rule).
         Choice tuple selects an explicitly correlated subset of proposal indices.
@@ -411,6 +442,11 @@ class Coordinator:
                         if rid in self.scope_keys:
                             if scope_facts is None:raise UnresolvedDerivation('scope evidence required: '+rid)
                             if not self.scopes.matches(self.scope_keys[rid],scope_facts(state,rid)):continue
+                        if self.native_scopes is not None and self.native_scopes.bindings(rid):
+                            if scope_facts is None:raise UnresolvedDerivation("native scope evidence required: "+rid)
+                            try:
+                                if not self.native_scopes.matches(rid,scope_facts(state,rid)):continue
+                            except ScopeError as exc:raise UnresolvedDerivation(str(exc)) from exc
                         c=context_for(state,rid)
                         active=state.affix.name if state.affix and not state.affix.elided else ''
                         module=registry()[rid][0].module
@@ -427,12 +463,14 @@ class Coordinator:
                                 raise UnresolvedDerivation('stale or mismatched accent context: '+rid)
                         if not valid:raise UnresolvedDerivation('stale or mismatched context: '+rid)
                         try:ev=inspect_rule(rid,c)
-                        except ValueError as exc:
+                        except (ValueError,TypeError,KeyError) as exc:
                             if module!=sa.__name__:raise
                             raise UnresolvedDerivation(str(exc)) from exc
                         if not ev:continue
                         key=(stage.name,rid)
-                        if key in choices:
+                        if rid=='1.1.7' and module==sa.__name__:
+                            if key in choices and tuple(choices[key])!=tuple(range(len(ev))):raise UnresolvedDerivation('cluster spans are cumulative')
+                        elif key in choices:
                             idx=choices[key]
                             if not idx and not all(e.optional for e in ev):raise UnresolvedDerivation('mandatory candidate cannot be skipped: '+rid)
                             if len(set(idx))!=len(idx) or any(type(i)!=int or not 0<=i<len(ev) for i in idx):raise UnresolvedDerivation('invalid choice: '+rid)
@@ -450,10 +488,12 @@ class Coordinator:
                         defeated=set()
                         for e in es:
                             b=self.blocks.get((rid,e.value))
+                            if b is None and rid in {'2.3.69','2.3.70'} and e.value in {'2.3.65','2.3.66'}:
+                                b=BlockBinding(rid,e.value,(e.value,),e.evidence)
                             if b is None:raise UnresolvedDerivation('unbound prohibition: '+rid+' '+e.value)
                             if not set(b.targets)<=set(stage.rules):raise UnresolvedDerivation('block target outside stage')
                             defeated.update(b.targets)
-                        trace.append(Step(stage.name,rid,state,state,es,tuple(sorted(defeated,key=rule_key)),stage.evidence))
+                        trace.append(Step(stage.name,rid,state,state,es,tuple(sorted(defeated,key=rule_key)),stage.evidence,scope_sources=self._scope_sources(rid)))
                         todo.difference_update(defeated|{rid});applied=True;continue
                     if len(candidates)>1:
                         winners=[rid for rid in candidates if all(other==rid or (rid,other) in self.precedence.policy.overrides for other in candidates)]
@@ -471,7 +511,7 @@ class Coordinator:
                         while b<min(len(state.base)-a,len(after.base)-a) and state.base[len(state.base)-1-b]==after.base[len(after.base)-1-b]:b+=1
                         history.edit(rid,a,len(state.base)-b,after.base[a:len(after.base)-b])
                     used=tuple(g for other in defeated for g in self.precedence._path(rid,other))
-                    trace.append(Step(stage.name,rid,state,after,es,defeated,stage.evidence,used))
+                    trace.append(Step(stage.name,rid,state,after,es,defeated,stage.evidence,used,self._scope_sources(rid)))
                     state=after;todo.difference_update(set(defeated)|{rid});applied=True
                 if stage.required and not applied:raise UnresolvedDerivation('required stage produced no accepted event: '+stage.name)
         except UnresolvedDerivation as exc:
@@ -482,5 +522,6 @@ def coverage():
     idx=registry()
     return {'ids':len(idx),'definitions':sum(map(len,idx.values())),
             'stage_registered':len(idx)-len(sa.adapters())+len(sa.STAGE_RULES),
-            'specialized_queries_only':len(sa.adapters())-len(sa.STAGE_RULES),
+            'native_scope_owners':len(native_scope_owners()),
+            'specialized_queries_only':len(sa.adapters())-len(sa.STAGE_RULES)-len(native_scope_owners()),
             'families':dict(Counter(v[0].module.rsplit('.',1)[-1] for v in idx.values()))}

@@ -1,5 +1,5 @@
 import unittest
-from sanskrit_engine.specialized_adapters import adapters,invoke,stage_context,STAGE_RULES
+from sanskrit_engine.specialized_adapters import adapters,invoke,stage_context,ORIGINAL_STAGE_RULES
 from sanskrit_engine.derivation_coordinator import State,Stage,Coordinator,inspect_rule
 from sanskrit_engine.affixes import instruction
 from sanskrit_engine.phonology import render
@@ -39,7 +39,7 @@ class SpecializedTests(unittest.TestCase):
             ('8.4.40','तद्','च',dict(pada_boundary=True,samhita=True),'tajca'),
             ('8.4.55','तद्','क',dict(pada_boundary=True,samhita=True),'tatka'),
         ]
-        self.assertEqual({x[0] for x in cases},STAGE_RULES)
+        self.assertEqual({x[0] for x in cases},ORIGINAL_STAGE_RULES)
         for rid,left,right,facts,expected in cases:
             with self.subTest(rule=rid):
                 initial=State.from_text(left,right=right)
@@ -58,7 +58,7 @@ class SpecializedTests(unittest.TestCase):
         self.assertEqual(bad.state,s)
     def test_query_never_silently_marks_stage_complete(self):
         s=State.from_text('राम')
-        r=Coordinator((stage('1.1.64'),)).run(s,lambda s,_:stage_context(s,evidence='fixture'))
+        r=Coordinator((stage('1.1.9'),)).run(s,lambda s,_:stage_context(s,evidence='fixture'))
         self.assertFalse(r.completed)
         self.assertEqual(r.state,s)
         self.assertFalse(r.trace)
