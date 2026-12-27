@@ -83,6 +83,10 @@ def modeled_base(profile,v,system):
             pat,ops = active
         if pat.name in ('RiTaai','RTaai','RD','RQ','ZD','ZQ'):
             return base(0),False,'perfect '+pat.name
+        if pat.name=='RiTaOi':
+            return base(0),True,'perfect in au'
+        if pat.name in ('VocalicRTa','VocalicRiTa'):
+            return base(0)+'Ar',False,'vocalic perfect'
         if pat.name in ('VocalicU','VocalicUi'):
             return base(0)+'Av',False,'vocalic perfect'
         return

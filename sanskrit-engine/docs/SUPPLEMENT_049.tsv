@@ -1,0 +1,182 @@
+code	base	source	decision	anchor	witness	recipe	categories	missing	WDP_candidates	RV_verses	open_question
+01.2000	DA	mw:100607	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	RV 1.169.3 dadhati also parses as 03.0011 plural. Need independent class 1 evidence
+01.2002	hA	mw:262507	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	25.8	-	RV 4.18.11 jahati also parses as 03.0009 plural. WDP 25.8 is class 3
+01.2004	ci	mw:73366	vedic-only	RV:1.167.8	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	1.167.8	-
+01.2005	pi	mw:124606.1	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Resolve pi versus pI before assigning payate or the participle piyAna
+01.2007	anUnnI	mw:7739	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+01.2012	pI	mw:124606	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Resolve pi versus pI before assigning payate or the participle piyAna
+01.2014	Ju	mw:81139	partial	FSKD:14017	Javate	~Jav	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-
+01.2023	jAgf	mw:78427	partial	FVCP:42781	jAgarate	~jAgar	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-
+01.2029	saMSyE	mw:226665	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+01.2050	wOk	mw:81299	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+01.2088	carG	mw:72400	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+01.2095	jarc	mw:77741	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	28.17	-	Tudadi reading or variant does not establish Bhvadi. Compare FVCP 21638, 21639, 20761
+01.2096	Jarc	mw:81017	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	17.66,28.17	-	Tudadi reading or variant does not establish Bhvadi. Compare FVCP 21638, 21639, 20761
+01.2098	Kac	mw:60863	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	31.59	-	A participle alone does not license the finite row
+01.2110	SvaYc	mw:224190.1	ten-categories	FSKD:36768	SvaYcate	01.0191	10	-	6.5	-	-
+01.2112	jarC	mw:77742	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+01.2113	JarC	mw:81017.1	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Tudadi reading or variant does not establish Bhvadi. Compare FVCP 21638, 21639, 20761
+01.2131	IYj	mw:29717.1	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	FSKD 4283 has IYjate. Need the requested active Ijati
+01.2133	kaj	mw:41817	partial	WDP:7.58	kaja	~kaj	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	7.58	-	-
+01.2142	oj	mw:40621	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Distinguish the simple stem from a denominative or causative in aya
+01.2143	pUj	mw:127377	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	32.100	-	Distinguish the simple stem from a denominative or causative in aya
+01.2155	Svaj	mw:224191	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	6.7	-	WDP 6.7 reads Saci. Reconcile the variant with Svaj
+01.2159	vIj	mw:203453	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	FSKD 33585 vIjate in the motion gloss does not settle fanning
+01.2160	jarJ	mw:77746	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Tudadi reading or variant does not establish Bhvadi. Compare FVCP 21638, 21639, 20761
+01.2185	SuRW	mw:219320	partial	WDP:9.56	SuWa	~SuRW	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	9.56	-	-
+01.2190	cuRq	mw:74558.02	ten-categories	FVCP:20017	cuRqati	01.0368	10	-	-	-	-
+01.2203	KuRq	mw:61976	ten-categories	FVCP:16600	KuRqate	01.0946	10	-	32.47,8.31	-	-
+01.2204	kzviq	mw:60633	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Middle citation conflicts with the active analysis
+01.2213	req	mw:179371	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+01.2222	vrIq	mw:210765	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	26.18	-	The WDP link points to a different stem, class or sense
+01.2229	JaR	mw:80982	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+01.2230	kUR	mw:53919	partial	FSKD:8476	kURati	~kUR	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	33.15	-	-
+01.2231	lER	mw:183225	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	13.15	-	The WDP link points to a different stem, class or sense
+01.2237	kft	mw:54777	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+01.2254	Cad	mw:75556	check-sense-or-pada	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Active citation does not independently establish the requested middle
+01.2257	Cand	mw:75556.1	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Active citation does not independently establish the requested middle
+01.2258	Cfd	mw:76102	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	29.8	-	Active citation does not independently establish the requested middle
+01.2270	mfd	mw:167219	partial	BM:74068	मर्दते	~mard	5	Lrt,Lrn,Lut,AshirLin,Lun	-	-	-
+01.2271	mind	mw:164438.1	ten-categories	WDP:18.3	YimidA	01.0844	10	-	18.3,26.133,32.8	-	-
+01.2277	sUd	mw:251301	ten-categories	WDP:2.24	zUda	01.0025	10	-	2.24,33.43	-	-
+01.2284	tund	mw:85892	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	2.32	-	The WDP link points to a different stem, class or sense
+01.2287	banD	mw:142512	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	31.37,32.14	-	The WDP link points to a different stem, class or sense
+01.2299	yuD	mw:172012	vedic-only	RV:1.132.4	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	26.64	1.132.4	-
+01.2300	han	mw:260297	vedic-only	FSKD:10445	hanati	vedic:han:ati	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	24.2	-	-
+01.2301	jan	mw:76735	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	25.24	-	The WDP link points to a different stem, class or sense
+01.2313	kzap	mw:58968	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Distinguish the simple stem from a denominative or causative in aya
+01.2315	lip	mw:182615	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	28.139	-	The WDP link points to a different stem, class or sense
+01.2316	saMvap	mw:226077	partial	FVCP:8434	saMvapati	~saMvap	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-
+01.2320	tfp	mw:86723	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Active citation does not independently establish the requested middle
+01.2329	cIb	mw:74452	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+01.2330	cumb	mw:74627	check-sense-or-pada	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	32.91	-	Active citation does not independently establish the requested middle
+01.2332	Gamb	mw:69591	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Active citation does not independently establish the requested middle
+01.2352	damB	mw:90227.1	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	32.132	-	Distinguish a subjunctive stem from a class 1 present
+01.2354	jamB	mw:77183.05	ten-categories	FSKD:13243	jamBate	01.0150	10	-	10.28	-	-
+01.2375	qam	mw:81340	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	A participle alone does not license the finite row
+01.2380	pAy	mw:122352	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Distinguish the simple stem from a denominative or causative in aya
+01.2385	sTir	mw:255900	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+01.2388	tandr	mw:82582	partial	FVCP:22011	tandrati	+tandr	9	Lit	-	-	-
+01.2395	sPal	mw:256804	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	FVCP 47369 explicitly gives Tudadi
+01.2424	naMS	mw:104757.1	vedic-only	RV:10.27.20	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	10.27.20	-
+01.2426	naS	mw:104760	vedic-only	RV:6.28.3	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	26.85	6.28.3	-
+01.2427	paMS	mw:113051	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Distinguish the simple stem from a denominative or causative in aya
+01.2432	anviz	mw:8906	partial	FVCP:8406	anvezati	~anvez	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-
+01.2435	DIkz	mw:101320	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	FVCP 27318 gives a short i and a different sense
+01.2440	gavez	mw:64327	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+01.2442	jaNkz	mw:76462	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Middle citation conflicts with the active analysis
+01.2446	lakz	mw:180331	partial	FVCP:5570	lakzati	~lakz	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	32.5,33.23	-	-
+01.2449	mokz	mw:168318	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	33.57	-	Balamanorama 7.4.57 treats mokzate under reduplication loss. Check the desiderative
+01.2461	cakAs	mw:70306	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Separate the family in as from the dual spelling in AS
+01.2463	daMs	mw:89296	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+01.2464	das	mw:91129	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Separate class 1 and class 4 presents before deriving dasati
+01.2492	saMvah	mw:226125	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+01.2496	reL	mw:179371.1	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+02.2002	gA	mw:64493	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	25.25	-	The WDP link points to a different stem, class or sense
+02.2003	GrA	mw:70246	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	FVCP 18949 is a nominal homograph. Compare the class 1 reading in FVCP 18943
+02.2006	pi	mw:124606.1	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Resolve pi versus pI before assigning payate or the participle piyAna
+02.2007	anvatI	mw:8735	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+02.2008	atI	mw:3316	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+02.2009	pI	mw:124606	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Resolve pi versus pI before assigning payate or the participle piyAna
+02.2013	u	mw:30001	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Identify the exact Vedic mood, lexical ID and token before selecting a stem
+02.2014	DU	mw:101481	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	27.9,34.29	-	The WDP link points to a different stem, class or sense
+02.2020	dF	mw:95496	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	19.47	-	The WDP link points to a different stem, class or sense
+02.2021	anUde	mw:7725	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+02.2022	anvave	mw:8797	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+02.2023	anve	mw:8927	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	FVCP 2476 anveti does not settle anu plus A plus i
+02.2024	pre	mw:140888	vedic-only	BH:61089	प्रैति	vedic:prE:ti	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-
+02.2026	DrE	mw:102395	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	22.11	-	The WDP link points to a different stem, class or sense
+02.2027	DyE	mw:102185	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+02.2028	gE	mw:66852	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	25.25	-	The WDP link points to a different stem, class or sense
+02.2029	glE	mw:69170	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+02.2036	cit	mw:73474	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	23.24	-	Separate passive or derived readings from a lexical middle
+02.2037	fD	mw:38930	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Several class assignments share the same citation. Verify the class marker
+02.2038	jan	mw:76735	vedic-only	KV:72078	जनिषे	junction	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	25.24	-	-
+02.2040	gam	mw:63409	vedic-only	FSKD:10445	ganti	vedic:ga:nti	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-
+03.2000	GrA	mw:70246	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	FSKD 11892 gives class 1 jiGrati. Reduplication alone cannot establish class 3
+03.2001	jYA	mw:80318	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify a reduplicated present independently of a perfect or isolated imperative
+03.2002	pA	mw:120944.1	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify a reduplicated present independently of a perfect or isolated imperative
+03.2003	ci	mw:73362	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	15.19	-	The WDP link points to a different stem, class or sense
+03.2004	pi	mw:124606.1	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify a reduplicated present independently of a perfect or isolated imperative
+03.2005	Si	mw:216481	vedic-only	FSKD:17862	SiSAti	vedic:SiSA:ti	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	27.3	-	-
+03.2007	DI	mw:101254	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	FVCP 25103 lists dIDIte under Adadi
+03.2008	pI	mw:124606	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify a reduplicated present independently of a perfect or isolated imperative
+03.2010	anvf	mw:8923	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+03.2011	kf	mw:54683	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify a reduplicated present independently of a perfect or isolated imperative
+03.2012	tF	mw:86817	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify a reduplicated present independently of a perfect or isolated imperative
+03.2013	gE	mw:66852	ten-categories	WDP:25.25	gA	03.0026	10	-	25.25	-	-
+03.2017	vyac	mw:208354	vedic-only	RV:8.12.24	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	28.12	8.12.24	-
+03.2018	cit	mw:73474	vedic-alias	RV:01.0039	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	23.24	1.131.6,1.152.2,1.35.6,1.43.3,1.69.9,1.82.4,10.147.4,10.38.3,5.36.1,5.73.6,6.59.5,6.62.9,6.9.3,8.1.31,8.26.14,8.9.4	-
+03.2020	gam	mw:63409	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify a reduplicated present independently of a perfect or isolated imperative
+03.2021	diS	mw:92472	vedic-only	RV:10.132.6	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	10.132.6,10.92.9,2.32.6,2.41.17,7.40.2	-
+03.2023	juz	mw:80017	vedic-alias	RV:06.0008	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	34.28	1.173.4,10.32.1,10.63.6,10.8.5,3.4.6,4.2.10,4.23.4,4.4.10,4.9.6,5.30.3,7.101.5,7.26.1,7.58.3,7.82.8,8.52.1,8.62.1,8.96.12	-
+04.2000	dA	mw:91425	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+04.2001	DA	mw:100607	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Identify the exact Vedic mood, lexical ID and token before selecting a stem
+04.2002	jyA	mw:80523	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	31.29	-	Separate passive or derived readings from a lexical middle
+04.2004	SrA	mw:222686	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	22.21	-	The WDP link points to a different stem, class or sense
+04.2009	SrE	mw:222686.1	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	22.21	-	The WDP link points to a different stem, class or sense
+04.2013	naNK	mw:102937.1	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	5.20,5.21	-	The WDP link points to a different stem, class or sense
+04.2016	mfc	mw:167114	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+04.2019	fYj	mw:38849	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Separate the nasal infix from a lexical nasal in the root
+04.2022	truw	mw:88608	ten-categories	PS:73074	त्रुट्यति	~truwy	10	-	33.25	-	-
+04.2028	banD	mw:142512	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	31.37,32.14	-	Separate passive or derived readings from a lexical middle
+04.2036	qimp	mw:81417.1	ten-categories	FSKD:14111	qipyati	04.0145	10	-	33.4	-	-
+04.2038	qimB	mw:81417.2	ten-categories	FSKD:14111	qipyati	04.0145	10	-	33.4	-	-
+04.2043	gur	mw:65978	ten-categories	SK:73035	गूर्यते	04.0049	10	-	28.103	-	-
+04.2051	BlAS	mw:153863	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	19.77	-	The WDP link points to a different stem, class or sense
+04.2059	pis	mw:124600	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+04.2063	dfMh	mw:95068	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	17.84	-	The WDP link points to a different stem, class or sense
+04.2064	duh	mw:94848	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Separate passive or derived readings from a lexical middle
+05.2018	daB	mw:90227	ten-categories	PS:34123	दभ्नोति	05.0026	10	-	32.132	1.55.7	-
+05.2019	damB	mw:90227.1	ten-categories	PS:34123	दभ्नोति	05.0026	10	-	32.132	-	-
+05.2020	kzuB	mw:60128	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Identify the exact Vedic mood, lexical ID and token before selecting a stem
+05.2028	anvaS	mw:8802	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+05.2031	takz	mw:81602	ten-categories	KV:31076	तक्ष्णोति	Nu:takzR	10	-	17.13	-	-
+06.2010	mfC	mw:167120	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+06.2014	fYj	mw:38849	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Separate the nasal infix from a lexical nasal in the root
+06.2019	mfj	mw:167121	partial	FVCP:10604	mfjate	~mfj	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-
+06.2022	cuRw	mw:74558.01	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	MW article absent from the checked subset. Need a Tudadi witness
+06.2025	cuRq	mw:74558.02	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	MW article absent from the checked subset. Need a Tudadi witness
+06.2034	Kad	mw:61228	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	3.13	-	The WDP link points to a different stem, class or sense
+06.2037	ud	mw:32059	partial	FVCP:18052	undati	~und	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	29.20	-	-
+06.2038	und	mw:32059.1	partial	FVCP:18052	undati	~und	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	29.20	-	-
+06.2039	anvfD	mw:8926	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+06.2040	fD	mw:38930	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Several class assignments share the same citation. Verify the class marker
+06.2041	mfD	mw:167410	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	21.10	-	The WDP link points to a different stem, class or sense
+06.2042	cup	mw:74616	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+06.2045	qimp	mw:81417.1	ten-categories	FSKD:14111	qipati	06.0098	10	-	33.4	-	-
+06.2053	kumb	mw:52471	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+06.2054	qimB	mw:81417.2	ten-categories	FSKD:14111	qipati	06.0098	10	-	33.4	-	-
+06.2057	jur	mw:80005	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	26.47	-	The WDP link points to a different stem, class or sense
+06.2058	tur	mw:85972	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Identify the exact Vedic mood, lexical ID and token before selecting a stem
+06.2063	daMS	mw:89231	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Active citation does not independently establish the requested middle
+06.2065	muz	mw:165859	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	17.25,31.58	-	The WDP link points to a different stem, class or sense
+07.2001	fYj	mw:38849	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Separate the nasal infix from a lexical nasal in the root
+07.2002	ard	mw:16095	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+08.2001	olaRq	mw:40721	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	32.9	-	FSKD 5661 gives olaRqayati and olaRqati. Neither establishes a class 8 u stem
+09.2001	ji	mw:79180	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Tattvabodhini 6.1.16 jinAti is active. Check jyA versus ji and the sense
+09.2020	hew	mw:263975.1	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	8.13,9.35	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+09.2021	heQ	mw:263989	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+09.2025	Cid	mw:75907	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Active citation does not independently establish the requested middle
+09.2033	dam	mw:90246	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Identify the exact Vedic mood, lexical ID and token before selecting a stem
+09.2034	Sam	mw:212911	partial	FSKD:30989	SamnAti	Na:Samn	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	26.92	-	-
+09.2035	inv	mw:29294	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Identify the exact Vedic mood, lexical ID and token before selecting a stem
+09.2036	uz	mw:37688	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	17.45	-	A participle alone does not license the finite row
+10.2001	BI	mw:150969	partial	BH:61056	भाययति	~BAyay	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	25.2,34.15	-	-
+10.2003	sf	mw:251838	partial	VCP:46840	sArayati	+sAray	9	Lun	22.37,25.17,32.107	-	-
+10.2009	aNK	mw:1491	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	A participle alone does not license the finite row
+10.2020	maYj	mw:154426	partial	FSKD:25710	maYjayati	+maYjay	9	Lun	-	-	-
+10.2024	oj	mw:40621	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Distinguish the simple stem from a denominative or causative in aya
+10.2043	sPaw	mw:256740	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	32.90,9.44	-	The WDP link points to a different stem, class or sense
+10.2048	cuRW	mw:74567	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+10.2064	kruq	mw:58229	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	FVCP 16249 kroqayati does not verify the cited krUdayati
+10.2065	kUq	mw:53917	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+10.2082	SaR	mw:211769	partial	FSKD:34803	SaRayati	+SaRay	9	Lun	19.35	-	-
+10.2094	gUrD	mw:66407	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+10.2097	jan	mw:76735	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	25.24	-	Check janati against the causative janayati. Balamanorama 1.3.86 questions janayate
+10.2108	cIb	mw:74452	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+10.2121	cUr	mw:74798	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	26.49	-	The WDP link points to a different stem, class or sense
+10.2122	Gar	mw:69592	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+10.2127	Cal	mw:75712	partial	FVCP:20283	Calayati	+Calay	9	Lun	-	-	-
+10.2128	Gol	mw:70217	no-candidate	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+10.2130	mal	mw:158634	check-class-or-sense	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	14.22	-	Distinguish the simple stem from a denominative or causative in aya

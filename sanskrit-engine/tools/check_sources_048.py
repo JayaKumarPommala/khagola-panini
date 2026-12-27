@@ -69,7 +69,7 @@ def check(directory,xml,dcs,pada,swara,mw,out):
             raise ValueError('incremental reading index drift')
     witnesses = dict(pada_words(pada,swara))
     verses = defaultdict(list)
-    for (c,v,la,i),rows in index().items():
+    for (c,v,la,i),rows in index(run48=True).items():
         for r in rows:
             q = LexicalTinanta(RootRef(c),la,PE[i//3],NU[i%3],P if v=='p' else A,
                                 chandasi=True,svaras=True,let_stem=r.system if la=='Let' else None)
@@ -106,7 +106,7 @@ def check(directory,xml,dcs,pada,swara,mw,out):
             if link:
                 num = link[1]
                 article = items.get(num,'')
-            full = sum(bool(p.padas(la)) for la in LAS)
+            full = 0 if 'review-049' in p.flags else sum(bool(p.padas(la)) for la in LAS)
             ref = '-'
             if c in accepted:
                 status = 'ten-categories' if full==10 else 'partial'

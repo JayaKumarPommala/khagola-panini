@@ -25,7 +25,7 @@ class Sources47(TestCase):
         for p in additions:
             self.assertTrue(p.supplemental and not p.cited)
             self.assertTrue(all(v in p.declared for v,l in p.licenses))
-        self.assertEqual(len({c for c,_,_,_ in index() if not profiles()[c].licenses}),57)
+        self.assertEqual(len({c for c,_,_,_ in index(run48=True) if not profiles()[c].licenses}),57)
 
     def test_source_principal_parts(self):
         for c,la,v,x in [
@@ -117,7 +117,7 @@ class Sources47(TestCase):
 
     def test_all_verse_requests_and_guards(self):
         counts = [0,0]
-        for (c,v,la,i),rows in index().items():
+        for (c,v,la,i),rows in index(run48=True).items():
             systems = {None}|{r.system for r in rows if r.system!='-'}
             for system,svaras in product(systems,(True,False)):
                 q=request(c,la,P if v=='p' else A,i,chandasi=True,svaras=svaras,let_stem=system)

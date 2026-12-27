@@ -64,7 +64,7 @@ class Run18(TestCase):
             for other in (replace(q,chandasi=False),replace(q,number=NU[1]),replace(q,pada=A)):
                 self.assertFalse(derive_prakriya(other).completed)
         self.assertEqual(sum(map(len,index(legacy=True).values())),9110)
-        self.assertEqual(sum(map(len,index().values())),9345)
+        self.assertEqual(sum(map(len,index(run48=True).values())),9345)
         q = req('07.2004','Let',chandasi=True,svaras=True,let_stem='Lat')
         self.assertEqual(derive_at_verse(q,'1.84.16').output,'ऋ॒णध॑त्')
         self.assertFalse(derive_at_verse(q,'1.84.17').completed)

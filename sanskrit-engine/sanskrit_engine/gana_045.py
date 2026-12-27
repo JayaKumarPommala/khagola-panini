@@ -301,6 +301,9 @@ def karma(code):
 
 def resolve(q,profile):
     """Return a licensed voice, pattern and operations for a compiled request."""
+    if q.chandasi and q.lakara in ('Lat','Lot') and 'review-049' in profile.flags:
+        from .families_049 import isolated
+        return isolated(q)
     if profile.code in ("02.2041","02.2042") and q.chandasi:
         from .vedic_048 import noncanonical
         return noncanonical(q,profile)
@@ -396,7 +399,7 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
     pada=P if v=='p' else A
     op,end=pattern.split(ops,i)
     part=stem(profile.base,profile.gana,op)
-    sources=' '.join(f for f in profile.flags if f.startswith(('DP:', 'VCP:', 'SKD:', 'MDP:', 'KV:', 'middle-set')))
+    sources=' '.join(f for f in profile.flags if f.startswith(('DP:', 'VCP:', 'SKD:', 'MDP:', 'KV:', 'middle-set', 'WDP:', 'FSKD:', 'FVCP:', 'SK:', 'BM:', 'BH:', 'PS:')))
     if citation:sources=citation
     elif profile.code=='02.2018' and q.chandasi and la=='Lat':sources='RV1.173.6d RV6.13.3b'
     evidence=f'{profile.code} {profile.source} {sources} {pattern.name} stem operation {op}'
@@ -428,6 +431,8 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
     if la in PRESENT or (la=='Let' and pattern.name.startswith('Lat ')):
         if profile.code=='01.2476':
             rule='3.1.72'
+        elif profile.code=='05.2031':
+            rule='3.1.76'
         elif 'KV:31082' in profile.flags or profile.code=='05.2003':
             rule='3.1.82'
         elif profile.code in ('01.0677','05.2027','05.2000'):
@@ -439,13 +444,16 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
     if la=='Let':
         # The mode vowel is represented in the combined ending below.
         transition('let-augment','3.4.94',state.base,AffixSlot(tin,sounds(end[0])))
+    if pattern.name=='KV:72078':ending_rule='7.2.78'
     if pattern.name=='KV:72034':ending_rule='7.2.34'
     transition('ending',ending_rule,state.base,AffixSlot(tin,sounds(end)))
     word=part+end
     transition('surface-boundary','3.4.78',sounds(word))
     if la in PAST:
-        if profile.code=='01.2476':
+        if profile.code in ('01.2476','01.2316'):
             transition('at-after-sam','6.4.71',sounds('sama' + word[3:]))
+        elif profile.code=='01.2432':
+            transition('aat-after-anu','6.4.72',sounds('anvE'+word[4:]))
         elif profile.code=='04.2010':
             transition('at-after-ava','6.4.71',sounds('aDyavA'+word[6:]))
         elif word[0] in VOWELS:

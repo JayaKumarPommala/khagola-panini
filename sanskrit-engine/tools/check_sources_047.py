@@ -104,7 +104,7 @@ def check(previous, mdp, original, dcs, pada, xml, out):
                 continue
             code = prev['code']
             p = profiles()[code]
-            full = 0 if 'review-048' in p.flags else sum(bool(p.padas(l)) for l in LAS)
+            full = 0 if 'review-049' in p.flags or 'review-048' in p.flags else sum(bool(p.padas(l)) for l in LAS)
             if code in approved:
                 status = 'ten-categories' if full==10 else 'partial'
             elif code in verses:

@@ -54,7 +54,7 @@ def audit(padas,verbs,out):
     results = defaultdict(Counter)
     mistakes = []
     omitted = []
-    for (c,v,la,i),rows in index().items():
+    for (c,v,la,i),rows in index(run48=True).items():
         p = gana_profile(c)
         for r in rows:
             q = LexicalTinanta(RootRef(c),la,PE[i//3],NU[i%3],P if v=='p' else A,
@@ -97,7 +97,7 @@ def audit(padas,verbs,out):
         f.write('code\tpada\tlakara\tcell\tverse\ttoken\n')
         for row in omitted:
             f.write('\t'.join(row)+'\n')
-    if results['all']['scored']+len(omitted)!=sum(map(len,index().values())):
+    if results['all']['scored']+len(omitted)!=sum(map(len,index(run48=True).values())):
         raise ValueError('token accounting')
     print(results['all'],results['Let'])
 

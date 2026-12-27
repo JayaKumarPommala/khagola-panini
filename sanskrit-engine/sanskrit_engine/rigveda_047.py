@@ -43,6 +43,11 @@ EXTRA = {('06.0008','Lun'):'joziz', ('03.0010','Lun'):'d',
 
 
 def present(code, v, la, i):
+    from .families_049 import JUNCTIONS
+    pair = JUNCTIONS.get(code,{}).get((v,la,i))
+    if pair:
+        part,end = pair
+        return Pattern('RV junction',(end,)*9,'000000000'),('!'+part,)
     from .vedic_048 import present as additional
     result = additional(code,v,la,i)
     if result:
@@ -67,20 +72,12 @@ def let_pattern(p, v, system, i, part, long, choice, label):
     return Pattern(system+' '+label, ends, '000000000'), ('!'+part,)
 
 
-def candidates(q, system):
-    """Yield named derivation choices. Never match a surface string at runtime."""
-    p = gana_profile(q.root.code)
-    v = 'p' if q.pada == P else 'a'
-    i = PE.index(q.person)*3 + NU.index(q.number)
-    if q.lakara != 'Let':
-        match = resolve(replace(q, chandasi=p.code=='02.2018', svaras=False),p)
-        if match:
-            yield 'ordinary', match
-        if q.lakara in PRESENT:
-            result = present(p.code,v,q.lakara,i)
-            if result:
-                yield 'vedic', (v,*result)
-        return
+# MW's reduplicated cit and juṣ forms are Vedic perfect subjunctives.
+# Restrict the alias to that system and the documented voice.
+PERFECT_ALIASES = {'03.2018':'01.0039','03.2023':'06.0008'}
+
+
+def system_bases(p,v,system):
     bases = {}
     from .vedic_048 import SUBJUNCTIVE
     if system=='Lat' and p.code in SUBJUNCTIVE and v=='p':
@@ -97,6 +94,27 @@ def candidates(q, system):
             bases['nasal'] = (base if family=='Na' else base+'av',family=='Na')
     if (p.code,system) in EXTRA:
         bases['special'] = (EXTRA[p.code,system],p.code in ('03.0010','03.0011'))
+    if p.code in PERFECT_ALIASES and system=='Lit' and v=='p':
+        bases['shared'] = principal(gana_profile(PERFECT_ALIASES[p.code]),v,system)
+    return bases
+
+
+def candidates(q, system):
+
+    """Yield named derivation choices. Never match a surface string at runtime."""
+    p = gana_profile(q.root.code)
+    v = 'p' if q.pada == P else 'a'
+    i = PE.index(q.person)*3 + NU.index(q.number)
+    if q.lakara != 'Let':
+        match = resolve(replace(q, chandasi=p.code=='02.2018', svaras=False),p)
+        if match:
+            yield 'ordinary', match
+        if q.lakara in PRESENT:
+            result = present(p.code,v,q.lakara,i)
+            if result:
+                yield 'vedic', (v,*result)
+        return
+    bases = system_bases(p,v,system)
     for key,(base,long) in bases.items():
         for choice,_ in enumerate(endings(p,v,system,long,i)):
             yield key+str(choice), (v,*let_pattern(p,v,system,i,base,long,choice,'RV'))
@@ -111,12 +129,14 @@ class Reading:
     token: str
 
 
-@lru_cache(maxsize=2)
-def index(*, legacy=False):
+@lru_cache(maxsize=3)
+def index(*, legacy=False, run48=False):
     groups = defaultdict(list)
     paths = ['rigveda_047.tsv']
     if not legacy:
         paths.append('rigveda_048.tsv')
+        if not run48:
+            paths.append('rigveda_049.tsv')
     for name in paths:
         with files('sanskrit_engine').joinpath('data',name).open(encoding='utf8') as stream:
             for c,v,la,i,system,key,marks,verse,token in csv.reader(stream,delimiter='\t'):
@@ -135,6 +155,11 @@ def vedic_readings(q):
             q.skip_at_agama or q.root.prefixes or q.root.sanadi or q.root.gatis or q.root.artha):
         return ()
     i = PE.index(q.person)*3+NU.index(q.number)
+    if q.root.code in PERFECT_ALIASES:
+        if q.lakara!='Let' or q.let_stem not in (None,'Lit') or q.pada!=P:
+            return ()
+        rows = index().get((PERFECT_ALIASES[q.root.code],'p','Let',i),())
+        return tuple(r for r in rows if r.system=='Lit' and r.branch.startswith('shared'))
     rows = index().get((q.root.code,'p' if q.pada==P else 'a',q.lakara,i),())
     return tuple(r for r in rows if not q.let_stem or q.let_stem==r.system)
 
@@ -205,7 +230,7 @@ class LetBase:
 
 
 def let_variants(q, *, base=None, accent=None, context=None,
-                 before=(), after=(), previous_finite=False):
+                 before=(), after=(), previous_finite=False, syntax=None):
     """Model Leṭ choices, without asserting a passage, even for a supplied base.
 
     Accent is a zero-based vowel ordinal in the finished word. The caller
@@ -226,22 +251,30 @@ def let_variants(q, *, base=None, accent=None, context=None,
     if base is None:
         from .vedic_048 import modeled_base
         result = modeled_base(p,v,system)
-        if not result:
+        bases = {result[:2]:result[2]} if result else {}
+        for name,pair in system_bases(p,v,system).items():
+            # A Vedic active can survive where only the classical middle
+            # is licensed. These four active stems occur in the padapāṭha.
+            extra_active = v=='p' and (p.code,system) in {
+                ('08.0008','Lat'),('05.0020','Lat'),('01.0869','Lit'),('06.0008','Lun')}
+            if name=='special' and not extra_active and (v,system) not in p.licenses:
+                continue
+            bases.setdefault(pair,'Vedic '+name)
+        if not bases:
             return ()
-        part,long,evidence = result
     else:
         if (not isinstance(base,LetBase) or not isinstance(base.part,str)
                 or not SLP.fullmatch(base.part) or type(base.long) is not bool
                 or not isinstance(base.evidence,str) or not base.evidence.strip()):
             raise ValueError('sourced SLP1 principal part required')
-        part,long,evidence = base.part,base.long,base.evidence
-    if context!='inferred' and (before or after or previous_finite):
+        bases = {(base.part,base.long):base.evidence}
+    if context!='inferred' and (before or after or previous_finite or syntax is not None):
         raise ValueError('sentence words require inferred accent')
     if q.svaras and context=='inferred':
-        from .accent_048 import environment, inflect
+        from .accent_049 import ClauseContext, environment, inflect
         if accent is not None:
             raise ValueError('cannot force an inferred accent')
-        inferred = environment(q.lakara,before,after,previous_finite)
+        inferred = environment(q.lakara,before,after,previous_finite,ClauseContext() if syntax is None else syntax)
     elif q.svaras:
         if context not in ('pada-initial','after-nonting','after-ting','protected-8.1.30'):
             raise ValueError('supply accent environment')
@@ -253,22 +286,45 @@ def let_variants(q, *, base=None, accent=None, context=None,
     elif accent is not None or context is not None:
         raise ValueError('set svaras for an accent request')
     variants = {}
-    for choice,end in enumerate(endings(p,v,system,long,i)):
-        if end in variants:
-            continue
-        pattern,ops = let_pattern(p,v,system,i,part,long,choice,'modeled')
-        source = 'modeled '+system+' '+evidence
-        d = derive_gana(q,p,(v,pattern,ops),citation=source)
-        if context=='inferred':
-            d = inflect(q,d,part,inferred)
-        elif q.svaras:
-            n = sum(x in VOWELS for x in sounds(part+end))
-            if context=='after-nonting':
-                d = accented(d,'L'*n,source,'8.1.28')
-            else:
-                if accent>=n:
-                    raise ValueError('accent exceeds vowel count')
-                marks = 'L'*accent+'U'+('S'+'N'*(n-accent-2) if accent+1<n else '')
-                d = accented(d,marks,source+' '+context,'8.4.66' if 'S' in marks else '6.1.158')
-        variants[end] = d
+    for (part,long),evidence in bases.items():
+        for choice,end in enumerate(endings(p,v,system,long,i)):
+            if part+end in variants:
+                continue
+            pattern,ops = let_pattern(p,v,system,i,part,long,choice,'modeled')
+            source = 'modeled '+system+' '+evidence
+            d = derive_gana(q,p,(v,pattern,ops),citation=source)
+            if context=='inferred':
+                d = inflect(q,d,part,inferred)
+            elif q.svaras:
+                n = sum(x in VOWELS for x in sounds(part+end))
+                if context=='after-nonting':
+                    d = accented(d,'L'*n,source,'8.1.28')
+                else:
+                    if accent>=n:
+                        raise ValueError('accent exceeds vowel count')
+                    marks = 'L'*accent+'U'+('S'+'N'*(n-accent-2) if accent+1<n else '')
+                    d = accented(d,marks,source+' '+context,'8.4.66' if 'S' in marks else '6.1.158')
+            variants[part+end] = d
     return tuple(variants.values())
+
+def let_paradigm(q, *, bases=None, **options):
+    """Enumerate nine cells per requested system. Empty tuples expose missing bases.
+
+    Supply a voice on q, or leave it unspecified to explore both. An explicit
+    bases mapping associates (pada, system) with a documented LetBase.
+    """
+    if not isinstance(q,LexicalTinanta) or q.lakara!='Let' or not q.chandasi:
+        raise ValueError('Vedic Leṭ request required')
+    compile_request(q)
+    systems = (q.let_stem,) if q.let_stem else ('Lat','Lun','Lit')
+    voices = (q.pada,) if q.pada else (P,A)
+    sources = {} if bases is None else dict(bases)
+    if any(key not in {(v,s) for v in voices for s in systems} or not isinstance(value,LetBase)
+           for key,value in sources.items()):
+        raise ValueError('principal part outside the requested paradigm')
+    if q.svaras:
+        options.setdefault('context','inferred')
+    return {(v,s,person,number):let_variants(
+                replace(q,pada=v,let_stem=s,person=person,number=number),
+                base=sources.get((v,s)),**options)
+            for v in voices for s in systems for person in PE for number in NU}

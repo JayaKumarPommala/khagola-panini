@@ -173,6 +173,8 @@ def extend_profiles(data):
     extend(data, install)
     from .families_048 import extend as extend_048
     extend_048(data, install)
+    from .families_049 import extend as extend_049
+    extend_049(data, install)
 
 
 def dictionary_rows(profile, voice, part):

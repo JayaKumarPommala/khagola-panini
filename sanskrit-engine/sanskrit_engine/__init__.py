@@ -85,7 +85,7 @@ __all__ += ["GanaProfile","gana_profile"]
 
 from .rigveda_047 import derive_at_verse, vedic_readings
 __all__ += ['derive_at_verse', 'vedic_readings']
-from .rigveda_047 import LetBase, let_variants
-__all__ += ['LetBase', 'let_variants']
-from .accent_048 import derive_vedic_clause
-__all__ += ['derive_vedic_clause']
+from .rigveda_047 import LetBase, let_variants, let_paradigm
+__all__ += ['LetBase', 'let_variants', 'let_paradigm']
+from .accent_049 import ClauseContext, derive_vedic_clause, review_vedic_accent, AccentReview
+__all__ += ["ClauseContext","derive_vedic_clause","review_vedic_accent","AccentReview"]

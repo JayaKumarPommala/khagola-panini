@@ -57,7 +57,7 @@ def readings(p, v, recipe, data):
         family, part = recipe.split(':')
         if family not in ('Nu','Na'):
             raise ValueError(recipe)
-        consonant = part.endswith('Bn')
+        consonant = part.endswith('Bn') or part=='takzR'
         for la in PRESENT:
             if family == 'Na':
                 name = 'Na'

@@ -520,3 +520,30 @@ Supply unaccented IAST words in the same pāda. Omit the left context
 only for a pāda-initial verb. The API returns modeled alternatives.
 For recorded readings use `derive_at_verse`. The [accent audit](docs/ACCENT_048.json)
 lists agreement and residual errors by lakāra.
+
+### Run 19 · 0.49.0 · Leṭ paradigms and clause accent
+
+The [181-ID review](docs/SUPPLEMENT_049.tsv) adds native readings for 48 IDs.
+The [validation report](docs/DERIVATION_COORDINATOR_049.md) distinguishes
+complete classical rows, partial rows, Vedic witnesses and open cases.
+
+```python
+from sanskrit_engine import (ClauseContext, LexicalTinanta, RootRef,
+                             let_paradigm, review_vedic_accent)
+
+q = LexicalTinanta(RootRef("01.0001"), "Let", "Prathama", "Eka",
+                   None, chandasi=True, svaras=True)
+grid = let_paradigm(q)
+assert len(grid) == 54
+assert grid["Parasmaipada", "Lat", "Prathama", "Eka"][0].output == "भवा॑ति"
+
+past = LexicalTinanta(RootRef("01.0001"), "Lan", "Prathama", "Eka",
+                      "Parasmaipada", chandasi=True, svaras=True)
+review = review_vedic_accent(past, "1.190.2", "4537361", before="vibhvā",
+    syntax=ClauseContext(continuation="bṛhaspatiḥ sa hi añjaḥ varāṃsi"))
+assert review.agrees and review.attested.output == "अभ॑वत्"
+```
+
+An empty tuple in the grid marks an unavailable principal part. Use
+`derive_vedic_clause` for predictions without a verse lookup. Use
+`review_vedic_accent` to inspect both the prediction and an attested reading.

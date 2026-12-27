@@ -1,8 +1,39 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-27, version 0.48.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-27, version 0.49.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+### Run 19 · 0.49.0
+
+[All 181 open supplemental IDs](SUPPLEMENT_049.tsv) were reviewed.
+**48 gained native output**. Sixteen have full nine-cell kartari rows
+in all ten classical categories, 19 have partial paradigms, 11 have
+Vedic readings only, and two reuse attested perfect Leṭ branches.
+**133 remain open** with reasons by ID. Including Vedic selection,
+3,059 of 3,198 IDs have output. Six earlier exclusions account for
+the rest of the 139 without a native reading.
+
+The [native matrix](GANA_049_AUDIT.json) returned 441,313 completions
+in 1,899,612 requests. The comparator found no unexpected differences.
+[Complete classical rows](GANA_049_ROOT_COVERAGE.tsv) cover 2,584 IDs
+by default and 2,585 with explicit iṭ selection. The source tree and
+isolated wheel produced identical reports. Each passed 343 tests with
+11 optional skips.
+
+The [Leṭ grid](LET_049.json) covers 78,057 of 172,692 modeled requests
+with 124,698 alternatives. All 640 indexed Leṭ occurrences had a matching
+unaccented alternative. The verse index now contains 9,356 readings.
+[Automatic accent](ACCENT_049.json) matched 8,910 of 9,321 aligned
+Run 18 readings, including 594 of 639 Leṭ cases. [Native comparison](ACCENT_049_CHANGES.tsv)
+rechecked all 1,016 prior disagreements. **650 were corrected, 366 persisted
+and 45 new disagreements appeared.** [411 remain](ACCENT_049_ERRORS.tsv)
+with [24 unaligned](ACCENT_049_UNALIGNED.tsv) outside the score.
+
+Full paradigms, unrestricted Leṭ and general automatic accent remain
+open. See the [source and validation report](DERIVATION_COORDINATOR_049.md).
+
+### Earlier checkpoints
 
 Run 18 / 0.48.0 reviewed all [304 open supplemental IDs](SUPPLEMENT_048.tsv).
 **121 gained native output**. Of those, 96 gained complete nine-cell kartari
