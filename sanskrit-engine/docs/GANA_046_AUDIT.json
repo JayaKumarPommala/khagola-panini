@@ -1,0 +1,159 @@
+{
+  "requests": 1899612,
+  "completed": 423167,
+  "unsupported": 1476445,
+  "roots": 2786,
+  "without_output": 412,
+  "roots_with_each_classical_category": 2411,
+  "outside_default_matrix": {
+    "is_lut_variants": 18,
+    "vedic_let_explicit_witnesses": 95,
+    "vedic_lat_only_ids": [
+      "02.2018"
+    ]
+  },
+  "kartari_full_nine_in_each_category": 2410,
+  "kartari_full_nine_by_category": {
+    "Lat": 2461,
+    "Lot": 2461,
+    "Lan": 2461,
+    "VidhiLin": 2461,
+    "Lrt": 2455,
+    "Lrn": 2455,
+    "Lut": 2454,
+    "AshirLin": 2455,
+    "Lit": 2419,
+    "Lun": 2430
+  },
+  "explicit_present_let": {
+    "requests": 40122,
+    "completed": 25254,
+    "roots": 2229
+  },
+  "by_origin": {
+    "previous": 121,
+    "aligned-backlog": 2104,
+    "variant": 4,
+    "supplement": 557
+  },
+  "by_lakara": {
+    "Lat": {
+      "roots": 2782,
+      "Kartari": 27895,
+      "Karmani": 14157,
+      "Bhave": 653
+    },
+    "Lit": {
+      "roots": 2420,
+      "Kartari": 27127,
+      "Karmani": 14157,
+      "Bhave": 652
+    },
+    "Lut": {
+      "roots": 2458,
+      "Kartari": 27498,
+      "Karmani": 14157,
+      "Bhave": 652
+    },
+    "Lrt": {
+      "roots": 2458,
+      "Kartari": 27507,
+      "Karmani": 14157,
+      "Bhave": 652
+    },
+    "Let": {
+      "roots": 53,
+      "Kartari": 87,
+      "Karmani": 0,
+      "Bhave": 0
+    },
+    "Lot": {
+      "roots": 2461,
+      "Kartari": 27567,
+      "Karmani": 14157,
+      "Bhave": 653
+    },
+    "Lan": {
+      "roots": 2461,
+      "Kartari": 27567,
+      "Karmani": 14157,
+      "Bhave": 652
+    },
+    "VidhiLin": {
+      "roots": 2461,
+      "Kartari": 27567,
+      "Karmani": 14157,
+      "Bhave": 653
+    },
+    "AshirLin": {
+      "roots": 2456,
+      "Kartari": 27505,
+      "Karmani": 14157,
+      "Bhave": 652
+    },
+    "Lun": {
+      "roots": 2437,
+      "Kartari": 27250,
+      "Karmani": 14157,
+      "Bhave": 652
+    },
+    "Lrn": {
+      "roots": 2455,
+      "Kartari": 27504,
+      "Karmani": 14157,
+      "Bhave": 652
+    }
+  },
+  "by_gana": {
+    "Adadi": {
+      "roots": 86,
+      "completed": 13380
+    },
+    "Bhvadi": {
+      "roots": 1479,
+      "completed": 193878
+    },
+    "Curadi": {
+      "roots": 623,
+      "completed": 126703
+    },
+    "Divadi": {
+      "roots": 193,
+      "completed": 24863
+    },
+    "Juhotyadi": {
+      "roots": 26,
+      "completed": 4586
+    },
+    "Kryadi": {
+      "roots": 84,
+      "completed": 13648
+    },
+    "Rudhadi": {
+      "roots": 26,
+      "completed": 5163
+    },
+    "Svadi": {
+      "roots": 48,
+      "completed": 8103
+    },
+    "Tanadi": {
+      "roots": 11,
+      "completed": 2675
+    },
+    "Tudadi": {
+      "roots": 210,
+      "completed": 30168
+    }
+  },
+  "comparisons": {
+    "match": 400354,
+    "vedic-default": 87,
+    "source-middle-model": 270,
+    "reviewed-as-perfect": 9,
+    "dictionary-model": 6804,
+    "aligned-match": 15300,
+    "citation": 343
+  },
+  "differences": []
+}

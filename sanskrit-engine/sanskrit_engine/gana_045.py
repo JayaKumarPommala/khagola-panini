@@ -283,6 +283,8 @@ def profiles():
             data[code]=GanaProfile(code,r,source,voice,tuple(x for x in flags.split(',') if x!='-'),MappingProxyType(licenses),MappingProxyType(cited))
     if set(data)!={c for c,e in root_inventory().items() if not e.gap}:
         raise ValueError('incomplete gaṇa table')
+    from .families_046 import extend_profiles
+    extend_profiles(data)
     return MappingProxyType(data)
 
 def gana_profile(code):
@@ -299,13 +301,29 @@ def karma(code):
 
 def resolve(q,profile):
     """Return a licensed voice, pattern and operations for a compiled request."""
+    if (profile.code=='02.2018' and q.lakara=='Lat' and q.chandasi and
+        q.prayoga=='Kartari' and q.pada==P and q.person=='Prathama' and q.number=='Eka' and
+        not (q.root.prefixes or q.root.gatis or q.root.sanadi or q.root.artha or
+             q.skip_at_agama or q.svaras or q.let_stem)):
+        # Ṛgveda 1.173.6d, 6.13.3b. Root-present bhṛ, not reduplicated bibhṛ.
+        return 'p', PATTERNS['Lat','p','Csianti'], ('AdG','Ad','Ad')
+    if q.lakara=='Let':
+        # Keep the older, detailed siP path for the unmarked juṣ request.
+        if profile.code=='06.0008' and not q.let_stem and q.person=='Prathama' and q.number=='Eka':
+            return None
+        from .vedic_046 import select
+        return select(q,profile)
     if not environment(q):return None
     if q.prayoga=='Kartari':
         pada=q.pada
         if pada is None:
             # Missing evidence for another branch does not disambiguate a U root.
             if profile.declared not in ('p','a'):return None
-            pada=P if profile.declared=='p' else A
+            if profile.code in ('01.0991','06.0164','06.0139','01.0508'):
+                permitted=profile.padas(q.lakara)
+                if len(permitted)!=1:return None
+                pada=permitted[0]
+            else:pada=P if profile.declared=='p' else A
         v='p' if pada==P else 'a'
     else:
         if q.pada not in (None,A):return None
@@ -316,7 +334,7 @@ def resolve(q,profile):
         v='k'
     found=profile.licenses.get((v,q.lakara))
     if not found:return None
-    if profile.supplemental:
+    if profile.cited:
         from .lexical_native_042 import PE,NU
         if PE.index(q.person)*3+NU.index(q.number) not in profile.cited[v,q.lakara]:return None
     return v,*found
@@ -358,7 +376,8 @@ def lakara_license(base,la,pada,past_context):
     # Lakāra licensing reads the verb, time/mood and register. Person and
     # number feed the separate tiṅ license above.
     request=LakaraRequest(iast(base),LA_MAP[la],'prathama','singular',r.evidence,
-                          pada='parasmaipada' if pada==P else 'atmanepada')
+                          pada='parasmaipada' if pada==P else 'atmanepada',
+                          register='vedic' if la=='Let' else 'classical')
     event=license_lakara(request,r,s)
     return event.rule,event.affix
 
@@ -374,11 +393,17 @@ def derive_gana(q,profile,selection,decision=None):
     pada=P if v=='p' else A
     op,end=pattern.split(ops,i)
     part=stem(profile.base,profile.gana,op)
-    evidence=f'{profile.code} {profile.source} {pattern.name} stem operation {op}'
+    sources=' '.join(f for f in profile.flags if f.startswith(('DP:', 'VCP:', 'SKD:', 'middle-set')))
+    if q.chandasi and la=='Lat':sources='RV1.173.6d RV6.13.3b'
+    evidence=f'{profile.code} {profile.source} {sources} {pattern.name} stem operation {op}'
     r=Runner('gana-lakara',evidence)
     rid,lakara=lakara_license(profile.base,la,pada,bool(decision and decision.rule=='3.3.140'))
     tin=ting(pada,i,lakara)
-    rule=selected_rule(profile.gana,la,v,pattern.name)
+    ending_rule='3.4.78'
+    if la=='Let':
+        from .vedic_046 import rules
+        rule,ending_rule=rules(profile,v,pattern,i)
+    else:rule=selected_rule(profile.gana,la,v,pattern.name)
     facts=frozenset(('root:'+profile.code,'gana:'+root(profile.code).gana,'pada:'+pada,'prayoga:'+q.prayoga,'lakara:'+la))
     state=State(sounds(profile.base))
     def transition(phase,rule,base,affix=None):
@@ -392,9 +417,15 @@ def derive_gana(q,profile,selection,decision=None):
         r.note(phase,rule,(state.base,state.affix),(after.base,after.affix))
         state=after
     transition('lakara',rid,state.base,AffixSlot(lakara))
+    if q.prayoga=='Kartari' and la!='Let' and profile.code in ('01.0991','06.0164','06.0139'):
+        condition='1.3.61' if profile.code=='06.0139' else '1.3.60'
+        transition('conditional-pada',condition,state.base,state.affix)
     transition('ting','3.4.78',state.base,AffixSlot(tin))
     transition('gana-stem' if la in PRESENT else 'tense-stem',rule,sounds(part),state.affix)
-    transition('ending','3.4.78',state.base,AffixSlot(tin,sounds(end)))
+    if la=='Let':
+        # The mode vowel is represented in the combined ending below.
+        transition('let-augment','3.4.94',state.base,AffixSlot(tin,sounds(end[0])))
+    transition('ending',ending_rule,state.base,AffixSlot(tin,sounds(end)))
     word=part+end
     transition('surface-boundary','3.4.78',sounds(word))
     if la in PAST:

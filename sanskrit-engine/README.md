@@ -450,3 +450,31 @@ development data. Runtime derivation uses shared rules and principal parts.
 See [Run 15 and provenance](docs/DERIVATION_COORDINATOR_045.md),
 [per-root ledger](docs/GANA_045_ROOT_COVERAGE.tsv) and
 [execution audit](docs/GANA_045_AUDIT.json).
+
+### Run 16 · 0.46.0 — Sanskrit evidence and Leṭ
+
+The native engine produces at least one form for 2,787 IDs including a
+Vedic-only present. Of the 644 previously blocked supplemental IDs, 233
+now execute and 411 remain blocked. All 2,229 primary IDs support at
+least one nine-cell kartari row per classical category with explicit iṭ
+selection for iṣ in Luṭ. Some paradigms are inferred.
+
+```python
+from dataclasses import replace
+from sanskrit_engine import RootRef, LexicalTinanta, derive_prakriya
+
+q = LexicalTinanta(RootRef("01.0001"), "Let", "Prathama", "Eka",
+                   "Parasmaipada", chandasi=True)
+assert derive_prakriya(q).output == "bhavāti"
+assert derive_prakriya(replace(q, let_stem="Lun")).output == "bhuvat"
+dual = replace(q, number="Dvi")
+assert derive_prakriya(dual).output is None
+assert derive_prakriya(replace(dual, let_stem="Lat")).output == "bhavātaḥ"
+```
+
+Omit the Leṭ stem to require a cited selection. An explicit Lat stem
+enables modeled subjunctives on primary IDs. Check step evidence for
+`modeled-present`. The [source report](docs/DERIVATION_COORDINATOR_046.md)
+explains the [supplemental decisions](docs/SUPPLEMENT_046.tsv),
+[per-ID results](docs/GANA_046_ROOT_COVERAGE.tsv) and
+[validation totals](docs/GANA_046_AUDIT.json).

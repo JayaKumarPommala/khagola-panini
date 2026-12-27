@@ -1,8 +1,12 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-26, version 0.45.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-27, version 0.46.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+Run 16 / 0.46.0 reviewed the 644 remaining supplemental IDs against Sanskrit sources. **233 gained native output**. There are 182 with all ten classical categories, 50 with partial classical rows and one Vedic-only Laṭ reading. **411 still have no output**. Of those, 407 lack sufficient evidence and four have a non-root gloss or a non-Pāṇinian reading. Native coverage including the Vedic-only ID is 2,787 of 3,198. All 2,229 primary IDs now execute nine kartari cells per classical category in at least one eligible pada, including the explicit Luṭ choice for iṣ. Three middle paradigms are inferred. Leṭ has 87 default selections and 95 explicit source-backed choices with overlap. The optional present-stem model produced 25,254 cells across all primary IDs. Unrestricted Vedic and supplemental coverage remains open.
+
+The default audit attempted 1,899,612 requests with 423,167 completions, 1,476,445 unsupported or inadmissible requests and zero unexpected differences in comparable cells. Explicit stem, Vedic Laṭ and iṭ checks are separate. The checkout and wheel each ran 335 tests with 324 passes and 11 skips. [Run 16 and sources](DERIVATION_COORDINATOR_046.md), [644 decisions](SUPPLEMENT_046.tsv), [per-root ledger](GANA_046_ROOT_COVERAGE.tsv), [audit](GANA_046_AUDIT.json).
 
 Run 15 / 0.45.0 added reusable paths across all ten Gaṇas. Native coverage grew from 121 to 2,554 identities. All 2,104 source-aligned backlog IDs and four variant readings now execute. The supplemental join covers 969 IDs, with 325 producing cited cells and 644 still blocked (103 without citations, 68 without usable whole tokens, 473 needing interpretation). All 2,229 primary IDs have at least one output per classical category across eligible prayogas. Leṭ remains limited to one cell. The 1,899,612-request audit returned 398,229 completions and 1,501,383 unsupported or inadmissible requests. 397,876 primary matches, 343 supplemental matches, nine documented √as alternatives, one separate Vedic witness. Regression comparison uses the same primary data as the offline compiler. 326 tests ran, 315 passed, 11 optional skips, no failures. Full linguistic coverage remains open. [Run 15](DERIVATION_COORDINATOR_045.md), [per-root ledger](GANA_045_ROOT_COVERAGE.tsv), [audit](GANA_045_AUDIT.json).
 

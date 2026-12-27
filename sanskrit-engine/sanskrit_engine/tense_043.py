@@ -566,8 +566,15 @@ def plan_tense(request):
         missing=[]
         if q.lakara=='Lut' and q.prayoga=='Kartari' and e.code=='06.0078' and (not isinstance(request,TemporalRequest) or request.it_variant is None):
             missing.append('explicit veṭ branch needed')
-        stages.append(('licensed-family',(selected_rule(profile.gana,la,voice,pattern.name),)))
-    elif e.code not in KNOWN:missing.append('no qualified gaṇa operation for this cell')
+        if la!='Let' and q.prayoga=='Kartari' and e.code in ('01.0991','06.0164','06.0139'):
+            stages.append(('conditional-pada',('1.3.61' if e.code=='06.0139' else '1.3.60',)))
+        if la=='Let':
+            from .vedic_046 import rules
+            rid,end=rules(profile,voice,pattern,PE.index(q.person)*3+NU.index(q.number))
+            stages.append(('vedic-stem-and-ending',(rid,'3.4.94',end)))
+        else:
+            stages.append(('licensed-family',(selected_rule(profile.gana,la,voice,pattern.name),)))
+    elif not vedic and (e.code not in KNOWN or la=='Let'):missing.append('no qualified gaṇa operation for this cell')
     if isinstance(request,TemporalRequest) and request.it_variant is not None and (
             type(request.it_variant) is not bool or la!='Lut' or e.code!='06.0078'):
         missing.append('iṭ variant not qualified for this affix context')

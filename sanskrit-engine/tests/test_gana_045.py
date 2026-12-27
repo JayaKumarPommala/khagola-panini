@@ -110,7 +110,7 @@ class GanaTests(unittest.TestCase):
         self.assertEqual(derive_prakriya(request('01.2053','Lrt',P)).output,'iṅkhiṣyati')
     def test_planner_rejects_unsupported_contexts(self):
         for q in [request('01.2042','Lun'),request('01.0004',p=P),
-                  request('01.2038','Lit',A),request('01.0150',p=A),
+                  request('01.2038','Lit',A),request('01.0150',p=P),
                   replace(request('01.0004',p=A),svaras=True)]:
             self.assertEqual(plan_tense(q).status,'pending')
             self.assertIsNone(derive_prakriya(q).output)
