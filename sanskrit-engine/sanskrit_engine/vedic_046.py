@@ -65,6 +65,18 @@ def witnesses():
 
 
 def select(q, profile):
+    if (q.lakara=='Let' and q.chandasi and q.let_stem=='Lat' and q.prayoga!='Kartari'
+            and q.pada==A and not q.svaras):
+        from dataclasses import replace
+        from .gana_045 import resolve
+        ordinary = resolve(replace(q,lakara='Lat',let_stem=None,chandasi=False),profile)
+        if not ordinary:
+            return None
+        _,pattern,ops = ordinary
+        if pattern.name!='T':
+            return None
+        ends = tuple(endings(profile,'a','Lat',True,i)[0] for i in range(9))
+        return 'a', Pattern('Lat modeled-yak',ends,pattern.groups),ops
     if (q.lakara != 'Let' or not q.chandasi or q.prayoga != 'Kartari' or
             q.pada not in (P,A) or q.svaras or q.skip_at_agama or q.root.prefixes or
             q.root.gatis or q.root.sanadi or q.root.artha):

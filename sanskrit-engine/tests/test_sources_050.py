@@ -54,7 +54,10 @@ class Run20(TestCase):
         self.assertEqual(len(alternatives()),30)
         for c,(target,ref,w) in alternatives().items():
             q = req(c,v=A if w.endswith('te') else P)
-            self.assertFalse(derive_prakriya(q).completed)
+            if c=='04.2051':
+                self.assertEqual(slp(derive_prakriya(q).output),'BlASyate')
+            else:
+                self.assertFalse(derive_prakriya(q).completed)
             d = derive_alternative(q,target=target)
             self.assertEqual(slp(d.output),w)
             if isinstance(d.history[0],StateRead):

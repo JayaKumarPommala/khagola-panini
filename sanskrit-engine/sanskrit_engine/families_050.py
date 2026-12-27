@@ -18,6 +18,8 @@ def records():
 
 PREFIXES = {c:tuple(prefix.split('+')) for c,_,_,_,prefix,_,_ in records() if prefix!='-'}
 
+PREFIXES['01.2029'] = ('sam',)
+
 
 def junction(left,right):
     """One lexical preverb boundary, rightmost first, operands in SLP1."""

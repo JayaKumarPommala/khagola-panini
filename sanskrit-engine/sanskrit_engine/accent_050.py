@@ -21,10 +21,18 @@ class ClauseContext:
     preceding_gati: bool = False
     prior_finite: bool = False
     following_finite: bool = False
+    # Optional unaccented syntactic analysis. A clause edge can follow
+    # a completed predicate even within a single metrical pāda.
+    clause_start: bool = False
+    subordinate: bool = False
+    contrast: bool = False
+    paired_indefinites: bool = False
 
     def __post_init__(self):
         if (type(self.vocatives) is not int or self.vocatives<0
-                or any(type(x) is not bool for x in (self.preceding_gati,self.prior_finite,self.following_finite))):
+                or any(type(x) is not bool for x in (self.preceding_gati,self.prior_finite,self.following_finite,
+                                                    self.clause_start,self.subordinate,self.contrast,
+                                                    self.paired_indefinites))):
             raise ValueError('invalid clause analysis')
         object.__setattr__(self,'continuation',tuple(words(self.continuation)))
 
@@ -66,6 +74,14 @@ def environment(la,before,after,previous_finite=False,syntax=ClauseContext()):
         rule = '8.1.28'
     if rule!='8.1.28':
         return rule
+    if syntax.clause_start:
+        return '8.1.18'
+    if syntax.subordinate:
+        return 'dependent-clause'
+    if syntax.paired_indefinites:
+        return '8.1.65'
+    if syntax.contrast:
+        return 'parallel-contrast'
     if right and not syntax.preceding_gati:
         if right[0] in ('cana','cit','cid','iva'):
             return '8.1.57'
@@ -96,11 +112,15 @@ def lexical(q,part,n):
     i = PE.index(q.person)*3+NU.index(q.number)
     p = gana_profile(q.root.code)
     g = p.gana
+    if la=='Let' and q.prayoga!='Kartari' and q.let_stem=='Lat':
+        return count,'3.1.3'
     # Lexical accent classes for Vedic variants. Keep these separate from
     # the choice between retaining and suppressing word accent in a clause.
     if la=='Lat' and i==2:
         if p.code in ('01.0536','01.0745','02.0039','05.2030','10.2149'):
             return max(0,n-2),'3.1.3'
+        if p.code=='09.0014' and q.pada==A:
+            return n-1,'3.1.3'
         if p.code=='02.2044':
             return 0,'6.1.162'
     if la=='Lot':
@@ -113,8 +133,11 @@ def lexical(q,part,n):
     if la=='Lat' and p.code=='03.2022' and i==3:
         return max(0,count-1),'6.1.192'
     if la=='Lit' and p.base=='Sru' and i==6:
-        return max(0,count-1),'6.1.162'
+        # śuśr- + ava, the root-grade vowel is in the ending operation.
+        return min(n-1,count) if part.endswith('Sr') else max(0,count-1),'6.1.162'
     if la=='Let':
+        if q.let_stem=='Lit' and p.base=='tap' and part=='tatap':
+            return max(0,count-1),'6.1.162'
         if q.let_stem=='Lit' and part not in ('tatan','papraT'):
             return 0,'6.1.189'
         if q.let_stem=='Lun' and part.endswith('iz'):
@@ -210,9 +233,9 @@ def derive_vedic_clause(q, *, before=(), after=(), previous_finite=False, base=N
     if not isinstance(q,LexicalTinanta):
         raise ValueError('typed finite request required')
     compile_request(q)
-    if (not q.chandasi or not q.svaras or q.pada not in (P,A) or q.prayoga!='Kartari'
-            or q.skip_at_agama or (q.root.prefixes and q.lakara!="Let") or q.root.gatis or q.root.sanadi or q.root.artha):
-        raise ValueError('bare Vedic kartari request with svaras and voice required')
+    if (not q.chandasi or not q.svaras or q.pada not in (P,A) or (q.prayoga!='Kartari' and q.lakara!='Let')
+            or q.skip_at_agama or (q.root.prefixes and q.lakara!="Let") or q.root.gatis or (q.root.sanadi and base is None) or q.root.artha):
+        raise ValueError('Vedic request with svaras and voice required')
     before,after = tuple(words(before)),tuple(words(after))
     context = environment(q.lakara,before,after,previous_finite,syntax)
     if q.lakara=='Let':

@@ -103,7 +103,7 @@ family('Lun', 'p', 'LongI', 'It IzwAm IzuH IH Izwam Izwa Izam Izva Izma', '00000
 family('VidhiLin', 'p', 'NuOpt', 'uyAt uyAtAm uyuH uyAH uyAtam uyAta uyAm uyAva uyAma', '000000000')
 
 
-def extend_profiles(data):
+def extend_profiles(data, *, run50=False):
     """Overlay reviewed licenses before the public immutable index is exposed."""
     import csv
     from dataclasses import replace
@@ -177,6 +177,9 @@ def extend_profiles(data):
     extend_049(data, install)
     from .families_050 import extend as extend_050
     extend_050(data, install)
+    if not run50:
+        from .families_051 import extend
+        extend(data, install)
 
 
 def dictionary_rows(profile, voice, part):

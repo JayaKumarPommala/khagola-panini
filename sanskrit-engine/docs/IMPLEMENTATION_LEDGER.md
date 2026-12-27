@@ -1,8 +1,29 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-27, version 0.50.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-27, version 0.51.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+### Run 21 · 0.51.0
+
+[Source decisions](SUPPLEMENT_051.tsv) · [Validation and limits](DERIVATION_COORDINATOR_051.md)
+
+Of the 81 outstanding IDs, **46 gained output**. Two have all ten
+classical categories, 37 have nonpresent forms and seven have only
+Rigvedic readings. **35 remain open**, plus six earlier exclusions.
+
+* [Native audit](GANA_051_AUDIT.json) · 446,581 completions in 1,899,612
+  requests. 3,157 of 3,198 IDs have output including special readings.
+  2,638 have a full nine-cell kartari voice for every classical category.
+  [New rows](PRINCIPAL_051.tsv) cover 2,655 additional classical cells.
+* [Leṭ](LET_051.json) · 82,845 kartari cells plus 14,809 modeled
+  nonagentive present-system cells. All 701 indexed forms match segmentally.
+  Other systems, sanādi bases and prefix junctions still have restrictions.
+* [Accent](ACCENT_051.json) · 96 corrected, no regressions,
+  [251 unresolved](ACCENT_051_ERRORS.tsv). The [passage index](CONCORDANCE_051.json)
+  retrieves the witnessed accents for all 347 baseline cases separately.
+* Source and wheel agree on the full matrix. Each passed 357 tests with
+  11 optional reference checks skipped.
 
 ### Run 20 · 0.50.0
 

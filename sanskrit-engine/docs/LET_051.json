@@ -1,0 +1,22 @@
+{
+  "Bhave": {
+    "completed_cells": 652,
+    "modeled_forms": 1304,
+    "requests": 1956,
+    "roots": 652
+  },
+  "Karmani": {
+    "completed_cells": 14157,
+    "modeled_forms": 23595,
+    "requests": 42471,
+    "roots": 1573
+  },
+  "Kartari": {
+    "completed_cells": 82845,
+    "indexed_segmental_matches": 701,
+    "modeled_forms": 132278,
+    "requests": 172692,
+    "roots_attempted": 3198,
+    "roots_with_output": 3090
+  }
+}

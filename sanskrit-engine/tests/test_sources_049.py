@@ -24,7 +24,7 @@ def req(code, la='Lat', i=0, voice=P, **options):
 
 class Run19(TestCase):
     def test_license_matrix(self):
-        added = [p for p in profiles().values() if 'review-049' in p.flags]
+        added = [p for p in profiles(run50=True).values() if 'review-049' in p.flags]
         self.assertEqual(len(added),len(records()))
         self.assertEqual(sum(all(p.padas(l) for l in LAS) for p in added),16)
         self.assertEqual(sum(bool(p.licenses) for p in added),35)

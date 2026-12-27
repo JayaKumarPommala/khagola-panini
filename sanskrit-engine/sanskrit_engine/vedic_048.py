@@ -61,6 +61,12 @@ def modeled_base(profile,v,system):
     if regular:
         return (*regular,'shared principal part')
     if system=='Lat':
+        # Thematic 3sg exposes the entire pre-mode-vowel base. This
+        # is a modeling operation only, not a new classical license.
+        if profile.cited and 0 in profile.cited.get((v,'Lat'),()):
+            pat,ops = profile.licenses[v,'Lat']
+            if pat.name=='T':
+                return stem(profile.base,profile.gana,pat.split(ops,0)[0]), True, 'cited thematic base'
         if profile.code in SUBJUNCTIVE and v=='p':
             return SUBJUNCTIVE[profile.code][1],False,'RV stem'
         from .rigveda_047 import present as rv_present, EXTRA

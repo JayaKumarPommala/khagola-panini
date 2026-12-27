@@ -251,8 +251,8 @@ class GanaProfile:
         return tuple(p for v,p in [('p',P),('a',A)]
                      if any(k==v and (la is None or l==la) for k,l in self.licenses))
 
-@lru_cache(maxsize=1)
-def profiles():
+@lru_cache(maxsize=2)
+def profiles(*, run50=False):
     data={}
     with files('sanskrit_engine').joinpath('data','gana_045.tsv').open(encoding='utf8',newline='') as f:
         rows=csv.reader(f,delimiter='\t')
@@ -284,7 +284,7 @@ def profiles():
     if set(data)!={c for c,e in root_inventory().items() if not e.gap}:
         raise ValueError('incomplete gaṇa table')
     from .families_046 import extend_profiles
-    extend_profiles(data)
+    extend_profiles(data, run50=run50)
     return MappingProxyType(data)
 
 def gana_profile(code):
@@ -415,6 +415,8 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
         rule,ending_rule=rules(profile,v,pattern,i)
     else:rule=selected_rule(profile.gana,la,v,pattern.name)
     facts=frozenset(('root:'+profile.code,'gana:'+root(profile.code).gana,'pada:'+pada,'prayoga:'+q.prayoga,'lakara:'+la))
+    if q.root.sanadi:
+        facts = facts | {'sanadi:'+'+'.join(q.root.sanadi)}
     state=State(sounds(profile.base))
     def transition(phase,rule,base,affix=None):
         # This linear schedule has no hidden reads. Preserve the same typed
@@ -440,6 +442,8 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
             rule='3.1.82'
         elif profile.code in ('01.0677','05.2027','05.2000'):
             rule='3.1.80'
+    if la=='Let' and q.prayoga!='Kartari' and pattern.name.startswith('Lat '):
+        rule='3.1.67'
     if la=='Let' and profile.code=='06.0008' and part=='joziz':
         transition('sip','3.1.34',sounds('joz'),state.affix)
         rule='7.2.35'
@@ -463,7 +467,7 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
             transition('aat-augment','6.4.72',('ā',)+state.base)
             transition('aat-vrddhi','6.1.90',sounds(augment(word)))
         else:transition('at-augment','6.4.71',sounds(augment(word)))
-    if 'review-050' in profile.flags or q.root.prefixes:
+    if 'review-050' in profile.flags or 'review-051' in profile.flags or q.root.prefixes:
         from .families_050 import PREFIXES,junction
         prefixes = q.root.prefixes or PREFIXES.get(profile.code,())
         if prefixes:

@@ -33,12 +33,12 @@ class SourceTests(unittest.TestCase):
         return d
 
     def test_partition(self):
-        primary = [p for p in profiles().values() if not p.supplemental]
+        primary = [p for p in profiles(run50=True).values() if not p.supplemental]
         self.assertEqual(len(primary), 2229)
         for p in primary:
             for la in LAS:
                 self.assertTrue(p.padas(la), (p.code,la))
-        added = [p for p in profiles().values() if p.supplemental and p.licenses and not p.cited and 'review-047' not in p.flags and 'review-048' not in p.flags and 'review-049' not in p.flags and 'review-050' not in p.flags]
+        added = [p for p in profiles(run50=True).values() if p.supplemental and p.licenses and not p.cited and 'review-047' not in p.flags and 'review-048' not in p.flags and 'review-049' not in p.flags and 'review-050' not in p.flags]
         self.assertEqual(len(added), 232)
         for p in added:
             self.assertTrue(any(f.startswith(('DP:', 'SKD:', 'VCP:')) for f in p.flags))

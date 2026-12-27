@@ -19,13 +19,13 @@ def request(code, la='Lat', v=P, i=0, **kw):
 
 class Sources47(TestCase):
     def test_profiles(self):
-        additions = [p for p in profiles().values() if 'review-047' in p.flags]
+        additions = [p for p in profiles(run50=True).values() if 'review-047' in p.flags]
         self.assertEqual(len(additions),69)
         self.assertEqual(sum(all(p.padas(l) for l in LAS) for p in additions),62)
         for p in additions:
             self.assertTrue(p.supplemental and not p.cited)
             self.assertTrue(all(v in p.declared for v,l in p.licenses))
-        self.assertEqual(len({c for c,_,_,_ in index(run48=True) if not profiles()[c].licenses}),57)
+        self.assertEqual(len({c for c,_,_,_ in index(run48=True) if not profiles(run50=True)[c].licenses}),57)
 
     def test_source_principal_parts(self):
         for c,la,v,x in [

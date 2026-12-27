@@ -1,0 +1,82 @@
+code	base	source	decision	anchor	categories	missing	alternate	exact_headword_candidates	open_question
+01.2000	DA	mw:100607	nonpresent	DP:03.0011 धा धारणपोषणयोः pa	6	Lat,Lot,Lan,VidhiLin	03.0011	DP:03.0011,SKD:17745,VCP:27174	-
+01.2002	hA	mw:262507	nonpresent	DP:03.0009 हा त्यागे p	6	Lat,Lot,Lan,VidhiLin	03.0009	DP:03.0008,DP:03.0009,SKD:41668,SKD:41669,VCP:47986,VCP:47987	-
+01.2029	saMSyE	mw:226665	ten-categories	DP:01.1118 श्यै गतौ a | VCP:44144	10	-	-	-	-
+01.2088	carG	mw:72400	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+01.2095	jarc	mw:77741	nonpresent	VCP:20755	6	Lat,Lot,Lan,VidhiLin	-	SKD:13303,VCP:20755	-
+01.2096	Jarc	mw:81017	nonpresent	VCP:21638	6	Lat,Lot,Lan,VidhiLin	-	SKD:13964,VCP:21638	-
+01.2098	Kac	mw:60863	nonpresent	DP:09.0067 खच् भूतप्रादुर्भावे p	6	Lat,Lot,Lan,VidhiLin	09.0067	DP:09.0067,SKD:9917,SKD:9918,VCP:16264,VCP:16265	-
+01.2112	jarC	mw:77742	nonpresent	VCP:20755	6	Lat,Lot,Lan,VidhiLin	-	SKD:13304	-
+01.2113	JarC	mw:81017.1	nonpresent	VCP:21639	6	Lat,Lot,Lan,VidhiLin	-	SKD:13965,VCP:21639	-
+01.2131	IYj	mw:29717.1	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.0207	-	FSKD 4283 has IYjate. Need the requested active Ijati
+01.2142	oj	mw:40621	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	SKD:5642,VCP:10948	VCP 10948 gives curādi ojayati, no simple bhvādi present
+01.2143	pUj	mw:127377	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	10.0144	DP:10.0144,SKD:22120,VCP:32876	VCP 32876 gives pūjayati, no simple bhvādi present
+01.2155	Svaj	mw:224191	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	WDP 6.7 reads Saci. Reconcile the variant with Svaj
+01.2159	vIj	mw:203453	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	VCP:42073	VCP 42073 fanning has curādi vījayati. FSKD 33585 motion is distinct
+01.2160	jarJ	mw:77746	nonpresent	VCP:20761	6	Lat,Lot,Lan,VidhiLin	-	SKD:13308,VCP:20761	-
+01.2213	req	mw:179371	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+01.2222	vrIq	mw:210765	nonpresent	VCP:42795	6	Lat,Lot,Lan,VidhiLin	04.0021	DP:04.0021,SKD:34600,VCP:42795	-
+01.2229	JaR	mw:80982	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+01.2237	kft	mw:54777	nonpresent	DP:06.0171 कृत् छेदने p	6	Lat,Lot,Lan,VidhiLin	06.0171	DP:06.0171,DP:07.0010,SKD:8542,SKD:8543,VCP:14640,VCP:14641,VCP:14642	-
+01.2284	tund	mw:85892	rigvedic	RV:1.58.1#4401258	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-
+01.2287	banD	mw:142512	nonpresent	DP:09.0044 बन्ध् बन्धने p	6	Lat,Lot,Lan,VidhiLin	09.0044	DP:09.0044,DP:10.0021,SKD:23964,SKD:23965,VCP:35264,VCP:35265	-
+01.2313	kzap	mw:58968	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	SKD:9427,SKD:9428,VCP:15785,VCP:15786	VCP 15785 and 15786 do not establish the abstinence sense
+01.2315	lip	mw:182615	nonpresent	DP:06.0169 लिप् उपदेहे pa	6	Lat,Lot,Lan,VidhiLin	06.0169	DP:06.0169,SKD:30417,VCP:40126	-
+01.2375	qam	mw:81340	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	A participle alone does not license the finite row
+01.2380	pAy	mw:122352	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Distinguish the simple stem from a denominative or causative in aya
+01.2385	sTir	mw:255900	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+01.2395	sPal	mw:256804	nonpresent	DP:06.0124 स्फल् सञ्चलने p	6	Lat,Lot,Lan,VidhiLin	06.0124	DP:06.0124,SKD:40832,VCP:47369	-
+01.2427	paMS	mw:113051	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Distinguish the simple stem from a denominative or causative in aya
+01.2435	DIkz	mw:101320	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	VCP:27338	VCP 27338 initiation does not establish the requested desiderative of dih
+01.2440	gavez	mw:64327	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	SKD:10774,VCP:17331	VCP 17331 gaveṣayate has the curādi stem, not gaveṣate
+01.2442	jaNkz	mw:76462	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Middle citation conflicts with the active analysis
+01.2449	mokz	mw:168318	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	10.0256	DP:10.0256,SKD:28136,VCP:38705	Kāśikā 7.4.57 assigns mokṣate to intransitive muc + san. Independent root unproved
+01.2463	daMs	mw:89296	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:10.0194,DP:10.0317	DP 10.0194 senses of showing and biting do not establish destruction
+01.2464	das	mw:91129	nonpresent	DP:04.0110 दस् उपक्षये p	6	Lat,Lot,Lan,VidhiLin	04.0110	DP:04.0110,DP:10.0195,SKD:16137,SKD:16138,SKD:16139,VCP:24618,VCP:24619	-
+01.2496	reL	mw:179371.1	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+02.2003	GrA	mw:70246	nonpresent	DP:01.1075 घ्रा गन्धोपादाने p	6	Lat,Lot,Lan,VidhiLin	01.1075	DP:01.1075,SKD:11892,VCP:18943	-
+02.2006	pi	mw:124606.1	rigvedic	RV:1.153.4#4518584 | RV:1.169.4#4531390 | RV:1.181.5#4533941 | RV:1.181.6#4533961 | RV:1.73.6#4416772 | RV:5.34.9#4451767 | RV:8.12.13#4717637 | RV:9.107.12#4700318 | RV:9.93.3#4687578	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:06.0141,SKD:21410,VCP:31998	-
+02.2009	pI	mw:124606	rigvedic	RV:1.153.4#4518584 | RV:1.169.4#4531390 | RV:1.181.5#4533941 | RV:1.181.6#4533961 | RV:1.73.6#4416772 | RV:5.34.9#4451767 | RV:8.12.13#4717637 | RV:9.107.12#4700318 | RV:9.93.3#4687578	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:04.0036,SKD:21662,VCP:32261	-
+02.2013	u	mw:30001	nonpresent	DP:01.1102 उ शब्दे a	6	Lat,Lot,Lan,VidhiLin	-	DP:01.1102,SKD:4348,VCP:8576	-
+02.2014	DU	mw:101481	nonpresent	DP:05.0010 धू कम्पने a | RV:8.70.11#4737085	6	Lat,Lot,Lan,VidhiLin	-	DP:05.0010,DP:06.0133,DP:09.0020,DP:10.0372,SKD:17908,SKD:17909,SKD:17910,VCP:27384,VCP:27385,VCP:27386	-
+02.2027	DyE	mw:102185	nonpresent	DP:01.1056 ध्यै चिन्तायाम् p	6	Lat,Lot,Lan,VidhiLin	01.1056	DP:01.1056,SKD:18054,VCP:27607	-
+02.2028	gE	mw:66852	nonpresent	DP:01.1065 गै शब्दे p	6	Lat,Lot,Lan,VidhiLin	01.1065	DP:01.1065,SKD:11251,VCP:17977	-
+02.2029	glE	mw:69170	nonpresent	DP:01.1051 ग्लै हर्षक्षये p	6	Lat,Lot,Lan,VidhiLin	01.1051	DP:01.1051,SKD:11667,VCP:18628	-
+02.2036	cit	mw:73474	rigvedic	RV:1.51.7#4396910 | RV:1.71.7#4409564 | RV:2.4.5#4397162 | RV:3.53.23#4439818 | RV:4.23.2#4488807 | RV:7.23.2#4608839 | RV:2.27.11#4411822	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:01.0039,DP:10.0192,SKD:12496,SKD:12497,SKD:12498,VCP:19737,VCP:19738,VCP:19739	-
+03.2000	GrA	mw:70246	nonpresent	DP:01.1075 घ्रा गन्धोपादाने p	6	Lat,Lot,Lan,VidhiLin	01.1075	DP:01.1075,SKD:11892,VCP:18943	-
+03.2001	jYA	mw:80318	nonpresent	DP:09.0043 ज्ञा अवबोधने p	6	Lat,Lot,Lan,VidhiLin	09.0043	DP:01.0923,DP:09.0043,DP:10.0258,SKD:13852,SKD:13853,SKD:13854,VCP:21477,VCP:21478,VCP:21479	-
+03.2002	pA	mw:120944.1	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:01.1074,DP:02.0051,SKD:20914,SKD:20915,VCP:31419,VCP:31420	VCP 31419 and 31420 drinking and protecting do not establish rising again
+03.2003	ci	mw:73362	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:05.0005,DP:10.0124,DP:10.0325,SKD:12461,SKD:12462,SKD:12463,VCP:19697,VCP:19698,VCP:19699	VCP 19697–19699 gathering does not establish the perceptive middle
+04.2000	dA	mw:91425	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:01.1079,DP:02.0054,DP:03.0010,SKD:16160,SKD:16161,SKD:16162,VCP:24644,VCP:24645,VCP:24646	VCP 24644 and 24645 giving do not establish binding
+04.2001	DA	mw:100607	nonpresent	DP:03.0011 धा धारणपोषणयोः pa	6	Lat,Lot,Lan,VidhiLin	-	DP:03.0011,SKD:17745,VCP:27174	-
+04.2002	jyA	mw:80523	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:09.0034,SKD:13871,VCP:21515	VCP 21515 aging does not establish overpowering
+04.2004	SrA	mw:222686	nonpresent	DP:02.0048 श्रा पाके p	2	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin	01.0922	DP:01.0922,DP:02.0048,SKD:36553,VCP:44179,VCP:44180	-
+04.2009	SrE	mw:222686.1	nonpresent	DP:01.1067 श्रै पाके p	6	Lat,Lot,Lan,VidhiLin	01.1067	DP:01.1067,SKD:36706,SKD:36707,VCP:44291	-
+04.2013	naNK	mw:102937.1	nonpresent	DP:01.0143 नङ्ख् गतौ p	6	Lat,Lot,Lan,VidhiLin	-	DP:01.0143	-
+04.2016	mfc	mw:167114	rigvedic	RV:1.147.4#4515046	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-
+04.2019	fYj	mw:38849	rigvedic	RV:1.140.2#4508773	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:01.0201	-
+04.2028	banD	mw:142512	nonpresent	DP:09.0044 बन्ध् बन्धने p	6	Lat,Lot,Lan,VidhiLin	09.0044	DP:09.0044,DP:10.0021,SKD:23964,SKD:23965,VCP:35264,VCP:35265	-
+04.2051	BlAS	mw:153863	ten-categories	DP:01.0959 भ्लाश् दीप्तौ a | VCP:37159	10	-	01.0959	DP:01.0959,VCP:37159	-
+04.2064	duh	mw:94848	nonpresent	DP:02.0004 दुह् प्रपूरणे a	6	Lat,Lot,Lan,VidhiLin	-	DP:01.0839,DP:02.0004,SKD:16764,SKD:16765,VCP:25610,VCP:25611	-
+05.2020	kzuB	mw:60128	nonpresent	DP:04.0154 क्षुभ् सञ्चलने p	5	Lat,Lot,Lan,VidhiLin,Lun	-	DP:01.0854,DP:04.0154,DP:09.0055,SKD:9729,SKD:9730,VCP:16104	-
+06.2010	mfC	mw:167120	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+06.2014	fYj	mw:38849	rigvedic	RV:1.122.13#4493889 | RV:1.141.6#4510377 | RV:1.143.5#4512670 | RV:1.143.7#4512698 | RV:1.37.3#4390834 | RV:1.6.9#4376338 | RV:2.1.8#4394177 | RV:2.2.5#4395970 | RV:5.48.5#4463944 | RV:10.142.2#4362764 | RV:10.76.1#4325390 | RV:3.4.7#4420221 | RV:3.7.8#4420848 | RV:4.26.1#4489758 | RV:3.43.6#4438025	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:01.0201	-
+06.2034	Kad	mw:61228	nonpresent	DP:01.0052 खद् स्थैर्ये p	6	Lat,Lot,Lan,VidhiLin	01.0052	DP:01.0052,SKD:10017,VCP:16372	-
+06.2039	anvfD	mw:8926	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+06.2053	kumb	mw:52471	nonpresent	DP:01.0492 कुम्ब् छादने p	6	Lat,Lot,Lan,VidhiLin	01.0492	DP:01.0492,DP:10.0157,SKD:8093,VCP:14078	-
+06.2057	jur	mw:80005	nonpresent	DP:04.0051 जूर् हिंसावयोहान्योः a	6	Lat,Lot,Lan,VidhiLin	04.0051	-	-
+06.2063	daMS	mw:89231	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.1144	DP:01.1144,DP:10.0193,DP:10.0295,SKD:15970,SKD:16086,SKD:16087,VCP:24377,VCP:24511,VCP:24512	VCP 24377 active or 24512 curādi middle, neither tudādi middle
+06.2065	muz	mw:165859	nonpresent	DP:09.0066 मुष् स्तेये p	6	Lat,Lot,Lan,VidhiLin	09.0066	DP:01.0796,DP:09.0066,SKD:27645,SKD:27646,SKD:27647,VCP:38431,VCP:38432	-
+07.2001	fYj	mw:38849	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:01.0201	DCS 156148 tags ṛñjate singular. Do not reuse the same token for infixed plural
+07.2002	ard	mw:16095	nonpresent	DP:01.0057 अर्द् गतौ याचने च p	6	Lat,Lot,Lan,VidhiLin	-	DP:01.0057,DP:10.0365,SKD:2233,SKD:2234,SKD:2235,VCP:4467,VCP:4468,VCP:4469	-
+08.2001	olaRq	mw:40721	nonpresent	VCP:10974	6	Lat,Lot,Lan,VidhiLin	10.0014	DP:10.0014,SKD:5661,VCP:10974	-
+09.2001	ji	mw:79180	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:01.0642,DP:01.1096,DP:10.0324,SKD:13620,VCP:21199	Tattvabodhini 6.1.16 jinAti is active. Check jyA versus ji and the sense
+09.2025	Cid	mw:75907	nonpresent	DP:07.0003 छिद् द्वैधीकरणे a	6	Lat,Lot,Lan,VidhiLin	-	DP:07.0003,SKD:12989,SKD:13028,VCP:20341,VCP:20394	-
+09.2033	dam	mw:90246	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:04.0100,SKD:15974,VCP:24381	VCP 24381 dāmyati is divādi active. RV 1.174.2 does not license dam Leṭ
+09.2035	inv	mw:29294	nonpresent	DP:01.0670 इन्व् व्याप्तौ p	6	Lat,Lot,Lan,VidhiLin	-	DP:01.0670,SKD:4237,VCP:8339,VCP:8400	-
+10.2009	aNK	mw:1491	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	A participle alone does not license the finite row
+10.2043	sPaw	mw:256740	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	10.0129	SKD:40817,SKD:40818,VCP:47358	VCP 47358 sphaṭati is bhvādi, not the requested curādi
+10.2048	cuRW	mw:74567	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+10.2064	kruq	mw:58229	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	DP:06.0128,VCP:15589	VCP 15589 kruḍati is tudādi. No verified curādi stem
+10.2128	Gol	mw:70217	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	Need a Sanskrit finite citation for this class and sense
+10.2130	mal	mw:158634	open	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.0566	DP:01.0566,SKD:26429,VCP:37774	VCP 37774 malate is bhvādi middle, not curādi active

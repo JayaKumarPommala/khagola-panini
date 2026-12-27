@@ -70,7 +70,7 @@ def check(src,wdp,vcp,skd,gretil,out):
     kv = json.loads((src/'kashika.txt').read_text(encoding='utf8'))
     west = {r.get('wsid'):r.text for r in ElementTree.parse(wdp).iter('root')}
     texts = {'VCP':dictionary(vcp),'SKD':dictionary(skd)}
-    data = profiles()
+    data = profiles(run50=True)
     for name,witness in [('gopathabrAhmaNa','(GBr_2,6.14vv) sarvebhyo bhūtebhyo chandate'),
                          ('bhAgavatapurANa','śvalāṅgulenātititarti sindhum // BhP_06.09.022'),
                          ('manusmRti','nāsphoṭayen na ca kṣveḍen'),
@@ -117,7 +117,7 @@ def check(src,wdp,vcp,skd,gretil,out):
             raise ValueError(c)
         added[c] = ('isolated',ref,part+end,'-','-')
     verses = defaultdict(set)
-    for (c,v,la,i),rows in index().items():
+    for (c,v,la,i),rows in index(run50=True).items():
         if c not in pending:
             continue
         for r in rows:

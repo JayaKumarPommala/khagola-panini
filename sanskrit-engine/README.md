@@ -575,3 +575,36 @@ call identifies indexed readings from the two pādas and retrieves their
 witnessed accents. Unknown or conflicting passages return an empty tuple.
 See the [Run 20 validation report](docs/DERIVATION_COORDINATOR_050.md)
 for assumptions, unresolved cases and reproduction commands.
+
+### Run 21 · 0.51.0 · Classical paradigms and Vedic readings
+
+Use `lakara_paradigm` for all ten classical categories. Each cell retains
+its typed request and source. A missing voice selects both kartari voices
+or the middle for nonagentive requests. Bhāve is third singular only.
+The default preserves the native evidence boundary. The optional
+`model_thematic=True` extrapolates the present system from a cited thematic
+third singular and marks those cells separately.
+
+```python
+from sanskrit_engine import (LexicalTinanta, RootRef, lakara_paradigm,
+                             let_paradigm, derive_vedic_passage)
+
+q = LexicalTinanta(RootRef('04.2051'), 'Lat', 'Prathama', 'Eka', 'Atmanepada')
+grid = lakara_paradigm(q)
+assert len(grid) == 90
+assert grid['Atmanepada', 'Lat', 'Prathama', 'Eka'].derivations[0].output == 'bhlāśyate'
+
+q = LexicalTinanta(RootRef('08.0010'), 'Let', 'Prathama', 'Eka', None,
+                   prayoga='Karmani', chandasi=True, let_stem='Lat')
+assert len(let_paradigm(q)) == 9
+
+q = LexicalTinanta(RootRef('01.1159'), 'Lat', 'Prathama', 'Eka',
+                   'Parasmaipada', chandasi=True, svaras=True)
+result = derive_vedic_passage(q, previous='yat eṣām pṛṣatīḥ rathe',
+                              before='praṣTiḥ', after='rohitaḥ')
+assert result.source == 'padapatha'
+```
+
+An unknown passage falls back to grammatical prediction when available.
+Use `derive_vedic_clause` to bypass retrieval. See the [validation report](docs/DERIVATION_COORDINATOR_051.md)
+and [81 source decisions](docs/SUPPLEMENT_051.tsv) for limits.

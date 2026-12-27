@@ -79,6 +79,9 @@ PERFECT_ALIASES = {'03.2018':'01.0039','03.2023':'06.0008'}
 
 def system_bases(p,v,system):
     bases = {}
+    from .vedic_051 import SUBJ as new
+    if (p.code,v,system) in new:
+        bases['vedic51'] = new[p.code,v,system]
     from .vedic_050 import SUBJ
     if (p.code,v,system) in SUBJ:
         bases['vedic50'] = SUBJ[p.code,v,system]
@@ -112,6 +115,11 @@ def candidates(q, system):
         match = resolve(replace(q, chandasi=p.code=='02.2018', svaras=False),p)
         if match:
             yield 'ordinary', match
+        from .vedic_051 import JOINS as new
+        pair = new.get((p.code,v,q.lakara,i))
+        if pair:
+            part,end = pair
+            yield 'junction51',(v,Pattern('RV junction',(end,)*9,'000000000'),('!'+part,))
         from .vedic_050 import JOINS
         pair = JOINS.get((p.code,v,q.lakara,i))
         if pair:
@@ -139,7 +147,7 @@ class Reading:
 
 
 @lru_cache(maxsize=4)
-def index(*, legacy=False, run48=False, run49=False):
+def index(*, legacy=False, run48=False, run49=False, run50=False):
     groups = defaultdict(list)
     paths = ['rigveda_047.tsv']
     if not legacy:
@@ -148,6 +156,8 @@ def index(*, legacy=False, run48=False, run49=False):
             paths.append('rigveda_049.tsv')
             if not run49:
                 paths.append('rigveda_050.tsv')
+                if not run50:
+                    paths.append('rigveda_051.tsv')
     for name in paths:
         with files('sanskrit_engine').joinpath('data',name).open(encoding='utf8') as stream:
             for c,v,la,i,system,key,marks,verse,token in csv.reader(stream,delimiter='\t'):
@@ -254,10 +264,17 @@ def let_variants(q, *, base=None, accent=None, context=None,
     if not isinstance(q,LexicalTinanta):
         raise ValueError('finite request required')
     compile_request(q)
-    if (q.lakara!='Let' or not q.chandasi or q.prayoga!='Kartari'
-            or q.pada not in (P,A) or q.skip_at_agama or q.root.sanadi
+    if (q.lakara!='Let' or not q.chandasi
+            or q.pada not in (P,A) or q.skip_at_agama or (q.root.sanadi and base is None)
             or q.root.gatis or q.root.artha):
-        raise ValueError('specify Vedic kartari Leṭ with voice')
+        raise ValueError('specify Vedic Leṭ with voice and document any sanādi base')
+    if q.prayoga!='Kartari':
+        from .gana_045 import karma
+        kind = karma(q.root.code)
+        if (q.pada!=A or q.root.sanadi or
+                (q.prayoga=='Karmani' and kind not in ('sakarmaka','dvikarmaka')) or
+                (q.prayoga=='Bhave' and (kind!='akarmaka' or (q.person,q.number)!=(PE[0],NU[0])))):
+            raise ValueError('unlicensed nonagentive Leṭ request')
     if q.root.prefixes:
         from .families_050 import PREFIXES,junction
         if q.root.code in PREFIXES:
@@ -277,7 +294,20 @@ def let_variants(q, *, base=None, accent=None, context=None,
     v = 'p' if q.pada==P else 'a'
     system = q.let_stem
     i = PE.index(q.person)*3+NU.index(q.number)
-    if base is None:
+    if base is None and q.prayoga!='Kartari':
+        # Recover yak before mode-vowel substitution. Ordinary kartari
+        # subjunctive bases are not transferable to these prayogas.
+        if system!='Lat':
+            return ()
+        bare = replace(q,root=replace(q.root,prefixes=()),lakara='Lat',
+                       let_stem=None,chandasi=False,svaras=False)
+        selected = resolve(bare,p)
+        if not selected:
+            return ()
+        _,pat,ops = selected
+        op,_ = pat.split(ops,i)
+        bases = {(stem(p.base,p.gana,op),True):'yak 3.1.67'}
+    elif base is None:
         from .vedic_048 import modeled_base
         result = modeled_base(p,v,system)
         bases = {result[:2]:result[2]} if result else {}
@@ -347,7 +377,7 @@ def let_paradigm(q, *, bases=None, **options):
         raise ValueError('Vedic Leṭ request required')
     compile_request(q)
     systems = (q.let_stem,) if q.let_stem else ('Lat','Lun','Lit')
-    voices = (q.pada,) if q.pada else (P,A)
+    voices = (q.pada,) if q.pada else ((P,A) if q.prayoga=='Kartari' else (A,))
     sources = {} if bases is None else dict(bases)
     if any(key not in {(v,s) for v in voices for s in systems} or not isinstance(value,LetBase)
            for key,value in sources.items()):
@@ -357,4 +387,5 @@ def let_paradigm(q, *, bases=None, **options):
     return {(v,s,person,number):let_variants(
                 replace(q,pada=v,let_stem=s,person=person,number=number),
                 base=sources.get((v,s)),**options)
-            for v in voices for s in systems for person in PE for number in NU}
+            for v in voices for s in systems for person in PE for number in NU
+            if q.prayoga!='Bhave' or (person,number)==(PE[0],NU[0])}

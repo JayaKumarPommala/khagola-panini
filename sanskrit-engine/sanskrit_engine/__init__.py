@@ -92,3 +92,6 @@ __all__ += ["ClauseContext","derive_vedic_clause","review_vedic_accent","AccentR
 from .concordance_050 import match_vedic_context
 from .families_050 import alternatives, derive_alternative
 __all__ += ["match_vedic_context","alternatives","derive_alternative"]
+
+from .paradigms_051 import ParadigmCell, lakara_paradigm, derive_vedic_passage
+__all__ += ['ParadigmCell', 'lakara_paradigm', 'derive_vedic_passage']
