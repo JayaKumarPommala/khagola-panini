@@ -1,0 +1,110 @@
+{
+  "AshirLin": {
+    "accented_correct": 0,
+    "deaccented_correct": 1,
+    "deaccented_gold": 2,
+    "exact": 1,
+    "placement_errors": 0,
+    "retention_errors": 1,
+    "scored": 2
+  },
+  "Lan": {
+    "accented_correct": 262,
+    "deaccented_correct": 435,
+    "deaccented_gold": 438,
+    "exact": 697,
+    "no_context": 1,
+    "placement_errors": 0,
+    "retention_errors": 28,
+    "scored": 725
+  },
+  "Lat": {
+    "accented_correct": 1143,
+    "deaccented_correct": 2272,
+    "deaccented_gold": 2299,
+    "exact": 3415,
+    "no_context": 5,
+    "placement_errors": 5,
+    "retention_errors": 149,
+    "scored": 3569
+  },
+  "Let": {
+    "accented_correct": 276,
+    "deaccented_correct": 326,
+    "deaccented_gold": 334,
+    "exact": 602,
+    "no_context": 1,
+    "placement_errors": 1,
+    "retention_errors": 36,
+    "scored": 639
+  },
+  "Lit": {
+    "accented_correct": 228,
+    "deaccented_correct": 377,
+    "deaccented_gold": 379,
+    "exact": 605,
+    "no_context": 12,
+    "placement_errors": 1,
+    "retention_errors": 36,
+    "scored": 642
+  },
+  "Lot": {
+    "accented_correct": 576,
+    "deaccented_correct": 2484,
+    "deaccented_gold": 2500,
+    "exact": 3060,
+    "no_context": 5,
+    "placement_errors": 0,
+    "retention_errors": 72,
+    "scored": 3132
+  },
+  "Lrt": {
+    "accented_correct": 1,
+    "deaccented_correct": 4,
+    "deaccented_gold": 4,
+    "exact": 5,
+    "placement_errors": 0,
+    "retention_errors": 1,
+    "scored": 6
+  },
+  "Lun": {
+    "accented_correct": 81,
+    "deaccented_correct": 135,
+    "deaccented_gold": 137,
+    "exact": 216,
+    "placement_errors": 0,
+    "retention_errors": 8,
+    "scored": 224
+  },
+  "VidhiLin": {
+    "accented_correct": 104,
+    "deaccented_correct": 269,
+    "deaccented_gold": 272,
+    "exact": 373,
+    "placement_errors": 1,
+    "retention_errors": 8,
+    "scored": 382
+  },
+  "all": {
+    "accented_correct": 2671,
+    "deaccented_correct": 6303,
+    "deaccented_gold": 6365,
+    "exact": 8974,
+    "no_context": 24,
+    "placement_errors": 8,
+    "retention_errors": 339,
+    "scored": 9321
+  },
+  "concordance": {
+    "baseline_matched": 411,
+    "matched": 9321
+  },
+  "native_witness_comparisons": {
+    "baseline": 411
+  },
+  "transitions": {
+    "fixed": 64,
+    "stable": 8910,
+    "still_wrong": 347
+  }
+}

@@ -106,7 +106,7 @@ def check(directory,xml,dcs,pada,swara,mw,out):
             if link:
                 num = link[1]
                 article = items.get(num,'')
-            full = 0 if 'review-049' in p.flags else sum(bool(p.padas(la)) for la in LAS)
+            full = 0 if 'review-050' in p.flags or 'review-049' in p.flags else sum(bool(p.padas(la)) for la in LAS)
             ref = '-'
             if c in accepted:
                 status = 'ten-categories' if full==10 else 'partial'

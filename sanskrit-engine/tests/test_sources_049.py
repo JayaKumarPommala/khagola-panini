@@ -63,7 +63,7 @@ class Run19(TestCase):
             self.assertFalse(derive_prakriya(replace(q,chandasi=False)).completed)
 
     def test_verse_branch(self):
-        self.assertEqual(sum(map(len,index().values())),9356)
+        self.assertEqual(sum(map(len,index(run49=True).values())),9356)
         for c,la,i,verse,word in [('01.2299','Lat',3,'1.132.4','yotsi'),
                        ('03.2017','Lat',1,'8.12.24','viviktaḥ'),('03.2021','Lot',0,'7.40.2','dideṣṭu'),
                        ('03.2018','Let',0,'1.43.3','ciketati'),('03.2023','Let',0,'10.32.1','jujoṣati')]:

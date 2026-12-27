@@ -1,0 +1,134 @@
+code	base	source	decision	anchor	witness	recipe	preverbs	categories	missing	alternate	alternate_source	alternate_present	note	open_question
+01.2000	DA	mw:100607	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	03.0011	VCP:27174	daDAti	-	RV 1.169.3 dadhati also parses as 03.0011 plural. Need independent class 1 evidence
+01.2002	hA	mw:262507	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	03.0009	VCP:47986	jahAti	-	RV 4.18.11 jahati also parses as 03.0009 plural. WDP 25.8 is class 3
+01.2005	pi	mw:124606.1	rigvedic	RV:1.164.28	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Shared pyā witness. Cannot distinguish pi from pī	-
+01.2007	anUnnI	mw:7739	ten-categories	KV:14080	anUnnayati	01.1049	anu+ud	10	-	-	-	-	-	-
+01.2012	pI	mw:124606	rigvedic	RV:1.164.28	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Shared pyā witness. Cannot distinguish pi from pī	-
+01.2029	saMSyE	mw:226665	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+01.2050	wOk	mw:81299	ten-categories	VCP:21820	QOkate	01.0103	-	10	-	-	-	-	-	-
+01.2088	carG	mw:72400	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Need a Sanskrit finite citation for this class and sense
+01.2095	jarc	mw:77741	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Tudadi reading or variant does not establish Bhvadi. Compare FVCP 21638, 21639, 20761
+01.2096	Jarc	mw:81017	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Tudadi reading or variant does not establish Bhvadi. Compare FVCP 21638, 21639, 20761
+01.2098	Kac	mw:60863	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	09.0067	WDP:31.59	KacYAti	-	A participle alone does not license the finite row
+01.2112	jarC	mw:77742	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+01.2113	JarC	mw:81017.1	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Tudadi reading or variant does not establish Bhvadi. Compare FVCP 21638, 21639, 20761
+01.2131	IYj	mw:29717.1	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.0207	VCP:8497	Ijate	-	FSKD 4283 has IYjate. Need the requested active Ijati
+01.2142	oj	mw:40621	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Distinguish the simple stem from a denominative or causative in aya
+01.2143	pUj	mw:127377	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	10.0144	VCP:32876	pUjayati	-	Distinguish the simple stem from a denominative or causative in aya
+01.2155	Svaj	mw:224191	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	WDP 6.7 reads Saci. Reconcile the variant with Svaj
+01.2159	vIj	mw:203453	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	FSKD 33585 vIjate in the motion gloss does not settle fanning
+01.2160	jarJ	mw:77746	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Tudadi reading or variant does not establish Bhvadi. Compare FVCP 21638, 21639, 20761
+01.2204	kzviq	mw:60633	partial	WDP:23.9	kzveqet	~kzveq	-	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Manu 4.64 kṣveḍet, active sound sense. VCP 16231 middle has a different gloss	-
+01.2213	req	mw:179371	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+01.2222	vrIq	mw:210765	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	04.0021	WDP:26.18	vrIqyati	-	The WDP link points to a different stem, class or sense
+01.2229	JaR	mw:80982	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Need a Sanskrit finite citation for this class and sense
+01.2231	lER	mw:183225	ten-categories	DP:01.0527	pERati	01.0527	-	10	-	-	-	-	-	-
+01.2237	kft	mw:54777	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	06.0171	VCP:14641	kfntati	-	Need a Sanskrit finite citation for this class and sense
+01.2254	Cad	mw:75556	rigvedic	GBr:2.6.14vv+RV:10.27.8	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	GBr 2.6.14vv chandate. RV 10.27.8 explicitly uses the derived chanday stem	-
+01.2257	Cand	mw:75556.1	rigvedic	GBr:2.6.14vv+RV:10.27.8	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Same witnesses as Cad. Spelling and sense remain conditional	-
+01.2258	Cfd	mw:76102	partial	VCP:20389	Cardati	~Card	-	4	Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	-
+01.2284	tund	mw:85892	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	The WDP link points to a different stem, class or sense
+01.2287	banD	mw:142512	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	09.0044	VCP:35264	baDnAti	-	The WDP link points to a different stem, class or sense
+01.2301	jan	mw:76735	rigvedic	RV:1.81.5,10.7.5,7.32.23	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	-
+01.2313	kzap	mw:58968	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Distinguish the simple stem from a denominative or causative in aya
+01.2315	lip	mw:182615	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	06.0169	VCP:40126	limpati	-	The WDP link points to a different stem, class or sense
+01.2320	tfp	mw:86723	ten-categories	VCP:23287	tarpati	+tarp	-	10	-	-	-	-	-	-
+01.2329	cIb	mw:74452	ten-categories	VCP:19988	cIvati	01.1021	-	10	-	-	-	-	-	-
+01.2330	cumb	mw:74627	ten-categories	VCP:20028	cumbati	01.0495	-	10	-	-	-	-	-	-
+01.2332	Gamb	mw:69591	ten-categories	VCP:18743	Gambati	+Gamb	-	10	-	-	-	-	Select VCP 18743 active. The competing middle is not inferred	-
+01.2352	damB	mw:90227.1	rigvedic	RV:10.165.3,6.28.3,7.32.12	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	-
+01.2375	qam	mw:81340	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	A participle alone does not license the finite row
+01.2380	pAy	mw:122352	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Distinguish the simple stem from a denominative or causative in aya
+01.2385	sTir	mw:255900	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Nirukta 9.11 sthirater is metalinguistic. No independently inflected witness	Need a Sanskrit finite citation for this class and sense
+01.2395	sPal	mw:256804	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	06.0124	VCP:47369	sPalati	-	FVCP 47369 explicitly gives Tudadi
+01.2427	paMS	mw:113051	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Distinguish the simple stem from a denominative or causative in aya
+01.2435	DIkz	mw:101320	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	FVCP 27318 gives a short i and a different sense
+01.2440	gavez	mw:64327	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	KalRs 1.21 in GRETIL reads avekṣamāṇam. No gaveṣate in this edition	Need a Sanskrit finite citation for this class and sense
+01.2442	jaNkz	mw:76462	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Middle citation conflicts with the active analysis
+01.2449	mokz	mw:168318	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	10.0256	DP:10.0256	mokzayati	-	Balamanorama 7.4.57 treats mokzate under reduplication loss. Check the desiderative
+01.2461	cakAs	mw:70306	isolated	FSKD:7739	cakASete	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Mahābhārata dual only, class analysis uncertain	-
+01.2463	daMs	mw:89296	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Need a Sanskrit finite citation for this class and sense
+01.2464	das	mw:91129	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	04.0110	VCP:24618	dasyati	-	Separate class 1 and class 4 presents before deriving dasati
+01.2492	saMvah	mw:226125	ten-categories	FVCP:13628	saMvavAhatuH	01.1159	sam	10	-	-	-	-	VCP quotes a different perfect dual. Model uses the DP vah perfect	-
+01.2496	reL	mw:179371.1	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Variant spelling or cross-reference needs a class-specific Sanskrit witness
+02.2002	gA	mw:64493	isolated	FSKD:10445	gAti	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	-
+02.2003	GrA	mw:70246	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.1075	KV:73078	jiGrati	-	FVCP 18949 is a nominal homograph. Compare the class 1 reading in FVCP 18943
+02.2006	pi	mw:124606.1	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Resolve pi versus pI before assigning payate or the participle piyAna
+02.2007	anvatI	mw:8735	ten-categories	KV:61077	anvatyeti	02.0040	anu+ati	10	-	-	-	-	-	-
+02.2008	atI	mw:3316	ten-categories	KV:61077	atyeti	02.0040	ati	10	-	-	-	-	-	-
+02.2009	pI	mw:124606	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Resolve pi versus pI before assigning payate or the participle piyAna
+02.2013	u	mw:30001	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	RV 10.86.7 uve is ADV in DCS 4328760. No verified finite parse	Identify the exact Vedic mood, lexical ID and token before selecting a stem
+02.2014	DU	mw:101481	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	The WDP link points to a different stem, class or sense
+02.2020	dF	mw:95496	rigvedic	RV:1.110.9,10.120.6,10.69.3,4.16.8,5.39.3,6.33.3,8.24.4,8.32.5,8.33.3,8.6.23,9.68.7,9.74.7	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	DCS present darṣi and aorist subjunctives. MW also analyses darṣi as subjunctive	-
+02.2021	anUde	mw:7725	ten-categories	KV:61089	anUdEti	02.0040	anu+ud+A	10	-	-	-	-	-	-
+02.2022	anvave	mw:8797	ten-categories	KV:61089	anvavEti	02.0040	anu+ava	10	-	-	-	-	-	-
+02.2023	anve	mw:8927	ten-categories	KV:61089	anvEti	02.0040	anu+A	10	-	-	-	-	-	-
+02.2026	DrE	mw:102395	isolated	FVCP:16916	DrAti	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	-
+02.2027	DyE	mw:102185	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.1056	DP:01.1056	DyAyati	-	Need a Sanskrit finite citation for this class and sense
+02.2028	gE	mw:66852	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.1065	DP:01.1065	gAyati	-	The WDP link points to a different stem, class or sense
+02.2029	glE	mw:69170	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.1051	DP:01.1051	glAyati	-	Need a Sanskrit finite citation for this class and sense
+02.2036	cit	mw:73474	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Separate passive or derived readings from a lexical middle
+02.2037	fD	mw:38930	rigvedic	RV:6.2.4	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Shared aorist subjunctive ṛdhat. Present class undetermined	-
+03.2000	GrA	mw:70246	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.1075	KV:73078	jiGrati	-	FSKD 11892 gives class 1 jiGrati. Reduplication alone cannot establish class 3
+03.2001	jYA	mw:80318	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	09.0043	DP:09.0043	jAnAti	-	Verify a reduplicated present independently of a perfect or isolated imperative
+03.2002	pA	mw:120944.1	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Verify a reduplicated present independently of a perfect or isolated imperative
+03.2003	ci	mw:73362	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	The WDP link points to a different stem, class or sense
+03.2004	pi	mw:124606.1	rigvedic	RV:1.152.6,1.153.4,1.169.4,1.181.5,1.181.6,1.73.6,1.77.5,10.133.7,3.57.6,5.34.9,6.17.3,6.35.4,7.65.2,8.1.19,9.6.7	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Shared pyā witness. Cannot distinguish pi from pī	-
+03.2007	DI	mw:101254	rigvedic	RV:5.33.1	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	-
+03.2008	pI	mw:124606	rigvedic	RV:1.152.6,1.153.4,1.169.4,1.181.5,1.181.6,1.73.6,1.77.5,10.133.7,3.57.6,5.34.9,6.17.3,6.35.4,7.65.2,8.1.19,9.6.7	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Shared pyā witness. Cannot distinguish pi from pī	-
+03.2010	anvf	mw:8923	ten-categories	KV:61077	anviyarti	03.0017	anu	10	-	-	-	-	-	-
+03.2011	kf	mw:54683	rigvedic	RV:8.45.18	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Perfect optative only. No separate present or proof of praise sense	-
+03.2012	tF	mw:86817	rigvedic	RV:5.15.3,5.45.11,5.77.4,6.63.2,8.96.2	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	BhP 6.9.22 has ati-titarti. Only the shared DCS tur perfect subjunctive is enabled	-
+03.2020	gam	mw:63409	rigvedic	RV:1.104.2,1.116.25,1.58.9,1.60.5,1.61.16,1.62.13,1.63.9,1.64.15,5.33.5,6.50.10,6.50.8,8.80.10,9.93.5	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Perfect optative only. Does not establish jaganti	-
+04.2000	dA	mw:91425	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Need a Sanskrit finite citation for this class and sense
+04.2001	DA	mw:100607	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Identify the exact Vedic mood, lexical ID and token before selecting a stem
+04.2002	jyA	mw:80523	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Separate passive or derived readings from a lexical middle
+04.2004	SrA	mw:222686	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.0922	DP:01.0922	SrAti	-	The WDP link points to a different stem, class or sense
+04.2009	SrE	mw:222686.1	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.1067	VCP:44291	SrAyati	-	The WDP link points to a different stem, class or sense
+04.2013	naNK	mw:102937.1	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	The WDP link points to a different stem, class or sense
+04.2016	mfc	mw:167114	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Need a Sanskrit finite citation for this class and sense
+04.2019	fYj	mw:38849	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Separate the nasal infix from a lexical nasal in the root
+04.2028	banD	mw:142512	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	09.0044	VCP:35264	baDnAti	-	Separate passive or derived readings from a lexical middle
+04.2051	BlAS	mw:153863	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.0959	DP:01.0959	BlASate	-	The WDP link points to a different stem, class or sense
+04.2059	pis	mw:124600	isolated	FSKD:10445	pisyati	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	-
+04.2063	dfMh	mw:95068	rigvedic	RV:8.80.7	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	DCS dṛh. Middle imperative dṛhyasva only	-
+04.2064	duh	mw:94848	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Separate passive or derived readings from a lexical middle
+05.2020	kzuB	mw:60128	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Identify the exact Vedic mood, lexical ID and token before selecting a stem
+05.2028	anvaS	mw:8802	ten-categories	KV:61077	anvaSnute	05.0020	anu	10	-	-	-	-	-	-
+06.2010	mfC	mw:167120	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Need a Sanskrit finite citation for this class and sense
+06.2014	fYj	mw:38849	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Separate the nasal infix from a lexical nasal in the root
+06.2022	cuRw	mw:74558.01	ten-categories	VCP:20014	cuwati	06.0104	-	10	-	-	-	-	-	-
+06.2025	cuRq	mw:74558.02	ten-categories	VCP:20014	cuwati	06.0104	-	10	-	-	-	-	-	-
+06.2034	Kad	mw:61228	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.0052	DP:01.0052	Kadati	-	The WDP link points to a different stem, class or sense
+06.2039	anvfD	mw:8926	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Verify prefix scope, stem junction and augment site against a finite witness
+06.2040	fD	mw:38930	rigvedic	RV:6.2.4	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Shared aorist subjunctive ṛdhat. Present class undetermined	-
+06.2041	mfD	mw:167410	rigvedic	RV:6.23.9,7.32.5,8.81.4	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	-
+06.2042	cup	mw:74616	ten-categories	VCP:20377	Cupati	06.0154	-	10	-	-	-	-	-	-
+06.2053	kumb	mw:52471	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.0492	VCP:14078	kumbati	-	Need a Sanskrit finite citation for this class and sense
+06.2057	jur	mw:80005	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	04.0051	DP:04.0051	jUryate	-	The WDP link points to a different stem, class or sense
+06.2058	tur	mw:85972	rigvedic	RV:5.15.3,5.45.11,5.70.3,5.77.4,5.9.6,6.4.5,6.63.2,8.96.2	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Active evidence only. The middle remains unverified	-
+06.2063	daMS	mw:89231	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.1144	KV:64025	daSati	-	Active citation does not independently establish the requested middle
+06.2065	muz	mw:165859	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	09.0066	DP:09.0066	muzRAti	-	The WDP link points to a different stem, class or sense
+07.2001	fYj	mw:38849	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	DCS tags ṛñjate singular under ṛj. MW requests plural. Number unresolved	Separate the nasal infix from a lexical nasal in the root
+07.2002	ard	mw:16095	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Need a Sanskrit finite citation for this class and sense
+08.2001	olaRq	mw:40721	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	10.0014	VCP:10974	olaRqayati	-	FSKD 5661 gives olaRqayati and olaRqati. Neither establishes a class 8 u stem
+09.2001	ji	mw:79180	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Tattvabodhini 6.1.16 jinAti is active. Check jyA versus ji and the sense
+09.2020	hew	mw:263975.1	ten-categories	DP:09.0069	heWRAti	09.0069	-	10	-	-	-	-	-	-
+09.2021	heQ	mw:263989	ten-categories	WDP:31.60	heWRAti	09.0069	-	10	-	-	-	-	-	-
+09.2025	Cid	mw:75907	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	Divyāvadāna 270 reads cchindāmi. No support for a class 9 middle here	Active citation does not independently establish the requested middle
+09.2033	dam	mw:90246	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	RV 1.174.2 DCS 4532815 gives dan injunctive, not dam Leṭ	Identify the exact Vedic mood, lexical ID and token before selecting a stem
+09.2035	inv	mw:29294	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Identify the exact Vedic mood, lexical ID and token before selecting a stem
+09.2036	uz	mw:37688	rigvedic	RV:9.97.39	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	-
+10.2009	aNK	mw:1491	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	A participle alone does not license the finite row
+10.2024	oj	mw:40621	ten-categories	VCP:10948	ojayati	+ojay	-	10	-	-	-	-	-	-
+10.2043	sPaw	mw:256740	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	10.0129	WDP:32.90	sPiwwayati	-	The WDP link points to a different stem, class or sense
+10.2048	cuRW	mw:74567	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Need a Sanskrit finite citation for this class and sense
+10.2064	kruq	mw:58229	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	FVCP 16249 kroqayati does not verify the cited krUdayati
+10.2065	kUq	mw:53917	rigvedic	RV:8.26.10	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	RV 8.26.10 ḻ in both padapāṭhas, DCS normalizes to ḍ	-
+10.2094	gUrD	mw:66407	rigvedic	RV:8.19.1	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	-
+10.2097	jan	mw:76735	rigvedic	RV:10.123.7	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	RV 10.123.7 janata is augmentless imperfect in DCS. Causative excluded	-
+10.2108	cIb	mw:74452	ten-categories	VCP:19989	cIvayati	+cIvay	-	10	-	-	-	-	-	-
+10.2121	cUr	mw:74798	ten-categories	DP:10.0001	corayati	10.0001	-	10	-	-	-	-	-	-
+10.2122	Gar	mw:69592	ten-categories	VCP:18844	GArayati	10.0152	-	10	-	-	-	-	-	-
+10.2128	Gol	mw:70217	open	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	-	-	-	-	Need a Sanskrit finite citation for this class and sense
+10.2130	mal	mw:158634	alternate-only	-	-	-	-	0	Lat,Lot,Lan,VidhiLin,Lrt,Lrn,Lut,AshirLin,Lit,Lun	01.0566	VCP:37774	malate	-	Distinguish the simple stem from a denominative or causative in aya

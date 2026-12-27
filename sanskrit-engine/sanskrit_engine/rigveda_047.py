@@ -79,6 +79,9 @@ PERFECT_ALIASES = {'03.2018':'01.0039','03.2023':'06.0008'}
 
 def system_bases(p,v,system):
     bases = {}
+    from .vedic_050 import SUBJ
+    if (p.code,v,system) in SUBJ:
+        bases['vedic50'] = SUBJ[p.code,v,system]
     from .vedic_048 import SUBJUNCTIVE
     if system=='Lat' and p.code in SUBJUNCTIVE and v=='p':
         bases['alternate'] = (SUBJUNCTIVE[p.code][1],False)
@@ -109,6 +112,12 @@ def candidates(q, system):
         match = resolve(replace(q, chandasi=p.code=='02.2018', svaras=False),p)
         if match:
             yield 'ordinary', match
+        from .vedic_050 import JOINS
+        pair = JOINS.get((p.code,v,q.lakara,i))
+        if pair:
+            part,end = pair
+            name = 'RV augmentless' if q.lakara=='Lan' and p.code in ('09.2036','10.2097') else 'RV junction'
+            yield 'junction50',(v,Pattern(name,(end,)*9,'000000000'),('!'+part,))
         if q.lakara in PRESENT:
             result = present(p.code,v,q.lakara,i)
             if result:
@@ -129,14 +138,16 @@ class Reading:
     token: str
 
 
-@lru_cache(maxsize=3)
-def index(*, legacy=False, run48=False):
+@lru_cache(maxsize=4)
+def index(*, legacy=False, run48=False, run49=False):
     groups = defaultdict(list)
     paths = ['rigveda_047.tsv']
     if not legacy:
         paths.append('rigveda_048.tsv')
         if not run48:
             paths.append('rigveda_049.tsv')
+            if not run49:
+                paths.append('rigveda_050.tsv')
     for name in paths:
         with files('sanskrit_engine').joinpath('data',name).open(encoding='utf8') as stream:
             for c,v,la,i,system,key,marks,verse,token in csv.reader(stream,delimiter='\t'):
@@ -191,6 +202,9 @@ def accented(d, marks, source, rule='6.1.158'):
     text = render(seq,'devanagari')
     for i,m in reversed(tuple(zip(positions,marks))):
         j = len(render(seq[:i+1],'devanagari'))
+        # A final visarga belongs to the same written syllable as its vowel.
+        if text[j:j+1]=='ः':
+            j += 1
         text = text[:j]+signs[m]+text[j:]
     state = State(seq)
     toned = replace(state,tones=tuple(enumerate(names[m] for m in marks)))
@@ -240,10 +254,25 @@ def let_variants(q, *, base=None, accent=None, context=None,
     if not isinstance(q,LexicalTinanta):
         raise ValueError('finite request required')
     compile_request(q)
-    if (q.lakara!='Let' or not q.let_stem or not q.chandasi or q.prayoga!='Kartari'
-            or q.pada not in (P,A) or q.skip_at_agama or q.root.prefixes or q.root.sanadi
+    if (q.lakara!='Let' or not q.chandasi or q.prayoga!='Kartari'
+            or q.pada not in (P,A) or q.skip_at_agama or q.root.sanadi
             or q.root.gatis or q.root.artha):
-        raise ValueError('specify a bare Vedic Leṭ request with voice and stem system')
+        raise ValueError('specify Vedic kartari Leṭ with voice')
+    if q.root.prefixes:
+        from .families_050 import PREFIXES,junction
+        if q.root.code in PREFIXES:
+            raise ValueError('already prefixed lexical entry')
+        for prefix in q.root.prefixes:
+            if prefix=='ud':
+                raise ValueError('ud requires a reviewed junction')
+            junction(prefix,'a')
+    if not q.let_stem:
+        if base is not None:
+            raise ValueError('specify a system for an explicit base')
+        before,after = tuple(before) if not isinstance(before,str) else before,tuple(after) if not isinstance(after,str) else after
+        return tuple(d for system in ('Lat','Lun','Lit') for d in let_variants(
+            replace(q,let_stem=system),accent=accent,context=context,before=before,
+            after=after,previous_finite=previous_finite,syntax=syntax))
     p = gana_profile(q.root.code)
     v = 'p' if q.pada==P else 'a'
     system = q.let_stem
@@ -271,7 +300,7 @@ def let_variants(q, *, base=None, accent=None, context=None,
     if context!='inferred' and (before or after or previous_finite or syntax is not None):
         raise ValueError('sentence words require inferred accent')
     if q.svaras and context=='inferred':
-        from .accent_049 import ClauseContext, environment, inflect
+        from .accent_050 import ClauseContext, environment, inflect
         if accent is not None:
             raise ValueError('cannot force an inferred accent')
         inferred = environment(q.lakara,before,after,previous_finite,ClauseContext() if syntax is None else syntax)
@@ -294,9 +323,10 @@ def let_variants(q, *, base=None, accent=None, context=None,
             source = 'modeled '+system+' '+evidence
             d = derive_gana(q,p,(v,pattern,ops),citation=source)
             if context=='inferred':
-                d = inflect(q,d,part,inferred)
+                d = inflect(q,d,part,inferred,bare=part+end)
             elif q.svaras:
-                n = sum(x in VOWELS for x in sounds(part+end))
+                from .phonology import parse
+                n = sum(x in VOWELS for x in parse(d.output))
                 if context=='after-nonting':
                     d = accented(d,'L'*n,source,'8.1.28')
                 else:

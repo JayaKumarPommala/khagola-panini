@@ -90,7 +90,7 @@ def build(dcs,pada,xml,out):
     from sanskrit_engine.vedic_048 import THEMES, JUNCTIONS, SUBJUNCTIVE
     roots = defaultdict(list)
     for c,p in profiles().items():
-        if 'review-049' in p.flags or "review-048" in p.flags or c in THEMES or c in JUNCTIONS or c in SUBJUNCTIVE:
+        if 'review-050' in p.flags or 'review-049' in p.flags or "review-048" in p.flags or c in THEMES or c in JUNCTIONS or c in SUBJUNCTIVE:
             continue  # frozen Run 17 candidate inventory
         roots[p.base].append(c)
 

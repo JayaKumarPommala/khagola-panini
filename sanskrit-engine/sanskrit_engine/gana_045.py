@@ -301,6 +301,9 @@ def karma(code):
 
 def resolve(q,profile):
     """Return a licensed voice, pattern and operations for a compiled request."""
+    if q.chandasi and 'citation-050' in profile.flags:
+        from .families_050 import isolated
+        return isolated(q)
     if q.chandasi and q.lakara in ('Lat','Lot') and 'review-049' in profile.flags:
         from .families_049 import isolated
         return isolated(q)
@@ -399,7 +402,7 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
     pada=P if v=='p' else A
     op,end=pattern.split(ops,i)
     part=stem(profile.base,profile.gana,op)
-    sources=' '.join(f for f in profile.flags if f.startswith(('DP:', 'VCP:', 'SKD:', 'MDP:', 'KV:', 'middle-set', 'WDP:', 'FSKD:', 'FVCP:', 'SK:', 'BM:', 'BH:', 'PS:')))
+    sources=' '.join(f for f in profile.flags if f.startswith(('DP:', 'VCP:', 'SKD:', 'MDP:', 'KV:', 'middle-set', 'WDP:', 'FSKD:', 'FVCP:', 'SK:', 'BM:', 'BH:', 'PS:', 'GBr:', 'preverbs:')))
     if citation:sources=citation
     elif profile.code=='02.2018' and q.chandasi and la=='Lat':sources='RV1.173.6d RV6.13.3b'
     evidence=f'{profile.code} {profile.source} {sources} {pattern.name} stem operation {op}'
@@ -449,7 +452,7 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
     transition('ending',ending_rule,state.base,AffixSlot(tin,sounds(end)))
     word=part+end
     transition('surface-boundary','3.4.78',sounds(word))
-    if la in PAST:
+    if la in PAST and pattern.name!='RV augmentless':
         if profile.code in ('01.2476','01.2316'):
             transition('at-after-sam','6.4.71',sounds('sama' + word[3:]))
         elif profile.code=='01.2432':
@@ -460,5 +463,13 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
             transition('aat-augment','6.4.72',('ā',)+state.base)
             transition('aat-vrddhi','6.1.90',sounds(augment(word)))
         else:transition('at-augment','6.4.71',sounds(augment(word)))
+    if 'review-050' in profile.flags or q.root.prefixes:
+        from .families_050 import PREFIXES,junction
+        prefixes = q.root.prefixes or PREFIXES.get(profile.code,())
+        if prefixes:
+            surface = ''.join(REVERSE[x] for x in state.base)
+            for prefix in reversed(prefixes):
+                surface,rule = junction(prefix,surface)
+                transition('upasarga-'+prefix,rule,sounds(surface))
     return r.result('complete',render(state.base))
 

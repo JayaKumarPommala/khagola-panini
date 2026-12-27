@@ -138,7 +138,7 @@ def check(src,extra,wdp,mapping,out):
             raise ValueError((c,ref,word,w))
         decisions[c] = (ref,word,recipe)
     verses = defaultdict(set)
-    for (c,v,la,i),rows in index().items():
+    for (c,v,la,i),rows in index(run49=True).items():
         if c not in pending:
             continue
         for r in rows:
@@ -166,8 +166,8 @@ def check(src,extra,wdp,mapping,out):
         for c,row in pending.items():
             p = profiles()[c]
             ref,w,recipe = decisions.get(c,('-','-','-'))
-            missing = [la for la in LAS if not p.padas(la)]
-            if p.licenses:
+            missing = [la for la in LAS if 'review-050' in p.flags or not p.padas(la)]
+            if p.licenses and 'review-050' not in p.flags:
                 if c not in decisions:
                     raise ValueError(c)
                 status = 'partial' if missing else 'ten-categories'

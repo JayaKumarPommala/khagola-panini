@@ -1,0 +1,41 @@
+"""Junctions specific to the Rigvedic reading, in SLP1."""
+# code, voice, mood and zero-based person/number slot
+JOINS = {
+    ('01.2005','a','Lat',0):('pay','ate'),
+    ('01.2012','a','Lat',0):('pay','ate'),
+    ('03.2011','p','VidhiLin',3):('cakri','yAH'),
+    ('04.2063','a','Lot',3):('dfhy','asva'),
+    ('01.2301','a','Lan',2):('jan','anta'),
+    ('01.2301','a','Lrt',0):('janizya','te'),
+    ('01.2352','p','Lat',2):('daB','anti'),
+    ('02.2020','p','Lat',3):('dar','zi'),
+    ('03.2004','p','Lot',3):('pIpi','hi'),
+    ('03.2007','a','Lat',6):('dIDy','e'),
+    ('03.2008','p','Lot',3):('pIpi','hi'),
+    ('03.2020','p','VidhiLin',0):('jagam','yAt'),
+    ('03.2020','p','VidhiLin',4):('jagm','yAtam'),
+    ('03.2020','p','VidhiLin',6):('jagam','yAm'),
+    ('06.2058','p','VidhiLin',8):('tur','yAma'),
+    ('09.2036','p','Lan',2):('uzR','an'),
+    ('10.2094','p','Lot',3):('gUrDay','a'),
+    ('10.2097','a','Lan',0):('jan','ata'),
+}
+# Principal part and mode-vowel quantity. Intervocalic ḍ is ḻ at RV 8.26.10.
+SUBJ = {
+    ('01.2254','a','Lat'):('Canday',True),
+    ('01.2257','a','Lat'):('Canday',True),
+    ('03.2012','p','Lit'):('tutury',True),
+    ('02.2037','p','Lun'):('fD',False),
+    ('06.2040','p','Lun'):('fD',False),
+    ('03.2004','p','Lit'):('pIpay',False),
+    ('03.2004','a','Lit'):('pIpay',False),
+    ('03.2008','p','Lit'):('pIpay',False),
+    ('03.2008','a','Lit'):('pIpay',False),
+    ('06.2041','p','Lun'):('marDiz',False),
+    ('06.2058','p','Lit'):('tutury',True),
+    ('01.2352','p','Lat'):('daB',True),
+    ('02.2020','p','Lun'):('darz',False),
+    ('02.2020','a','Lun'):('darz',False),
+    ('06.2041','p','Lat'):('mfD',True),
+    ('10.2065','p','Lat'):('kULay',True),
+}

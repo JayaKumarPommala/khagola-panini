@@ -547,3 +547,31 @@ assert review.agrees and review.attested.output == "अभ॑वत्"
 An empty tuple in the grid marks an unavailable principal part. Use
 `derive_vedic_clause` for predictions without a verse lookup. Use
 `review_vedic_accent` to inspect both the prediction and an attested reading.
+
+### Run 20 · 0.50.0 · Supplemental readings and accent retrieval
+
+The [review register](docs/SUPPLEMENT_050.tsv) records 133 decisions. Of these,
+52 IDs gained native output. Another 30 have a documented analysis under
+a different inventory ID. Use `alternatives()` to inspect those choices.
+The default request keeps its own Gaṇa and voice.
+
+```python
+from sanskrit_engine import (LexicalTinanta, RootRef, derive_alternative,
+                             derive_vedic_clause, match_vedic_context)
+
+q = LexicalTinanta(RootRef('01.2287'), 'Lat', 'Prathama', 'Eka', 'Parasmaipada')
+assert derive_alternative(q, target='09.0044').output == 'badhnāti'
+
+q = LexicalTinanta(RootRef('01.1159'), 'Lat', 'Prathama', 'Eka',
+                   'Parasmaipada', chandasi=True, svaras=True)
+predictions = derive_vedic_clause(q, before='praṣTiḥ', after='rohitaḥ')
+readings = match_vedic_context(q, previous='yat eṣām pṛṣatīḥ rathe',
+                               before='praṣTiḥ', after='rohitaḥ')
+assert readings[0].output == 'वह॑ति'
+```
+
+The predictor uses unaccented grammar and clause information. The second
+call identifies indexed readings from the two pādas and retrieves their
+witnessed accents. Unknown or conflicting passages return an empty tuple.
+See the [Run 20 validation report](docs/DERIVATION_COORDINATOR_050.md)
+for assumptions, unresolved cases and reproduction commands.

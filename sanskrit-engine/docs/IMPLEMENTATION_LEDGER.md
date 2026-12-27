@@ -1,8 +1,32 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-27, version 0.49.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-27, version 0.50.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+### Run 20 · 0.50.0
+
+[Review of all 133 IDs](SUPPLEMENT_050.tsv) · **52 gained native output**.
+Twenty-four gained all ten classical categories, two gained four, 22
+have Ṛgvedic readings and four have isolated citations. **81 remain open**
+under the requested ID. Thirty of these have explicit alternative analyses
+tested across 2,700 cells. The other 51 have no selected alternative.
+
+[Native matrix](GANA_050_AUDIT.json) · 443,924 of 1,899,612 requests completed.
+Including Vedic selection, 3,111 of 3,198 IDs have output and 87 lack it.
+The 87 include six pre-existing exclusions. A full nine-cell kartari row
+is available in each classical category for 2,608 IDs.
+[Leṭ](LET_050.json) covers 78,912 of 172,692 modeled cells and reproduces
+689 indexed readings segmentally. Unrestricted generation remains open.
+
+[Accent](ACCENT_050.json) · **64 of 411 errors fixed without lookup**,
+zero regressions, **347 still open**. Unaided exact agreement is
+8,974 of 9,321, including 602 of 639 Leṭ readings. Separate
+[passage retrieval](CONCORDANCE_050.json) recovered all 411 using
+unaccented context. Expanded retrieval reproduced 9,421 readings with
+25 unaligned. The [report](DERIVATION_COORDINATOR_050.md) explains
+shared witnesses, limits, reproduction and the 11 optional test skips.
+Source and installed wheel each passed 351 tests.
 
 ### Run 19 · 0.49.0
 
