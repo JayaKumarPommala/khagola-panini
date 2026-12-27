@@ -78,7 +78,7 @@ def check(previous, mdp, original, dcs, pada, xml, out):
     # accent parser alone could hide a consistent vowel-offset error.
     witnesses = dict(pada_words(pada,xml))
     verses = defaultdict(list)
-    for (c,v,l,i),records in index().items():
+    for (c,v,l,i),records in index(legacy=True).items():
         q = LexicalTinanta(RootRef(c),l,PE[i//3],NU[i%3],P if v=='p' else A,
                            chandasi=True,svaras=True)
         for r in records:
@@ -104,7 +104,7 @@ def check(previous, mdp, original, dcs, pada, xml, out):
                 continue
             code = prev['code']
             p = profiles()[code]
-            full = sum(bool(p.padas(l)) for l in LAS)
+            full = 0 if 'review-048' in p.flags else sum(bool(p.padas(l)) for l in LAS)
             if code in approved:
                 status = 'ten-categories' if full==10 else 'partial'
             elif code in verses:

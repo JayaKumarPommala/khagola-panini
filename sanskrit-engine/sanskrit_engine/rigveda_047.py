@@ -43,6 +43,10 @@ EXTRA = {('06.0008','Lun'):'joziz', ('03.0010','Lun'):'d',
 
 
 def present(code, v, la, i):
+    from .vedic_048 import present as additional
+    result = additional(code,v,la,i)
+    if result:
+        return result
     if code in THEMES:
         part, voices = THEMES[code]
         if v in voices:
@@ -78,6 +82,9 @@ def candidates(q, system):
                 yield 'vedic', (v,*result)
         return
     bases = {}
+    from .vedic_048 import SUBJUNCTIVE
+    if system=='Lat' and p.code in SUBJUNCTIVE and v=='p':
+        bases['alternate'] = (SUBJUNCTIVE[p.code][1],False)
     regular = principal(p,v,system)
     if regular:
         bases['shared'] = regular
@@ -104,12 +111,16 @@ class Reading:
     token: str
 
 
-@lru_cache(maxsize=1)
-def index():
+@lru_cache(maxsize=2)
+def index(*, legacy=False):
     groups = defaultdict(list)
-    with files('sanskrit_engine').joinpath('data','rigveda_047.tsv').open(encoding='utf8') as stream:
-        for c,v,la,i,system,key,marks,verse,token in csv.reader(stream,delimiter='\t'):
-            groups[c,v,la,int(i)].append(Reading(verse,system,key,marks,token))
+    paths = ['rigveda_047.tsv']
+    if not legacy:
+        paths.append('rigveda_048.tsv')
+    for name in paths:
+        with files('sanskrit_engine').joinpath('data',name).open(encoding='utf8') as stream:
+            for c,v,la,i,system,key,marks,verse,token in csv.reader(stream,delimiter='\t'):
+                groups[c,v,la,int(i)].append(Reading(verse,system,key,marks,token))
     return MappingProxyType({k:tuple(sorted(rows)) for k,rows in groups.items()})
 
 
@@ -193,7 +204,8 @@ class LetBase:
     evidence: str
 
 
-def let_variants(q, *, base=None, accent=None, context=None):
+def let_variants(q, *, base=None, accent=None, context=None,
+                 before=(), after=(), previous_finite=False):
     """Model Leṭ choices, without asserting a passage, even for a supplied base.
 
     Accent is a zero-based vowel ordinal in the finished word. The caller
@@ -212,18 +224,25 @@ def let_variants(q, *, base=None, accent=None, context=None):
     system = q.let_stem
     i = PE.index(q.person)*3+NU.index(q.number)
     if base is None:
-        result = principal(p,v,system)
+        from .vedic_048 import modeled_base
+        result = modeled_base(p,v,system)
         if not result:
             return ()
-        part,long = result
-        evidence = 'shared principal part'
+        part,long,evidence = result
     else:
         if (not isinstance(base,LetBase) or not isinstance(base.part,str)
                 or not SLP.fullmatch(base.part) or type(base.long) is not bool
                 or not isinstance(base.evidence,str) or not base.evidence.strip()):
             raise ValueError('sourced SLP1 principal part required')
         part,long,evidence = base.part,base.long,base.evidence
-    if q.svaras:
+    if context!='inferred' and (before or after or previous_finite):
+        raise ValueError('sentence words require inferred accent')
+    if q.svaras and context=='inferred':
+        from .accent_048 import environment, inflect
+        if accent is not None:
+            raise ValueError('cannot force an inferred accent')
+        inferred = environment(q.lakara,before,after,previous_finite)
+    elif q.svaras:
         if context not in ('pada-initial','after-nonting','after-ting','protected-8.1.30'):
             raise ValueError('supply accent environment')
         if context=='after-nonting':
@@ -240,7 +259,9 @@ def let_variants(q, *, base=None, accent=None, context=None):
         pattern,ops = let_pattern(p,v,system,i,part,long,choice,'modeled')
         source = 'modeled '+system+' '+evidence
         d = derive_gana(q,p,(v,pattern,ops),citation=source)
-        if q.svaras:
+        if context=='inferred':
+            d = inflect(q,d,part,inferred)
+        elif q.svaras:
             n = sum(x in VOWELS for x in sounds(part+end))
             if context=='after-nonting':
                 d = accented(d,'L'*n,source,'8.1.28')

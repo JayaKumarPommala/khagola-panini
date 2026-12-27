@@ -499,3 +499,24 @@ Use `vedic_readings(q)` for the available stanzas and token IDs.
 `let_variants` models optional Leṭ endings for a specified system and
 voice. Its results carry modeled provenance. Vedic accent coverage
 remains limited to selected verses and explicit modeling contexts.
+
+### Run 18 · 0.48.0 · Finite accent prediction and Leṭ modeling
+
+Native output reaches 3,011 of 3,198 IDs including Vedic selection.
+The [304-entry review](docs/SUPPLEMENT_048.tsv) leaves 181 entries open.
+See the [source report](docs/DERIVATION_COORDINATOR_048.md) for category
+coverage, original Sanskrit witnesses, and the remaining restrictions.
+
+```python
+from sanskrit_engine import LexicalTinanta, RootRef, derive_vedic_clause
+
+q = LexicalTinanta(RootRef('01.0001'), 'Let', 'Prathama', 'Eka',
+                   'Parasmaipada', chandasi=True, svaras=True, let_stem='Lat')
+predictions = derive_vedic_clause(q, before='kiyāti ā yat samayā')
+assert predictions[0].output == 'भवा॑ति'
+```
+
+Supply unaccented IAST words in the same pāda. Omit the left context
+only for a pāda-initial verb. The API returns modeled alternatives.
+For recorded readings use `derive_at_verse`. The [accent audit](docs/ACCENT_048.json)
+lists agreement and residual errors by lakāra.

@@ -301,6 +301,9 @@ def karma(code):
 
 def resolve(q,profile):
     """Return a licensed voice, pattern and operations for a compiled request."""
+    if profile.code in ("02.2041","02.2042") and q.chandasi:
+        from .vedic_048 import noncanonical
+        return noncanonical(q,profile)
     if (profile.code=='02.2018' and q.lakara=='Lat' and q.chandasi and
         q.prayoga=='Kartari' and q.pada==P and q.person=='Prathama' and q.number=='Eka' and
         not (q.root.prefixes or q.root.gatis or q.root.sanadi or q.root.artha or
@@ -395,7 +398,7 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
     part=stem(profile.base,profile.gana,op)
     sources=' '.join(f for f in profile.flags if f.startswith(('DP:', 'VCP:', 'SKD:', 'MDP:', 'KV:', 'middle-set')))
     if citation:sources=citation
-    elif q.chandasi and la=='Lat':sources='RV1.173.6d RV6.13.3b'
+    elif profile.code=='02.2018' and q.chandasi and la=='Lat':sources='RV1.173.6d RV6.13.3b'
     evidence=f'{profile.code} {profile.source} {sources} {pattern.name} stem operation {op}'
     r=Runner('gana-lakara',evidence)
     rid,lakara=lakara_license(profile.base,la,pada,bool(decision and decision.rule=='3.3.140'))
@@ -423,9 +426,11 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
         transition('conditional-pada',condition,state.base,state.affix)
     transition('ting','3.4.78',state.base,AffixSlot(tin))
     if la in PRESENT or (la=='Let' and pattern.name.startswith('Lat ')):
-        if 'KV:31082' in profile.flags or profile.code=='05.2003':
+        if profile.code=='01.2476':
+            rule='3.1.72'
+        elif 'KV:31082' in profile.flags or profile.code=='05.2003':
             rule='3.1.82'
-        elif profile.code in ('01.0677','05.2027'):
+        elif profile.code in ('01.0677','05.2027','05.2000'):
             rule='3.1.80'
     if la=='Let' and profile.code=='06.0008' and part=='joziz':
         transition('sip','3.1.34',sounds('joz'),state.affix)
@@ -434,11 +439,16 @@ def derive_gana(q,profile,selection,decision=None,*,citation=None):
     if la=='Let':
         # The mode vowel is represented in the combined ending below.
         transition('let-augment','3.4.94',state.base,AffixSlot(tin,sounds(end[0])))
+    if pattern.name=='KV:72034':ending_rule='7.2.34'
     transition('ending',ending_rule,state.base,AffixSlot(tin,sounds(end)))
     word=part+end
     transition('surface-boundary','3.4.78',sounds(word))
     if la in PAST:
-        if word[0] in VOWELS:
+        if profile.code=='01.2476':
+            transition('at-after-sam','6.4.71',sounds('sama' + word[3:]))
+        elif profile.code=='04.2010':
+            transition('at-after-ava','6.4.71',sounds('aDyavA'+word[6:]))
+        elif word[0] in VOWELS:
             transition('aat-augment','6.4.72',('ā',)+state.base)
             transition('aat-vrddhi','6.1.90',sounds(augment(word)))
         else:transition('at-augment','6.4.71',sounds(augment(word)))

@@ -10,6 +10,7 @@ CONSONANTS = dict(zip(
      "t","th","d","dh","n","p","ph","b","bh","m","y","r","l","v","ś","ṣ","s","h"),
     ("क","ख","ग","घ","ङ","च","छ","ज","झ","ञ","ट","ठ","ड","ढ","ण",
      "त","थ","द","ध","न","प","फ","ब","भ","म","य","र","ल","व","श","ष","स","ह")))
+CONSONANTS["ḻ"] = "ळ"  # Retroflex lateral, distinct from vocalic ḷ
 MARKS = {"ṃ":"ं","ḥ":"ः"}
 ALL = set(VOWELS) | set(CONSONANTS) | set(MARKS)
 LONGEST = sorted(ALL, key=lambda x: (-len(x), x))

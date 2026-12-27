@@ -1,8 +1,30 @@
 # Pāṇini implementation ledger
 
-Checkpoint 2026-12-27, version 0.47.0. Branch `feature/sanskrit-engine`.
+Checkpoint 2026-12-27, version 0.48.0. Branch `feature/sanskrit-engine`.
 
 ## Current integration checkpoint
+
+Run 18 / 0.48.0 reviewed all [304 open supplemental IDs](SUPPLEMENT_048.tsv).
+**121 gained native output**. Of those, 96 gained complete nine-cell kartari
+rows across all ten classical categories, one lacks Luṅ and 24 have Vedic
+readings only. Two further records are a participial spelling and a noun.
+**181 remain open**. Native coverage including Vedic selection is 3,011 of
+3,198. The 187 without output include six exclusions across runs.
+
+The [native matrix](GANA_048_AUDIT.json) returned 438,833 completions in
+1,899,612 requests. No unexpected differences were found in comparable
+cells. [Complete rows](GANA_048_ROOT_COVERAGE.tsv) in all ten classical
+categories cover 2,568 IDs by default and 2,569 with explicit iṭ selection.
+The source tree and isolated wheel produced identical reports. Each passed
+337 tests with 11 optional skips.
+
+The index adds 235 readings, bringing the total to 9,345 checked against
+two padapāṭhas. The three Leṭ systems produced 122,178 modeled alternatives.
+[Automatic accent](ACCENT_048.json) matched 8,305 of 9,321 aligned tokens
+with the morphological analysis supplied, including 545 of 639 Leṭ tokens.
+[1,016 disagreements](ACCENT_048_ERRORS.tsv) and [24 unaligned tokens](ACCENT_048_UNALIGNED.tsv)
+remain. Unrestricted Leṭ, general accent inference and full paradigms are
+open. See the [Run 18 source and validation report](DERIVATION_COORDINATOR_048.md).
 
 Run 17 / 0.47.0 reviewed all [411 supplemental IDs](SUPPLEMENT_047.tsv). **103 gained native output**. 62 gained a complete kartari row in each of the ten classical categories, seven have partial classical rows and 34 have Vedic readings only. Native coverage is 2,890 of 3,198 IDs with verse selection. The 308 without output comprise 304 unresolved entries, three non-root glosses and one excluded Bhvādi reading. [Source decisions and limitations](DERIVATION_COORDINATOR_047.md).
 

@@ -3,11 +3,11 @@ from . import text_index
 from .sandhi import join_tokens
 
 # The index preserves a wider alphabet than the current grammar supports.
-_SLP = 'aiufxeoEOAIUF' + 'kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzsh' + 'MH'
+_SLP = 'aiufxeoEOAIUF' + 'kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzsh' + 'MHL'
 _IAST = (
     'a i u ṛ ḷ e o ai au ā ī ū ṝ '
     'k kh g gh ṅ c ch j jh ñ ṭ ṭh ḍ ḍh ṇ t th d dh n p ph b bh m y r l v ś ṣ s h '
-    'ṃ ḥ'
+    'ṃ ḥ ḻ'
 ).split()
 assert len(_SLP) == len(_IAST)
 _TO_IAST = dict(zip(_SLP, _IAST))

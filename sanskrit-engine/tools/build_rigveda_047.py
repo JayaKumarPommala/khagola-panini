@@ -87,8 +87,11 @@ SENSE = {
 
 def build(dcs,pada,xml,out):
     tokens = dict(pada_words(pada,xml))
+    from sanskrit_engine.vedic_048 import THEMES, JUNCTIONS, SUBJUNCTIVE
     roots = defaultdict(list)
     for c,p in profiles().items():
+        if "review-048" in p.flags or c in THEMES or c in JUNCTIONS or c in SUBJUNCTIVE:
+            continue  # frozen Run 17 candidate inventory
         roots[p.base].append(c)
 
     @lru_cache(None)

@@ -87,3 +87,5 @@ from .rigveda_047 import derive_at_verse, vedic_readings
 __all__ += ['derive_at_verse', 'vedic_readings']
 from .rigveda_047 import LetBase, let_variants
 __all__ += ['LetBase', 'let_variants']
+from .accent_048 import derive_vedic_clause
+__all__ += ['derive_vedic_clause']

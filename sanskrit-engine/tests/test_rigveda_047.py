@@ -25,7 +25,7 @@ class Sources47(TestCase):
         for p in additions:
             self.assertTrue(p.supplemental and not p.cited)
             self.assertTrue(all(v in p.declared for v,l in p.licenses))
-        self.assertEqual(len({c for c,_,_,_ in index() if not profiles()[c].licenses}),35)
+        self.assertEqual(len({c for c,_,_,_ in index() if not profiles()[c].licenses}),57)
 
     def test_source_principal_parts(self):
         for c,la,v,x in [
@@ -131,4 +131,4 @@ class Sources47(TestCase):
                                             for r in rows),q)
                 stray=replace(q,root=RootRef(c,prefixes=('pra',)))
                 self.assertFalse(derive_prakriya(stray).completed,stray)
-        self.assertEqual(counts,[607,3095])
+        self.assertEqual(counts,[624,3274])

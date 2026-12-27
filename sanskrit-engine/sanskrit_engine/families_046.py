@@ -49,6 +49,7 @@ family('Lat', 'p', 'Han', 'nti taH anti Msi TaH Ta nmi nvaH nmaH', '012011000')
 family('Lit', 'p', 'VocalicRTa', 'Ara ratuH ruH arTa raTuH ra ara fva fma', '000000000')
 family('Lit', 'p', 'VocalicRiTa', 'Ara ratuH ruH ariTa raTuH ra ara fva fma', '000000000')
 family('Lit', 'p', 'VocalicU', 'Ava uvatuH uvuH oTa uvaTuH uva ava uva uma', '000000000')
+family('Lit', 'p', 'VocalicUi', 'Ava uvatuH uvuH aviTa uvaTuH uva ava uviva uvima')
 
 # Lot ātmanepada
 family('Lot', 'a', 'Long', 'tAm tAm tAm sva TAm Dvam E vahE mahE', '000000100')
@@ -170,6 +171,8 @@ def extend_profiles(data):
 
     from .families_047 import extend
     extend(data, install)
+    from .families_048 import extend as extend_048
+    extend_048(data, install)
 
 
 def dictionary_rows(profile, voice, part):

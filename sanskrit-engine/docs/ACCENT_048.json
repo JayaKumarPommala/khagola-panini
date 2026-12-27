@@ -1,0 +1,98 @@
+{
+  "AshirLin": {
+    "accented_correct": 0,
+    "deaccented_correct": 2,
+    "deaccented_gold": 2,
+    "exact": 2,
+    "placement_errors": 0,
+    "retention_errors": 0,
+    "scored": 2
+  },
+  "Lan": {
+    "accented_correct": 215,
+    "deaccented_correct": 435,
+    "deaccented_gold": 438,
+    "exact": 650,
+    "no_context": 1,
+    "placement_errors": 0,
+    "retention_errors": 75,
+    "scored": 725
+  },
+  "Lat": {
+    "accented_correct": 801,
+    "deaccented_correct": 2262,
+    "deaccented_gold": 2299,
+    "exact": 3063,
+    "no_context": 5,
+    "placement_errors": 96,
+    "retention_errors": 410,
+    "scored": 3569
+  },
+  "Let": {
+    "accented_correct": 220,
+    "deaccented_correct": 325,
+    "deaccented_gold": 334,
+    "exact": 545,
+    "no_context": 1,
+    "placement_errors": 23,
+    "retention_errors": 71,
+    "scored": 639
+  },
+  "Lit": {
+    "accented_correct": 141,
+    "deaccented_correct": 376,
+    "deaccented_gold": 379,
+    "exact": 517,
+    "no_context": 12,
+    "placement_errors": 29,
+    "retention_errors": 96,
+    "scored": 642
+  },
+  "Lot": {
+    "accented_correct": 472,
+    "deaccented_correct": 2475,
+    "deaccented_gold": 2500,
+    "exact": 2947,
+    "no_context": 5,
+    "placement_errors": 37,
+    "retention_errors": 148,
+    "scored": 3132
+  },
+  "Lrt": {
+    "accented_correct": 1,
+    "deaccented_correct": 4,
+    "deaccented_gold": 4,
+    "exact": 5,
+    "placement_errors": 0,
+    "retention_errors": 1,
+    "scored": 6
+  },
+  "Lun": {
+    "accented_correct": 76,
+    "deaccented_correct": 137,
+    "deaccented_gold": 137,
+    "exact": 213,
+    "placement_errors": 0,
+    "retention_errors": 11,
+    "scored": 224
+  },
+  "VidhiLin": {
+    "accented_correct": 91,
+    "deaccented_correct": 272,
+    "deaccented_gold": 272,
+    "exact": 363,
+    "placement_errors": 9,
+    "retention_errors": 10,
+    "scored": 382
+  },
+  "all": {
+    "accented_correct": 2017,
+    "deaccented_correct": 6288,
+    "deaccented_gold": 6365,
+    "exact": 8305,
+    "no_context": 24,
+    "placement_errors": 194,
+    "retention_errors": 822,
+    "scored": 9321
+  }
+}
